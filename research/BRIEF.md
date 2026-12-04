@@ -1,8 +1,8 @@
-# Brief de recherche : restaurants conformes, Paris et Neuilly-sur-Seine
+# Brief de recherche : restaurants conformes, Paris, Neuilly-sur-Seine et Levallois-Perret
 
 Date de référence : 4 décembre 2026. Projet : `/Users/user/restos-conformes`.
 
-Le site liste des restaurants de Paris (75001 à 75020) et de Neuilly-sur-Seine (92200)
+Le site liste des restaurants de Paris (75001 à 75020) de Neuilly-sur-Seine (92200) et de Levallois-Perret (92300)
 où une personne, JT, peut manger. Son régime : **végétalien strict** (aucun produit animal)
 **plus** une liste d'exclusions personnelles (fichier `data/rules.json`, résumé ci-dessous).
 Traces ignorées. Aucune exception liée à la préparation (un aliment exclu reste exclu, cuit ou cru).

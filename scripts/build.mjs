@@ -24,7 +24,8 @@ const warnings = [];
 const warn = (id, msg) => warnings.push(`${id}: ${msg}`);
 
 function arrondissement(postcode, city) {
-  if (city && /neuilly/i.test(city)) return { key: "neuilly", label: "Neuilly", order: 21 };
+  if ((city && /neuilly/i.test(city)) || postcode === "92200") return { key: "neuilly", label: "Neuilly", order: 21 };
+  if ((city && /levallois/i.test(city)) || postcode === "92300") return { key: "levallois", label: "Levallois", order: 22 };
   const m = String(postcode || "").match(/^75(\d{3})$/);
   if (!m) return { key: "autre", label: "Autre", order: 99 };
   let n = parseInt(m[1], 10);

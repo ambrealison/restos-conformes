@@ -25,6 +25,7 @@ const slug = (s) =>
 
 function arrSuffix(postcode, city) {
   if (/neuilly/i.test(city || "") || postcode === "92200") return "neuilly";
+  if (/levallois/i.test(city || "") || postcode === "92300") return "levallois";
   const m = String(postcode || "").match(/^75(\d{3})$/);
   if (!m) return "paris";
   let n = parseInt(m[1], 10);
@@ -44,7 +45,7 @@ const seen = new Map();
 const dupes = [];
 for (const c of all) {
   const key = `${slug(c.name)}|${c.postcode}`;
-  const addrKey = slug(c.address || "").replace(/-?paris$|-?neuilly-sur-seine$/, "");
+  const addrKey = slug(c.address || "").replace(/-?paris$|-?neuilly-sur-seine$|-?levallois-perret$/, "");
   if (seen.has(key) || (addrKey && seen.has(`addr|${addrKey}`))) {
     dupes.push(`${c.name} (${c.postcode})`);
     continue;

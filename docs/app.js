@@ -495,7 +495,7 @@ function renderDetail() {
     return;
   }
   const s = score(r);
-  const kicker = [TYPE_LABEL[r.type], r.arr.label === "Neuilly" ? "Neuilly-sur-Seine" : `Paris ${r.arr.label}`, r.price_level]
+  const kicker = [TYPE_LABEL[r.type], { Neuilly: "Neuilly-sur-Seine", Levallois: "Levallois-Perret" }[r.arr.label] || `Paris ${r.arr.label}`, r.price_level]
     .filter(Boolean)
     .join(" · ");
   const ratings = r.ratings.length
@@ -1278,7 +1278,7 @@ function renderRules() {
           .join("")}</div>
       </div>
     </div>
-    <p class="note">Les plats sont classés d'après le texte des cartes publiées en ligne (site du restaurant, TheFork, plateformes de livraison). Une carte ne dit pas tout : les plats « À vérifier » demandent une question au serveur, et même un plat « Conforme » mérite un mot en commandant. Liste de restaurants : tous les vegan et végétariens recensés à Paris et Neuilly, plus une sélection de restaurants classiques. Données du ${esc(
+    <p class="note">Les plats sont classés d'après le texte des cartes publiées en ligne (site du restaurant, TheFork, plateformes de livraison). Une carte ne dit pas tout : les plats « À vérifier » demandent une question au serveur, et même un plat « Conforme » mérite un mot en commandant. Liste de restaurants : tous les vegan et végétariens recensés à Paris, Neuilly et Levallois, plus une sélection de restaurants classiques. Données du ${esc(
       new Date(state.generated).toLocaleDateString("fr-FR")
     )}.</p>`;
 }

@@ -27,7 +27,7 @@ for (const f of process.argv.slice(2)) {
   if (r.id && path.basename(f, ".json") !== r.id) errs.push(`id « ${r.id} » différent du nom de fichier`);
   if (!TYPES.includes(r.type)) errs.push(`type invalide: ${r.type}`);
   if (!PRICE.includes(r.price_level ?? null)) errs.push(`price_level invalide: ${r.price_level}`);
-  if (!/^(75\d{3}|92200)$/.test(String(r.postcode))) errs.push(`postcode invalide: ${r.postcode}`);
+  if (!/^(75\d{3}|92200|92300)$/.test(String(r.postcode))) errs.push(`postcode invalide: ${r.postcode}`);
   for (const x of r.ratings || []) {
     if (typeof x.score !== "number" || typeof x.scale !== "number") errs.push(`note sans score/échelle: ${x.platform}`);
     if (x.score > x.scale) errs.push(`note > échelle: ${x.platform}`);

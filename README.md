@@ -1,6 +1,6 @@
 # La Carte
 
-Restaurants de Paris et de Neuilly-sur-Seine où JT peut manger : végétalien strict, plus une liste
+Restaurants de Paris, de Neuilly-sur-Seine et de Levallois-Perret où JT peut manger : végétalien strict, plus une liste
 d'exclusions personnelles (soja, arachide, avoine, maïs, amande, noisette, pistache, noix, moutarde,
 E330, agrumes, banane, ananas, kiwi, prunes, pêche, cerise, avocat, tomate, aubergine, poivron, asperge).
 Liste complète : [`data/rules.json`](data/rules.json).
