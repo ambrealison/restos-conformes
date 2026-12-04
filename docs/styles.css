@@ -415,6 +415,43 @@ a { color: inherit; }
 .zone-bar .zb-sep { width: 1px; height: 20px; background: color-mix(in srgb, var(--paper) 25%, transparent); }
 .zone-bar small { opacity: .65; font-weight: 500; margin-left: 3px; }
 
+/* Trois outils : libellés seulement quand la carte est large, icônes (avec info-bulle) sinon. */
+@media (max-width: 1279px) {
+  .map-tools button { width: 38px; padding: 0; justify-content: center; }
+  .map-tools button span { display: none; }
+}
+
+.zb-search { position: relative; flex: 1 1 260px; min-width: 0; display: flex; }
+.zb-search input {
+  width: 100%; height: 34px;
+  padding: 0 12px;
+  border: 1px solid color-mix(in srgb, var(--paper) 30%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--paper) 10%, transparent);
+  color: var(--paper);
+  font-size: 13.5px;
+  outline: none;
+}
+.zb-search input::placeholder { color: color-mix(in srgb, var(--paper) 55%, transparent); }
+.zb-search input:focus { border-color: var(--paper); }
+.zb-sugg {
+  position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 5;
+  margin: 0; padding: 4px; list-style: none;
+  background: var(--card); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 14px;
+  box-shadow: var(--shadow-l);
+  text-align: left;
+}
+.zb-sugg li button {
+  display: block; width: 100%; text-align: left;
+  border: 0; background: none; color: var(--ink);
+  padding: 8px 10px; border-radius: 10px; font-size: 13.5px; font-weight: 500;
+}
+.zb-sugg li button small { display: block; opacity: 1; margin: 1px 0 0; font-size: 11.5px; font-weight: 400; color: var(--ink-3); }
+.zb-sugg li button:hover, .zb-sugg li button.is-active { background: var(--paper-2); }
+.zb-sugg .zb-empty { padding: 8px 10px; font-size: 13px; color: var(--ink-3); }
+.zone-bar .zb-where { font-size: 12.5px; opacity: .75; }
+
 .map-wrap.is-drawing #map, .map-wrap.is-drawing .maplibregl-canvas { cursor: crosshair; }
 .map-wrap.is-picking .maplibregl-canvas { cursor: copy; }
 .map-wrap.is-drawing .pin-host, .map-wrap.is-picking .pin-host { pointer-events: none; }
@@ -434,6 +471,8 @@ a { color: inherit; }
 .zone-chip button { border: 0; background: none; padding: 4px 8px; border-radius: 8px; font-size: 12.5px; font-weight: 600; color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; }
 .zone-chip button:hover { color: var(--ink); }
 .dot--high { background: var(--pin-high); }
+.legend .lg-short { display: none; }
+@media (max-width: 420px) { .legend .lg-long { display: none; } .legend .lg-short { display: inline; } }
 .dot--mid { background: var(--pin-mid); }
 .dot--none { background: var(--pin-none); }
 
@@ -790,7 +829,8 @@ dialog h2 { margin: 0 0 6px; font: 600 26px/1.15 var(--serif); letter-spacing: -
   .map-tools button span { display: none; }
   .zone-bar { top: 58px; width: calc(100% - 24px); gap: 6px; font-size: 13px; padding: 8px 8px 8px 12px; border-radius: 16px; }
   .zone-bar .zb-text { flex-basis: 100%; text-align: center; padding: 0 0 2px; }
-  .zone-bar small, .zone-bar .zb-sep { display: none; }
+  .zone-bar > button small, .zone-bar .zb-sep { display: none; }
+  .zb-search { flex-basis: 100%; }
   .zone-bar button { padding: 6px 11px; }
   .mobile-switch {
     display: flex;

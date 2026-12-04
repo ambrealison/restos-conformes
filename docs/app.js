@@ -751,15 +751,98 @@ function ensureZoneLayers() {
     layout: { "line-cap": "round", "line-join": "round" },
     paint: { "line-color": cssVar("--pin-sel"), "line-width": 3 },
   });
+  // Centre du cercle (point touché, position ou adresse).
+  map.addLayer({
+    id: "zone-center",
+    type: "circle",
+    source: "zone",
+    filter: ["==", ["geometry-type"], "Point"],
+    paint: {
+      "circle-radius": 6,
+      "circle-color": cssVar("--pin-sel"),
+      "circle-stroke-width": 2.5,
+      "circle-stroke-color": "#ffffff",
+    },
+  });
   paintZone();
 }
 
 function paintZone() {
   if (!map || !map.getSource("zone")) return;
   const ring = zoneRing();
-  map.getSource("zone").setData(
-    ring ? { type: "Feature", geometry: { type: "Polygon", coordinates: [ring] }, properties: {} } : EMPTY_FC
-  );
+  if (!ring) return map.getSource("zone").setData(EMPTY_FC);
+  const features = [{ type: "Feature", geometry: { type: "Polygon", coordinates: [ring] }, properties: {} }];
+  if (zone.shape.type === "circle") {
+    features.push({ type: "Feature", geometry: { type: "Point", coordinates: zone.shape.center }, properties: {} });
+  }
+  map.getSource("zone").setData({ type: "FeatureCollection", features });
+}
+
+// ---------- recherche d'adresse (Base Adresse Nationale, gratuite, sans clé) ----------
+const addr = { results: [], active: -1, timer: null, seq: 0 };
+
+async function searchAddress(q) {
+  const url = new URL("https://api-adresse.data.gouv.fr/search/");
+  url.searchParams.set("q", q);
+  url.searchParams.set("limit", "6");
+  url.searchParams.set("lat", "48.8606"); // priorité aux résultats parisiens
+  url.searchParams.set("lon", "2.3376");
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const json = await res.json();
+  return (json.features || []).map((f) => ({
+    label: f.properties.label,
+    context: [f.properties.postcode, f.properties.city].filter(Boolean).join(" "),
+    kind: f.properties.type,
+    center: f.geometry.coordinates,
+  }));
+}
+
+function renderSuggestions(message) {
+  const ul = $("#zbSugg");
+  if (!ul) return;
+  if (message) {
+    ul.innerHTML = `<li class="zb-empty">${esc(message)}</li>`;
+    ul.hidden = false;
+    return;
+  }
+  ul.hidden = !addr.results.length;
+  ul.innerHTML = addr.results
+    .map(
+      (r, i) =>
+        `<li><button type="button" data-sugg="${i}" class="${i === addr.active ? "is-active" : ""}">${esc(r.label)}${
+          r.context && !r.label.includes(r.context) ? `<small>${esc(r.context)}</small>` : ""
+        }</button></li>`
+    )
+    .join("");
+}
+
+function pickAddress(i) {
+  const r = addr.results[i];
+  if (!r) return;
+  addr.results = [];
+  setZoneShape({ type: "circle", center: r.center, radius: zone.radius, label: r.label });
+}
+
+function onAddressInput(q) {
+  clearTimeout(addr.timer);
+  addr.active = -1;
+  if (q.trim().length < 3) {
+    addr.results = [];
+    renderSuggestions();
+    return;
+  }
+  const seq = ++addr.seq;
+  addr.timer = setTimeout(async () => {
+    try {
+      const results = await searchAddress(q.trim());
+      if (seq !== addr.seq) return; // une frappe plus récente a pris le relais
+      addr.results = results;
+      renderSuggestions(results.length ? null : "Aucune adresse trouvée");
+    } catch {
+      if (seq === addr.seq) renderSuggestions("Recherche d'adresse indisponible");
+    }
+  }, 220);
 }
 
 function setDraft(points) {
@@ -786,7 +869,9 @@ function setZoneMode(mode) {
   setMapInteractions(mode !== "draw");
   if (mode !== "draw") setDraft([]);
   $$("#mapTools button").forEach((b) => b.classList.toggle("is-on", b.dataset.tool === mode));
+  addr.results = [];
   renderZoneUI();
+  if (mode === "address") $("#zbAddress")?.focus();
 }
 
 function setZoneShape(shape, { fit = true } = {}) {
@@ -817,14 +902,25 @@ function renderZoneUI() {
         `<button type="button" data-radius="${m}" class="${cur === m ? "is-on" : ""}" title="${walk}">${label}<small>${walk}</small></button>`
     ).join("");
   const isMobile = window.matchMedia("(max-width: 900px)").matches;
+  const radiusLabel = (m) => (m >= 1000 ? `${m / 1000} km` : `${m} m`);
 
-  if (zone.mode === "draw") {
+  // En cours de saisie d'adresse : ne pas reconstruire le champ (on perdrait la frappe).
+  if (zone.mode === "address" && bar.dataset.mode === "address" && !bar.hidden) {
+    $$("#zoneBar [data-radius]").forEach((b) => b.classList.toggle("is-on", Number(b.dataset.radius) === zone.radius));
+    return;
+  }
+  bar.dataset.mode = zone.mode || "";
+
+  if (zone.mode === "address") {
+    bar.innerHTML = `<form class="zb-search" id="zbForm" role="search" autocomplete="off"><input type="search" id="zbAddress" placeholder="Une adresse ou une rue (ex. 12 rue de Rivoli)" aria-label="Adresse" enterkeyhint="search"><ul class="zb-sugg" id="zbSugg" hidden></ul></form>${radiusChips(zone.radius)}<button type="button" data-zone="cancel">Annuler</button>`;
+  } else if (zone.mode === "draw") {
     bar.innerHTML = `<span class="zb-text">Tracez le contour de la zone sans relâcher</span><button type="button" data-zone="cancel">Annuler</button>`;
   } else if (zone.mode === "point") {
     bar.innerHTML = `<span class="zb-text">Touchez la carte pour placer le centre</span>${radiusChips(zone.radius)}<span class="zb-sep"></span><button type="button" data-zone="locate">Ma position</button><button type="button" data-zone="cancel">Annuler</button>`;
   } else if (zone.shape) {
     const n = zoneCount();
-    bar.innerHTML = `<span class="zb-text"><b>${n}</b> resto${n > 1 ? "s" : ""} dans la zone</span>${
+    const where = zone.shape.label ? `<span class="zb-where">à ${radiusLabel(zone.shape.radius)} de ${esc(zone.shape.label)}</span>` : "";
+    bar.innerHTML = `<span class="zb-text"><b>${n}</b> resto${n > 1 ? "s" : ""} dans la zone ${where}</span>${
       zone.shape.type === "circle" ? radiusChips(zone.shape.radius) + '<span class="zb-sep"></span>' : ""
     }${isMobile ? `<button type="button" class="zb-main" data-zone="list">Voir la liste</button>` : ""}<button type="button" data-zone="clear">Effacer</button>`;
   }
@@ -833,9 +929,11 @@ function renderZoneUI() {
   if (zone.shape) {
     const what =
       zone.shape.type === "circle"
-        ? `Dans un rayon de ${zone.shape.radius >= 1000 ? `${zone.shape.radius / 1000} km` : `${zone.shape.radius} m`}`
-        : "Dans la zone dessinée";
-    chip.innerHTML = `${ICON_ZONE}<span>${what} sur la carte</span><button type="button" data-zone="show">Voir</button><button type="button" data-zone="clear">Effacer</button>`;
+        ? zone.shape.label
+          ? `À moins de ${radiusLabel(zone.shape.radius)} de ${esc(zone.shape.label)}`
+          : `Dans un rayon de ${radiusLabel(zone.shape.radius)} sur la carte`
+        : "Dans la zone dessinée sur la carte";
+    chip.innerHTML = `${ICON_ZONE}<span>${what}</span><button type="button" data-zone="show">Voir</button><button type="button" data-zone="clear">Effacer</button>`;
   }
   chip.hidden = !zone.shape;
 }
@@ -908,6 +1006,7 @@ function bindZone() {
   const onZoneAction = (e) => {
     const b = e.target.closest("button");
     if (!b) return;
+    if (b.dataset.sugg != null) return pickAddress(Number(b.dataset.sugg));
     if (b.dataset.radius) {
       const m = Number(b.dataset.radius);
       zone.radius = m;
@@ -930,7 +1029,13 @@ function bindZone() {
       if (!navigator.geolocation) return toast("Position indisponible sur cet appareil");
       toast("Recherche de votre position…");
       navigator.geolocation.getCurrentPosition(
-        (pos) => setZoneShape({ type: "circle", center: [pos.coords.longitude, pos.coords.latitude], radius: zone.radius }),
+        (pos) =>
+          setZoneShape({
+            type: "circle",
+            center: [pos.coords.longitude, pos.coords.latitude],
+            radius: zone.radius,
+            label: "votre position",
+          }),
         () => toast("Position refusée ou introuvable"),
         { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 }
       );
@@ -938,12 +1043,49 @@ function bindZone() {
   };
   $("#zoneBar").addEventListener("click", onZoneAction);
   $("#zoneChip").addEventListener("click", onZoneAction);
+
+  // Champ d'adresse : frappe, flèches, Entrée, Échap.
+  $("#zoneBar").addEventListener("input", (e) => {
+    if (e.target.id === "zbAddress") onAddressInput(e.target.value);
+  });
+  $("#zoneBar").addEventListener("keydown", (e) => {
+    if (e.target.id !== "zbAddress") return;
+    const n = addr.results.length;
+    if (e.key === "ArrowDown" && n) {
+      e.preventDefault();
+      addr.active = (addr.active + 1) % n;
+      renderSuggestions();
+    } else if (e.key === "ArrowUp" && n) {
+      e.preventDefault();
+      addr.active = (addr.active - 1 + n) % n;
+      renderSuggestions();
+    } else if (e.key === "Escape") {
+      e.stopPropagation();
+      setZoneMode(null);
+    }
+  });
+  $("#zoneBar").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (addr.results.length) return pickAddress(Math.max(0, addr.active));
+    const q = $("#zbAddress")?.value.trim();
+    if (!q || q.length < 3) return;
+    try {
+      addr.results = await searchAddress(q);
+      if (addr.results.length) pickAddress(0);
+      else renderSuggestions("Aucune adresse trouvée");
+    } catch {
+      renderSuggestions("Recherche d'adresse indisponible");
+    }
+  });
 }
 
 function restoreZone() {
   const s = store.get("lacarte.zone", null);
   const okPt = (p) => Array.isArray(p) && p.length === 2 && p.every((x) => typeof x === "number" && isFinite(x));
-  if (s?.type === "circle" && okPt(s.center) && s.radius > 0) zone.shape = s;
+  if (s?.type === "circle" && okPt(s.center) && s.radius > 0) {
+    zone.shape = { type: "circle", center: s.center, radius: s.radius };
+    if (typeof s.label === "string" && s.label.length < 200) zone.shape.label = s.label;
+  }
   else if (s?.type === "polygon" && Array.isArray(s.ring) && s.ring.length >= 3 && s.ring.every(okPt)) zone.shape = s;
   if (zone.shape?.type === "circle") zone.radius = zone.shape.radius;
 }
