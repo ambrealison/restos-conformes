@@ -1,0 +1,147 @@
+[
+  {
+    "name": "Cantine des Pyrénées",
+    "address": "77 rue de la Mare, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cantine solidaire toujours végétarienne, prix libre (4 € conseillés), déjeuner du lundi au vendredi. Part vegan inconnue.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : fiche active, « Fermé · Ouvre à 12:00 lun. », 4,5/5 (31 avis). Mon Petit 20e (28/01/2025).",
+    "sources": [
+      "https://www.google.com/maps/search/Cantine+des+Pyr%C3%A9n%C3%A9es+77+rue+de+la+Mare+Paris",
+      "https://monpetit20e.com/restos-vegetariens-ou-vegetaliens/"
+    ],
+    "zone": "zone-c",
+    "id": "cantine-des-pyrenees-20e",
+    "done": false
+  },
+  {
+    "name": "La Flèche d'Or (cantine)",
+    "address": "102 bis rue de Bagnolet, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://flechedor.org",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cantine toujours végétarienne de la salle de concert associative, prix libre (7 à 12 € conseillés pour entrée, plat, dessert), midi du mercredi au samedi selon Mon Petit 20e. Incertain : maintien de la cantine non vérifié en 2026.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : lieu actif (catégorie Salle de spectacles, pas de mention de fermeture), mais la fiche ne parle pas de la cantine. Dernière source sur la cantine : Mon Petit 20e du 28/01/2025.",
+    "sources": [
+      "https://www.google.com/maps/search/Fl%C3%A8che+d'Or+102+bis+rue+de+Bagnolet+Paris",
+      "https://monpetit20e.com/restos-vegetariens-ou-vegetaliens/"
+    ],
+    "zone": "zone-c",
+    "id": "la-fleche-d-or-cantine-20e",
+    "done": false
+  },
+  {
+    "name": "FIEF (Fait Ici En France)",
+    "address": "44 rue de la Folie-Méricourt, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://fiefrestaurant.fr",
+    "happycow": "https://www.happycow.net/reviews/fief-paris-196752",
+    "menu_hint": "https://fiefrestaurant.fr/fr/produits/menu-et-carte/menu-et-carte",
+    "why": "Gastronomique : « Menu Amour Végétal en 5 temps » à 95 € à côté du menu omnivore, le soir du lundi au vendredi. Le site ne dit pas si ce menu est strictement vegan (produits laitiers ou œufs possibles) et ne détaille pas les plats.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 21:45), catégorie Restaurant gastronomique, 4,8/5 (1 366 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/FIEF+44+rue+de+la+Folie-M%C3%A9ricourt+Paris",
+      "https://fiefrestaurant.fr",
+      "https://fiefrestaurant.fr/fr/produits/menu-et-carte/menu-et-carte",
+      "https://www.yonder.fr/gastronomie/restaurants/meilleurs-restaurants-vegetariens-paris-vege"
+    ],
+    "zone": "zone-c",
+    "id": "fief-fait-ici-en-france-11e",
+    "done": false
+  },
+  {
+    "name": "Gourou",
+    "address": "42 rue Léon Frot, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://www.gourouindianfood.fr",
+    "happycow": null,
+    "menu_hint": "https://www.gourouindianfood.fr",
+    "why": "Indien (sert du poulet), « bonne sélection de plats végétariens et vegan » selon Sortiraparis. Plats sans produit animal listé sur le site : pakora de courge (farine de pois chiche, chutney tamarin), aloo samossas (graines de moutarde, à vérifier), tandoori de courge (marinade à vérifier), bhel puri (arachide). Aucun plat marqué vegan sur la page lue.",
+    "open_check": "Pas de fiche Google lue (budget de recherche épuisé). Restaurant ouvert à l'automne 2025 au 42 rue Léon Frot (Sortiraparis), site actif.",
+    "sources": [
+      "https://www.gourouindianfood.fr",
+      "https://www.sortiraparis.com/hotel-restaurant/restaurant/articles/331039-gourou-le-delicieux-restaurant-indien-aux-allures-de-bazar-traditionnel-a-paris",
+      "https://www.leshardis.com/2026/04/nouveaux-restaurants-vegetariens-paris/"
+    ],
+    "zone": "zone-c",
+    "id": "gourou-11e",
+    "done": false
+  },
+  {
+    "name": "Homemade Fast-Food",
+    "address": "144 boulevard Voltaire, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/homemade-fast-food-paris-435621",
+    "menu_hint": null,
+    "why": "Burgers maison (sert de la viande). Burger « Magic Vegan » (steak végétal maison, pain bao, cheddar végétal, oignons confits, pickles, champignons, sauce vegan) et 7 autres burgers faisables en vegan sur demande selon HappyCow. Cheddar végétal et sauces à vérifier (soja, moutarde).",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 22:00), 4,9/5 (645 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Homemade+Fast-Food+144+boulevard+Voltaire+Paris",
+      "https://spinach.guide/venues/homemade-fast-food-3515"
+    ],
+    "zone": "zone-c",
+    "id": "homemade-fast-food-11e",
+    "done": false
+  },
+  {
+    "name": "Abyssinia",
+    "address": "5 rue Martin Garat, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://www.abyssinia.fr/",
+    "happycow": null,
+    "menu_hint": "https://www.abyssinia.fr/",
+    "why": "Éthiopien. Le site propose le « Yetsom Beyaynetou », assortiment végétarien (yetsom = plats de jeûne, traditionnellement sans produit animal) de plusieurs ragoûts servis sur injera. Recettes à vérifier (tomate, citron, composition de l'injera).",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 23:00), catégorie Restaurant éthiopien, 4,7/5 (878 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Abyssinia+5+rue+Martin+Garat+Paris",
+      "https://www.abyssinia.fr/",
+      "https://www.yelp.com/search?cflt=vegetarian&find_loc=Av.+Gambetta,+75020+Paris"
+    ],
+    "zone": "zone-c",
+    "id": "abyssinia-20e",
+    "done": false
+  },
+  {
+    "name": "Restaurant Enat",
+    "address": "312 rue des Pyrénées, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/restaurant-enat-paris-432998",
+    "menu_hint": null,
+    "why": "Éthiopien avec plats vegan selon HappyCow (sert aussi de la viande). Carte non lue : plats vegan à confirmer.",
+    "open_check": "Résultats Google Maps lus le 04/12/2026 : ouvert (ferme à 23:00), catégorie Restaurant éthiopien, 4,9/5 (397 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+vegan+75020+Paris",
+      "https://www.118712.fr/annuaire/ville/paris-20e-arrondissement-75/restaurants-vegan",
+      "https://www.happycow.net/reviews/restaurant-enat-paris-432998"
+    ],
+    "zone": "zone-c",
+    "id": "restaurant-enat-20e",
+    "done": false
+  }
+]

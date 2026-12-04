@@ -1,0 +1,61 @@
+{
+  "id": "ryukishin-eiffel-7e",
+  "name": "Ryukishin Eiffel",
+  "type": "classique",
+  "cuisine": ["Japonaise"],
+  "address": "20 rue de l'Exposition, 75007 Paris",
+  "postcode": "75007",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à ramen (bouillons de volaille) avec une petite carte vegan : ramen au bouillon de légumes, gyozas et tempura de légumes, edamame. Seule la partie vegan de la carte a pu être lue.",
+  "tags": [],
+  "price_level": "€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 447, "url": "https://spinach.guide/venues/ryukishin-eiffel-2917/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://spinach.guide/venues/ryukishin-eiffel-2917/",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Mar-sam 12h-14h30 et 18h30-21h30 (jeu. soir dès 19h) ; fermé dimanche et lundi",
+  "menu": {
+    "source": "https://spinach.guide/venues/ryukishin-eiffel-2917/",
+    "source_kind": "autre",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Carte vegan (relevée par Spinach)",
+        "course": "plat",
+        "items": [
+          { "name": "Vegan garlic, shiitake or white truffle ramen", "description": "vegetable broth, sauteed vegetables and mushrooms, fried vegetable mix (truffe blanche +5 €)", "price": 20.8, "status": "check", "reason": "Tare et bouillon de ramen souvent à la sauce soja ou au miso" }
+        ]
+      },
+      {
+        "name": "Entrées vegan",
+        "course": "entrée",
+        "items": [
+          { "name": "Matcha salt edamames", "description": null, "price": 7.2, "status": "no", "reason": "Edamame (soja)" },
+          { "name": "Vegetable tempura assortment (dîner seulement)", "description": null, "price": 14.8, "status": "check", "reason": "Sauce de trempage souvent au soja ; pâte parfois à la fécule de maïs" },
+          { "name": "Fried vegetables dumplings", "description": null, "price": 9.4, "status": "check", "reason": "Farce et sauce de gyozas souvent au soja" }
+        ]
+      },
+      {
+        "name": "Dessert vegan",
+        "course": "dessert",
+        "items": [
+          { "name": "Daifuku, monaka and fresh seasonal fruits", "description": null, "price": 9.2, "status": "check", "reason": "Fruits de saison non précisés (agrumes, kiwi ?)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal à vérifier : le ramen vegan (ail, shiitake ou truffe), dont la base contient souvent soja ou miso ; demander la composition du bouillon et de la tare. Carte complète (plats non vegan) non trouvée en ligne.",
+  "researched": "2026-12-04"
+}

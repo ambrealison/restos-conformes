@@ -1,0 +1,381 @@
+{
+  "id": "qasti-green-2e",
+  "name": "Qasti Green",
+  "type": "vegetarien",
+  "cuisine": [
+    "Libanaise"
+  ],
+  "address": "41 rue des Jeûneurs, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Libanais 100 % végétarien d'Alan Geaam, mezzés et plats, brunch buffet le dimanche. Carte PDF avec mezzés vegan signalés, mais la plupart contiennent citron, tomate ou aubergine.",
+  "tags": [
+    "réservation",
+    "brunch",
+    "ouvert le dimanche",
+    "ouvert le lundi",
+    "adapté aux groupes"
+  ],
+  "price_level": "€€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 1118,
+      "url": "https://spinach.guide/venues/qasti-green-3285/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.qasti.fr",
+    "menu": "https://www.qasti.fr/wp-content/uploads/2025/02/QG_menu_202501_FR.pdf",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://bookings.zenchef.com/results?rid=374698"
+  },
+  "hours": "Lun-sam 12h-14h30 et 19h-22h30 ; dim brunch le midi, fermé le soir",
+  "menu": {
+    "source": "https://www.qasti.fr/wp-content/uploads/2025/02/QG_menu_202501_FR.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Mezzés froids",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Festin de mezzés façon Qasti",
+            "description": "Assortiment de 5 mezzés, servi avec brioche au zaatar",
+            "price": 26,
+            "status": "no",
+            "reason": "Brioche (beurre, œufs) ; mezzés non précisés"
+          },
+          {
+            "name": "Houmous",
+            "description": "Purée de pois chiches, crème de sésame, huile et citron",
+            "price": 10,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Labneh",
+            "description": "Fromage frais libanais, olives kalamata, chou kale frit",
+            "price": 10,
+            "status": "no",
+            "reason": "Fromage frais"
+          },
+          {
+            "name": "Hindbé",
+            "description": "Pissenlit sauvage finement haché, sauté à l'huile d'olive, oignons caramélisés",
+            "price": 10,
+            "status": "check",
+            "reason": "Souvent servi avec du citron : demander sans"
+          },
+          {
+            "name": "Feuilles de vigne farçies - 6 pièces",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Farce libanaise : citron et tomate habituels"
+          },
+          {
+            "name": "Baba ghanouj",
+            "description": "Caviar d'aubergines grillées",
+            "price": 12,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Moussaka",
+            "description": "Aubergines grillées, oignons, tomates, pois chiches",
+            "price": 12,
+            "status": "no",
+            "reason": "Aubergine, tomate"
+          },
+          {
+            "name": "Fatteh d'aubergine",
+            "description": "Aubergines confites, pois chiches, yaourt et pita frit",
+            "price": 14,
+            "status": "no",
+            "reason": "Aubergine, yaourt"
+          },
+          {
+            "name": "Brick keshek - 4 pièces",
+            "description": "Bricks croustillantes garnies de keshek, fromage fermenté",
+            "price": 12,
+            "status": "no",
+            "reason": "Fromage fermenté"
+          },
+          {
+            "name": "Shakshouka",
+            "description": "Œufs pochés dans une sauce tomate épicée, poivrons et oignons",
+            "price": 14,
+            "status": "no",
+            "reason": "Œufs, tomate, poivron"
+          },
+          {
+            "name": "Tempura de butternut",
+            "description": "Mayonaise au zaatar",
+            "price": 14,
+            "status": "no",
+            "reason": "Non marqué vegan ; mayonnaise (œuf, moutarde)"
+          }
+        ]
+      },
+      {
+        "name": "Salades",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Fattouche",
+            "description": "Crudités fraîches, pamplemousse et pita frit",
+            "price": 10,
+            "status": "no",
+            "reason": "Pamplemousse ; tomate et citron habituels"
+          },
+          {
+            "name": "Taboulé",
+            "description": "Persil, bourgoul, oignons, tomates, citron et huile d'olive",
+            "price": 12,
+            "status": "no",
+            "reason": "Tomate, citron"
+          },
+          {
+            "name": "Salade de chanklish",
+            "description": "Fromage fermenté aux herbes, avocat, tomate et oignons",
+            "price": 12,
+            "status": "no",
+            "reason": "Fromage, avocat, tomate"
+          },
+          {
+            "name": "Salade de bettrave",
+            "description": "Roquette, orange, féta, sumac et noix",
+            "price": 12,
+            "status": "no",
+            "reason": "Orange, féta, noix"
+          }
+        ]
+      },
+      {
+        "name": "Mezzés chauds",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Batata harra",
+            "description": "Pommes de terre épicées, coriandre fraîche, ail",
+            "price": 10,
+            "status": "check",
+            "reason": "Citron souvent ajouté : demander"
+          },
+          {
+            "name": "Chou-fleur frit",
+            "description": "Servi avec sauce tahini",
+            "price": 10,
+            "status": "adapt",
+            "reason": "Sans la sauce tahini (citron)"
+          },
+          {
+            "name": "Falafel - 4 pièces",
+            "description": "Boulettes frites de pois chiches aux herbes et épices libanaises",
+            "price": 12,
+            "status": "check",
+            "reason": "Sauce d'accompagnement souvent au citron : demander sans"
+          },
+          {
+            "name": "Chaussons féta & menthe - 4 pièces",
+            "description": "Pâtés feuilletés garnis de féta et de menthe fraîche",
+            "price": 12,
+            "status": "no",
+            "reason": "Féta"
+          },
+          {
+            "name": "Fatayers épinards - 4 pièces",
+            "description": "Beignets doux aux épinards et pignons de pin",
+            "price": 12,
+            "status": "no",
+            "reason": "Farce aux épinards : citron dans la recette libanaise"
+          },
+          {
+            "name": "Rouléaux au fromage - 4 pièces",
+            "description": "Feuilles de brick croustillantes fourrées au fromage",
+            "price": 12,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Les créations by Qasti Green",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Soupe Qasti",
+            "description": "Soupe de lentilles rouges avec légumes et riz, épices et cumin",
+            "price": 10,
+            "status": "check",
+            "reason": "Souvent servie avec citron ; légumes non précisés (tomate ?)"
+          },
+          {
+            "name": "Labneh bettrave",
+            "description": "Fromage frais libanais, bettrave, ail",
+            "price": 12,
+            "status": "no",
+            "reason": "Fromage frais"
+          },
+          {
+            "name": "Kebbeh aux olives - 4 pièces",
+            "description": "Coque olives et riz, fourré mozzarella, féta, olives et herbes",
+            "price": 12,
+            "status": "no",
+            "reason": "Mozzarella, féta"
+          },
+          {
+            "name": "Green houmous",
+            "description": "Basilic & pistaches",
+            "price": 14,
+            "status": "no",
+            "reason": "Pistaches ; houmous (citron)"
+          },
+          {
+            "name": "Houmous au soujouk",
+            "description": "Champignons & halloumi façon soujouk",
+            "price": 16,
+            "status": "no",
+            "reason": "Halloumi ; houmous (citron)"
+          }
+        ]
+      },
+      {
+        "name": "Nos plats végétariens",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Shawarma lahme végétarien",
+            "description": "Céleri, halloumi, champignons",
+            "price": 22,
+            "status": "no",
+            "reason": "Halloumi"
+          },
+          {
+            "name": "Shawarma poulet végétarien",
+            "description": "Tofu, champignons, frites de patate douce",
+            "price": 22,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Chiche barak végétarien",
+            "description": "Ravioulis aux légumes, sauce yaourt",
+            "price": 22,
+            "status": "no",
+            "reason": "Sauce yaourt"
+          },
+          {
+            "name": "Daoud bacha & moujaddara",
+            "description": "Boulettes végétariennes aux épices de kefta, riz et lentilles",
+            "price": 22,
+            "status": "no",
+            "reason": "Daoud bacha : boulettes en sauce tomate (recette classique)"
+          },
+          {
+            "name": "Siyadiyeh végétarien",
+            "description": "Riz pilaf aux oignons caramélisés, tofu, sauce tajine",
+            "price": 22,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Nos desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Glace de chez Bachir",
+            "description": "Rose, pistache, citron ou achta nature, deux boules",
+            "price": 10,
+            "status": "no",
+            "reason": "Lait (achta), pistache, citron selon parfum"
+          },
+          {
+            "name": "Mafroukeh",
+            "description": "Pâte de semoule à la pistache, crème achta",
+            "price": 10,
+            "status": "no",
+            "reason": "Pistache, crème"
+          },
+          {
+            "name": "Baklava",
+            "description": "Gâteau feuilleté au miel et aux pistaches",
+            "price": 10,
+            "status": "no",
+            "reason": "Miel, pistaches"
+          },
+          {
+            "name": "Salade de fruits à la fleur d'oranger",
+            "description": "Fruits frais de saison",
+            "price": 10,
+            "status": "check",
+            "reason": "Fruits non précisés (agrumes, kiwi ?) ; eau de fleur d'oranger"
+          },
+          {
+            "name": "Mohalabieh à la pistache",
+            "description": "Crème de lait à la fleur d'oranger, pistaches",
+            "price": 10,
+            "status": "no",
+            "reason": "Lait, pistaches"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule Déjeuner",
+            "description": "Deux mezzés au choix parmi la sélection du moment (dessert +8 €), déjeuner du lundi au vendredi",
+            "price": 20,
+            "status": "check",
+            "reason": "Mezzés du moment à vérifier"
+          },
+          {
+            "name": "3 mezzés + 1 dessert",
+            "description": "Au choix sur la carte",
+            "price": 42,
+            "status": "check",
+            "reason": "Mezzés et dessert à vérifier"
+          },
+          {
+            "name": "1 mezzé + 1 plat + 1 dessert",
+            "description": "Au choix sur la carte",
+            "price": 40,
+            "status": "no",
+            "reason": "Aucun plat conforme"
+          }
+        ]
+      },
+      {
+        "name": "Brunch",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Brunch libanais végétarien",
+            "description": "Buffet salé de mezzés végétariens froids et chauds, plat chaud, buffet sucré, jus pressés ; le dimanche",
+            "price": 34,
+            "status": "check",
+            "reason": "Buffet variable : demander les mezzés vegan sans citron"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme (le seul plat vegan, daoud bacha, est en sauce tomate). Repas de mezzés possible : chou-fleur frit sans sauce tahini, et à vérifier falafels, batata harra, hindbé et soupe (citron souvent ajouté).",
+  "researched": "2026-12-04"
+}

@@ -10,7 +10,9 @@ import { fileURLToPath } from "node:url";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const CAND = path.join(ROOT, "research", "candidates");
 const OUT = path.join(ROOT, "research", "batches");
-const SIZE = Number(process.argv[2] || 12);
+const SIZE = Number(process.argv.find((a) => /^\d+$/.test(a)) || 12);
+const SKIP_CHAINS = process.argv.includes("--skip-chains");
+const PREFIX = (process.argv.find((a) => a.startsWith("--prefix=")) || "--prefix=batch").split("=")[1];
 
 const slug = (s) =>
   String(s)
@@ -69,7 +71,14 @@ for (const c of uniq) {
 }
 
 // Group chains together so one agent reads the chain's menu once.
-const todo = uniq.filter((c) => !c.done);
+// Ids already handed to an earlier wave of batches are not batched again.
+const assigned = new Set();
+if (existsSync(OUT)) {
+  for (const f of (await readdir(OUT)).filter((x) => x.endsWith(".json"))) {
+    for (const c of JSON.parse(await readFile(path.join(OUT, f), "utf8"))) assigned.add(c.id);
+  }
+}
+const todo = uniq.filter((c) => !c.done && !assigned.has(c.id) && !(SKIP_CHAINS && c.chain));
 const groups = new Map();
 for (const c of todo) {
   const k = c.chain ? `chain|${slug(c.chain)}` : `one|${c.id}`;
@@ -87,10 +96,9 @@ for (const g of ordered) {
   b.push(...g);
 }
 
-if (existsSync(OUT)) await rm(OUT, { recursive: true });
 await mkdir(OUT, { recursive: true });
 for (let i = 0; i < batches.length; i++) {
-  const name = `batch-${String(i + 1).padStart(2, "0")}.json`;
+  const name = `${PREFIX}-${String(i + 1).padStart(2, "0")}.json`;
   await writeFile(path.join(OUT, name), JSON.stringify(batches[i], null, 2));
 }
 await writeFile(path.join(ROOT, "research", "candidates-merged.json"), JSON.stringify(uniq, null, 2));

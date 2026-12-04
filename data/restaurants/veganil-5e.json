@@ -1,0 +1,134 @@
+{
+  "id": "veganil-5e",
+  "name": "Veganil",
+  "type": "vegan",
+  "cuisine": ["Moyen-Orient", "Street food", "Burgers"],
+  "address": "39 rue Jussieu, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Fast-food égyptien 100 % vegan avec commande en borne : kochari, mahchi, burgers de falafel, tacos et rolls. La tomate est dans presque tout, mais elle se retire souvent.",
+  "tags": ["à emporter", "terrasse", "ouvert le lundi", "bon rapport qualité-prix"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 273, "url": "https://spinach.guide/venues/veganil-3477/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://veganil.fr",
+    "menu": "https://veganil.commandes.io/home/5489/2/menu",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Veganil+Paris&query_place_id=ChIJ3Xf-dgBx5kcRo2lscaPiLtA",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/veganil-paris-427338",
+    "instagram": "https://www.instagram.com/veganil.fr/",
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h30-20h30, fermé le dimanche (Spinach)",
+  "menu": {
+    "source": "https://veganil.commandes.io/home/5489/2/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Plats typiques",
+        "course": "plat",
+        "items": [
+          { "name": "Kochari", "description": "mélange de riz, pâtes, lentilles brunes, pois chiches, sauce tomate et oignons frits", "price": 12.9, "status": "adapt", "reason": "Sans sauce tomate (versée au service), à demander" },
+          { "name": "Lasagne de lentilles", "description": "lasagne façon bolo aux lentilles", "price": 12.9, "status": "no", "reason": "Bolognaise : tomate" },
+          { "name": "Mahchi Mix", "description": "farcis de courgette, oignon, poivron, feuille de chou, feuille de vigne (farce de riz en sauce aux herbes) ; épuisé le 04/12", "price": null, "status": "check", "reason": "Poivron farci à retirer ; farce souvent à la tomate" },
+          { "name": "Mahchi DoubleMix", "description": "même assortiment, à partager ; épuisé le 04/12", "price": null, "status": "check", "reason": "Poivron farci à retirer ; farce souvent à la tomate" },
+          { "name": "Mahchi feuille de chou par 8", "description": "feuille de chou, riz, sauce aux herbes ; épuisé le 04/12", "price": null, "status": "check", "reason": "Farce et sauce : tomate ou citron fréquents" },
+          { "name": "Mahchi feuille de vigne par 4", "description": "feuille de vigne, riz, sauce aux herbes ; épuisé le 04/12", "price": null, "status": "check", "reason": "Farce et sauce : tomate ou citron fréquents" },
+          { "name": "Mahchi feuille de vigne par 8", "description": "feuille de vigne, riz, sauce aux herbes ; épuisé le 04/12", "price": null, "status": "check", "reason": "Farce et sauce : tomate ou citron fréquents" },
+          { "name": "Creamy homous", "description": "préparation à base de pois chiches et tahina ; épuisé le 04/12", "price": null, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Creamy foul", "description": "fèves entières, médames à la tomate, oignons, citron et épices ; épuisé le 04/12", "price": null, "status": "no", "reason": "Tomate, citron" }
+        ]
+      },
+      {
+        "name": "Burger",
+        "course": "plat",
+        "items": [
+          { "name": "Cheesy Falafurger", "description": "pain brioché vegan, steak de falafel fait maison, salade, tomate, 2 tranches de cheddar végétal, sauce maison", "price": 9.9, "status": "adapt", "reason": "Sans tomate ; cheddar végétal et sauce maison à vérifier" },
+          { "name": "Falafurger plus", "description": "comme le Cheesy Falafurger, avec 1 ingrédient au choix", "price": 12, "status": "adapt", "reason": "Sans tomate ; cheddar végétal et sauce maison à vérifier" },
+          { "name": "Hot shatta falafurger", "description": "pain brioché vegan, steak de falafel sauce aux 2 piments fait maison, salade, tomate, cheddar végétal, sauce maison", "price": 12, "status": "adapt", "reason": "Sans tomate ; shatta (citron ?) et sauce maison à vérifier" },
+          { "name": "Falafurger", "description": "pain brioché vegan, steak de falafel fait maison, salade, tomate, sauce maison ; épuisé le 04/12", "price": null, "status": "adapt", "reason": "Sans tomate ; sauce maison à vérifier" },
+          { "name": "VEGANUARY Falafurger", "description": "pain brioché vegan, steak de falafel, tomate, roquette, oignons frits, cheddar, mozzarella, sauce crème de tahina ail et herbes ; épuisé le 04/12", "price": null, "status": "adapt", "reason": "Sans tomate ; sauce tahina à part (citron ?) ; fromages végétaux ?" }
+        ]
+      },
+      {
+        "name": "Tacos",
+        "course": "plat",
+        "items": [
+          { "name": "Tacos mega", "description": "pain wrap, tomate, frites, préparation de fèves, sauce fromagère végétale, + 1 ingrédient au choix", "price": 11, "status": "no", "reason": "Préparation de fèves (foul à la tomate et au citron), tomate" },
+          { "name": "Tacos giga", "description": "idem, + 2 ingrédients au choix", "price": 13, "status": "no", "reason": "Préparation de fèves (foul à la tomate et au citron), tomate" },
+          { "name": "Tacos", "description": "pain wrap, tomate, frites, préparation de fèves, sauce fromagère végétale ; épuisé le 04/12", "price": null, "status": "no", "reason": "Préparation de fèves (foul à la tomate et au citron), tomate" }
+        ]
+      },
+      {
+        "name": "Rolls",
+        "course": "plat",
+        "items": [
+          { "name": "Rolls cheesy", "description": "pain wrap, salade, tomate, concombre, fromage végétal, sauce maison", "price": 7.5, "status": "adapt", "reason": "Sans tomate ; fromage végétal et sauce maison à vérifier" },
+          { "name": "Rolls falafel", "description": "pain wrap, salade, tomate, concombre, falafel, sauce maison", "price": 6.9, "status": "adapt", "reason": "Sans tomate ; sauce maison à vérifier" },
+          { "name": "Rolls foul", "description": "pain wrap, salade, tomate, concombre, préparation de fèves", "price": 6.9, "status": "no", "reason": "Foul (tomate, citron)" }
+        ]
+      },
+      {
+        "name": "Salade",
+        "course": "plat",
+        "items": [
+          { "name": "Salade crudités", "description": "salade, tomate, concombre, carotte ; épuisé le 04/12", "price": null, "status": "adapt", "reason": "Sans tomate ; assaisonnement à vérifier" },
+          { "name": "Salade falafel", "description": "salade, tomate, concombre, falafel ; épuisé le 04/12", "price": null, "status": "adapt", "reason": "Sans tomate ; assaisonnement à vérifier" },
+          { "name": "Salade feta", "description": "salade, tomate, concombre, feta végétal ; épuisé le 04/12", "price": null, "status": "adapt", "reason": "Sans tomate ; feta végétale non précisée" }
+        ]
+      },
+      {
+        "name": "Snacking",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Frites de panisse", "description": "pâte de pois chiches maison frite", "price": 4, "status": "ok", "reason": null },
+          { "name": "Falasticks x5", "description": "falafel en stick", "price": 5.9, "status": "ok", "reason": null },
+          { "name": "Balls Shatta falafel", "description": "falafel maison farci aux 2 piments", "price": 6.9, "status": "check", "reason": "Shatta : citron possible" },
+          { "name": "Falasticks x10", "description": "falafel en stick ; épuisé le 04/12", "price": null, "status": "ok", "reason": null },
+          { "name": "Samossa x3", "description": "feuille de brick, farce aux légumes, fromage végétal ; épuisé le 04/12", "price": null, "status": "check", "reason": "Légumes de la farce et fromage végétal non précisés" },
+          { "name": "Samossa x6", "description": "feuille de brick, farce aux légumes, fromage végétal ; épuisé le 04/12", "price": null, "status": "check", "reason": "Légumes de la farce et fromage végétal non précisés" },
+          { "name": "Quiche VG", "description": "alternative végétale à la quiche lorraine ; épuisée le 04/12", "price": null, "status": "check", "reason": "Appareil vegan souvent au tofu (soja) : demander" }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          { "name": "Formule Cheesy Falafurger", "description": "Cheesy Falafurger, frites de panisse + boisson au choix", "price": 14, "status": "adapt", "reason": "Burger sans tomate ; cheddar et sauce à vérifier" },
+          { "name": "Formule Falafurger Plus", "description": "Falafurger plus, frites de panisse + boisson au choix", "price": 16, "status": "adapt", "reason": "Burger sans tomate ; cheddar et sauce à vérifier" },
+          { "name": "Formule Hot shatta Falafurger", "description": "Hot shatta falafurger, frites de panisse + boisson au choix", "price": 16, "status": "adapt", "reason": "Burger sans tomate ; shatta et sauce à vérifier" },
+          { "name": "Formule Falafurger Classique", "description": "Falafurger, frites de panisse + boisson au choix ; épuisée le 04/12", "price": null, "status": "adapt", "reason": "Burger sans tomate ; sauce à vérifier" },
+          { "name": "Formule Tacos Mega", "description": "Tacos mega + boisson au choix", "price": 13, "status": "no", "reason": "Préparation de fèves (foul), tomate" },
+          { "name": "Formule Tacos Giga", "description": "Tacos giga + boisson au choix", "price": 15, "status": "no", "reason": "Préparation de fèves (foul), tomate" },
+          { "name": "Formule Tacos Classique", "description": "Tacos + boisson au choix ; épuisée le 04/12", "price": null, "status": "no", "reason": "Préparation de fèves (foul), tomate" },
+          { "name": "Formule Etudiant Tacos", "description": "tacos + boisson, sur carte étudiant", "price": 9, "status": "no", "reason": "Préparation de fèves (foul), tomate" },
+          { "name": "Study Falafurger", "description": "Falafurger avec cheddar + boisson, sur carte étudiant", "price": 9, "status": "adapt", "reason": "Burger sans tomate ; cheddar et sauce à vérifier" }
+        ]
+      },
+      {
+        "name": "Dessert",
+        "course": "dessert",
+        "items": [
+          { "name": "Cookie gourmand", "description": "cookie vegan aux pépites de chocolat et mélange de noix, amandes, noisettes", "price": 3, "status": "no", "reason": "Noix, amandes, noisettes" },
+          { "name": "Baklawa", "description": "pâte feuilletée fourrée amandes et beurre de cacahuète en sirop", "price": 2.5, "status": "no", "reason": "Amandes, arachide" },
+          { "name": "Chocake", "description": "gâteau moelleux fourré dans une coque de chocolat ; épuisé le 04/12", "price": null, "status": "check", "reason": "Recette non précisée" },
+          { "name": "Basboussa", "description": "pâtisserie égyptienne à la semoule de blé dur et noix de coco au sirop ; épuisée le 04/12", "price": null, "status": "check", "reason": "Sirop souvent au citron ou à la fleur d'oranger" },
+          { "name": "Roulé amandes et crème caramel", "description": "cake aux amandes roulé à la crème goût caramel ; épuisé le 04/12", "price": null, "status": "no", "reason": "Amandes" },
+          { "name": "Tiramisu", "description": "tiramisu vegan maison", "price": 6, "status": "check", "reason": "Crème végétale non précisée (soja, cajou ?)" },
+          { "name": "Mousse au chocolat", "description": "mousse vegan maison au chocolat ; épuisée le 04/12", "price": null, "status": "check", "reason": "Base non précisée (aquafaba, soja ?)" },
+          { "name": "Triffle", "description": "mousse vegan maison aux fruits de saison ; épuisé le 04/12", "price": null, "status": "check", "reason": "Fruits et base de la mousse non précisés" },
+          { "name": "Merry-Dôme", "description": "dôme crème fourré sur génoise ; épuisé le 04/12", "price": null, "status": "check", "reason": "Crème végétale non précisée" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Une dizaine de plats adaptables en retirant la tomate : les burgers de falafel (9,90-12 €), les rolls falafel ou cheesy et les salades ; demander la sauce maison et le cheddar végétal. Kochari possible sans sauce tomate ; frites de panisse et falafels conformes.",
+  "researched": "2026-12-04"
+}

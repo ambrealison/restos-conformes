@@ -1,0 +1,90 @@
+{
+  "id": "restaurant-enat-20e",
+  "name": "Restaurant Enat",
+  "type": "classique",
+  "cuisine": ["Éthiopienne"],
+  "address": "312 rue des Pyrénées, 75020 Paris",
+  "postcode": "75020",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant éthiopien qui sert des viandes et une section de plats végétariens de jeûne, dont un assortiment annoncé vegan. Plats servis sur injera au sarrasin et blé selon la carte.",
+  "tags": ["réservation", "à emporter", "livraison", "terrasse"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 397, "url": "https://www.google.com/maps/search/restaurant+vegan+75020+Paris", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 4, "scale": 5, "count": 1, "url": "https://www.happycow.net/reviews/restaurant-enat-paris-432998", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://enat-ethioipia-resto.com/",
+    "menu": "https://enat-ethioipia-resto.com/notre-carte/",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/restaurant-enat-paris-432998",
+    "instagram": null,
+    "reservation": "https://enat-ethioipia-resto.com/reservations/"
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://enat-ethioipia-resto.com/notre-carte/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "SALADE D'AVOCAT", "description": "avocat, tomate, piment vert, thon, sauce maison", "price": 7, "status": "no", "reason": "Avocat, tomate, thon" },
+          { "name": "AZIFA", "description": "condiment de lentilles vertes, citron vert, piment vert, ail, huile d'olive, mayonnaise", "price": 6.5, "status": "no", "reason": "Citron vert, mayonnaise" },
+          { "name": "SALADE DE CONCOMBRE", "description": "feuille de salade verte, concombre, tomates, sauce maison", "price": 5, "status": "adapt", "reason": "Sans tomates ; sauce maison à vérifier (citron, moutarde ?)" }
+        ]
+      },
+      {
+        "name": "Les plats",
+        "course": "plat",
+        "items": [
+          { "name": "BEYEAYNETOU (Spécialité Ethiopienne)", "description": "10 assortiments : ragoût de bœuf doux et épicé, pilon de poulet épicé, fromage blanc, choux, betterave avec pomme de terre, haricot vert, épinard, lentille, pois cassés, salade verte", "price": 19, "status": "no", "reason": "Bœuf, poulet, fromage blanc" },
+          { "name": "TEBESSE (GRILLADE DE VIANDE)", "description": "grillade de bœuf aux oignons et épices, échalotes et romarin, salade", "price": 18, "status": "no", "reason": "Bœuf" },
+          { "name": "KITFO (TARTARE DE BŒUF)", "description": "tartare éthiopien, fromage aux épinards hachés, beurre clarifié épicé", "price": 18, "status": "no", "reason": "Bœuf cru, fromage, beurre clarifié" },
+          { "name": "GORED GORED (BŒUF PRESQUE CRU)", "description": "bœuf coupé légèrement poêlé, épicé, beurre clarifié", "price": 18, "status": "no", "reason": "Bœuf, beurre clarifié" },
+          { "name": "DORO WOT (PILON DE POULET EN SAUCE)", "description": "pilon de poulet aux épices, œufs durs, fromage", "price": 16, "status": "no", "reason": "Poulet, œufs, fromage" },
+          { "name": "KEY WOT (BŒUF EN SAUCE EPICES)", "description": "lanières de bœuf en sauce mijotée aux épices", "price": 16, "status": "no", "reason": "Bœuf" },
+          { "name": "ALCHA WOT (BŒUF EN SAUCE DOUX)", "description": "lanières de bœuf en sauce douce aux épices", "price": 16, "status": "no", "reason": "Bœuf" }
+        ]
+      },
+      {
+        "name": "Spécialités Enat",
+        "course": "plat",
+        "items": [
+          { "name": "KIKILE (BOUILLON DE GIGOT D'AGNEAU)", "description": "bouillon de viande d'agneau avec os, 3 épices et beurre clarifié", "price": 19, "status": "no", "reason": "Agneau, beurre clarifié" },
+          { "name": "KUANTA FIRFIR (VIANDES FINE SECHE MAISON)", "description": "au beurre, sauce épicée, mélangé avec injera", "price": 17, "status": "no", "reason": "Viande séchée, beurre" }
+        ]
+      },
+      {
+        "name": "Nos plats végétariens",
+        "course": "plat",
+        "items": [
+          { "name": "YESTOME BEYAYENETU (PLATS VEGAN)", "description": "lentilles corail cuisinées, pois cassés, épinards aux épices, choux, haricots avec carottes, betterave avec pomme de terre, salade verte", "price": 17, "status": "check", "reason": "Salade souvent au citron ; lentilles parfois à la tomate, à demander" },
+          { "name": "MESER WOT (LENTILLES SAUCE)", "description": "préparation de lentilles", "price": 14, "status": "check", "reason": "Ragoût de lentilles souvent à la tomate, à demander" },
+          { "name": "YEATER KIK (POIS CASSES)", "description": "préparation de pois cassés", "price": 14, "status": "ok", "reason": null },
+          { "name": "GOMEN (EPINARDS AUX EPICES)", "description": "préparation d'épinards aux épices", "price": 14, "status": "ok", "reason": null },
+          { "name": "FOSSELIA KAROT (HARICOTS ET CAROTTES)", "description": "préparation de haricots et carottes", "price": 13, "status": "check", "reason": "Fasolia parfois cuisinée à la tomate, à demander" },
+          { "name": "CHOURO WOT (POIS MOULINES)", "description": "pois chiches moulinés, assaisonnés, épices, avec salade et tomates", "price": 16, "status": "adapt", "reason": "Sans salade ni tomates ; demander si tomate dans la sauce" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "GATEAUX AU CHOCOLAT MAISON", "description": null, "price": 7, "status": "no", "reason": "Gâteau : œufs et beurre habituels" },
+          { "name": "MELON EN MORCEAUX", "description": "dans la mesure où la saison le permet", "price": 6, "status": "ok", "reason": null },
+          { "name": "GLACES 3 PARFUMS", "description": "vanille, chocolat et pistache", "price": 6, "status": "no", "reason": "Glace au lait, pistache" }
+        ]
+      }
+    ]
+  },
+  "verdict": "3 plats principaux conformes ou adaptables : Yeater Kik (pois cassés), Gomen (épinards) et Chouro Wot sans salade ni tomates. L'assortiment vegan (17 €), le Meser Wot et le Fosselia Karot sont à vérifier (tomate dans les ragoûts, citron dans la salade). Injera au sarrasin et au blé.",
+  "researched": "2026-12-04"
+}

@@ -1,0 +1,339 @@
+{
+  "id": "le-grenier-de-notre-dame-5e",
+  "name": "Le Grenier de Notre-Dame",
+  "type": "vegetarien",
+  "cuisine": [
+    "Cantine healthy",
+    "Française"
+  ],
+  "address": "18 rue de la Bûcherie, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant végétarien et en partie macrobiotique ouvert en 1978 près de Notre-Dame. La carte mêle plats au fromage et à l'œuf et plats vegan, avec beaucoup de soja (tofu, crème de soja, miso, sauce soja).",
+  "tags": [
+    "réservation",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.3,
+      "scale": 5,
+      "count": 1665,
+      "url": "https://www.google.com/maps/search/Le+Grenier+de+Notre-Dame+18+rue+de+la+Bucherie+75005+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.legrenierdenotredame.com",
+    "menu": "https://www.legrenierdenotredame.com/men%C3%BA?location=Location+1&menu=menu#1",
+    "google_maps": "https://www.google.com/maps/search/Le+Grenier+de+Notre-Dame+18+rue+de+la+Bucherie+75005+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/le-grenier-de-notre-dame-paris-3523",
+    "instagram": "https://www.instagram.com/legreniersenotredamevegetarien",
+    "reservation": "https://www.legrenierdenotredame.com/reservas"
+  },
+  "hours": "Lun-ven 12h-14h30 et 18h30-21h30, sam-dim 12h-21h30 (site officiel)",
+  "menu": {
+    "source": "https://www.legrenierdenotredame.com/men%C3%BA?location=Location+1&menu=menu#1",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Le tartare d'avocat",
+            "description": "avocat et mangue, huile d'olive, sésame",
+            "price": 9.8,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Les falafels",
+            "description": "pois chiches, ail, oignon, sauce soja, huile d'olive, épices",
+            "price": 9.8,
+            "status": "no",
+            "reason": "Sauce soja dans les falafels"
+          },
+          {
+            "name": "La tarte de légumes du jour gratinée",
+            "description": "servie avec un petit assortiment de crudités (emmental selon la version anglaise)",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Emmental"
+          },
+          {
+            "name": "Le potage coco, manioc et banane plantain",
+            "description": null,
+            "price": 8.8,
+            "status": "no",
+            "reason": "Banane plantain"
+          },
+          {
+            "name": "Le faux gras et sa confiture à l'oignon",
+            "description": "mousse de pois chiches cuite au four servie froide avec ail, oignons et épices",
+            "price": 9.8,
+            "status": "check",
+            "reason": "Recette à vérifier (sauce soja ou citron possibles)"
+          },
+          {
+            "name": "Le chèvre chaud",
+            "description": "petits fromages de chèvre, rayta (yaourt de soja, menthe)",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Chèvre, yaourt de soja"
+          }
+        ]
+      },
+      {
+        "name": "Les plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "La salade charlotte",
+            "description": "salade variée, pomme, raisins secs, graines de tournesol, choux blanc mariné, emmental râpé (fromage vegan +1 €), carottes râpées, olives",
+            "price": 17,
+            "status": "adapt",
+            "reason": "Avec fromage vegan (+1 €, base ?) ; marinade du chou à vérifier"
+          },
+          {
+            "name": "La salade Auvergnate",
+            "description": "salade verte, bleu d'Auvergne, noix, olives, croûton",
+            "price": 17,
+            "status": "no",
+            "reason": "Bleu d'Auvergne, noix"
+          },
+          {
+            "name": "Le burger au bleu d'Auvergne avec ses pommes sautées",
+            "description": "steak de lentilles, bleu d'Auvergne, salade, tomates, oignon rouge",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Bleu d'Auvergne"
+          },
+          {
+            "name": "Le véggies burger",
+            "description": "steak de lentille, pommes sautées, pain vegan, fromage vegan goût cheddar, oignon rouge, tomate",
+            "price": 18.9,
+            "status": "adapt",
+            "reason": "Sans tomate ; fromage vegan et steak de lentilles à vérifier"
+          },
+          {
+            "name": "Le burger provençal",
+            "description": "galette de seitan à l'emmental, œuf, pain brioché, tomate, ananas, légumes au four, pommes de terre sautées",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Emmental, œuf, tomate, ananas"
+          },
+          {
+            "name": "Le gratin Dauphinois",
+            "description": "pommes de terre, ail, muscade, crème de soja, miso blanc, emmental vegan, romarin",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Crème de soja, miso"
+          },
+          {
+            "name": "L'escalope de seitan",
+            "description": "escalope de blé servie avec pommes sautées, légumes, assortiment de crudités",
+            "price": 19.8,
+            "status": "check",
+            "reason": "Seitan (marinade soja ?) et assaisonnement des crudités"
+          },
+          {
+            "name": "Le Mafé avec beurre de cacahuète",
+            "description": "riz basmati, patate douce, tofu, tomate, légumes variés, herbes",
+            "price": 19.5,
+            "status": "no",
+            "reason": "Arachide, tofu, tomate"
+          },
+          {
+            "name": "Le couscous végétarien",
+            "description": "légumes cuits à l'étouffée avec bouillon, semoule de blé, pois chiches, raisins secs, brochette de seitan",
+            "price": 19.5,
+            "status": "check",
+            "reason": "Bouillon (tomate ?) et seitan (soja ?) à vérifier"
+          },
+          {
+            "name": "L'assiette royale",
+            "description": "galette de légumes, fromage blanc, emmental, œuf poché, avocat, riz et céréale du jour, crudités, noix",
+            "price": 19.9,
+            "status": "no",
+            "reason": "Œuf, fromages, avocat, noix"
+          },
+          {
+            "name": "L'assiette berbère",
+            "description": "tofu mariné, galette de tofu aux lentilles, émincé de seitan, riz complet, ratatouille, purée de choux rouges, sauce miel et figue",
+            "price": 19.9,
+            "status": "no",
+            "reason": "Tofu, ratatouille, miel"
+          },
+          {
+            "name": "L'assiette ZEN",
+            "description": "quinoa, légumes vapeur, tofu mariné à l'huile d'olive et gingembre, crudités, mousse végétale (houmous), légumineuse",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Tofu, houmous (citron)"
+          },
+          {
+            "name": "Les spaghettis",
+            "description": "semi-complets frits avec ail et emmental",
+            "price": 18,
+            "status": "no",
+            "reason": "Emmental"
+          },
+          {
+            "name": "Le gratin de champignons",
+            "description": "champignons, fromage vegan, crème de soja, ail, amande, oignons",
+            "price": 16,
+            "status": "no",
+            "reason": "Crème de soja, amande"
+          }
+        ]
+      },
+      {
+        "name": "Formules : entrées au choix",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "La mousse végétale",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Mousse de pois chiches : citron ou soja possibles"
+          },
+          {
+            "name": "La tajine de légumes au fromage",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Formules : plats au choix",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Les lasagnes végétariennes avec emmental",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Emmental"
+          },
+          {
+            "name": "L'assiette complète",
+            "description": "riz basmati, seitan, légumineuse, tofu, légumes du jour et crudités",
+            "price": null,
+            "status": "adapt",
+            "reason": "Sans tofu ; seitan (marinade soja ?) à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Formules : desserts au choix",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "La mousse au chocolat 50 % cacao",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Non indiquée vegan (œufs ?)"
+          },
+          {
+            "name": "Le brownie chocolat/betterave",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non précisée (fruits à coque ?)"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "La formule 19,50 €",
+            "description": "midi en semaine (sauf jours fériés), entrée + plat ou plat + dessert, même choix que la formule à 29 € (sauf glaces)",
+            "price": 19.5,
+            "status": "adapt",
+            "reason": "Assiette complète sans tofu ; entrée et desserts à vérifier"
+          },
+          {
+            "name": "La formule 29,00 €",
+            "description": "7 j/7 midi et soir, entrée + plat + dessert + boisson",
+            "price": 29,
+            "status": "adapt",
+            "reason": "Assiette complète sans tofu ; entrée et desserts à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Desserts (9 €)",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "La Tarte Tatin avec chantilly maison, coulis caramel beurre salé",
+            "description": "amandes selon la version anglaise",
+            "price": 9,
+            "status": "no",
+            "reason": "Caramel au beurre salé, chantilly, amandes"
+          },
+          {
+            "name": "Le gâteau au chocolat, farine de châtaigne, avocat et mangue",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Avocat ; amandes (version anglaise)"
+          },
+          {
+            "name": "Le brownies chocolat, dattes",
+            "description": "sans gluten, vegan, avec sorbet (version anglaise)",
+            "price": 9,
+            "status": "check",
+            "reason": "Farine du brownie (amande ?) et parfum du sorbet à vérifier"
+          },
+          {
+            "name": "La mousse au chocolat 70% cacao",
+            "description": null,
+            "price": 9,
+            "status": "check",
+            "reason": "Non indiquée vegan (œufs ?)"
+          },
+          {
+            "name": "Le gateau carottes à la noix de coco et cannelle",
+            "description": null,
+            "price": 9,
+            "status": "check",
+            "reason": "Non indiqué vegan ; noix ou orange fréquentes"
+          },
+          {
+            "name": "La gaufre farine de châtaigne sans gluten + chantilly",
+            "description": "servie avec 1 boule de glace ou sorbet et sauce caramel",
+            "price": 9,
+            "status": "check",
+            "reason": "Pâte, chantilly et caramel : lait ou œuf ?"
+          },
+          {
+            "name": "Glaces et sorbets bio Terre Adélice",
+            "description": "1 boule 3,50 €, 2 boules 6,50 €, 3 boules 9 € ; parfums dont citron basilic, cacahuète, noisette caramélisée",
+            "price": 3.5,
+            "status": "check",
+            "reason": "Choisir un sorbet sans lait (mangue, framboise, cassis) : à vérifier"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "3 plats principaux adaptables : le véggies burger sans tomate, la salade charlotte au fromage vegan et l'assiette complète des formules sans tofu ; demander la base du fromage vegan et la marinade du seitan. Couscous et escalope de seitan à vérifier.",
+  "researched": "2026-12-04"
+}

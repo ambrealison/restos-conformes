@@ -1,0 +1,130 @@
+{
+  "id": "mesa-de-hoy-9e",
+  "name": "MESA de HOY",
+  "type": "vegan",
+  "cuisine": ["Latino", "Mexicaine", "Brunch"],
+  "address": "68 rue des Martyrs, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant végétal de l'hôtel HOY, d'inspiration latino-américaine : dîner, brunch et snacks. Les cartes affichent les allergènes, et le soja figure dans la plupart des plats.",
+  "tags": ["réservation", "brunch", "ouvert le dimanche"],
+  "price_level": "€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.3, "scale": 5, "count": 501, "url": "https://www.google.com/maps/search/Mesa+HOY+68+rue+des+Martyrs+75009+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.hoyparis.com/mesa",
+    "menu": "https://hoyparis.com/menu-mesa",
+    "google_maps": "https://www.google.com/maps/search/Mesa+HOY+68+rue+des+Martyrs+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://bookings.zenchef.com/results?pid=1001&rid=353315"
+  },
+  "hours": "Dîner 19h-22h ; brunch 7h30-14h30 (8h-14h30 le week-end selon le site) ; snacks en service continu",
+  "menu": {
+    "source": "https://hoyparis.com/menu-mesa",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Dîner : entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Labneh fumé, légumes fermentés & focaccia", "description": "allergènes : fruits à coque, soja, gluten", "price": 14, "status": "no", "reason": "Soja (allergènes affichés)" },
+          { "name": "Velouté de butternut, courge rôtie, praliné de graines de courge & sauge", "description": "allergènes : soja, gluten", "price": 14, "status": "no", "reason": "Soja (allergènes affichés)" },
+          { "name": "Bouchées d'endives, poires, noix caramélisées & vinaigrette à l'estragon", "description": "allergènes : fruits à coque, moutarde", "price": 15, "status": "adapt", "reason": "Sans noix ni vinaigrette (moutarde affichée)" }
+        ]
+      },
+      {
+        "name": "Dîner : plats",
+        "course": "plat",
+        "items": [
+          { "name": "Poêlée de champignons, pain de campagne toasté, réduction de champignons", "description": "allergènes : gluten, fruits à coque, moutarde", "price": 25, "status": "no", "reason": "Moutarde (allergènes affichés) ; fruits à coque non précisés" },
+          { "name": "Tacos de tofu au citron, sauce mole, pickles de courge & prunes fermentées", "description": "3 pièces ; allergènes : arachides, fruits à coque, soja", "price": 24, "status": "no", "reason": "Tofu (soja), citron, prunes ; arachide affichée" },
+          { "name": "Mijoté de pois chiches & choux rôtis aux épices, yaourt citronné, harissa verte", "description": "allergènes : sésame, soja", "price": 24, "status": "adapt", "reason": "Sans yaourt citronné (soja, citron) ; harissa et base du mijoté à vérifier" }
+        ]
+      },
+      {
+        "name": "Dîner : accompagnements",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Pommes de terre grenaille rôties, salsa macha", "description": "allergènes : fruits à coque, soja, sésame, arachides", "price": 8, "status": "adapt", "reason": "Sans salsa macha (arachide, soja affichés)" },
+          { "name": "Salade de roquette, vinaigrette au vin vieux de framboise", "description": "allergènes : moutarde, sulfites, fruits à coque", "price": 6, "status": "adapt", "reason": "Sans vinaigrette (moutarde affichée) ; fruits à coque à préciser" }
+        ]
+      },
+      {
+        "name": "Dîner : petites gourmandises",
+        "course": "dessert",
+        "items": [
+          { "name": "Crème brûlée à la vanille de Madagascar", "description": "allergènes : soja", "price": 12, "status": "no", "reason": "Soja (allergènes affichés)" },
+          { "name": "Mousse au chocolat, huile d'olive & fleur de sel", "description": "aucun allergène affiché", "price": 9, "status": "ok", "reason": null },
+          { "name": "Madeleine du moment, le trio", "description": "allergènes : gluten, soja, fruits à coque", "price": 6, "status": "no", "reason": "Soja et fruits à coque (allergènes affichés)" },
+          { "name": "Madeleine du moment, à l'unité", "description": "allergènes : gluten, soja, fruits à coque", "price": 2.5, "status": "no", "reason": "Soja et fruits à coque (allergènes affichés)" }
+        ]
+      },
+      {
+        "name": "Menu dégustation (le soir jusqu'à 21h)",
+        "course": "formule",
+        "items": [
+          { "name": "Menu dégustation", "description": "Comme un radis-beurre ; Butternut miso & érable ; Galette de teff & brocoli ; Comme des gyozas ; Coing, poire & épices ; Douceur finale", "price": 70, "status": "no", "reason": "Soja dans 5 étapes sur 6 ; noisette et citron dans la galette de teff" }
+        ]
+      },
+      {
+        "name": "Brunch salé : entrées",
+        "course": "brunch",
+        "items": [
+          { "name": "Labné fumé du moment", "description": "allergènes : fruits à coque, soja, gluten", "price": 12, "status": "no", "reason": "Soja (allergènes affichés)" },
+          { "name": "Velouté de butternut, courge rôtie, praliné de graines de courge & sauge", "description": "allergènes : soja, gluten", "price": 14, "status": "no", "reason": "Soja (allergènes affichés)" },
+          { "name": "Pommes de terre grenaille rôties, salsa macha", "description": "allergènes : fruits à coque, soja, sésame, arachides", "price": 8, "status": "adapt", "reason": "Sans salsa macha (arachide, soja affichés)" }
+        ]
+      },
+      {
+        "name": "Brunch salé : plats",
+        "course": "brunch",
+        "items": [
+          { "name": "Tartine, champignons sauvages rissolés à l'ail, pesto d'herbes, raisins et pignons grillés", "description": "allergènes : gluten, soja, fruits à coque", "price": 21, "status": "no", "reason": "Soja (allergènes affichés) ; fruits à coque non précisés" },
+          { "name": "Tacos de tofu au citron, sauce mole, pickles de courge et herbes fraîches", "description": "3 pièces ; allergènes : arachides, fruits à coque, soja", "price": 24, "status": "no", "reason": "Tofu (soja), citron ; arachide affichée" },
+          { "name": "Bouchées d'endives, poires, noix caramélisées et vinaigrette à l'estragon", "description": "allergènes : fruits à coque, moutarde", "price": 18, "status": "adapt", "reason": "Sans noix ni vinaigrette (moutarde affichée)" }
+        ]
+      },
+      {
+        "name": "Brunch sucré",
+        "course": "brunch",
+        "items": [
+          { "name": "Mesa Breakfast", "description": "1 croissant quinoa & épeautre ; tranches de pain toastées, amlou & confiture maison ; 1 boisson chaude ; 1 jus frais", "price": 24, "status": "adapt", "reason": "Sans amlou (amande) ; boisson au lait de coco, jus sans citron" },
+          { "name": "Pancakes, praliné, sirop de yacon, banane & coco", "description": "allergènes : gluten, fruits à coque, soja", "price": 19, "status": "no", "reason": "Banane ; praliné et soja (allergènes affichés)" },
+          { "name": "Granola maison, yaourt coco & fruits frais", "description": "allergènes : arachides, fruits à coque, soja, gluten", "price": 12, "status": "no", "reason": "Granola (arachide et soja affichés, avoine probable)" },
+          { "name": "Bol de graines de chia maison, lait de coco, beurre de cacahuète & fruits frais", "description": "allergènes : fruits à coque, soja, arachides", "price": 11, "status": "no", "reason": "Beurre de cacahuète ; soja affiché" }
+        ]
+      },
+      {
+        "name": "Brunch : petites gourmandises",
+        "course": "dessert",
+        "items": [
+          { "name": "Orge crémeux façon riz au lait, prunes confites et rôties, praliné de noisettes", "description": "allergènes : gluten, soja, fruits à coque", "price": 12, "status": "no", "reason": "Prunes, praliné noisette ; soja affiché" },
+          { "name": "Mousse au chocolat, huile d'olive, fleur de sel", "description": "aucun allergène affiché", "price": 9, "status": "ok", "reason": null },
+          { "name": "Cookie chocolat, fleur de sel", "description": "allergène : gluten", "price": 5, "status": "check", "reason": "Farine et matière grasse non précisées (avoine ?)" },
+          { "name": "Madeleine du moment", "description": "allergènes : gluten, soja, fruits à coque", "price": null, "status": "no", "reason": "Soja et fruits à coque (allergènes affichés)" }
+        ]
+      },
+      {
+        "name": "Snacks (service continu)",
+        "course": "autre",
+        "items": [
+          { "name": "Olives Gordal", "description": null, "price": 5, "status": "ok", "reason": null },
+          { "name": "Amandes paprika fumé", "description": "allergènes : amandes, sésame", "price": 6, "status": "no", "reason": "Amande" },
+          { "name": "Labné fumé du moment", "description": "allergènes : fruits à coque, soja, gluten", "price": 12, "status": "no", "reason": "Soja (allergènes affichés)" },
+          { "name": "Banana bread, praliné de miso, sésame grillé", "description": "allergènes : sésame, fruits à coque, soja", "price": 9, "status": "no", "reason": "Banane, miso (soja)" },
+          { "name": "Cookie chocolat, fleur de sel", "description": "allergène : gluten", "price": 5, "status": "check", "reason": "Farine et matière grasse non précisées (avoine ?)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable au dîner (mijoté de pois chiches sans yaourt citronné, harissa verte à vérifier) et 1 au brunch (bouchées d'endives sans noix ni vinaigrette). Le soja est affiché dans presque tout le reste ; la mousse au chocolat est sans allergène affiché.",
+  "researched": "2026-12-04"
+}

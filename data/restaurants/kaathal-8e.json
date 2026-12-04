@@ -1,0 +1,203 @@
+{
+  "id": "kaathal-8e",
+  "name": "Kaathal",
+  "type": "classique",
+  "cuisine": ["Indienne", "Sri-lankaise"],
+  "address": "24 rue Jean Mermoz, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cuisine indienne et sri-lankaise préparée à la minute : currys, biryanis, dosas, kottu parotta, tandoori. La carte en ligne n'a pas de rubrique vegan, seulement des plats végétariens.",
+  "tags": ["réservation", "livraison", "à emporter", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 267, "url": "https://www.google.com/maps/search/Kaathal+24+rue+Jean+Mermoz+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://kaathal.fr",
+    "menu": "https://kaathal.fr/order",
+    "google_maps": "https://www.google.com/maps/search/Kaathal+24+rue+Jean+Mermoz+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/kaathal.paris/",
+    "reservation": "https://booking.delicity.com/kaathal"
+  },
+  "hours": "Lun-ven 11h30-22h30, sam-dim 12h-22h30",
+  "menu": {
+    "source": "https://kaathal.fr/order",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          { "name": "Menu Découverte", "description": "Protéine, sauce et naan au choix, riz basmati au safran", "price": 17.5, "status": "check", "reason": "Options de protéine et de sauce non lues : à demander" },
+          { "name": "Menu Signature", "description": "Entrée, protéine, sauce, naan et dessert au choix, riz basmati au safran", "price": 21.5, "status": "check", "reason": "Options de protéine et de sauce non lues : à demander" }
+        ]
+      },
+      {
+        "name": "Plateaux à partager",
+        "course": "entrée",
+        "items": [
+          { "name": "Plateau Végétarien", "description": "Samosa maison, veg roll, paneer tikka, gobi manchurian, papad masala", "price": 20.5, "status": "no", "reason": "Paneer, sauce manchurian (soja)" },
+          { "name": "Plateau Découverte", "description": "Chicken tikka, chicken lollipop, fish cutlet, sheekh kebab, chicken 65", "price": 22.5, "status": "no", "reason": "Poulet, poisson, agneau" }
+        ]
+      },
+      {
+        "name": "Spécialités Signatures (riz basmati au safran)",
+        "course": "plat",
+        "items": [
+          { "name": "Butter Chicken", "description": "Poulet tandoori, sauce au beurre", "price": 14.5, "status": "no", "reason": "Poulet, beurre" },
+          { "name": "Poulet Tikka Masala", "description": "Poulet grillé, sauce tikka", "price": 14.5, "status": "no", "reason": "Poulet" },
+          { "name": "Poulet Coco Goa", "description": "Poulet au lait de coco", "price": 14.5, "status": "no", "reason": "Poulet" },
+          { "name": "Poulet Palak", "description": "Poulet aux épinards", "price": 14.5, "status": "no", "reason": "Poulet" },
+          { "name": "Poulet Vindaloo", "description": "Curry relevé aux épices", "price": 14.5, "status": "no", "reason": "Poulet" },
+          { "name": "Saumon Coco", "description": "Saumon au lait de coco", "price": 16.5, "status": "no", "reason": "Saumon" },
+          { "name": "Crevettes Malai", "description": "Crevettes, sauce coco", "price": 16.5, "status": "no", "reason": "Crevettes" },
+          { "name": "Agneau Curry Madras", "description": "Agneau au curry Madras", "price": 16.5, "status": "no", "reason": "Agneau" }
+        ]
+      },
+      {
+        "name": "Spécialités Maison (avec 2 parotta)",
+        "course": "plat",
+        "items": [
+          { "name": "Curry Poulet, 2 Parotta", "description": "Servi avec parotta", "price": 14.5, "status": "no", "reason": "Poulet" },
+          { "name": "Curry Agneau, 2 Parotta", "description": "Servi avec parotta", "price": 16.5, "status": "no", "reason": "Agneau" },
+          { "name": "Curry Crevettes, 2 Parotta", "description": "Servi avec parotta", "price": 16.5, "status": "no", "reason": "Crevettes" }
+        ]
+      },
+      {
+        "name": "Salades",
+        "course": "entrée",
+        "items": [
+          { "name": "Salade Végétarienne", "description": "Légumes croquants, mangue", "price": 9.5, "status": "check", "reason": "Légumes non précisés ; assaisonnement (citron ?)" },
+          { "name": "Salade au Paneer", "description": "Paneer grillé, crudités", "price": 10.5, "status": "no", "reason": "Paneer (fromage)" },
+          { "name": "Salade Tikka de Poulet", "description": "Poulet tikka, mesclun", "price": 12.5, "status": "no", "reason": "Poulet" },
+          { "name": "Salade Royale aux Crevettes", "description": "Crevettes marinées, avocat", "price": 14.5, "status": "no", "reason": "Crevettes, avocat" }
+        ]
+      },
+      {
+        "name": "Entrées Végétariennes",
+        "course": "entrée",
+        "items": [
+          { "name": "Papad Masala", "description": "Papad croustillant aux épices", "price": 5.5, "status": "no", "reason": "Garniture masala : tomate, oignon, citron (recette classique)" },
+          { "name": "Samosa Maison x2", "description": "Feuilleté de pommes de terre", "price": 5.5, "status": "check", "reason": "Pâte (beurre, ghee ?) et chutney à vérifier" },
+          { "name": "Veg Roll x2", "description": "Rouleaux croustillants aux légumes", "price": 5.5, "status": "check", "reason": "Garniture et feuille non précisées" },
+          { "name": "Pani Puri x4", "description": "Bouchées croustillantes garnies de pommes de terre", "price": 8.5, "status": "check", "reason": "Eau épicée (pani) souvent au citron ; chutneys ?" },
+          { "name": "Gobi Manchurian", "description": "Chou-fleur frit, sauce manchurian", "price": 8.5, "status": "no", "reason": "Sauce manchurian : soja (et souvent maïzena)" },
+          { "name": "Paneer Tikka x4", "description": "Paneer mariné, grillé au tandoor", "price": 10.5, "status": "no", "reason": "Paneer (fromage)" }
+        ]
+      },
+      {
+        "name": "Saveurs Signatures",
+        "course": "entrée",
+        "items": [
+          { "name": "Chicken Rolls x2", "description": "Rouleaux croustillants au poulet", "price": 6.5, "status": "no", "reason": "Poulet" },
+          { "name": "Chicken Lollipop", "description": "Pilons de poulet marinés", "price": 6.5, "status": "no", "reason": "Poulet" },
+          { "name": "Fish Cutlets x2", "description": "Croquettes de poisson épicées", "price": 6.5, "status": "no", "reason": "Poisson" },
+          { "name": "Chicken 65", "description": "Poulet frit aux épices", "price": 7.5, "status": "no", "reason": "Poulet" },
+          { "name": "Calamari Rings", "description": "Calamars croustillants aux épices", "price": 7.5, "status": "no", "reason": "Calamar" },
+          { "name": "Sheekh Kebab", "description": "Brochettes grillées, poulet ou agneau", "price": 7.5, "status": "no", "reason": "Poulet ou agneau" }
+        ]
+      },
+      {
+        "name": "Saveurs Végétariennes (riz basmati au safran)",
+        "course": "plat",
+        "items": [
+          { "name": "Plain Dal", "description": "Lentilles mijotées aux épices", "price": 13.5, "status": "check", "reason": "Dal souvent à la tomate, au ghee ou aux graines de moutarde" },
+          { "name": "Channa Masala", "description": "Pois chiches aux épices", "price": 13.5, "status": "no", "reason": "Chana masala : tomate dans la recette classique" },
+          { "name": "Dal Épinards", "description": "Lentilles aux épinards", "price": 13.5, "status": "check", "reason": "Dal souvent à la tomate, au ghee ou à la crème" },
+          { "name": "Mix de Légumes", "description": "Légumes au curry", "price": 13.5, "status": "check", "reason": "Légumes et sauce non précisés (tomate, poivron, crème ?)" },
+          { "name": "Dal Makhani", "description": "Lentilles noires au beurre", "price": 13.5, "status": "no", "reason": "Beurre" },
+          { "name": "Baingan Bharta", "description": "Caviar d'aubergine fumée", "price": 14.5, "status": "no", "reason": "Aubergine" },
+          { "name": "Rajma Masala", "description": "Haricots rouges épicés", "price": 14.5, "status": "no", "reason": "Rajma masala : sauce tomate (recette classique)" },
+          { "name": "Palak Paneer", "description": "Épinards et paneer", "price": 14.5, "status": "no", "reason": "Paneer (fromage)" },
+          { "name": "Matar Paneer", "description": "Petits pois et paneer", "price": 14.5, "status": "no", "reason": "Paneer (fromage)" },
+          { "name": "Paneer Tikka Masala", "description": "Paneer, sauce tikka", "price": 14.5, "status": "no", "reason": "Paneer (fromage)" },
+          { "name": "Paneer Butter Masala", "description": "Paneer, sauce tomate", "price": 14.5, "status": "no", "reason": "Paneer, sauce tomate" }
+        ]
+      },
+      {
+        "name": "Kottu Parotta",
+        "course": "plat",
+        "items": [
+          { "name": "Kottu Parotta Paneer", "description": "Parotta émincée, paneer et épices", "price": 16.5, "status": "no", "reason": "Paneer (fromage)" },
+          { "name": "Kottu Parotta Poulet", "description": "Parotta émincée, poulet et épices", "price": 16.5, "status": "no", "reason": "Poulet" },
+          { "name": "Kottu Parotta Agneau", "description": "Parotta émincée, agneau et épices", "price": 18.5, "status": "no", "reason": "Agneau" }
+        ]
+      },
+      {
+        "name": "Biryanis",
+        "course": "plat",
+        "items": [
+          { "name": "Biryani Légumes", "description": "Riz basmati parfumé aux légumes", "price": 15.5, "status": "check", "reason": "Biryani souvent au ghee ; yaourt ou amandes possibles" },
+          { "name": "Biryani Poulet", "description": "Riz basmati, poulet et épices", "price": 16.5, "status": "no", "reason": "Poulet" },
+          { "name": "Biryani Agneau", "description": "Riz basmati, agneau et épices", "price": 18.5, "status": "no", "reason": "Agneau" },
+          { "name": "Biryani Crevettes", "description": "Riz basmati, crevettes et épices", "price": 18.5, "status": "no", "reason": "Crevettes" }
+        ]
+      },
+      {
+        "name": "Fried Rice",
+        "course": "plat",
+        "items": [
+          { "name": "Fried Rice Légumes", "description": "Riz sauté aux légumes", "price": 14.5, "status": "check", "reason": "Riz sauté : sauce soja et œuf fréquents" },
+          { "name": "Fried Rice Poulet", "description": "Riz sauté au poulet", "price": 15.5, "status": "no", "reason": "Poulet" },
+          { "name": "Fried Rice Agneau", "description": "Riz sauté à l'agneau", "price": 16.5, "status": "no", "reason": "Agneau" },
+          { "name": "Fried Rice Crevettes", "description": "Riz sauté aux crevettes", "price": 16.5, "status": "no", "reason": "Crevettes" }
+        ]
+      },
+      {
+        "name": "Dosa",
+        "course": "plat",
+        "items": [
+          { "name": "Masala Dosa", "description": "Pommes de terre épicées", "price": 14.5, "status": "check", "reason": "Pommes de terre masala : graines de moutarde fréquentes ; sambar (tomate ?)" },
+          { "name": "Egg Dosa", "description": "Œuf et épices", "price": 14.5, "status": "no", "reason": "Œuf" },
+          { "name": "Paneer Masala Dosa", "description": "Paneer au curry", "price": 15.5, "status": "no", "reason": "Paneer (fromage)" },
+          { "name": "Cheese Dosa", "description": "Fromage fondant", "price": 15.5, "status": "no", "reason": "Fromage" },
+          { "name": "Butter Chicken Dosa", "description": "Butter chicken", "price": 16.5, "status": "no", "reason": "Poulet, beurre" }
+        ]
+      },
+      {
+        "name": "Naans et parotta",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Naan Nature", "description": null, "price": 3, "status": "check", "reason": "Naan souvent au yaourt ou au lait" },
+          { "name": "Naan Beurre", "description": null, "price": 3.5, "status": "no", "reason": "Beurre" },
+          { "name": "Naan Ail", "description": null, "price": 4, "status": "check", "reason": "Naan souvent au yaourt ou au lait ; beurre ?" },
+          { "name": "Naan Fromage", "description": null, "price": 4, "status": "no", "reason": "Fromage" },
+          { "name": "Naan Ail Fromage", "description": null, "price": 5, "status": "no", "reason": "Fromage" },
+          { "name": "Parotta", "description": null, "price": 3.5, "status": "check", "reason": "Parotta souvent au ghee ou à l'œuf" },
+          { "name": "Parotta Fromage", "description": null, "price": 4.5, "status": "no", "reason": "Fromage" }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Riz Basmati", "description": null, "price": 3.5, "status": "ok", "reason": null },
+          { "name": "Riz Masala", "description": null, "price": 4.5, "status": "check", "reason": "Épices et légumes non précisés (tomate, ghee ?)" },
+          { "name": "Raita Maison", "description": null, "price": 3.5, "status": "no", "reason": "Yaourt" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Gulab Jamun", "description": "Beignets de lait, sirop à la cardamome", "price": 4.5, "status": "no", "reason": "Lait" },
+          { "name": "Rasgulla", "description": "Boule de fromage frais dans un sirop léger", "price": 4.5, "status": "no", "reason": "Fromage frais" },
+          { "name": "Kulfi Mangue", "description": "Glace indienne artisanale à la mangue", "price": 5.5, "status": "no", "reason": "Kulfi : lait" },
+          { "name": "Kulfi Pistache", "description": "Glace indienne artisanale à la pistache", "price": 5.5, "status": "no", "reason": "Lait, pistache" },
+          { "name": "Watalappam", "description": "Flan sri-lankais au lait de coco et aux épices", "price": 5.5, "status": "no", "reason": "Flan : œufs (recette classique)" },
+          { "name": "Salade de fruits", "description": "Mélange de fruits", "price": 5.5, "status": "check", "reason": "Fruits non précisés (agrumes, banane, ananas ?)" },
+          { "name": "Trio de sorbets/glaces", "description": "Choix de 3 sorbets ou glaces", "price": 5.5, "status": "check", "reason": "Choisir des sorbets : parfums à vérifier (agrumes ?)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable : pas de rubrique vegan sur la carte en ligne. À vérifier : Plain Dal, Dal Épinards, Mix de Légumes, Biryani Légumes, Fried Rice Légumes, Masala Dosa (tomate, ghee, crème, soja, graines de moutarde). Le riz basmati passe.",
+  "researched": "2026-12-04"
+}

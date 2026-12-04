@@ -1,0 +1,71 @@
+{
+  "id": "comptoir-veggie-12e",
+  "name": "Comptoir Veggie",
+  "type": "vegan",
+  "cuisine": ["Cantine healthy"],
+  "address": "75 avenue Ledru-Rollin, 75012 Paris",
+  "postcode": "75012",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine-coffee shop 100 % végétale près du marché d'Aligre, ouverte en journée : un bowl, un sandwich, un croque et deux assiettes qui changent chaque mois, plus des pâtisseries.",
+  "tags": ["midi seulement", "sans gluten possible", "réservation"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.6, "scale": 5, "count": 579, "url": "https://www.google.com/maps/search/Comptoir+Veggie+75+avenue+Ledru-Rollin+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.comptoirveggie.com/",
+    "menu": "https://www.comptoirveggie.com/#menu",
+    "google_maps": "https://www.google.com/maps/search/Comptoir+Veggie+75+avenue+Ledru-Rollin+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/comptoir-veggie-paris-98252",
+    "instagram": "https://www.instagram.com/comptoir_veggie/",
+    "reservation": null
+  },
+  "hours": "Mar-ven 9h-15h30, sam 10h-17h (formules déjeuner 12h-15h, sauf samedi)",
+  "menu": {
+    "source": "https://www.comptoirveggie.com/#menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Menu décembre",
+        "course": "plat",
+        "items": [
+          { "name": "Bowl (sans gluten)", "description": "Tajine de légumes d'hiver, pruneaux & pois chiches, amandes effilées, polenta crémeuse, sauce douce harissa & abricot, carotte crue ail & citron confit, grenade et herbes, pain au cumin sans gluten (16 €, 19 € en grand)", "price": 16, "status": "no", "reason": "Pruneaux, amandes, polenta (maïs), citron confit" },
+          { "name": "Sandwich", "description": "Demi baguette tradition, faux gras végétal maison, chutney figue & oignons caramélisés, poire, mâche/épinards, huile douce crispy baies roses", "price": 8.5, "status": "check", "reason": "Faux gras maison : base non précisée (soja, fruits à coque ?)" },
+          { "name": "Croque toasté", "description": "Pain au levain, cheddar végétal, champignons, oignons caramélisés, jambon végétal, pickles de graines de moutarde, sauce burger, servi avec une salade de crudités du moment", "price": 16, "status": "no", "reason": "Pickles de graines de moutarde, sauce burger ; jambon végétal (soja ?)" },
+          { "name": "Assiette English breakfast", "description": "Tranches de pain fermier toasté, brouillade de tofu, beurre végétal demi sel, roasti de pomme de terre, saucisse végétale maison, haricots à la tomate, champignons et courge rôtis, ciboulette", "price": 17, "status": "no", "reason": "Brouillade de tofu (soja), haricots à la tomate" },
+          { "name": "Assiette de saison (sans gluten)", "description": "Houmous de courge, carottes rôties au sirop d'agave, châtaigne aux épices de saison, pain sans gluten aux noix maison, jeunes pousses, croustillants de noix et lentilles", "price": 16, "status": "no", "reason": "Pain et croustillants aux noix ; houmous souvent au citron" }
+        ]
+      },
+      {
+        "name": "Formules déjeuner (12h-15h, sauf le samedi)",
+        "course": "formule",
+        "items": [
+          { "name": "Bowl ou croque + soupe/salade ou dessert ou boisson", "description": "+ 3 € pour le bowl XXL", "price": 19, "status": "no", "reason": "Bowl et croque du mois non conformes" },
+          { "name": "Sandwich + soupe/salade + dessert ou boisson", "description": null, "price": 16, "status": "check", "reason": "Sandwich à vérifier (faux gras) ; soupe et salade non précisées" }
+        ]
+      },
+      {
+        "name": "Côté sucré",
+        "course": "dessert",
+        "items": [
+          { "name": "Croissants", "description": null, "price": 1.2, "status": "check", "reason": "Margarine et lait végétal non précisés" },
+          { "name": "Cookies", "description": null, "price": 3.5, "status": "check", "reason": "Recette non précisée (fruits à coque, avoine ?)" },
+          { "name": "Cakes", "description": null, "price": 4.5, "status": "check", "reason": "Parfums non précisés" },
+          { "name": "Brownie", "description": "Sans gluten", "price": 4.5, "status": "check", "reason": "Fruits à coque fréquents dans les brownies" },
+          { "name": "Cheesecakes", "description": "Sans gluten", "price": 5.5, "status": "check", "reason": "Base souvent cajou et citron" },
+          { "name": "Cinnamon rolls", "description": null, "price": 5, "status": "check", "reason": "Lait végétal non précisé (soja, avoine ?)" },
+          { "name": "Granola Bowl", "description": "Yaourt coco, granola maison, fruits frais, graines de chanvre, cacao nibs", "price": 8.5, "status": "no", "reason": "Granola (avoine, fruits à coque habituels)" },
+          { "name": "Açaï Bowl", "description": "Pulpe d'açaï, granola maison, fruits frais, graines de chanvre, cacao nibs", "price": 10.5, "status": "check", "reason": "Sans granola ; base açaï souvent mixée avec de la banane" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable sur le menu de décembre. Seul le sandwich (faux gras maison, chutney figue, poire) est à vérifier : demander la composition du faux gras. Bowl, croque et assiettes contiennent des exclus. Le menu change chaque mois.",
+  "researched": "2026-12-04"
+}

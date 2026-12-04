@@ -1,0 +1,223 @@
+[
+  {
+    "name": "Ground to Grow",
+    "address": "28 rue Chapon, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/ground-to-grow-paris-302402",
+    "menu_hint": null,
+    "why": "Café-restaurant vegan avec studio de yoga : lasagnes maison, bowls, empanadas, pancakes, brunch, surtout sans gluten. Ouvert en journée.",
+    "open_check": "Plantspack indique « last checked 30 Nov 2026 » ; guide cafés Sortiraparis mis à jour le 03/06/2026.",
+    "sources": [
+      "https://www.plantspack.com/place/ground-to-grow-paris",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/guides/273390-cafes-coffee-shops-vegan-vegetarian-paris",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/articles/293221-ground-to-grow-the-vegan-restaurant-and-yoga-studio-in-the-marais"
+    ],
+    "zone": "zone-a",
+    "id": "ground-to-grow-3e",
+    "done": false
+  },
+  {
+    "name": "Bonnard",
+    "address": "18 rue des Gravilliers, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.bonnard-marais.com/",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Bistrot végétarien de saison, une option vegan à chaque plat selon Paris by Mouth. Fermé le dimanche.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 1 804 avis) ; cité dans les guides Sortiraparis de 2026.",
+    "sources": [
+      "https://spinach.guide/venues/bonnard-2954/",
+      "https://parisbymouth.substack.com/p/vegetarian-in-paris",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/guides/310563-restaurants-for-the-2026-meat-free-day-in-paris-our-top-vegetarian-picks"
+    ],
+    "zone": "zone-a",
+    "id": "bonnard-3e",
+    "done": false
+  },
+  {
+    "name": "Kitchen",
+    "address": "74 rue des Gravilliers, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://kitchenparis.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Café végétarien.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 1 413 avis).",
+    "sources": [
+      "https://spinach.guide/venues/kitchen-2594/"
+    ],
+    "zone": "zone-a",
+    "id": "kitchen-3e",
+    "done": false
+  },
+  {
+    "name": "Chez Eating",
+    "address": "45 rue Volta, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Taïwanais végétarien avec carte vegan. Fermé dimanche et lundi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 5,0, 382 avis), Instagram listé.",
+    "sources": [
+      "https://spinach.guide/venues/chez-eating-3206/"
+    ],
+    "zone": "zone-a",
+    "id": "chez-eating-3e",
+    "done": false
+  },
+  {
+    "name": "Le Potager du Marais",
+    "address": "26 rue Saint-Paul, 75004 Paris",
+    "postcode": "75004",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://lepotagerdumarais.website",
+    "happycow": "https://www.happycow.net/reviews/le-potager-du-marais-paris-4106",
+    "menu_hint": null,
+    "why": "Bistrot vegan de classiques français (soupe à l'oignon, bourguignon de seitan). Fermé lundi et mardi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,3, 2 018 avis) ; sélection Gault&Millau 2026.",
+    "sources": [
+      "https://spinach.guide/venues/le-potager-du-marais-2586/",
+      "https://fr.gaultmillau.com/fr/restaurants/le-potager-du-marais"
+    ],
+    "zone": "zone-a",
+    "id": "le-potager-du-marais-4e",
+    "done": false
+  },
+  {
+    "name": "B.Better",
+    "address": "26 rue Beautreillis, 75004 Paris",
+    "postcode": "75004",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://bbetterparis.fr",
+    "happycow": "https://www.happycow.net/reviews/bbetter-paris-248110",
+    "menu_hint": null,
+    "why": "Tapas, barbecue, tex-mex et burgers 100 % végétaux. Fermé dimanche et lundi selon HappyCow.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 1 572 avis) ; guides Sortiraparis 2026 ; My Vegan Travels avril 2026.",
+    "sources": [
+      "https://spinach.guide/venues/b-better-2979/",
+      "https://myvegantravels.com/destinations/vegan-food-paris/",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/guides/272185-vegetarian-restaurants-paris"
+    ],
+    "zone": "zone-a",
+    "id": "b-better-4e",
+    "done": false
+  },
+  {
+    "name": "Naya Studio",
+    "address": "26 rue des Tournelles, 75004 Paris",
+    "postcode": "75004",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://nayastudio.paris",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Déjeuner ayurvédique 100 % vegan à côté d'un studio de yoga : assiette du jour (soupe, dal, légumes rôtis, quinoa). Lundi-vendredi, 9h-15h.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 96 avis) ; guide cafés Sortiraparis du 03/06/2026.",
+    "sources": [
+      "https://spinach.guide/venues/naya-studio-2920/",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/guides/273390-cafes-coffee-shops-vegan-vegetarian-paris"
+    ],
+    "zone": "zone-a",
+    "id": "naya-studio-4e",
+    "done": false
+  },
+  {
+    "name": "Ginsburger Vegetarian Superstar",
+    "address": "13 rue du Roi de Sicile, 75004 Paris",
+    "postcode": "75004",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://ginsburger.com",
+    "happycow": "https://www.happycow.net/reviews/ginsburger-vegetarian-superstar-paris-338957",
+    "menu_hint": null,
+    "why": "Bar à burgers végé et coffee shop (burgers, frites, salade César vegan). Spinach le dit 100 % vegan, HappyCow végétarien.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,6, 1 066 avis) ; avis HappyCow mis à jour le 22/03/2026 ; guides Sortiraparis 2026.",
+    "sources": [
+      "https://spinach.guide/venues/ginsburger-3160/",
+      "https://www.sortiraparis.com/hotel-restaurant/restaurant/articles/303932-ginsburger-vegetarian-superstar-le-restaurant-de-burgers-veges-qui-dechirent",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/guides/310563-restaurants-for-the-2026-meat-free-day-in-paris-our-top-vegetarian-picks"
+    ],
+    "zone": "zone-a",
+    "id": "ginsburger-vegetarian-superstar-4e",
+    "done": false
+  },
+  {
+    "name": "Veggie Lovers",
+    "address": "77 rue Saint-Martin, 75004 Paris",
+    "postcode": "75004",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.veggie-lovers-restaurant-paris.fr/",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Mezze syriens végétariens. Fermé le mardi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 504 avis).",
+    "sources": [
+      "https://spinach.guide/venues/veggie-lovers-3270/"
+    ],
+    "zone": "zone-a",
+    "id": "veggie-lovers-4e",
+    "done": false
+  },
+  {
+    "name": "Le Grenier de Notre-Dame",
+    "address": "18 rue de la Bûcherie, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/le-grenier-de-notre-dame-paris-3523",
+    "menu_hint": null,
+    "why": "Pionnier végétarien et macrobiotique (1978), plats vegan nombreux ; Parisgourmand parle d'une carte entièrement vegan, HappyCow d'un mélange végétarien et vegan.",
+    "open_check": "Guide Le Bonbon mis à jour en février 2026 avec horaires ; aucune fermeture signalée.",
+    "sources": [
+      "https://www.lebonbon.fr/paris/veggie/top-restaurant-vegetarien-paris/",
+      "https://www.parisgourmand.com/restaurant-paris/le-grenier-de-notre-dame.html",
+      "https://www.petitfute.com/v17231-17300-paris-75005/c1165-restaurants/c1248-specialites/c123-restaurant-vegetarien/648116-le-grenier-de-notre-dame.html"
+    ],
+    "zone": "zone-a",
+    "id": "le-grenier-de-notre-dame-5e",
+    "done": false
+  },
+  {
+    "name": "Veganil",
+    "address": "39 rue Jussieu, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/veganil-paris-427338",
+    "menu_hint": null,
+    "why": "Fast-food égyptien 100 % vegan : koshari, lasagnes de lentilles, burgers falafel. Fermé le dimanche.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 273 avis).",
+    "sources": [
+      "https://spinach.guide/venues/veganil-3477/"
+    ],
+    "zone": "zone-a",
+    "id": "veganil-5e",
+    "done": false
+  }
+]

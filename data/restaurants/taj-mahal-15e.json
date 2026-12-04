@@ -1,0 +1,1464 @@
+{
+  "id": "taj-mahal-15e",
+  "name": "Taj Mahal",
+  "type": "classique",
+  "cuisine": [
+    "Indienne"
+  ],
+  "address": "8 rue Humblot, 75015 Paris",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": 48.8508455,
+  "lng": 2.2936743,
+  "summary": "Restaurant indien-pakistanais près du métro Dupleix, très grande carte (tandoori, currys, biryanis, thalis), ouvert 7j/7 avec livraison. Une trentaine de plats de légumes, dont beaucoup à la tomate, aux poivrons, à la crème ou au paneer.",
+  "tags": [
+    "réservation",
+    "livraison",
+    "à emporter",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.1,
+      "scale": 5,
+      "count": 2069,
+      "url": "https://www.google.com/maps/place/Taj+Mahal+Paris/@48.8508455,2.2936743,17z/data=!3m1!4b1!4m6!3m5!1s0x47e67019608ef439:0x5ca92583f423958a!8m2!3d48.8508455!4d2.2936743!16s%2Fg%2F1tyzy96d",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "http://www.tajmahalparis.fr/",
+    "menu": "http://www.tajmahalparis.fr/menu/menu/carte",
+    "google_maps": "https://www.google.com/maps/place/Taj+Mahal+Paris/@48.8508455,2.2936743,17z/data=!3m1!4b1!4m6!3m5!1s0x47e67019608ef439:0x5ca92583f423958a!8m2!3d48.8508455!4d2.2936743!16s%2Fg%2F1tyzy96d",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/taj-mahal-paris-408891",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours, midi et soir jusqu'à 23h30",
+  "menu": {
+    "source": "http://www.tajmahalparis.fr/menu/menu/carte",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Beignets entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Frites à la Friteuse",
+            "description": "pommes de terre frites",
+            "price": 5.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Alo Pakora",
+            "description": "beignets de pomme de terre, farine de pois chiche, herbes épicées",
+            "price": 5.9,
+            "status": "check",
+            "reason": "Sauces d'accompagnement souvent au yaourt ou à la tomate"
+          },
+          {
+            "name": "Begun Pakora",
+            "description": "beignets d'aubergine, farine de pois chiche",
+            "price": 5.9,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Oignons Bhaja",
+            "description": "beignets d'oignons, farine de pois chiche, herbes épicées",
+            "price": 5.9,
+            "status": "check",
+            "reason": "Sauces d'accompagnement souvent au yaourt ou à la tomate"
+          },
+          {
+            "name": "Samoussa aux Légumes",
+            "description": "purée de pommes de terre et petits pois aux épices",
+            "price": 5.9,
+            "status": "check",
+            "reason": "Pâte parfois au beurre ou ghee ; sauces à part"
+          },
+          {
+            "name": "Samoussa au Poulet",
+            "description": null,
+            "price": 6.8,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Samoussa à l'Agneau",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Gobi Pakora",
+            "description": "beignets de chou-fleur, farine de pois chiche, herbes épicées",
+            "price": 7.9,
+            "status": "check",
+            "reason": "Sauces d'accompagnement souvent au yaourt ou à la tomate"
+          },
+          {
+            "name": "Crevettes Pakora",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Poulet Tikka Pakora",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Paneer Tikka",
+            "description": null,
+            "price": 9.9,
+            "status": "no",
+            "reason": "Fromage (paneer)"
+          },
+          {
+            "name": "Mixed Beignets",
+            "description": "crevettes pakora, oignons bhaja, begun pakora, alo pakora, chou-fleur",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Crevettes et aubergine dans l'assortiment"
+          },
+          {
+            "name": "Omelette",
+            "description": null,
+            "price": 7.9,
+            "status": "no",
+            "reason": "Œufs"
+          }
+        ]
+      },
+      {
+        "name": "Tandoori entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Poulet Tandoori",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Tikka",
+            "description": null,
+            "price": 8.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Agneau Tikka",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Bara Kabab",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Seekh Kabab",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Gambas Tandoori",
+            "description": null,
+            "price": 21.9,
+            "status": "no",
+            "reason": "Gambas"
+          },
+          {
+            "name": "Mixed Grilles",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Viandes, poisson et gambas"
+          }
+        ]
+      },
+      {
+        "name": "Sandwich indien",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Sandwich au Poulet Tikka",
+            "description": null,
+            "price": 9.5,
+            "status": "no",
+            "reason": "Poulet, naan au fromage, mayonnaise"
+          },
+          {
+            "name": "Sandwich Végétarienne",
+            "description": "naan fromage, paneer tikka, tomate, salade, concombre, sauces",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Paneer, naan au fromage, mayonnaise, ketchup"
+          },
+          {
+            "name": "Sandwich aux Crevettes",
+            "description": null,
+            "price": 9.9,
+            "status": "no",
+            "reason": "Crevettes, naan au fromage, mayonnaise"
+          },
+          {
+            "name": "Sandwich aux Seekh Kabab",
+            "description": null,
+            "price": 9.9,
+            "status": "no",
+            "reason": "Agneau, naan au fromage, mayonnaise"
+          }
+        ]
+      },
+      {
+        "name": "Salades",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Salade Raïta",
+            "description": "yaourt, concombre, tomates, carottes",
+            "price": 5.9,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Salade Végétarien",
+            "description": "salade verte, concombre, tomate, maïs, olives",
+            "price": 6.9,
+            "status": "adapt",
+            "reason": "Sans tomate ni maïs ; assaisonnement à vérifier (citron ?)"
+          },
+          {
+            "name": "Salade Indian",
+            "description": "concombre, tomate, maïs, olives, piment vert, oignons",
+            "price": 7.9,
+            "status": "adapt",
+            "reason": "Sans tomate ni maïs ; assaisonnement à vérifier (citron ?)"
+          },
+          {
+            "name": "Salade aux Champignons",
+            "description": "champignons, salade, concombre, tomates, maïs, olives",
+            "price": 8.5,
+            "status": "adapt",
+            "reason": "Sans tomate ni maïs ; assaisonnement à vérifier (citron ?)"
+          },
+          {
+            "name": "Salade aux Crevettes",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Salade au Poulet",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Salade Avec Panir Indien",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Fromage (paneer)"
+          }
+        ]
+      },
+      {
+        "name": "Soupes (au choix)",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Soupe aux Lentilles",
+            "description": "lentilles, coriandre fraîche, épices indiennes",
+            "price": 6.9,
+            "status": "check",
+            "reason": "Soupe de lentilles souvent à la tomate ; ghee ou citron possibles"
+          },
+          {
+            "name": "Soupe Végétarienne",
+            "description": "légumes et épices indiennes",
+            "price": 6.9,
+            "status": "check",
+            "reason": "Légumes non précisés ; tomate fréquente"
+          },
+          {
+            "name": "Soupe à la Tomate",
+            "description": "tomates fraîches, coriandre, épices (6,90 € + 1 €)",
+            "price": 7.9,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Soupe au Poulet",
+            "description": "(6,90 € + 2 €)",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Soupe aux Crevettes",
+            "description": "(6,90 € + 2 €)",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Crevettes"
+          }
+        ]
+      },
+      {
+        "name": "Pains maison (naan)",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Naan Nature",
+            "description": "pâte levée, farine blanche",
+            "price": 2.9,
+            "status": "no",
+            "reason": "Naan : pâte levée souvent au yaourt ou au lait, beurrée"
+          },
+          {
+            "name": "Naan au Fromage",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Naan aux Oignons",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Naan : pâte levée souvent au yaourt ou au lait, beurrée"
+          },
+          {
+            "name": "Naan à l'ail",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Naan : pâte levée souvent au yaourt ou au lait, beurrée"
+          },
+          {
+            "name": "Naan aux Légumes",
+            "description": "pâte levée, pain beurré et fourré aux légumes",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Pain beurré"
+          },
+          {
+            "name": "Chapati (Tandoori Roti)",
+            "description": "farine de blé complet, non levée, nature",
+            "price": 3.2,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Butter Chapati",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Paratha",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Pain beurré"
+          },
+          {
+            "name": "Naan Butter",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Alo Paratha",
+            "description": "fourré aux pommes de terre et petits pois",
+            "price": 4.9,
+            "status": "no",
+            "reason": "Pain beurré"
+          },
+          {
+            "name": "Naan Peshwari",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Amandes et crème"
+          },
+          {
+            "name": "Naan Fromage à l'ail",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Naan Chili Onions",
+            "description": "piments verts et oignons",
+            "price": 4.9,
+            "status": "no",
+            "reason": "Naan : pâte levée souvent au yaourt ou au lait, beurrée"
+          },
+          {
+            "name": "Naan Keema",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Naan Au Poulet Tikka",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Naan Fromage Chili",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Nan Chili à L'Ail",
+            "description": "piments verts et ail",
+            "price": 4.9,
+            "status": "no",
+            "reason": "Naan : pâte levée souvent au yaourt ou au lait, beurrée"
+          },
+          {
+            "name": "Nan Fromage à l'Oignons",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Papadom (2 Pcs)",
+            "description": null,
+            "price": 1.0,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Plats aux légumes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Légumes Maison",
+            "description": "assortiment de légumes cuits dans une sauce curry",
+            "price": 10.9,
+            "status": "check",
+            "reason": "Sauce curry souvent à base de tomate ; beurre, ghee ou crème possibles"
+          },
+          {
+            "name": "Dall Makni",
+            "description": "lentilles cuites façon traditionnelle",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Dal makhani : beurre, crème et tomate dans la recette"
+          },
+          {
+            "name": "Butter Panir",
+            "description": null,
+            "price": 11.5,
+            "status": "no",
+            "reason": "Fromage, crème et beurre"
+          },
+          {
+            "name": "Alo Curry",
+            "description": "pommes de terre dans une sauce aux épices",
+            "price": 10.9,
+            "status": "check",
+            "reason": "Sauce : tomate, beurre ou ghee fréquents"
+          },
+          {
+            "name": "Sahi Chana",
+            "description": "pois chiches, coco râpée, poudre d'amande",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Poudre d'amande"
+          },
+          {
+            "name": "Curry de Rajma",
+            "description": "haricots rouges dans une sauce, épices indiennes",
+            "price": 11.5,
+            "status": "check",
+            "reason": "Rajma souvent cuisiné à la tomate : demander"
+          },
+          {
+            "name": "Curry d'aubergine",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Dall Palak",
+            "description": "lentilles, épinards, sauce et épices",
+            "price": 11.9,
+            "status": "check",
+            "reason": "Dal souvent à la tomate ; beurre ou ghee possibles"
+          },
+          {
+            "name": "Curry d'épinards",
+            "description": "épinards et pommes de terre aux épices",
+            "price": 11.9,
+            "status": "check",
+            "reason": "Ghee, crème ou tomate possibles"
+          },
+          {
+            "name": "Mattor Paneer",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Fromage (paneer) et poudre d'amandes"
+          },
+          {
+            "name": "Alo Mattor",
+            "description": "pommes de terre et petits pois aux épices",
+            "price": 11.9,
+            "status": "check",
+            "reason": "Sauce souvent à la tomate ; ghee possible"
+          },
+          {
+            "name": "Bombay Alo",
+            "description": "pommes de terre sautées, poivrons, tomates, oignons",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poivrons et tomates"
+          },
+          {
+            "name": "Panir Massala",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Fromage (paneer) et poivron rouge"
+          },
+          {
+            "name": "Palak Panir",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Fromage (paneer)"
+          },
+          {
+            "name": "Légumes Korma",
+            "description": "légumes, coco râpée, noix de cajou, poudre d'amandes, raisins secs",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poudre d'amandes"
+          },
+          {
+            "name": "Alo Gobi",
+            "description": "chou-fleur et pommes de terre aux épices",
+            "price": 11.9,
+            "status": "check",
+            "reason": "Tomate et ghee fréquents dans l'aloo gobi"
+          },
+          {
+            "name": "Dall Tarka",
+            "description": "lentilles cuites façon traditionnelle avec de l'ail",
+            "price": 11.9,
+            "status": "check",
+            "reason": "Tadka souvent au ghee ; tomate, moutarde ou citron possibles"
+          },
+          {
+            "name": "Sahi Panir",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Fromage, crème et amandes"
+          },
+          {
+            "name": "Black Dall",
+            "description": "lentilles noires cuites façon traditionnelle",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Dal noir : beurre, crème et tomate dans la recette classique"
+          },
+          {
+            "name": "Gobi Massala",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Sauce aux poivrons rouges et tomates"
+          },
+          {
+            "name": "Gobi Matar",
+            "description": "chou-fleur et petits pois dans une sauce aux épices",
+            "price": 11.9,
+            "status": "check",
+            "reason": "Sauce souvent à la tomate ; ghee possible"
+          },
+          {
+            "name": "Rajma Massala",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Sauce aux poivrons et tomates"
+          },
+          {
+            "name": "Butter Paneer Massala",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Fromage, beurre, poivrons et tomates"
+          },
+          {
+            "name": "Zeera Aloo",
+            "description": "pommes de terre au cumin entier dans la sauce",
+            "price": 11.9,
+            "status": "check",
+            "reason": "Ghee, tomate ou citron possibles"
+          },
+          {
+            "name": "Chana Massala",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Sauce aux poivrons et tomates"
+          },
+          {
+            "name": "Alo Gobi Massala",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poivron rouge et tomate"
+          },
+          {
+            "name": "Curry de Champignons",
+            "description": "champignons, sauce curry et épices",
+            "price": 11.5,
+            "status": "check",
+            "reason": "Sauce curry souvent à base de tomate ; beurre, ghee ou crème possibles"
+          },
+          {
+            "name": "Champignons Massala",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Sauce aux poivrons et tomates"
+          },
+          {
+            "name": "Champignons Korma",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poudre d'amandes"
+          }
+        ]
+      },
+      {
+        "name": "Plats aux crevettes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Crevettes au Curry",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes Madras",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes Korma",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes Massala",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes aux Épinards",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes Vindaloo",
+            "description": null,
+            "price": 15.5,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes au Aubergine",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes aux Champignons",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Crevettes"
+          }
+        ]
+      },
+      {
+        "name": "Plats aux poissons",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poissons au Curry",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poisson Madras",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poissons Korma",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poissons Massala",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poisson Vindaloo",
+            "description": null,
+            "price": 15.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poisson aux Aubergine",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poisson au Champignons",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Poisson"
+          }
+        ]
+      },
+      {
+        "name": "Plats au poulet",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poulet au Curry",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Vindaloo",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet au Dall",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet aux épinards",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Korma",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Tikka Massala",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Butter Chicken",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Madras",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Jhalfreji",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Rogan Josh",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Aubergine",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Tandoori Massala",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Champignons",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Balti Gosth",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Plats aux gambas",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Gambas au Curry",
+            "description": null,
+            "price": 24.9,
+            "status": "no",
+            "reason": "Gambas"
+          },
+          {
+            "name": "Gamabas Madras",
+            "description": null,
+            "price": 25.5,
+            "status": "no",
+            "reason": "Gambas"
+          },
+          {
+            "name": "Gambas Korma",
+            "description": null,
+            "price": 25.9,
+            "status": "no",
+            "reason": "Gambas"
+          },
+          {
+            "name": "Gambas Massala",
+            "description": null,
+            "price": 25.9,
+            "status": "no",
+            "reason": "Gambas"
+          },
+          {
+            "name": "Gamabas aux Champignons",
+            "description": null,
+            "price": 26.9,
+            "status": "no",
+            "reason": "Gambas"
+          }
+        ]
+      },
+      {
+        "name": "Plats aux viande hachée",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poulet Keema Curry",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Keema Madras",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Keema Massala",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Keema Mattor",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Keema Vindaloo",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Agneau Kofta Curry",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Kofta Vindaloo",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Kofta Royal",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Kofta Madras",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Seekh Kebab Massala",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Keema Mattor",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Agneau"
+          }
+        ]
+      },
+      {
+        "name": "Plats à l'agneau",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Agneau au Curry",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Madras",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Rogan Josh",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Vindaloo",
+            "description": null,
+            "price": 15.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau aux épinards",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Korma",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Tikka Massala",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Bara Kabab Massala",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Aubergine",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau au Dall",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Jhalfreji",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau au Champignons",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Balti Gosth",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Agneau"
+          }
+        ]
+      },
+      {
+        "name": "Biryanis",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Biryani Végétarien",
+            "description": "légumes, riz basmati, amandes, noix de cajou, raisins, épices ; sauce servie à part",
+            "price": 14.9,
+            "status": "adapt",
+            "reason": "Sans amandes et sans la sauce servie à part ; ghee possible dans le riz"
+          },
+          {
+            "name": "Biryani Poulet",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Biryani Agneau",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Biryani Crevettes",
+            "description": null,
+            "price": 17.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Biryani Poisson",
+            "description": null,
+            "price": 17.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Biryani Taj Spécial",
+            "description": null,
+            "price": 18.9,
+            "status": "no",
+            "reason": "Poulet, agneau, crevettes, poisson"
+          },
+          {
+            "name": "Biryani au Poulet Tikka",
+            "description": null,
+            "price": 17.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Biryani Végétarien Paneer",
+            "description": null,
+            "price": 17.9,
+            "status": "no",
+            "reason": "Fromage (paneer)"
+          },
+          {
+            "name": "Biryani Agneau Keema",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Agneau"
+          }
+        ]
+      },
+      {
+        "name": "Riz",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Riz Basmati Nature",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz Basmati Safran",
+            "description": null,
+            "price": 3.9,
+            "status": "check",
+            "reason": "Riz parfumé souvent cuit au ghee ou au beurre : demander"
+          },
+          {
+            "name": "Riz Zeera",
+            "description": "riz basmati aux graines de cumin",
+            "price": 4.9,
+            "status": "check",
+            "reason": "Riz parfumé souvent cuit au ghee ou au beurre : demander"
+          },
+          {
+            "name": "Riz Mattar Pulao",
+            "description": "riz basmati aux petits pois",
+            "price": 5.9,
+            "status": "check",
+            "reason": "Riz parfumé souvent cuit au ghee ou au beurre : demander"
+          },
+          {
+            "name": "Riz Kashmiri",
+            "description": "riz basmati aux fruits secs",
+            "price": 5.9,
+            "status": "check",
+            "reason": "Fruits secs non précisés (amandes, pistaches fréquentes)"
+          },
+          {
+            "name": "Riz aux Légumes",
+            "description": null,
+            "price": 6.9,
+            "status": "check",
+            "reason": "Riz parfumé souvent cuit au ghee ou au beurre : demander"
+          },
+          {
+            "name": "Riz aux Champignons",
+            "description": null,
+            "price": 6.9,
+            "status": "check",
+            "reason": "Riz parfumé souvent cuit au ghee ou au beurre : demander"
+          },
+          {
+            "name": "Riz Sauté aux Légumes et OEuf",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Œufs"
+          },
+          {
+            "name": "Chicken Fried Rice",
+            "description": null,
+            "price": 9.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Riz Sauté aux Légumes et Crevettes",
+            "description": null,
+            "price": 9.9,
+            "status": "no",
+            "reason": "Crevettes"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "THALI TRADITIONNE (Uniquement Sur Place)",
+            "description": "sauf dimanche et jours fériés ; entrée, dal makhani, légumes maison, raïta, riz, dessert",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Dal makhani et raïta (beurre, crème, yaourt)"
+          },
+          {
+            "name": "MENU MIDI (Uniquement Sur Place)",
+            "description": "sauf dimanche et jours fériés ; entrée, plat, riz, dessert",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Plats sans viande : dal makhani (beurre, crème) ou curry d'aubergine"
+          },
+          {
+            "name": "MENU ENFANT (Uniquement Sur Place)",
+            "description": null,
+            "price": 10.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "MENUS MIDI ET SOIR (Uniquement Sur Place)",
+            "description": "plateau de beignets, paneer massala, black dall, raïta, riz, dessert",
+            "price": 19.9,
+            "status": "no",
+            "reason": "Paneer, black dal et raïta"
+          },
+          {
+            "name": "THALI TRADITIONNE TAJ MAHAL (Uniquement Sur Place)",
+            "description": null,
+            "price": 20.9,
+            "status": "no",
+            "reason": "Poulet curry et raïta"
+          },
+          {
+            "name": "MENU MIDI (Uniquement Le Midi)",
+            "description": "entrée, plat au choix avec riz, dessert",
+            "price": 20.9,
+            "status": "check",
+            "reason": "Samossa légumes, chapati, légumes maison ; sauce et dessert à vérifier"
+          },
+          {
+            "name": "MENU VEGETARIEN",
+            "description": "entrée, plat au choix (aubergine, dal makhani, aloo gobi, paneer, sahi chana), riz, dessert",
+            "price": 22.9,
+            "status": "check",
+            "reason": "Pakora ou samossa, chapati, aloo gobi ; dessert : salade de fruits à vérifier"
+          },
+          {
+            "name": "MENU 24€90",
+            "description": "entrée avec naan nature ou fromage, plat avec riz, dessert",
+            "price": 24.9,
+            "status": "check",
+            "reason": "Samossa légumes, curry de rajma (tomate ?), sans naan ; dessert à vérifier"
+          },
+          {
+            "name": "MENU 26€90",
+            "description": "entrée avec pain, plat avec riz, dessert",
+            "price": 26.9,
+            "status": "check",
+            "reason": "Soupe ou samossa, chapati, dal tarka (ghee ?) ; dessert à vérifier"
+          },
+          {
+            "name": "MENU TAJ MAHAL",
+            "description": null,
+            "price": 29.9,
+            "status": "no",
+            "reason": "Entrées et plats tous animaux ou au paneer"
+          },
+          {
+            "name": "Menu Midi M1",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Menu Midi M2",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Menu Midi M3",
+            "description": null,
+            "price": 9.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Menu Midi M4",
+            "description": null,
+            "price": 10.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Menu Midi M5",
+            "description": null,
+            "price": 9.5,
+            "status": "no",
+            "reason": "Poulet, naan au fromage"
+          },
+          {
+            "name": "Menu Midi M6",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Menu Midi M7",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Menu Midi M8",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Menu Midi M9",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Menu Midi M10",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Agneau"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Kulfi Pistaches",
+            "description": null,
+            "price": 5.9,
+            "status": "no",
+            "reason": "Lait, pistaches, amandes"
+          },
+          {
+            "name": "Kulfi Mangue",
+            "description": null,
+            "price": 5.9,
+            "status": "no",
+            "reason": "Lait et amande"
+          },
+          {
+            "name": "Halwa",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Amandes et lait"
+          },
+          {
+            "name": "Goulab Jamun",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Salade de Fruits Frais",
+            "description": "fruits frais exotiques",
+            "price": 5.9,
+            "status": "check",
+            "reason": "Fruits exotiques non précisés (ananas, kiwi, banane fréquents)"
+          },
+          {
+            "name": "Kheer",
+            "description": null,
+            "price": 5.9,
+            "status": "no",
+            "reason": "Lait et amande"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable : le biryani végétarien, sans amandes et sans la sauce servie à part (demander si le riz est au ghee). Une dizaine de currys de légumes sans exclu affiché sont à vérifier (tomate, ghee, crème) : légumes maison, alo curry, curry de rajma, dall palak, curry d'épinards, alo mattor, alo gobi, dall tarka, gobi matar, zeera aloo, curry de champignons. Prendre le chapati nature (les naans contiennent souvent du yaourt).",
+  "researched": "2026-12-04"
+}

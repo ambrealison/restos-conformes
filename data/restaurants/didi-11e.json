@@ -1,0 +1,68 @@
+{
+  "id": "didi-11e",
+  "name": "Didi",
+  "type": "vegetarien",
+  "cuisine": ["Asiatique", "Chinoise"],
+  "address": "88 rue Jean-Pierre Timbaud, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": 48.867461,
+  "lng": 2.376959,
+  "summary": "Petit frère de Tien Hiang : street food asiatique à base de simili (NoPoulet, NoPorc, NoBoeuf, NoDuck), presque entièrement vegan sauf la marmite au fromage. Courte carte de 4 entrées et 5 plats.",
+  "tags": ["à emporter", "ouvert le dimanche"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 194, "url": "https://www.google.com/maps/search/Didi+88+rue+Jean-Pierre+Timbaud+Paris", "checked": "2026-12-04" },
+    { "platform": "Spinach", "score": 5.0, "scale": 5, "count": null, "url": "https://spinach.guide/venues/didi-3427/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://didi.tien-hiang.fr/",
+    "menu": "https://didi.tien-hiang.fr/media/site/d03021a3c4-1716356182/didi_menu_web_01.svg",
+    "google_maps": "https://www.google.com/maps/search/Didi+88+rue+Jean-Pierre+Timbaud+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/didi-paris-412635",
+    "instagram": "https://www.instagram.com/didi88paris/",
+    "reservation": null
+  },
+  "hours": "Mar-sam 12h-15h et 19h-23h, dim 19h-23h, fermé lundi (Spinach) ; réservation par SMS ou WhatsApp au 07 83 74 52 78",
+  "menu": {
+    "source": "https://didi.tien-hiang.fr/media/site/d03021a3c4-1716356182/didi_menu_web_01.svg",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "NoPoulet frit", "description": "spicy mayo", "price": 9, "status": "check", "reason": "Simili-poulet (soja ou blé ?) ; mayo vegan souvent soja, moutarde" },
+          { "name": "Smashed cucumber", "description": "chili oil", "price": 8, "status": "check", "reason": "Assaisonnement souvent à la sauce soja" },
+          { "name": "Raviolis wontons", "description": "vinaigre noir, gingembre", "price": 9, "status": "check", "reason": "Farce non précisée (tofu ?) ; sauce souvent au soja" },
+          { "name": "Nems", "description": "nước mắm vegan", "price": 8, "status": "check", "reason": "Nuoc mam vegan : citron vert habituel ; farce non précisée" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Bò Bún NoPoulet citronnelle", "description": "Midi uniquement", "price": 15, "status": "check", "reason": "Simili (soja ?) ; sans cacahuètes, sauce nuoc mam (citron vert) à part" },
+          { "name": "Nouilles dandan", "description": "NoPorc haché, sauce sésame, pickles", "price": 15, "status": "no", "reason": "Haché végétal (soja probable) ; sauce dan dan souvent au soja" },
+          { "name": "Marmite DiDi", "description": "NoBoeuf, riz, lotus frit, fromage gratiné", "price": 15, "status": "no", "reason": "Fromage" },
+          { "name": "Peking NoDuck", "description": "Galettes, pickles, sauce hoisin BBQ", "price": 16, "status": "no", "reason": "Sauce hoisin (soja)" },
+          { "name": "Yellow curry", "description": "NoPoulet / légumes riz", "price": 15, "status": "check", "reason": "Prendre la version légumes ; pâte de curry (combava, soja ?) à vérifier" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Mochis glacés", "description": "Mangue / coco / litchi / sésame noir / matcha", "price": 3, "status": "check", "reason": "Glace : base non précisée (soja ?)" },
+          { "name": "Brioches", "description": "Sésame noir", "price": 6, "status": "check", "reason": "Pâte : lait végétal non précisé (soja ?)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme sans vérification. À demander : le yellow curry aux légumes (composition de la pâte, tofu ?) et le bò bún du midi (base du NoPoulet, sans cacahuètes, sauce à part). Dandan, Peking NoDuck (hoisin) et marmite (fromage) exclus. Carte du site mise en ligne en mai 2024 : prix à confirmer.",
+  "researched": "2026-12-04"
+}

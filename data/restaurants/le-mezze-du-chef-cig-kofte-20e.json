@@ -1,0 +1,95 @@
+{
+  "id": "le-mezze-du-chef-cig-kofte-20e",
+  "name": "Le Mezze du Chef çig köfte",
+  "type": "vegetarien",
+  "cuisine": ["Moyen-Orient", "Street food"],
+  "address": "80 rue de Ménilmontant, 75020 Paris",
+  "postcode": "75020",
+  "city": "Paris",
+  "lat": 48.868833,
+  "lng": 2.390695,
+  "summary": "Restaurant turc 100 % végétarien à petits prix : çiğ köfte, mezzés, kumpir, börek. Le çiğ köfte maison contient des noix, et les mezzés vegan reposent sur houmous et aubergine.",
+  "tags": ["à emporter", "ouvert le dimanche", "ouvert le lundi", "terrasse"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.6, "scale": 5, "count": 913, "url": "https://www.google.com/maps/place/Le+Mezze+du+chef+%C3%A7ig+k%C3%B6fte/@48.868833,2.390695,17z", "checked": "2026-12-04" },
+    { "platform": "Spinach", "score": 4.6, "scale": 5, "count": null, "url": "https://spinach.guide/venues/le-mezze-du-chef-menilmontant-2642/", "checked": "2026-12-04" },
+    { "platform": "Time Out", "score": 4, "scale": 5, "count": null, "url": "https://www.timeout.fr/paris/restaurants/le-mezze-du-chef-cig-koefte", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/le-mezze-du-chef-cig-kofte/0LVkm7jWR-a7QQlHrqeHEg",
+    "google_maps": "https://www.google.com/maps/place/Le+Mezze+du+chef+%C3%A7ig+k%C3%B6fte/@48.868833,2.390695,17z",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/le-mezze-du-chef-paris-68837",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours à partir de 12h, jusqu'à minuit (1h le vendredi et le samedi) selon Spinach",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/le-mezze-du-chef-cig-kofte/0LVkm7jWR-a7QQlHrqeHEg",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Plats chauds",
+        "course": "plat",
+        "items": [
+          { "name": "Kumpir", "description": "Pomme de terre chaude préparée avec une sélection de 5 mezzés, servie avec une salade de feta.", "price": 16, "status": "no", "reason": "Feta" },
+          { "name": "Börek", "description": "Feuilleté au fromage, servi avec une salade de feta.", "price": 11, "status": "no", "reason": "Fromage, feta" },
+          { "name": "Corba", "description": "Soupe de lentilles et de légumes.", "price": 9, "status": "check", "reason": "Souvent beurre et concentré de tomate ou de poivron ; citron à part" },
+          { "name": "Kumpir vegan", "description": "Pomme de terre chaude préparée avec une sélection de 5 mezzés vegan, servie avec une salade et une feuille de vigne.", "price": 16, "status": "check", "reason": "Mezzés imposés (houmous, çiğ köfte aux noix ?) : demander lesquels" }
+        ]
+      },
+      {
+        "name": "Sandwiches",
+        "course": "plat",
+        "items": [
+          { "name": "Cig köfte", "description": "Steak végétarien « boulghour, noix, légumes, 27 épices », salade, tomate, persil, menthe, cornichons, sauce à la grenade, et pain galette.", "price": 7.5, "status": "no", "reason": "Noix dans le çiğ köfte ; tomate" },
+          { "name": "Cig köfte piquant", "description": "Steak végétarien « boulghour, noix, légumes, 27 épices » piquant, salade, tomate, persil, menthe, cornichons, sauce à la grenade, et pain galette.", "price": 7.5, "status": "no", "reason": "Noix dans le çiğ köfte ; tomate" }
+        ]
+      },
+      {
+        "name": "Assiettes",
+        "course": "plat",
+        "items": [
+          { "name": "Assiette de cig köfte", "description": "250 g de steack végétarien « boulghour, noix, légumes, 27 épices », servi avec salade, tomate, persil, menthe, cornichons, et sauce à la grenade.", "price": 16, "status": "no", "reason": "Noix dans le çiğ köfte ; tomate" },
+          { "name": "Assiette de mezzés", "description": "Feuille de vigne, homous, tzatziki, aubergines aux noix, caviar d'aubergines, salade de champignons, salade d'haricots verts, salade d'haricots rouges, feta, et cig köfte.", "price": 16, "status": "no", "reason": "Tzatziki, feta, houmous, aubergines, noix" },
+          { "name": "Assiette de cig köfte piquant", "description": "250 g de steack végétarien piquant « boulghour, noix, légumes, 27 épices », servi avec salade, tomate, persil, menthe, cornichons, et sauce à la grenade.", "price": 16, "status": "no", "reason": "Noix dans le çiğ köfte ; tomate" },
+          { "name": "Assiette de mezzes vegan", "description": "Feuille de vigne, salade d'haricots, homous, haricots verts, çig köfte, salade d'olives", "price": 16, "status": "no", "reason": "Houmous (citron), çiğ köfte (noix)" }
+        ]
+      },
+      {
+        "name": "Les mezzés",
+        "course": "entrée",
+        "items": [
+          { "name": "Pain galette", "description": "Unité.", "price": 0.7, "status": "ok", "reason": null },
+          { "name": "Tzatziki", "description": "Portion de 100 gr.", "price": 5, "status": "no", "reason": "Yaourt" },
+          { "name": "Homous", "description": "Portion de 100 gr.", "price": 5, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Caviar d'aubergines", "description": "Portion de 100 gr.", "price": 5, "status": "no", "reason": "Aubergine" },
+          { "name": "Aubergines aux noix", "description": "Portion de 100 gr.", "price": 5, "status": "no", "reason": "Aubergine, noix" },
+          { "name": "Feuille de vigne", "description": "Unité.", "price": 1.3, "status": "check", "reason": "Farce souvent cuite au citron, parfois à la tomate" },
+          { "name": "Carottes au fromage", "description": "Portion de 100 gr.", "price": 5, "status": "no", "reason": "Fromage" },
+          { "name": "Feta", "description": "Portion de 100 gr.", "price": 5, "status": "no", "reason": "Feta" },
+          { "name": "Salade de champignons", "description": "Portion de 100 gr.", "price": 5, "status": "check", "reason": "Assaisonnement non précisé (citron ?)" },
+          { "name": "Salade d'haricots rouge", "description": "Portion de 100 gr.", "price": 5, "status": "check", "reason": "Assaisonnement souvent au citron, parfois tomate" },
+          { "name": "Salade d'haricots verts", "description": "Portion de 100 gr.", "price": 5, "status": "check", "reason": "Haricots verts à la turque souvent cuits à la tomate" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Baklava", "description": "Pâtisserie feuillée aux pistaches.", "price": 2, "status": "no", "reason": "Pistaches" },
+          { "name": "Helva pistache", "description": "Pâte de sésame sucrée aux pistaches.", "price": 5.5, "status": "no", "reason": "Pistaches" },
+          { "name": "Assortiment de loukoums", "description": "Spécialité orientale à base de farine, de maïs, de sucre, nature, à la rose, et à la pistache, 3 pièces.", "price": 4, "status": "no", "reason": "Maïs ; pistache" },
+          { "name": "Helva nature", "description": "Pâte de sésame sucrée.", "price": 5, "status": "ok", "reason": null }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme sans vérification. À demander : le kumpir vegan en choisissant des mezzés sans houmous, çiğ köfte ni aubergine (salades de haricots ou de champignons, sans citron ni tomate), ou la soupe corba (beurre, tomate ?). Le çiğ köfte, plat phare, contient des noix. Site officiel hors service (domaine repris par un autre site) : carte lue sur Uber Eats, brunch du week-end non détaillé.",
+  "researched": "2026-12-04"
+}

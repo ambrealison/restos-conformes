@@ -1,0 +1,205 @@
+{
+  "id": "adulis-18e",
+  "name": "Adulis",
+  "type": "classique",
+  "cuisine": [
+    "Éthiopienne",
+    "Africaine"
+  ],
+  "address": "29 rue Véron, 75018 Paris",
+  "postcode": "75018",
+  "city": "Paris",
+  "lat": 48.885015,
+  "lng": 2.334969,
+  "summary": "Restaurant érythréen et éthiopien près du métro Blanche : plats servis sur injera, six plats végétariens et un plateau mixte en version végétarienne.",
+  "tags": [
+    "réservation",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 747,
+      "url": "https://www.google.com/maps/place/?q=place_id:ChIJK13fJ-Fx5kcRi-xwQ564_co",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "TheFork",
+      "score": 9.4,
+      "scale": 10,
+      "count": 747,
+      "url": "https://www.thefork.fr/restaurant/adulis-restaurant-r292645",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://restaurant-adulis-paris.fr/fr",
+    "menu": "https://restaurant-adulis-paris.fr/fr/services",
+    "google_maps": "https://www.google.com/maps/place/?q=place_id:ChIJK13fJ-Fx5kcRi-xwQ564_co",
+    "thefork": "https://www.thefork.fr/restaurant/adulis-restaurant-r292645",
+    "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d12322129-Reviews-Adulis_restaurant-Paris_Ile_de_France.html",
+    "happycow": "https://www.happycow.net/reviews/adulis-paris-384002",
+    "instagram": "https://www.instagram.com/adulis.fr/",
+    "reservation": "https://restaurant-adulis-paris.fr/fr/booking"
+  },
+  "hours": "Lun-sam 11h30-23h30, dim 17h-23h30 (site officiel)",
+  "menu": {
+    "source": "https://restaurant-adulis-paris.fr/fr/services",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "1 - Salad azifa",
+            "description": "lentilles, tomates, oignons, ail, olive, jus de citron, sauce moutarde",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Tomates, jus de citron et moutarde"
+          },
+          {
+            "name": "2 - Salad avocat",
+            "description": "salade verte, tomates, avocat",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Avocat et tomates"
+          },
+          {
+            "name": "3 - Salad oeufs",
+            "description": "salade verte, tomates, œuf dur",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Œuf dur"
+          },
+          {
+            "name": "4 - Sambusa",
+            "description": "samoussas bœuf ou végétariens",
+            "price": 8.0,
+            "status": "check",
+            "reason": "Prendre la version végétarienne ; farce et pâte à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Plats viandes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "11 - Tibsi",
+            "description": null,
+            "price": 17.0,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "12 - Gored – Gored",
+            "description": null,
+            "price": 17.0,
+            "status": "no",
+            "reason": "Bœuf, beurre et feta"
+          },
+          {
+            "name": "13 - Kitfo",
+            "description": null,
+            "price": 17.0,
+            "status": "no",
+            "reason": "Bœuf cru"
+          },
+          {
+            "name": "14 - Zigni",
+            "description": null,
+            "price": 17.0,
+            "status": "no",
+            "reason": "Bœuf et beurre"
+          },
+          {
+            "name": "15 - Tsebhi dorho",
+            "description": null,
+            "price": 15.0,
+            "status": "no",
+            "reason": "Poulet et œuf dur"
+          },
+          {
+            "name": "16 - Adulis mix",
+            "description": null,
+            "price": 16.0,
+            "status": "check",
+            "reason": "Version végétarienne : tomate, beurre épicé et citron à vérifier"
+          },
+          {
+            "name": "16 - Adulis mix - 2Pers",
+            "description": "assiette mixte (viande ou végétarienne)",
+            "price": 28.0,
+            "status": "check",
+            "reason": "Version végétarienne : tomate, beurre épicé et citron à vérifier"
+          },
+          {
+            "name": "16 - Adulis Mix - 4Pers",
+            "description": "assiette mixte (viande ou végétarienne)",
+            "price": 52.0,
+            "status": "check",
+            "reason": "Version végétarienne : tomate, beurre épicé et citron à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Plats végétariens",
+        "course": "plat",
+        "items": [
+          {
+            "name": "5 - Shiro",
+            "description": "purée de pois chiches épicée",
+            "price": 16.0,
+            "status": "check",
+            "reason": "Shiro souvent préparé avec de la tomate ; beurre épicé possible"
+          },
+          {
+            "name": "6 - Hamli",
+            "description": "épinards préparés avec des herbes érythréennes",
+            "price": 16.0,
+            "status": "check",
+            "reason": "Beurre épicé (tesmi) possible : demander une cuisson à l'huile"
+          },
+          {
+            "name": "7 - Tumtumo",
+            "description": "lentilles épicées cuites avec ail, oignons et épices",
+            "price": 16.0,
+            "status": "check",
+            "reason": "Tomate fréquente dans le tumtumo ; beurre épicé possible"
+          },
+          {
+            "name": "8 - Alecha",
+            "description": "pommes de terre, carottes, chou",
+            "price": 16.0,
+            "status": "check",
+            "reason": "Beurre épicé (tesmi) possible : demander une cuisson à l'huile"
+          },
+          {
+            "name": "9 - Hilbet",
+            "description": "crème de fèves et de fenugrec, sauce épicée",
+            "price": 16.0,
+            "status": "check",
+            "reason": "Sauce épicée souvent à la tomate (silsi) : la demander à part"
+          },
+          {
+            "name": "10 - Duba",
+            "description": "ragoût de courge musquée",
+            "price": 16.0,
+            "status": "check",
+            "reason": "Tomate ou beurre épicé possibles : demander"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable affiché, mais six plats végétariens sans exclu sur la carte, à vérifier : hamli (épinards) et alecha (pommes de terre, carottes, chou) sont les plus sûrs, shiro, tumtumo, hilbet et duba sont souvent à la tomate. Demander une cuisson sans beurre épicé (tesmi). Le plateau mixte existe en version végétarienne (décrit comme vegan dans des avis clients).",
+  "researched": "2026-12-04"
+}

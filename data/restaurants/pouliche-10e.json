@@ -1,0 +1,49 @@
+{
+  "id": "pouliche-10e",
+  "name": "Pouliche",
+  "type": "classique",
+  "cuisine": ["Bistronomie", "Française"],
+  "address": "11 rue d'Enghien, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Néo-bistrot de la cheffe Amandine Chaignot, cité au Guide Michelin : menu unique renouvelé chaque mois, plat au choix viande, poisson ou veggie. Le mercredi, menu 100 % végétarien midi et soir.",
+  "tags": ["réservation", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.6, "scale": 5, "count": 2933, "url": "https://www.google.com/maps/search/Pouliche+11+rue+d'Enghien+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.poulicheparis.com/",
+    "menu": "https://www.poulicheparis.com/_files/ugd/b84fb2_f042e7cc2c614cdea3a0a1be46f108c5.pdf",
+    "google_maps": "https://www.google.com/maps/search/Pouliche+11+rue+d'Enghien+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/pouliche.paris/",
+    "reservation": "https://bookings.zenchef.com/results?rid=353381&fullscreen&lang=fr"
+  },
+  "hours": "Lun-sam 12h-14h30 et 19h-22h30, dim 12h-15h30",
+  "menu": {
+    "source": "https://www.poulicheparis.com/_files/ugd/b84fb2_f042e7cc2c614cdea3a0a1be46f108c5.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Menus (plats du mois non publiés)",
+        "course": "formule",
+        "items": [
+          { "name": "Menu au galop", "description": "Déjeuner, lun-ven : entrée + plat (viande, poisson ou veggie), ou plat + fromage ou dessert", "price": 28, "status": "check", "reason": "Plat veggie du mois non détaillé (végétarien : laitages, œufs ?)" },
+          { "name": "Menu au pas", "description": "Déjeuner, lun-sam (36 € le samedi) : entrées à partager + plat (viande, poisson ou veggie) + dessert", "price": 34, "status": "check", "reason": "Plat veggie et entrées à partager non détaillés" },
+          { "name": "Le poulet du dimanche", "description": "Entrées à partager + le poulet du moment (ou option veggie) + dessert", "price": 36, "status": "check", "reason": "Option veggie non détaillée" },
+          { "name": "Menu du soir", "description": "Dîner, lun-sam : mises en selle + entrées à partager + plat (viande, poisson ou veggie) + fromage + dessert", "price": 65, "status": "check", "reason": "Option veggie non détaillée ; fromage et dessert à remplacer ?" },
+          { "name": "Mercredi veggie", "description": "Menu unique 100 % végétarien, midi et soir", "price": null, "status": "check", "reason": "Végétarien, pas végétalien : à signaler à la réservation" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte du mois non publiée : seulement des menus avec un plat veggie (végétarien). Rien n'est annoncé végétalien ; prévenir à la réservation et demander une version végétale sans les exclus, de préférence le mercredi.",
+  "researched": "2026-12-04"
+}

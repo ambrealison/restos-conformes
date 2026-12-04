@@ -1,0 +1,107 @@
+{
+  "id": "tien-hiang-10e",
+  "name": "Tien Hiang",
+  "type": "vegetarien",
+  "cuisine": ["Vietnamienne", "Chinoise"],
+  "address": "14 rue Bichat, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine asiatique végétarienne familiale, classiques d'Asie du Sud-Est en version végétale. Le site dit que tout est fait à base de protéine de soja, et une marmite contient du fromage.",
+  "tags": ["à emporter", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.5, "scale": 5, "count": 2318, "url": "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://tienhang.tien-hiang.fr/",
+    "menu": "https://tienhang.tien-hiang.fr/wp-content/uploads/2026/10/MENU_TH_PROVISOIRE_FR.pdf",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun, mer, jeu, dim 12h-14h30 et 18h30-22h30 ; ven-sam 12h-14h30 et 18h30-23h ; fermé le mardi",
+  "menu": {
+    "source": "https://tienhang.tien-hiang.fr/wp-content/uploads/2026/10/MENU_TH_PROVISOIRE_FR.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "24. Nopoulet frit", "description": "protéine de soja, sauce barbecue chinoise", "price": 9, "status": "no", "reason": "Protéine de soja" },
+          { "name": "33. Nocrevette tempura", "description": "konjac, citron, sauce aigre-douce", "price": 9, "status": "adapt", "reason": "Sans citron ni sauce aigre-douce (tomate ?) ; pâte à tempura (œuf ?)" },
+          { "name": "20. Beignets de shiitake", "description": "shiitake, sauce barbecue chinoise", "price": 8, "status": "adapt", "reason": "Sans sauce barbecue chinoise (soja) ; pâte à beignet à vérifier" },
+          { "name": "29. Ha kao : raviolis vapeur", "description": "konjac, carotte, champignons", "price": 8, "status": "check", "reason": "Farce et sauce d'accompagnement : sauce soja possible" },
+          { "name": "25. Nems", "description": "protéine de soja, vermicelle de soja, carotte, chou blanc, pomme de terre, sauce nước mắm végétale", "price": 8, "status": "no", "reason": "Protéine de soja" },
+          { "name": "30. Guo tie : raviolis grillés", "description": "protéine de soja, chou blanc, chou chinois, shiitaké, sauce barbecue chinoise", "price": 8, "status": "no", "reason": "Protéine de soja" },
+          { "name": "32. Bánh cuốn : raviolis vietnamiens", "description": "protéine de soja, champignon noir, pousse de soja, shiitake, sauce nước mắm végétale", "price": 9, "status": "no", "reason": "Protéine de soja" },
+          { "name": "18. Salade de papaye", "description": "papaye verte, carotte, tomate, ail, cacahuète, citron vert, menthe", "price": 9, "status": "no", "reason": "Tomate, cacahuète, citron vert" },
+          { "name": "28. Rouleau de printemps", "description": "protéine de soja, tofu, vermicelle de riz, batavia, pousse de soja, cacahuète, menthe, sauce barbecue chinoise", "price": 8, "status": "no", "reason": "Protéine de soja, tofu" },
+          { "name": "06. Potage au lait de coco", "description": "protéine de soja, konjac, champignon de paille, jeune épi de maïs, tomate, bouillon au lait de coco", "price": 8, "status": "no", "reason": "Protéine de soja, maïs, tomate" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "91. Loc lac", "description": "protéine de soja marinée, riz rouge", "price": 14, "status": "no", "reason": "Protéine de soja" },
+          { "name": "97. Pad thaï", "description": "protéine de soja, tofu, nouilles de riz, carotte, pousse de soja, cacahuètes, ciboulette, sauce au tamarin", "price": 13.5, "status": "no", "reason": "Protéine de soja, tofu, cacahuètes" },
+          { "name": "95. Bò bún", "description": "protéine de soja à la citronnelle, nems, vermicelles de riz, batavia, concombre, pousse de soja, cacahuètes, menthe, sauce nước mắm végétale", "price": 15, "status": "no", "reason": "Protéine de soja, cacahuètes" },
+          { "name": "102. Brochettes à la sauce satay", "description": "protéine de soja frites, riz, pickles de carotte et chou chinois, sauce satay thaï", "price": 14, "status": "no", "reason": "Protéine de soja, sauce satay (arachide)" },
+          { "name": "77. Nocanard laqué", "description": "protéine de blé, riz, pickles maison de carotte et de chou chinois, sauce brune", "price": 14, "status": "check", "reason": "Seitan, mais laque et sauce brune souvent à la sauce soja" },
+          { "name": "09. Soupe phở", "description": "protéine de soja, tofu, nouilles de riz, basilic thaï, menthe, pousse de soja, bouillon aromatique", "price": 14, "status": "no", "reason": "Protéine de soja, tofu" },
+          { "name": "101. Katsu curry", "description": "protéine de soja panée, riz, carotte, pomme de terre, sauce au curry japonais", "price": 14, "status": "no", "reason": "Protéine de soja" },
+          { "name": "54. Bánh xèo : crêpe vietnamienne", "description": "protéine de soja hachée, tofu, batavia, champignon de Paris, pousse de soja, sauce nước mắm végétale", "price": 16, "status": "no", "reason": "Protéine de soja, tofu" },
+          { "name": "7a. Soupe au saté", "description": "protéine de soja, tofu, nouilles de blé, champignon de Paris, chou chinois, bouillon au lait de coco, saté et pâte d'arachide", "price": 14, "status": "no", "reason": "Protéine de soja, tofu, arachide" },
+          { "name": "84. Lo mai gai", "description": "riz gluant cuit dans une feuille de lotus, protéine de soja, haricot, marron, shiitake", "price": 14, "status": "no", "reason": "Protéine de soja" },
+          { "name": "42. Marmite Tien Hiang", "description": "protéine de soja, tofu, riz, champignon de Paris, oignon, fromage, sauce saté (végétarien)", "price": 14, "status": "no", "reason": "Fromage, protéine de soja, sauce saté" }
+        ]
+      },
+      {
+        "name": "Plats à accompagner",
+        "course": "plat",
+        "items": [
+          { "name": "43. Marmite caramélisée", "description": "protéine de soja, sauce coco-gingembre", "price": 12, "status": "no", "reason": "Protéine de soja" },
+          { "name": "43b. Marmite au poivre noir", "description": "protéine de soja, sauce au poivre noir", "price": 12, "status": "no", "reason": "Protéine de soja" },
+          { "name": "69. Nopoulet citronnelle", "description": "protéine de soja grillé à la citronnelle", "price": 11, "status": "no", "reason": "Protéine de soja" },
+          { "name": "73. Noboeuf au poivre noir", "description": "protéine de soja, carotte, céleri, piment séché, poivron, sauce au poivre noir", "price": 11, "status": "no", "reason": "Protéine de soja, poivron" },
+          { "name": "66. Noporc au basilic thaï", "description": "protéine de soja hachée, tofu, carotte, champignon de Paris, courgette, poivron, sauce au basilic thaï", "price": 11, "status": "no", "reason": "Protéine de soja, tofu, poivron" },
+          { "name": "74. Noboeuf aux noix de cajou", "description": "protéine de soja, carotte, courgette, jeune épi de maïs, poivron, radis blanc, noix de cajou, sauce saté", "price": 11, "status": "no", "reason": "Protéine de soja, maïs, poivron, sauce saté" },
+          { "name": "45. Nopoulet grillé sur plaque chauffante", "description": "protéine de soja, tofu, carotte, champignons, gingembre, oignon, pois gourmand, poivron, sauce aux champignons parfumés", "price": 13, "status": "no", "reason": "Protéine de soja, tofu, poivron" }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          { "name": "81. Riz blanc", "description": null, "price": 3, "status": "ok", "reason": null },
+          { "name": "82. Riz gluant", "description": null, "price": 4, "status": "ok", "reason": null },
+          { "name": "83. Riz gluant sauté", "description": "protéine de soja, tofu, riz gluant, carotte, oignon, petit pois, shiitake, sauce soja-sésame", "price": 8, "status": "no", "reason": "Protéine de soja, tofu, sauce soja" },
+          { "name": "50. Nouilles sautées", "description": "protéine de soja, tofu, nouilles de blé, batavia, carotte, pousse de soja", "price": 8, "status": "no", "reason": "Protéine de soja, tofu" },
+          { "name": "85. Riz cantonais", "description": "protéine de soja, tofu, riz, carotte, oignon, petit pois", "price": 7, "status": "no", "reason": "Protéine de soja, tofu" },
+          { "name": "00. Chop suey", "description": "mélange de légumes sautés", "price": 8, "status": "check", "reason": "Sauce de cuisson souvent à la sauce soja" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Yēzi jiāo : banane au lait de coco", "description": "banane, perles de tapioca, sésame, lait de coco", "price": 8, "status": "no", "reason": "Banane" },
+          { "name": "Tang yuan", "description": "boulettes de riz gluant au sésame noir, bouillon sucré au gingembre", "price": 9, "status": "ok", "reason": null },
+          { "name": "Nuòmi cí : perles de coco (x2)", "description": "boules de riz gluant, farce aux arachides, noix de coco", "price": 7, "status": "no", "reason": "Arachide" },
+          { "name": "Mochi glacé", "description": "coco, litchi, mangue, matcha ou sésame noir", "price": 3, "status": "check", "reason": "Glace souvent lactée (restaurant végétarien) : demander" },
+          { "name": "Bao (x2)", "description": "brioche à la vapeur, crème de lotus", "price": 6, "status": "check", "reason": "Pâte à bao : lait possible (restaurant végétarien)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme : protéine de soja ou tofu presque partout. Seul le Nocanard laqué (seitan) est à vérifier pour la laque et la sauce brune. Possibles : riz blanc, riz gluant, tang yuan ; à demander : chop suey, beignets de shiitake sans sauce. Menu « provisoire » d'octobre 2026.",
+  "researched": "2026-12-04"
+}

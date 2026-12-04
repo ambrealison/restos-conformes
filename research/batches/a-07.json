@@ -1,0 +1,234 @@
+[
+  {
+    "name": "Présent",
+    "address": "13bis avenue Parmentier, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://present-paris.com/",
+    "happycow": "https://www.happycow.net/reviews/present-paris-488510",
+    "menu_hint": null,
+    "why": "Bistrot entièrement vegan de l'équipe d'Aujourd'hui Demain (qui y a transféré son service de restaurant), classiques de bistrot en version végétale.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 00:30), catégorie Restaurant végétalien, 4,6/5 (311 avis). Critique Time Out du 05/05/2026, liste Time Out du 31/08/2026.",
+    "sources": [
+      "https://www.google.com/maps/search/Pr%C3%A9sent+13bis+avenue+Parmentier+Paris",
+      "https://www.timeout.fr/paris/restaurants/present",
+      "https://aujourdhui-demain.com",
+      "https://www.leshardis.com/2026/04/nouveaux-restaurants-vegetariens-paris/"
+    ],
+    "zone": "zone-c",
+    "id": "present-11e",
+    "done": false
+  },
+  {
+    "name": "Comptoir Veggie",
+    "address": "75 avenue Ledru-Rollin, 75012 Paris",
+    "postcode": "75012",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "http://www.comptoirveggie.com/",
+    "happycow": "https://www.happycow.net/reviews/comptoir-veggie-paris-98252",
+    "menu_hint": null,
+    "why": "Cantine-coffee shop 100 % vegan près du marché d'Aligre : buddha bowls, toasts, sandwichs, pâtisseries. Ouvert en journée seulement.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : fiche active, « Fermé · Ouvre à 10:00 sam. », catégorie Restaurant végétalien, 4,6/5 (579 avis). Cité par Sortiraparis (mis à jour le 16/03/2026).",
+    "sources": [
+      "https://www.google.com/maps/search/Comptoir+Veggie+75+avenue+Ledru-Rollin+Paris",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/269101-comptoir-veggie-the-vegan-canteen-of-the-12th-arrondissement",
+      "https://www.yonder.fr/gastronomie/restaurants/meilleurs-restaurants-vegetariens-paris-vege",
+      "https://vegan.paris/arrondissements/paris-12/"
+    ],
+    "zone": "zone-c",
+    "id": "comptoir-veggie-12e",
+    "done": false
+  },
+  {
+    "name": "Jo and Nana Cakes",
+    "address": "14 rue Abel, 75012 Paris",
+    "postcode": "75012",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://joandnanacakes.com",
+    "happycow": "https://www.happycow.net/reviews/jo-and-nana-cakes-paris-104440",
+    "menu_hint": null,
+    "why": "Pâtisserie-salon de thé 100 % vegan qui sert aussi un brunch (selon HappyCow). Cas limite : à exclure si l'offre salée est absente.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : fiche active, « Fermé · Ouvre à 10:30 sam. », catégorie Restaurant de desserts, 4,5/5 (925 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Jo+and+Nana+Cakes+14+rue+Abel+Paris",
+      "https://www.happycow.net/reviews/jo-and-nana-cakes-paris-104440",
+      "https://vegan.paris/arrondissements/paris-12/"
+    ],
+    "zone": "zone-c",
+    "id": "jo-and-nana-cakes-12e",
+    "done": false
+  },
+  {
+    "name": "Didi",
+    "address": "88 rue Jean-Pierre Timbaud, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.tien-hiang.fr/",
+    "happycow": "https://www.happycow.net/reviews/didi-paris-412635",
+    "menu_hint": null,
+    "why": "Petit frère de Tien Hiang : asiatique végétarien, carte à 99 % vegan (seule la marmite contient du fromage). Raviolis, riz sauté, pho, faux satay : soja probable dans beaucoup de plats.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 23:00), catégorie Restaurant végétarien, 4,9/5 (194 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Didi+88+rue+Jean-Pierre+Timbaud+Paris",
+      "https://lefooding.com/restaurants/didi",
+      "https://spinach.guide/venues/didi-3427/"
+    ],
+    "zone": "zone-c",
+    "id": "didi-11e",
+    "done": false
+  },
+  {
+    "name": "Les Amants Verts",
+    "address": "50 rue de la Folie-Regnault, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.lesamantsverts.fr/",
+    "happycow": "https://www.happycow.net/reviews/les-amants-verts-paris-488561",
+    "menu_hint": "https://www.lesamantsverts.fr/#menu",
+    "why": "Thaïlandais végétarien (ex-Q Bar, anciennement 155 rue de la Roquette), presque tout vegan selon HappyCow, œuf dans le pad thaï. Cuisine thaï : citron vert, arachide, soja probables.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 22:30), 4,8/5 (98 avis). Site : ouvert tous les jours 10h30-14h30 et 18h-22h30.",
+    "sources": [
+      "https://www.google.com/maps/search/Les+Amants+Verts+50+rue+de+la+Folie-Regnault+Paris",
+      "https://www.lesamantsverts.fr/",
+      "https://www.leshardis.com/2026/04/nouveaux-restaurants-vegetariens-paris/"
+    ],
+    "zone": "zone-c",
+    "id": "les-amants-verts-11e",
+    "done": false
+  },
+  {
+    "name": "Pistil",
+    "address": "12 rue Léchevin, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://pistil.paris",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cantine végétarienne de marché dans la Ménagerie de verre, déjeuner et brunch du samedi, propositions vegan et sans gluten.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : fiche active, « Fermé · Ouvre à 10:00 sam. », 5,0/5 (79 avis) ; message du propriétaire du 4 sept. 2026 (« Toujours végétarien, des propositions vegan »). Le Fooding (16/05/2026), Time Out (31/08/2026).",
+    "sources": [
+      "https://www.google.com/maps/search/Pistil+12+rue+L%C3%A9chevin+Paris",
+      "https://lefooding.com/nos-meilleures-adresses/nos-meilleurs-restaurants-vegetariens-a-paris",
+      "https://www.timeout.fr/paris/restaurants/pistil"
+    ],
+    "zone": "zone-c",
+    "id": "pistil-11e",
+    "done": false
+  },
+  {
+    "name": "On Partage - Cantine Caféinée",
+    "address": "137 bis rue de Charonne, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.instagram.com/onpartage/",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cantine-café végétarienne, bio et de saison (petit-déjeuner, déjeuner, goûter), carte souvent renouvelée. Part vegan inconnue.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : fiche active, « Fermé · Ouvre à 09:00 sam. », 4,8/5 (459 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/On+Partage+Cantine+Caf%C3%A9in%C3%A9e+137+bis+rue+de+Charonne",
+      "https://mapstr.com/place/ocsLV0gSOz",
+      "https://fr.newtable.com/restaurant-on-partage-5610.php"
+    ],
+    "zone": "zone-c",
+    "id": "on-partage-cantine-cafeinee-11e",
+    "done": false
+  },
+  {
+    "name": "La Cantine Incognito",
+    "address": "74 rue de Charonne, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://lacantineincognito.com",
+    "happycow": null,
+    "menu_hint": "https://lacantineincognito.com",
+    "why": "« Cantine végétale et populaire », midi seulement, carte du jour (bols de saison, légumes, œufs). Végétarien probable mais pas affirmé noir sur blanc ; part vegan inconnue.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : fiche active, « Fermé · Ouvre à 11:30 lun. », 4,7/5 (79 avis). Site : lundi-vendredi 11h30-14h30.",
+    "sources": [
+      "https://www.google.com/maps/search/La+Cantine+Incognito+74+rue+de+Charonne+Paris",
+      "https://lacantineincognito.com"
+    ],
+    "zone": "zone-c",
+    "id": "la-cantine-incognito-11e",
+    "done": false
+  },
+  {
+    "name": "Végé'Saveurs",
+    "address": "29 rue de Charenton, 75012 Paris",
+    "postcode": "75012",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "http://vege-saveurs.com/",
+    "happycow": "https://www.happycow.net/reviews/vege-saveurs-paris-60048",
+    "menu_hint": null,
+    "why": "Asiatique végétarien près de Bastille, carte presque entièrement vegan (un plat au lait). Soja probable dans beaucoup de plats.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 22:30), 4,7/5 (1 176 avis). Cité par Paris Zigzag (mis à jour le 01/12/2026).",
+    "sources": [
+      "https://www.google.com/maps/search/V%C3%A9g%C3%A9'saveurs+29+rue+de+Charenton+Paris",
+      "https://www.pariszigzag.fr/bar-restaurant/restaurant/restaurant-vegetarien-vegan-paris/",
+      "https://www.happycow.net/reviews/vege-saveurs-paris-60048"
+    ],
+    "zone": "zone-c",
+    "id": "vege-saveurs-12e",
+    "done": false
+  },
+  {
+    "name": "Le Mezze du Chef çig köfte",
+    "address": "80 rue de Ménilmontant, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://lemezzeduchefcigkofte.com/",
+    "happycow": "https://www.happycow.net/reviews/le-mezze-du-chef-paris-68837",
+    "menu_hint": null,
+    "why": "Turc et kurde 100 % végétarien, beaucoup d'options vegan : çiğ köfte, mezze, kumpir, soupe, börek. Tomate et poivron fréquents dans la cuisine turque.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 01:00), 4,6/5 (913 avis). Time Out (31/08/2026).",
+    "sources": [
+      "https://www.google.com/maps/search/Le+Mezze+du+chef+%C3%A7ig+k%C3%B6fte+80+rue+de+M%C3%A9nilmontant",
+      "https://www.timeout.fr/paris/restaurants/le-mezze-du-chef-cig-koefte",
+      "https://www.timeout.fr/paris/restaurant/restos-vegetariens"
+    ],
+    "zone": "zone-c",
+    "id": "le-mezze-du-chef-cig-kofte-20e",
+    "done": false
+  },
+  {
+    "name": "Coco Cantine",
+    "address": "29 rue du Soleil, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/coco-cantine-paris-484675",
+    "menu_hint": null,
+    "why": "Cantine de quartier (associative, trois niveaux de prix), plats au moins végétariens et souvent vegan, à partir d'invendus du marché ; carte du jour.",
+    "open_check": "Résultats Google Maps lus le 04/12/2026 : ouvert (ferme à 20:30), catégorie Restaurant végétarien, 4,9/5 (47 avis). Horaires Spinach : déjeuner mer-jeu, soir ven-sam.",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+vegan+75020+Paris",
+      "https://spinach.guide/venues/coco-cantine-238596/",
+      "https://www.happycow.net/reviews/coco-cantine-paris-484675"
+    ],
+    "zone": "zone-c",
+    "id": "coco-cantine-20e",
+    "done": false
+  }
+]

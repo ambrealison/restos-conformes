@@ -1,0 +1,63 @@
+{
+  "id": "naya-studio-4e",
+  "name": "Naya Studio",
+  "type": "vegan",
+  "cuisine": ["Cantine healthy"],
+  "address": "26 rue des Tournelles, 75004 Paris",
+  "postcode": "75004",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar bio et vegan d'un studio de yoga : un menu de la semaine fait maison (soupe, bol), ouvert à tous en semaine. Le site liste parmi les allergènes le soja, les fruits à coque (amandes, noix, noisettes) et le lait d'avoine.",
+  "tags": ["midi seulement", "à emporter", "sans gluten possible", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 96, "url": "https://spinach.guide/venues/naya-studio-2920/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://nayastudio.paris",
+    "menu": "https://nayastudio.paris/organic-bar/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Naya%20Studio+Paris&query_place_id=ChIJRRqBjHhz5kcRxtn8yKCWSuM",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/nayastudio/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 9h30-16h (site officiel)",
+  "menu": {
+    "source": "https://nayastudio.paris/organic-bar/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Lunch",
+        "course": "plat",
+        "items": [
+          { "name": "Naya Bowl", "description": "bol du menu de la semaine", "price": 16, "status": "check", "reason": "Change chaque semaine ; dal souvent à la tomate ; demander" },
+          { "name": "Soupe du jour", "description": null, "price": 7, "status": "check", "reason": "Recette du jour non précisée" }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          { "name": "Formule déjeuner", "description": null, "price": 20, "status": "check", "reason": "Composition non précisée : selon le menu de la semaine" },
+          { "name": "Formule brunch", "description": null, "price": 24, "status": "check", "reason": "Composition non précisée" }
+        ]
+      },
+      {
+        "name": "Douceurs",
+        "course": "dessert",
+        "items": [
+          { "name": "Cookidoux", "description": null, "price": 4.5, "status": "check", "reason": "Recette non précisée ; fruits à coque utilisés en cuisine" },
+          { "name": "Banaya Cake", "description": null, "price": 6, "status": "check", "reason": "Recette non précisée (banana bread cité dans les avis ?)" },
+          { "name": "Yogateau de la semaine", "description": null, "price": 6, "status": "check", "reason": "Change chaque semaine : demander" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat confirmé : le Naya Bowl (16 €) change chaque semaine et le site ne détaille pas les recettes. Demander le menu du jour (dal, légumes rôtis, quinoa) en précisant soja, tomate, fruits à coque et avoine.",
+  "researched": "2026-12-04"
+}

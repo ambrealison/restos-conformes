@@ -1,0 +1,86 @@
+{
+  "id": "le-bichat-10e",
+  "name": "Le Bichat",
+  "type": "classique",
+  "cuisine": ["Cantine healthy"],
+  "address": "11 rue Bichat, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine bio et faite maison : bols du jour sur riz thaï semi-complet avec protéine au choix (option vegan à base de légumineuses), petites assiettes le soir. Sert aussi œuf, poisson et porc.",
+  "tags": ["livraison", "sans gluten possible", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.5, "scale": 5, "count": 1241, "url": "https://www.google.com/maps/search/?api=1&query=Le%20Bichat+Paris&query_place_id=ChIJWX4IEOJt5kcR-9YlDUkV43M", "checked": "2026-12-04" },
+    { "platform": "Spinach", "score": 4.7, "scale": 5, "count": null, "url": "https://spinach.guide/venues/le-bichat-2624", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://lebichat.fr",
+    "menu": "https://deliveroo.fr/fr/menu/paris/paris-10eme-gare-de-lest/le-bichat/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Le%20Bichat+Paris&query_place_id=ChIJWX4IEOJt5kcR-9YlDUkV43M",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/lebichat/",
+    "reservation": null
+  },
+  "hours": "Tous les jours 9h-23h (cuisine salée en continu de 12h à 23h)",
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/paris/paris-10eme-gare-de-lest/le-bichat/",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Bols",
+        "course": "plat",
+        "items": [
+          { "name": "Bol du jour vegan", "description": "Base riz thaï semi-complet, légumes cuisinés de saison, 2 salades de crudités, légumineuse (France)", "price": 12.5, "status": "check", "reason": "Légumes du jour variables (tomate, aubergine, poivron possibles) ; vinaigrette ?" },
+          { "name": "Bol du jour œuf", "description": "Bol du jour, œuf plein air", "price": 14, "status": "no", "reason": "Œuf" },
+          { "name": "Bol du jour poisson", "description": "Souvent filet de lieu noir ou maquereau", "price": 14.5, "status": "no", "reason": "Poisson" },
+          { "name": "Bol du jour porc au caramel", "description": "Porc de la ferme Messenguy", "price": 14.5, "status": "no", "reason": "Porc" }
+        ]
+      },
+      {
+        "name": "Soupes",
+        "course": "entrée",
+        "items": [
+          { "name": "Soupe du jour", "description": "Légumes de saison", "price": 6, "status": "check", "reason": "Légumes du jour : demander (tomate, crème ?)" }
+        ]
+      },
+      {
+        "name": "Petites assiettes à partager (dès 17h30)",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Pommes de terre grenaille, mayo vegan", "description": "Prix lu sur Spinach", "price": 6, "status": "adapt", "reason": "Sans mayo vegan (moutarde, souvent soja)" },
+          { "name": "Frites de patate douce, mayo vegan", "description": "Prix lu sur Spinach", "price": 8, "status": "adapt", "reason": "Sans mayo vegan (moutarde, souvent soja)" },
+          { "name": "Chou-fleur rôti", "description": "Cité sur le site, sélection selon la saison", "price": null, "status": "check", "reason": "Assaisonnement non précisé" },
+          { "name": "Labneh", "description": "Cité sur le site", "price": null, "status": "no", "reason": "Labneh : yaourt" },
+          { "name": "Burrata", "description": "Citée sur le site", "price": null, "status": "no", "reason": "Fromage" },
+          { "name": "Houmous", "description": "Cité sur le site", "price": null, "status": "no", "reason": "Houmous : citron dans la recette" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Succulent au chocolat", "description": "L'indémodable succulent au chocolat", "price": 5, "status": "check", "reason": "Non indiqué vegan : œufs et beurre probables" },
+          { "name": "Gâteau du jour", "description": "Au fruit de saison", "price": 5, "status": "no", "reason": "Version non vegan (un gâteau vegan est proposé à part)" },
+          { "name": "Cookie vegan", "description": "Pépites de chocolat, vegan, sans gluten", "price": 5, "status": "check", "reason": "Farine sans gluten non précisée (avoine, amande ?)" },
+          { "name": "Gâteau du jour vegan", "description": "Vegan et sans gluten, fruits de saison", "price": 5, "status": "check", "reason": "Fruit du jour et farine sans gluten (amande ?) à vérifier" }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          { "name": "Formule Bol, Boisson et Dessert", "description": "Au choix", "price": 18.5, "status": "check", "reason": "Avec bol vegan et dessert vegan, à vérifier comme ces plats" },
+          { "name": "Formule Bol, Soupe, Dessert et Boisson", "description": "Au choix", "price": 23.5, "status": "check", "reason": "Avec bol vegan, soupe et dessert vegan, à vérifier" }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal à vérifier : le bol du jour vegan (légumes cuisinés du jour, assaisonnement des crudités). Le soir, pommes grenaille ou frites de patate douce sans la mayo vegan. Carte du jour : petites assiettes lues sur le site et Spinach, bols sur Deliveroo.",
+  "researched": "2026-12-04"
+}

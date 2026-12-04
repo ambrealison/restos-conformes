@@ -1,0 +1,226 @@
+[
+  {
+    "name": "Urban Greener",
+    "address": "30 rue Muller, 75018 Paris",
+    "postcode": "75018",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/urban-greener-paris-198419",
+    "menu_hint": null,
+    "why": "Restaurant-bar vegan de Montmartre : 3 entrées, 3 plats et 3 desserts de saison plus un plat du jour, produits bio ou locaux.",
+    "open_check": "Google Maps : ouvert, 4,8/5 (710 avis), réservation OpenTable. HappyCow : avis du 28/11/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/urban-greener-paris-198419",
+      "https://www.google.com/maps/search/Urban+Greener+30+rue+Muller+75018+Paris"
+    ],
+    "zone": "zone-d",
+    "id": "urban-greener-18e",
+    "done": false
+  },
+  {
+    "name": "Vivide",
+    "address": "3 rue Dancourt, 75018 Paris",
+    "postcode": "75018",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://vivide-paris.com",
+    "happycow": "https://www.happycow.net/reviews/vivide-paris-486277",
+    "menu_hint": null,
+    "why": "Table gastronomique 100 % végétale (équipe de Pristine) : menu dégustation en 6 temps autour des légumes et champignons, dîner seulement, mar-sam.",
+    "open_check": "Google Maps : ouvert, 5,0/5 (171 avis), avis d'il y a un mois. HappyCow : avis du 25/09/2026. Time Out (31/08/2026).",
+    "sources": [
+      "https://www.happycow.net/reviews/vivide-paris-486277",
+      "https://www.google.com/maps/search/Vivide+3+rue+Dancourt+75018+Paris",
+      "https://timeout.fr/paris/restaurant/restos-vegetariens"
+    ],
+    "zone": "zone-d",
+    "id": "vivide-18e",
+    "done": false
+  },
+  {
+    "name": "Magic Potions",
+    "address": "2 rue Androuet, 75018 Paris",
+    "postcode": "75018",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/magic-potions-paris-418015",
+    "menu_hint": null,
+    "why": "Café et bar à jus végétarien et bio dans le concept store Alley (2 bis rue Androuet selon HappyCow) : soupes et currys de saison, bowls, toasts ; carte orientée vegan.",
+    "open_check": "Google Maps : horaires affichés, 4,2/5 (179 avis), avis d'il y a 2 mois. HappyCow : fiche mise à jour le 02/12/2026, avis du 13/11/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/magic-potions-paris-418015",
+      "https://www.google.com/maps/search/Magic+Potions+rue+Androuet+Paris"
+    ],
+    "zone": "zone-d",
+    "id": "magic-potions-18e",
+    "done": false
+  },
+  {
+    "name": "Pita",
+    "address": "6 rue des Trois Frères, 75018 Paris",
+    "postcode": "75018",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/pita-paris-147583",
+    "menu_hint": null,
+    "why": "Petit végétarien près du Sacré-Cœur : pitas, wraps, soupes, salades (falafel, sabich, houmous) ; certains plats à l'œuf, adaptables selon HappyCow.",
+    "open_check": "Google Maps : ouvert, 4,5/5 (663 avis). HappyCow : avis du 03/09/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/pita-paris-147583",
+      "https://www.google.com/maps/search/Pita+Paris+6+rue+des+Trois+Freres+75018+Paris"
+    ],
+    "zone": "zone-d",
+    "id": "pita-18e",
+    "done": false
+  },
+  {
+    "name": "Curb Street Food",
+    "address": "36 rue de Clignancourt, 75018 Paris",
+    "postcode": "75018",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/curb-street-food-paris-415231",
+    "menu_hint": null,
+    "why": "Sandwicherie végétarienne d'inspiration méditerranéenne (ouverte en 2024), options vegan signalées ; surtout à emporter, quelques tabourets.",
+    "open_check": "Google Maps : horaires affichés, 4,9/5 (228 avis). HappyCow : avis du 25/03/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/curb-street-food-paris-415231",
+      "https://www.google.com/maps/search/Curb+Street+Food+36+rue+de+Clignancourt+75018+Paris"
+    ],
+    "zone": "zone-d",
+    "id": "curb-street-food-18e",
+    "done": false
+  },
+  {
+    "name": "Ola's Café",
+    "address": "14 rue Marcadet, 75018 Paris",
+    "postcode": "75018",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://olascoffee.shop",
+    "happycow": "https://www.happycow.net/reviews/olas-cafe-paris-216422",
+    "menu_hint": null,
+    "why": "Café végétarien : bowl, sandwichs, salades, menu du jour avec toujours une option vegan ; ferme vers 16h. Plus café que restaurant.",
+    "open_check": "Google Maps : horaires affichés, 5,0/5 (379 avis). HappyCow : fiche mise à jour le 02/12/2026, avis du 05/08/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/olas-cafe-paris-216422",
+      "https://www.google.com/maps/search/Ola's+Cafe+14+rue+Marcadet+75018+Paris"
+    ],
+    "zone": "zone-d",
+    "id": "ola-s-cafe-18e",
+    "done": false
+  },
+  {
+    "name": "Le Baranoux",
+    "address": "78 rue Compans, 75019 Paris",
+    "postcode": "75019",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://le-baranoux.fr",
+    "happycow": "https://www.happycow.net/reviews/le-baranoux-paris-453435",
+    "menu_hint": null,
+    "why": "Bar associatif 100 % vegan qui sert hot-dogs, sandwichs et tartinades ; mer-ven 17h-22h et lors d'événements. Plus bar que restaurant.",
+    "open_check": "Google Maps : ouvert, 4,7/5 (48 avis), avis d'il y a un mois. HappyCow : fiche mise à jour le 25/11/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/le-baranoux-paris-453435",
+      "https://www.google.com/maps/search/Le+Baranoux+78+rue+Compans+75019+Paris"
+    ],
+    "zone": "zone-d",
+    "id": "le-baranoux-19e",
+    "done": false
+  },
+  {
+    "name": "Slow",
+    "address": "4 rue Danville, 75014 Paris",
+    "postcode": "75014",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://slowfamily.fr",
+    "happycow": "https://www.happycow.net/reviews/slow-paris-419347",
+    "menu_hint": "https://slowfamily.fr/menus-carte/",
+    "why": "Carte de décembre 2026 presque entièrement vegan, un seul plat de poisson (merlu). Plats vegan plausibles : velouté de poireaux, chou farci champignons-lentilles beluga et châtaigne, blanquette végétale (tomates séchées dans le riz). D'autres contiennent tofu, tamari, lait d'avoine ou noisette.",
+    "open_check": "Google Maps (liste de résultats) : ouvert, 4,9/5 (870 avis). Carte de décembre 2026 publiée sur le site officiel. HappyCow : avis du 31/07/2026.",
+    "sources": [
+      "https://slowfamily.fr/menus-carte/",
+      "https://www.happycow.net/reviews/slow-paris-419347",
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien/@48.8292,2.3265,15z",
+      "https://www.sortiraparis.com/hotel-restaurant/restaurant/guides/149812-restaurants-vegan-vegetaliens-paris"
+    ],
+    "zone": "zone-d",
+    "id": "slow-14e",
+    "done": false
+  },
+  {
+    "name": "Sonam (Tibetan Family Restaurant)",
+    "address": "61 rue de la Tombe Issoire, 75014 Paris",
+    "postcode": "75014",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/sonam-tibetan-family-restaurant-paris-462780",
+    "menu_hint": null,
+    "why": "Tibétain avec options vegan (non signalées sur la carte, le service aide) : thukpa aux légumes, nouilles sautées aux légumes, pois chiches épicés, salade. Edamame (soja) à écarter, sauce soja possible dans les sautés.",
+    "open_check": "HappyCow : avis du 14/11/2026. Note Google non vue.",
+    "sources": [
+      "https://www.happycow.net/reviews/sonam-tibetan-family-restaurant-paris-462780"
+    ],
+    "zone": "zone-d",
+    "id": "sonam-tibetan-family-restaurant-14e",
+    "done": false
+  },
+  {
+    "name": "Station Krishna",
+    "address": "16 rue du Père Guérin, 75013 Paris",
+    "postcode": "75013",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://stationkrishna.fr",
+    "happycow": "https://happycow.net/reviews/station-krishna-paris-57052",
+    "menu_hint": null,
+    "why": "Indien du Sud (Kerala) avec carte vegan séparée : korma de légumes (fruits à coque), dhal masala, dhal palak, katerika colombo (aubergine). Spinach signale de la moutarde dans trois de ces plats : candidat fragile.",
+    "open_check": "Google Maps : ouvert, 4,7/5 (3 116 avis), message du propriétaire du 26/11/2026.",
+    "sources": [
+      "https://www.google.com/maps/search/Station+Krishna+Restaurant+Traiteur+Indien+Paris",
+      "https://spinach.guide/venues/station-krishna-2619/",
+      "https://www.eat-list.fr/paris-13-75013/restaurant-indien-3/station-krishna-224767?menu=1"
+    ],
+    "zone": "zone-d",
+    "id": "station-krishna-13e",
+    "done": false
+  },
+  {
+    "name": "AlKaram",
+    "address": "15 rue Ferdinand Fabre, 75015 Paris",
+    "postcode": "75015",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://www.restaurant-alkaram.fr",
+    "happycow": "https://www.happycow.net/reviews/alkaram-paris-347777",
+    "menu_hint": "https://www.restaurant-alkaram.fr/menu-sur-place/",
+    "why": "Libanais. Mezzés sans produit animal ni exclu évident sur la carte : moujaddara (lentilles, riz), falafels (fève, pois chiche, coriandre), batata harra, riz ou boulgour. Les autres mezzés vegan (houmous, moutabal, taboulé, fattouch, feuilles de vigne) ont citron, tomate ou aubergine.",
+    "open_check": "Google Maps (liste de résultats) : 4,8/5 (1 130 avis). Carte complète en ligne sur le site officiel.",
+    "sources": [
+      "https://www.restaurant-alkaram.fr/menu-sur-place/",
+      "https://www.happycow.net/reviews/alkaram-paris-347777",
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9tarien/@48.8412,2.2930,15z"
+    ],
+    "zone": "zone-d",
+    "id": "alkaram-15e",
+    "done": false
+  }
+]

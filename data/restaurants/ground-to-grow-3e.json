@@ -1,0 +1,291 @@
+{
+  "id": "ground-to-grow-3e",
+  "name": "Ground to Grow",
+  "type": "vegan",
+  "cuisine": [
+    "Cantine healthy",
+    "Brunch"
+  ],
+  "address": "28 rue Chapon, 75003 Paris",
+  "postcode": "75003",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Café-restaurant 100 % végétal et bio, avec studio de yoga, ouvert en journée. La carte s'appuie beaucoup sur le tofu, le soja, l'aubergine, la tomate et les pâtes à tartiner aux fruits à coque.",
+  "tags": [
+    "brunch",
+    "sans gluten possible",
+    "ouvert le dimanche",
+    "réservation"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 624,
+      "url": "https://www.google.com/maps/search/Ground+to+Grow+28+rue+Chapon+75003+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://groundtogrow.fr/",
+    "menu": "https://groundtogrow.fr/menu-food/",
+    "google_maps": "https://www.google.com/maps/search/Ground+to+Grow+28+rue+Chapon+75003+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/ground-to-grow-paris-302402",
+    "instagram": "https://www.instagram.com/ground.togrow/",
+    "reservation": "https://groundtogrow.fr/restaurant/"
+  },
+  "hours": "Lun-ven 11h30-18h, sam-dim 11h-18h (Plantspack, vérifié le 30/11/2026)",
+  "menu": {
+    "source": "https://groundtogrow.fr/wp-content/uploads/2025/05/NOVEMBRE-819x1024.png",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Nos classiques",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Lasagnes de la cheffe",
+            "description": "lasagnes maison aux légumes de saison, émincés de soja, aubergines, patates douces, oignons et mozzarella végane",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Émincés de soja, aubergines"
+          },
+          {
+            "name": "Shiva bowl",
+            "description": "quinoa, aubergine grillée, 2 grands falafels, crème de tofu maison, épinards, feta végane, tomates confites, concombre, pickles d'oignons, graines de courge, sauce tahini",
+            "price": 15,
+            "status": "no",
+            "reason": "Aubergine, crème de tofu (soja), tomates confites, sauce tahini"
+          },
+          {
+            "name": "Pancakes salés",
+            "description": "pancakes sans gluten, crème de tofu maison, aubergines grillées au curry, champignons à l'ail, tomates confites, patates douces, salade épinards, sésame noir",
+            "price": 15,
+            "status": "no",
+            "reason": "Crème de tofu (soja), aubergines, tomates confites"
+          },
+          {
+            "name": "Assiette retour en enfance",
+            "description": "croissant grilled cheese ou croissant avocado toast, patates douces au four, salade d'épinards, sauce tahini",
+            "price": 14.5,
+            "status": "adapt",
+            "reason": "Grilled cheese sans tomate ; sauce tahini à part (citron ?)"
+          }
+        ]
+      },
+      {
+        "name": "Empanadas",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Empanada caprese",
+            "description": "tomate, « mozza » et herbes de Provence",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Empanada d'hiver",
+            "description": "potimarron et oignons confits",
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grande empanada méditerranée",
+            "description": "tomate, tofu sauté et herbes de Provence",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Tomate, tofu (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Sides et suppléments",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Patates douces au four",
+            "description": null,
+            "price": 5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Patates douces cheddar fondu",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Cheddar végétal non précisé"
+          },
+          {
+            "name": "Salade d'épinards",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (citron, moutarde ?)"
+          },
+          {
+            "name": "Supplément avocat",
+            "description": null,
+            "price": 2,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Supplément falafel",
+            "description": "prix à la pièce",
+            "price": 2,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Pancakes sucrés",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Assiette pancakes sucrés",
+            "description": "pancakes sans gluten, yaourt de soja bio, sirop d'érable, fruits frais bio de saison, crispy granola aux graines, topping au choix : choco-noisette, beurre d'amande ou beurre de cacahuète",
+            "price": 14,
+            "status": "no",
+            "reason": "Yaourt de soja, granola, toppings noisette, amande ou cacahuète"
+          },
+          {
+            "name": "Petit pancake sucré",
+            "description": "1 pancake avec banane et 1 topping au choix : choco-noisette, beurre d'amande ou beurre de cacahuète",
+            "price": 7,
+            "status": "no",
+            "reason": "Banane, toppings noisette, amande ou cacahuète"
+          }
+        ]
+      },
+      {
+        "name": "Croissants fous",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Croissant épeautre quinoa",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Croissant choco joy",
+            "description": "croissant épeautre quinoa fourré à la pâte choco-noisette maison, banane et noisettes",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Noisettes, banane"
+          },
+          {
+            "name": "Croissant grilled cheese",
+            "description": "croissant épeautre quinoa fourré au cheddar vegan fondant, tomates et pickles d'oignons rouges",
+            "price": 7.5,
+            "status": "adapt",
+            "reason": "Sans tomates ; cheddar vegan non précisé"
+          },
+          {
+            "name": "Croissant avocado toast",
+            "description": "croissant épeautre quinoa fourré à la crème de tofu, avocat, tomate",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Crème de tofu (soja), avocat, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Douceurs",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Granola bowl",
+            "description": "petit 6 €, grand 9 € : yaourt soja bio, fruits frais bio, granola maison, riz soufflé, amandes",
+            "price": 6,
+            "status": "no",
+            "reason": "Yaourt de soja, granola, amandes"
+          },
+          {
+            "name": "Cookie chocolat noisette",
+            "description": null,
+            "price": 4,
+            "status": "no",
+            "reason": "Noisette"
+          },
+          {
+            "name": "Cookie matcha chocolat blanc",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Chocolat blanc végétal : base non précisée"
+          },
+          {
+            "name": "Brownie choco patate douce",
+            "description": "+ 1 boule de glace vanille vegan : 2,50 €",
+            "price": 5.5,
+            "status": "check",
+            "reason": "Brownie sans gluten : farine d'amande ou noix possibles"
+          },
+          {
+            "name": "Mousse choco craquante",
+            "description": null,
+            "price": 5.5,
+            "status": "check",
+            "reason": "Éclats croquants et base de la mousse à vérifier"
+          },
+          {
+            "name": "Cinnamon roll",
+            "description": null,
+            "price": 5.5,
+            "status": "check",
+            "reason": "Lait végétal de la pâte non précisé"
+          },
+          {
+            "name": "Pâtisserie du moment",
+            "description": "4,50 € ou 5,50 €",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Change : demander la recette"
+          },
+          {
+            "name": "Glace vanille",
+            "description": "2 boules de glace vanille vegan",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Base de la glace non précisée (soja, coco, avoine ?)"
+          },
+          {
+            "name": "Glace affogato",
+            "description": "matcha, chai maison ou expresso coulé sur 2 boules de glace vanille",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Base de la glace et lait du matcha ou chai non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Formule brunch",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule brunch",
+            "description": "1 plat + granola ou empanada + 1 boisson + 1 douceur",
+            "price": 29,
+            "status": "adapt",
+            "reason": "Prendre l'assiette retour en enfance adaptée et l'empanada d'hiver"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un plat principal adaptable : l'assiette retour en enfance (14,50 €) avec le croissant grilled cheese sans tomate et la sauce tahini à part (cheddar vegan à vérifier). Empanada d'hiver, patates douces au four et falafels sont conformes ; la carte lue est celle de « novembre » publiée sur le site.",
+  "researched": "2026-12-04"
+}

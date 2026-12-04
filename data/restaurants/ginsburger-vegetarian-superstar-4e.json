@@ -1,0 +1,73 @@
+{
+  "id": "ginsburger-vegetarian-superstar-4e",
+  "name": "Ginsburger Vegetarian Superstar",
+  "type": "vegetarien",
+  "cuisine": ["Burgers", "Américaine"],
+  "address": "13 rue du Roi de Sicile, 75004 Paris",
+  "postcode": "75004",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à burgers végé et coffee shop. Selon Sortiraparis (2023), les buns sont dorés au jaune d'œuf (buns sans œuf sur demande), le « cheddar » est à base de lait d'avoine et de coco, et les gâteaux contiennent beurre et œufs.",
+  "tags": ["à emporter", "terrasse", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.6, "scale": 5, "count": 1066, "url": "https://spinach.guide/venues/ginsburger-3160/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://ginsburger.com",
+    "menu": "https://ginsburger.com",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=GINSBURGER+Paris&query_place_id=ChIJrYC2OGZv5kcRIqtV5qlNrVE",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/ginsburger-vegetarian-superstar-paris-338957",
+    "instagram": "https://instagram.com/ginsburgersuperstar",
+    "reservation": null
+  },
+  "hours": "Lun 9h30-22h, mar-ven 9h30-22h30, sam 10h-22h30, dim 10h-22h",
+  "menu": {
+    "source": "https://ginsburger.com",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Burgers",
+        "course": "plat",
+        "items": [
+          { "name": "Ginsburger", "description": "Steak Veggie, Pickles d'oignons, Salade, Pickles, Tomate, Sauce di casa", "price": 10.9, "status": "adapt", "reason": "Sans tomate, bun sans œuf ; steak et sauce di casa à vérifier" },
+          { "name": "Ginsburger Cheese", "description": "Steak Veggie, Cheddar Veggie, Pickles d'oignons, Salade, Pickles, Tomate, Sauce di casa", "price": 11.9, "status": "adapt", "reason": "Sans tomate ni cheddar (avoine), bun sans œuf ; sauce à vérifier" },
+          { "name": "Bacon Cheese", "description": "Steak Veggie, Bacon La Vie, Cheddar Veggie, Pickles d'oignons, Salade, Pickles, Tomate, Sauce di casa", "price": 12.9, "status": "adapt", "reason": "Sans tomate ni cheddar (avoine), bun sans œuf ; bacon La Vie ?" },
+          { "name": "Maqué Burger", "description": "Steak Veggie, Mozza Veggie, Tomates séchées, Roquette, Pesto di casa", "price": 12.9, "status": "adapt", "reason": "Sans tomates séchées ni pesto, bun sans œuf ; mozza (avoine ?)" },
+          { "name": "Holy Smoked", "description": "Steak Veggie, Fromage fumé Veggie, Salade, Tomate, Confiture d'oignons au bacon La Vie, Sauce barbecue au Jack Daniel's", "price": 12.9, "status": "adapt", "reason": "Sans tomate, sauce BBQ (tomate) ni fromage ; bun sans œuf" },
+          { "name": "Hot As Hell", "description": "Steak Veggie, Bacon La Vie, Cheddar Veggie, Jalapeño, Choux Chipotle, Tomate, Hot Sauce di Casa", "price": 13.5, "status": "adapt", "reason": "Sans tomate ni cheddar (avoine), bun sans œuf ; hot sauce ?" },
+          { "name": "Classy", "description": "Steak Veggie, Portobello slicées, Alfafa, Cheddar Veggie, Crème de truffes blanches", "price": 14, "status": "adapt", "reason": "Sans cheddar (avoine), bun sans œuf ; crème de truffe à vérifier" },
+          { "name": "Club Bacon + Fries", "description": "Pain Complet, Bacon La Vie, Laitue, Tomate, Mayo", "price": 16.5, "status": "adapt", "reason": "Sans tomate ni mayo (moutarde, citron ?) ; bacon La Vie à vérifier" }
+        ]
+      },
+      {
+        "name": "Salades et toasts",
+        "course": "plat",
+        "items": [
+          { "name": "Salade Cesar", "description": "Nuggets veggie, Salade, Tomates, Croutons, Sauce Cesar Veggie", "price": 16.9, "status": "adapt", "reason": "Sans tomates ni sauce César (citron, moutarde ?) ; nuggets ?" },
+          { "name": "Avocado Toast", "description": "Pain du Marais, Tehina au miso, Nigelle, Grenade, Coriandre fraiche", "price": 15.5, "status": "no", "reason": "Avocat, tehina au miso (soja)" },
+          { "name": "Petite salade", "description": "le site reprend par erreur la description du Hot As Hell", "price": 3.9, "status": "check", "reason": "Composition non indiquée : demander" }
+        ]
+      },
+      {
+        "name": "Frites et à partager",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Nuggets", "description": "6, 9 ou 12 pièces (7, 10 ou 12 €), Veggie Nuggets servis avec sauce au choix", "price": 7, "status": "check", "reason": "Base des nuggets (soja ?) et sauce au choix à vérifier" },
+          { "name": "Wicked Fries", "description": "Frites au Cheddar Veggie, Cebettes, Flocons de Piments Doux", "price": 7.5, "status": "no", "reason": "Cheddar veggie (avoine selon Sortiraparis 2023)" },
+          { "name": "Full Fries", "description": "Frites au Cheddar Veggie, Confiture d'oignons au bacon La Vie, Pickles", "price": 7.9, "status": "no", "reason": "Cheddar veggie (avoine selon Sortiraparis 2023)" },
+          { "name": "Frites Truffées", "description": "Frites à la crème de Truffes blanches et Parmesan Veggie", "price": 8.9, "status": "check", "reason": "Crème de truffe et parmesan veggie : bases non précisées" },
+          { "name": "Hommous casa", "description": null, "price": 9.5, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Guacamole di Casa", "description": "servi avec des Nachos", "price": 9.8, "status": "no", "reason": "Avocat, nachos (maïs)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "8 burgers et la salade César adaptables en retirant tomate, cheddar ou sauces, avec le bun sans œuf ; demander la base du steak veggie (soja ?) et de la sauce di casa. Le site ne liste ni desserts ni frites nature.",
+  "researched": "2026-12-04"
+}

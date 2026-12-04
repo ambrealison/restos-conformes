@@ -1,0 +1,104 @@
+{
+  "id": "les-tontons-veg-10e",
+  "name": "Les Tontons Veg",
+  "type": "vegan",
+  "cuisine": ["Burgers", "Street food"],
+  "address": "8 rue de Paradis, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Burgers 100 % végétaux (steak Beyond, seitan, pleurotes), frites maison et panisse. Les burgers ont presque tous tomate ou sauce à retirer.",
+  "tags": ["livraison", "sans gluten possible", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 1436, "url": "https://www.google.com/maps/search/Les+Tontons+Veg+8+rue+de+Paradis+Paris", "checked": "2026-12-04" },
+    { "platform": "Uber Eats", "score": 4.6, "scale": 5, "count": null, "url": "https://www.ubereats.com/fr/store/les-tontons-veg/TlCgAImGVLOP2RDclIisSw", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://lestontonsveg.fr",
+    "menu": "https://cdn.prod.website-files.com/68060bc4c87b043021ba66c8/69b1310f2559626688f61b11_menu-tonveg%20(1).pdf",
+    "google_maps": "https://www.google.com/maps/search/Les+Tontons+Veg+8+rue+de+Paradis+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/lestontonsveg",
+    "reservation": null
+  },
+  "hours": "Lun-ven 12h-14h30 et 19h-22h ; sam 12h-15h et 18h-22h",
+  "menu": {
+    "source": "https://cdn.prod.website-files.com/68060bc4c87b043021ba66c8/69b1310f2559626688f61b11_menu-tonveg%20(1).pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Burgers",
+        "course": "plat",
+        "items": [
+          { "name": "Arlette", "description": "steak Beyond, mayo pistou, tomates confites, ail confit, fromage frais", "price": 13.5, "status": "adapt", "reason": "Sans tomates ; steak Beyond, mayo et fromage frais végétal à vérifier" },
+          { "name": "Kimchi", "description": "steak Beyond, mayo gochujang, kimchi maison au piment d'Espelette, romaine, concombre frais", "price": 14, "status": "adapt", "reason": "Sans mayo gochujang (soja) ; steak Beyond et kimchi à vérifier" },
+          { "name": "Weon", "description": "seitan façon fried chicken, sauce cacahuète maison, oignons confits, aloko (banane plantain frite)", "price": 13.5, "status": "no", "reason": "Sauce cacahuète, aloko (banane plantain)" },
+          { "name": "Tonton Katsu", "description": "tonkatsu de seitan pané, caviar d'aubergines aux épices du trappeur, mayo katsu ail noir et piment d'Espelette, salade mizuna et chou blanc à la crème de sésame", "price": 14.5, "status": "no", "reason": "Caviar d'aubergine (au yuzu et crème de sésame au miso selon Uber Eats)" },
+          { "name": "Cheese ou Smashed", "description": "steak Beyond, sauce secrète, cheddar coulant, oignons frais, pickles maison, tomates San Marzano, mayonnaise", "price": 13, "status": "adapt", "reason": "Sans tomate, sauce secrète ni mayo ; steak Beyond et cheddar à vérifier" },
+          { "name": "Cebolla dream", "description": "steak Beyond, oignons frais, frits et confits, pickles, cheddar coulant, tomates San Marzano, sauce secrète, mayo", "price": 14.5, "status": "adapt", "reason": "Sans tomate, sauce secrète ni mayo ; steak Beyond et cheddar à vérifier" },
+          { "name": "Tricot Daddy", "description": "karaage de pleurotes, bacon, sauce gribiche, chou blanc, sauce ail confit, sirop d'érable, miso, moutarde", "price": 14.5, "status": "no", "reason": "Sauce au miso (soja) et à la moutarde ; gribiche (moutarde)" }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Nuggets x6", "description": "nuggets de seitan dorés et croustillants", "price": 6, "status": "check", "reason": "Marinade et panure du seitan à vérifier (soja ?)" },
+          { "name": "Légumes de saisons", "description": "aubergines indiennes fondantes, sauce cacahuète, coriandre, cacahuètes torréfiées", "price": 7, "status": "no", "reason": "Aubergine, sauce cacahuète" },
+          { "name": "Salade tonton", "description": "mizuna et chou blanc, crème de sésame, oignons frits", "price": 4.5, "status": "adapt", "reason": "Sans crème de sésame (au miso blanc selon Uber Eats)" },
+          { "name": "Patatas bravas", "description": "frites double cuisson, sauce poivrons-tomates-oignons, piment, aïoli à l'origan, oignons frits", "price": 6.5, "status": "no", "reason": "Sauce poivrons et tomates ; aïoli" },
+          { "name": "Gaspacho", "description": "tomates cerises confites, tomates cœur de bœuf, croustillants parmesan sésame", "price": 6.5, "status": "no", "reason": "Tomate" },
+          { "name": "Frites nature", "description": null, "price": 4, "status": "ok", "reason": null },
+          { "name": "Frites aux herbes de Provence", "description": null, "price": 4.5, "status": "ok", "reason": null },
+          { "name": "Frites de panisse", "description": null, "price": 5.5, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Mayo pistou", "description": null, "price": 1, "status": "check", "reason": "Mayo végétale : moutarde ou citron fréquents" },
+          { "name": "Mayo gochujang", "description": null, "price": 1, "status": "no", "reason": "Gochujang (soja)" },
+          { "name": "Sauce cacahuète", "description": null, "price": 1, "status": "no", "reason": "Arachide" },
+          { "name": "Sauce secrète", "description": null, "price": 1, "status": "check", "reason": "Souvent à base de ketchup et de moutarde" },
+          { "name": "Mayo ail noir, piment d'Espelette", "description": null, "price": 1, "status": "check", "reason": "Mayo végétale : moutarde ou citron fréquents" },
+          { "name": "Aïoli à l'origan", "description": null, "price": 1, "status": "check", "reason": "Aïoli végétal : citron ou moutarde fréquents" },
+          { "name": "Mayo truffe", "description": "+1 € sur le prix d'une sauce", "price": null, "status": "check", "reason": "Mayo végétale : moutarde ou citron fréquents" }
+        ]
+      },
+      {
+        "name": "Extras",
+        "course": "autre",
+        "items": [
+          { "name": "Double ton burger", "description": null, "price": 3.5, "status": "check", "reason": "Steak Beyond : liste d'ingrédients à vérifier" },
+          { "name": "Bacon", "description": null, "price": 2, "status": "check", "reason": "Bacon végétal : base non précisée (soja ?)" },
+          { "name": "Cheddar", "description": null, "price": 1.5, "status": "check", "reason": "Cheddar végétal : composition non précisée" },
+          { "name": "Oignons confits", "description": null, "price": 2, "status": "ok", "reason": null },
+          { "name": "Oignons frits", "description": null, "price": 1.5, "status": "ok", "reason": null },
+          { "name": "Ail confit", "description": null, "price": 2, "status": "ok", "reason": null },
+          { "name": "Ail frit", "description": null, "price": 1.5, "status": "ok", "reason": null },
+          { "name": "Pain sans gluten", "description": null, "price": 2, "status": "check", "reason": "Pain sans gluten : amidon de maïs fréquent" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Crumble de fruits", "description": "fruits selon arrivage, crumble à l'amande", "price": 8, "status": "no", "reason": "Crumble à l'amande" },
+          { "name": "Fuelan", "description": "mi-moelleux mi-fondant au chocolat 70 %, craquant et fondant de spéculoos", "price": 8, "status": "no", "reason": "Pistache (selon Uber Eats) ; spéculoos souvent à la farine de soja" },
+          { "name": "Tiramisu façon tonton", "description": "crema di caffè sur un financier imbibé de café à l'amaretto, chocolat noir râpé", "price": 7, "status": "no", "reason": "Financier (amande), amaretto" },
+          { "name": "Donuts Boneshaker", "description": "parfums au choix", "price": 6, "status": "check", "reason": "Glaçages et garnitures à vérifier (fruits à coque, agrumes)" },
+          { "name": "Brookie Boneshaker", "description": "mix entre brownie et cookie", "price": 7, "status": "check", "reason": "Fruits à coque et lait végétal à vérifier" }
+        ]
+      }
+    ]
+  },
+  "verdict": "4 burgers adaptables (Arlette, Kimchi, Cheese ou Smashed, Cebolla dream) en retirant tomate et sauces ; demander la liste d'ingrédients du steak Beyond, du cheddar et des mayos végétales. Frites et panisse conformes. Carte PDF de mars 2026 liée par le site, compositions recoupées sur Uber Eats.",
+  "researched": "2026-12-04"
+}

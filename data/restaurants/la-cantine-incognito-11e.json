@@ -1,0 +1,70 @@
+{
+  "id": "la-cantine-incognito-11e",
+  "name": "La Cantine Incognito",
+  "type": "classique",
+  "cuisine": ["Cantine healthy"],
+  "address": "74 rue de Charonne, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine de bols du midi dont la carte change chaque jour, avec viande et poisson (saucisse, poulet, saumon) : ce n'est pas un restaurant végétarien. Aucun bol vegan sur la carte lue.",
+  "tags": ["midi seulement", "à emporter", "livraison"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 79, "url": "https://www.google.com/maps/search/La+Cantine+Incognito+74+rue+de+Charonne+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://lacantineincognito.com",
+    "menu": "https://lacantineincognito.zelty-order.fr/restaurants/8849",
+    "google_maps": "https://www.google.com/maps/search/La+Cantine+Incognito+74+rue+de+Charonne+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/lacantineincognitoparis/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h30-14h30",
+  "menu": {
+    "source": "https://lacantineincognito.zelty-order.fr/restaurants/8849",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Bols",
+        "course": "plat",
+        "items": [
+          { "name": "A - Japonais", "description": "Riz blanc, sauce japonaise au gingembre / tofu frit mariné / poireaux émincés au miso & sésame / patates douces rôties / choux blanc émincé, carottes râpées, grenades & pousses de shiso", "price": 10.5, "status": "no", "reason": "Tofu et miso (soja)" },
+          { "name": "B - Grenailles", "description": "Quinoa parfumé au pesto basilic / pommes de terre grenailles, carottes, oignons rouges, olives kalamata & feta rôtis / mix crudité radis roses, betteraves chiogga, endives panachées & pickles / œuf mollet", "price": 10.5, "status": "no", "reason": "Feta, œuf ; pesto souvent au fromage" },
+          { "name": "C - Saucisse basquaise", "description": "Saucisse au sel de Guérande émincée & mijoté au fond de volaille, tomates fraiches, poivrons panachés, oignons, aromates & piment d'Espelette / riz de Camargue panaché / mesclun balsamic", "price": 12.5, "status": "no", "reason": "Saucisse, fond de volaille, tomates, poivrons" }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Saumon à l'unilateral", "description": null, "price": 3, "status": "no", "reason": "Saumon" },
+          { "name": "Poulet plancha", "description": null, "price": 2.5, "status": "no", "reason": "Poulet" }
+        ]
+      },
+      {
+        "name": "Petite faim",
+        "course": "entrée",
+        "items": [
+          { "name": "Mezzé", "description": "Riz blanc, lentilles vertes & oignons croustillants / sauce yaourt & tahina / suprêmes de choux fleurs rôtis / salade de carottes, choux rave, dattes, oranges & coriandre", "price": 6.5, "status": "no", "reason": "Sauce au yaourt, oranges" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Moelleux au chocolat, crème anglaise", "description": null, "price": 3, "status": "no", "reason": "Crème anglaise (lait, œufs)" },
+          { "name": "Crumble poires amandes, gelée de coings & crème légère", "description": null, "price": 2.5, "status": "no", "reason": "Amandes, crème" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat conforme sur la carte lue le 4 décembre 2026 : le seul bol sans viande contient tofu et miso, l'autre feta et œuf. Restaurant non végétarien (type corrigé en classique). La carte change chaque jour.",
+  "researched": "2026-12-04"
+}

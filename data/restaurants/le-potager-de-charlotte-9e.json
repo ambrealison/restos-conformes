@@ -1,0 +1,197 @@
+{
+  "id": "le-potager-de-charlotte-9e",
+  "name": "Le Potager de Charlotte",
+  "type": "vegan",
+  "cuisine": [
+    "Bistronomie",
+    "Française"
+  ],
+  "address": "12 rue Louise-Émilie de la Tour d'Auvergne, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bistrot 100 % végétal du chef David Valentin, carte d'automne entièrement sans gluten (sauf le pain). La carte affiche les allergènes (soja, fruits à coque, moutarde), ce qui aide à trier.",
+  "tags": [
+    "réservation",
+    "livraison",
+    "brunch",
+    "ouvert le dimanche",
+    "ouvert le lundi",
+    "sans gluten possible"
+  ],
+  "price_level": "€€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 2386,
+      "url": "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75009+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.lepotagerdecharlotte.fr",
+    "menu": "https://www.lepotagerdecharlotte.fr/carte/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Le+Potager+de+Charlotte+12+rue+Louise-%C3%89milie+de+la+Tour+d%27Auvergne+75009+Paris&query_place_id=ChIJP9xQtEFu5kcROuyesIuF9D0",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/lepotagerdecharlotte/",
+    "reservation": "https://bookings.zenchef.com/results?rid=350060&lang=fr"
+  },
+  "hours": "Lun-mer 18h45-22h30 ; jeu-sam 12h-14h30 et 18h45-22h30 ; dim brunch 11h30-15h",
+  "menu": {
+    "source": "https://www.lepotagerdecharlotte.fr/carte/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Avocat « façon œuf dur »",
+            "description": "houmous au curcuma · jeunes pousses · sel de kala namak",
+            "price": 11,
+            "status": "no",
+            "reason": "Avocat ; moutarde signalée (allergène)"
+          },
+          {
+            "name": "Crêpes de riz & pois chiche",
+            "description": "crème cajou · jeunes pousses · ciboulette · piment d'Espelette · graines de courge et de tournesol",
+            "price": 13,
+            "status": "adapt",
+            "reason": "Moutarde signalée (allergène) : demander d'où elle vient et l'ôter"
+          },
+          {
+            "name": "Tofu mariné au sésame",
+            "description": "piment d'Espelette · sésame blanc & noir · cébettes · yaourt soja citron vert · jeunes pousses",
+            "price": 13,
+            "status": "no",
+            "reason": "Tofu (soja), yaourt soja citron vert"
+          },
+          {
+            "name": "Laitue romaine grillée",
+            "description": "crème d'ail · noisettes torréfiées · ail noir · cébettes · zeste de citron",
+            "price": 13,
+            "status": "no",
+            "reason": "Noisettes, zeste de citron, soja signalé"
+          },
+          {
+            "name": "Potimarron rôti & houmous",
+            "description": "houmous au sésame noir & cumin · tahini · grenade · noisettes torréfiées · cerfeuil",
+            "price": 12,
+            "status": "no",
+            "reason": "Houmous (citron), noisettes"
+          },
+          {
+            "name": "Velouté de butternut",
+            "description": "crème aneth & ciboulette · graines de courge · raisin sec · champignon de Paris · cerfeuil",
+            "price": 11,
+            "status": "adapt",
+            "reason": "Soja signalé (crème probable) : demander sans la crème"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Purée de patate douce",
+            "description": "crème tamari · brocolis grillés · tofu fumé · radis · gomasio · noisettes torréfiées · jeunes pousses · huile d'olive infusée au paprika",
+            "price": 22,
+            "status": "no",
+            "reason": "Crème tamari et tofu fumé (soja), noisettes"
+          },
+          {
+            "name": "Lentilles vertes & shiitake",
+            "description": "crème de butternut · shiitakés grillés · oignons rouges · cerfeuil · chou kale grillé · graines de courge · pesto de persil · graines de lin moulues",
+            "price": 22,
+            "status": "check",
+            "reason": "Pesto de persil : demander s'il contient du citron"
+          },
+          {
+            "name": "Salade et fruits de saison",
+            "description": "pomme de terre grenaille · betterave · chou rouge · kale mariné · pomme · poire · noix · persil · grenade · carotte rôtie · pousses de poireau · vinaigrette moutarde à l'ancienne et pomme · crème végétale aneth & ciboulette",
+            "price": 21.5,
+            "status": "no",
+            "reason": "Noix, vinaigrette moutarde, soja signalé"
+          },
+          {
+            "name": "Rigatoni crème & pleurotes grillés",
+            "description": "mezzi-rigatoni sans gluten · crème légère à l'ail rôti · pleurotes grillés · pignons de pin · crumesan amande · champignon de Paris · graines de moutarde infusées au vinaigre balsamique · huile d'olive · muscade · persil",
+            "price": 22,
+            "status": "no",
+            "reason": "Crumesan amande, graines de moutarde, soja signalé"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnement",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Option « pain » sans gluten : crêpes de riz & pois chiche",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Composition non détaillée"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Crêpes de riz & amande",
+            "description": "yaourt au sirop chaï · zeste d'orange · fruits frais",
+            "price": 14,
+            "status": "no",
+            "reason": "Amande, zeste d'orange, yaourt (soja signalé)"
+          },
+          {
+            "name": "Poire rôtie & crème de marron",
+            "description": "yaourt marron · granola amande & sarrasin · caramel de marron · kiwi & mûre",
+            "price": 13,
+            "status": "no",
+            "reason": "Granola amande, kiwi, yaourt (soja signalé)"
+          },
+          {
+            "name": "Mousse au chocolat",
+            "description": "framboise · noix de pécan caramélisées · copeaux de chocolat",
+            "price": 11,
+            "status": "ok",
+            "reason": "Noix de pécan, hors liste des exclus"
+          },
+          {
+            "name": "Crème vanillée & kaki",
+            "description": "crème vanille Bourbon de Madagascar · kaki · kumquat",
+            "price": 11,
+            "status": "no",
+            "reason": "Kumquat (agrume), soja signalé"
+          }
+        ]
+      },
+      {
+        "name": "Brunch du dimanche",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Le petit-déjeuner tardif",
+            "description": "boisson chaude, boisson fraîche, assiette salée (crêpes de riz & pois chiche, avocat « façon œuf dur »), assiette sucrée (yaourt vanille, crêpes de riz & amande)",
+            "price": 34,
+            "status": "no",
+            "reason": "Avocat, crêpes à l'amande, yaourt"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal à vérifier : lentilles vertes & shiitake (demander si le pesto de persil contient du citron). En entrée, velouté de butternut sans la crème et crêpes de riz si la moutarde peut être ôtée ; dessert : mousse au chocolat (noix de pécan).",
+  "researched": "2026-12-04"
+}

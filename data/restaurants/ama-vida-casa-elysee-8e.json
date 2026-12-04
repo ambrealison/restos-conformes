@@ -1,0 +1,143 @@
+{
+  "id": "ama-vida-casa-elysee-8e",
+  "name": "AMA'VIDA Casa Élysée",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "8 rue de Ponthieu, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine de bowls de saison de la petite chaîne AMA'VIDA, surtout végétarienne mais un bowl contient du poulet. Aucune mention vegan sur la carte de commande en ligne.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 5.0,
+      "scale": 5,
+      "count": 90,
+      "url": "https://www.google.com/maps/search/AMA'VIDA+Casa+%C3%89lys%C3%A9e+8+rue+de+Ponthieu+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://ama-vida.fr",
+    "menu": "https://amavida.foxorders.fr/676/addToCart?path=takeAway",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/amavida___",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://amavida.foxorders.fr/676/addToCart?path=takeAway",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Formule midi",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule midi",
+            "description": "Bowl au choix (Constantine, Jodhpur +0,40 €, Lima +1 €) puis dessert au choix",
+            "price": 18.5,
+            "status": "check",
+            "reason": "Bowl Constantine et dessert à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Escale du Jour",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Tajine",
+            "description": "Boulgour & pois chiche, légumes d'automne rôtis et marinés, raisin blond, sauce tajine",
+            "price": 13.5,
+            "status": "check",
+            "reason": "Sauce tajine et marinade non précisées (tomate, citron ?)"
+          }
+        ]
+      },
+      {
+        "name": "Destinations Vida Bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Cap sur JODHPUR",
+            "description": "Riz & lentille corail, tofu Massala, chou-fleur crousty au curry, aubergine fumée coriandre, raisin blond",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Tofu massala (soja), aubergine"
+          },
+          {
+            "name": "Cap sur LIMA",
+            "description": "Quinoa & haricot rouge, effiloché de poulet caramélisé, patate douce rôtie, poivron rouge et vert, pickles d'oignons rouges",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Poulet, poivron"
+          },
+          {
+            "name": "Cap sur CONSTANTINE",
+            "description": "Freekeh & pois chiches au paprika, keftas veggies, carottes au cumin, courgettes rôties, sésame & grenade",
+            "price": 12.5,
+            "status": "check",
+            "reason": "Keftas veggies non détaillées (soja, œuf ?) ; marqué sans lactose"
+          }
+        ]
+      },
+      {
+        "name": "Plaisirs Sucrés",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Carotte de toi",
+            "description": "Carrot cake aux noix et épices",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Noix ; œufs probables"
+          },
+          {
+            "name": "Oats là là !",
+            "description": "Flocons d'avoine, chia et myrtilles",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Avoine"
+          },
+          {
+            "name": "Fondant d'amour",
+            "description": "Fondant chocolat et potimarron",
+            "price": 3.9,
+            "status": "check",
+            "reason": "Œufs, beurre ou lait non précisés"
+          },
+          {
+            "name": "Cookie à croquer",
+            "description": "Cookie gourmand chocolat noir et noix",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Noix"
+          },
+          {
+            "name": "Pom'pom'pidou",
+            "description": "Tarte pomme-poire et crumble de sarrasin",
+            "price": 4.2,
+            "status": "check",
+            "reason": "Pâte et crumble : beurre ou œufs non précisés"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat sûr : 2 plats principaux à vérifier, le bowl Constantine (composition des keftas veggies) et le tajine du jour (sauce sans tomate ni citron ?). Type corrigé en classique (bowl au poulet).",
+  "researched": "2026-12-04"
+}

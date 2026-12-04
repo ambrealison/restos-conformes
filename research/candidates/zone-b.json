@@ -1,0 +1,757 @@
+[
+  {
+    "name": "Le Potager de Charlotte",
+    "address": "12 rue Louise-Émilie de la Tour d'Auvergne, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Le Potager de Charlotte",
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant 100 % végétal, cuisine française raffinée (bistronomie), aussi sans gluten selon The Infatuation.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,7 (2 386 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75009+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://www.theinfatuation.com/paris/guides/best-vegetarian-restaurants-paris",
+      "https://worldinparis.com/vegan-restaurants-in-paris"
+    ]
+  },
+  {
+    "name": "42 Degrés",
+    "address": "109 rue du Faubourg Poissonnière, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://42degres.com",
+    "happycow": "https://www.happycow.net/reviews/42-degres-paris-44057",
+    "menu_hint": null,
+    "why": "Restaurant crudivore 100 % végétalien et sans gluten, carte qui change souvent.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h), 4,3 (1 203 avis). Sluurpy ne signale pas de fermeture.",
+    "sources": [
+      "https://www.google.com/maps/search/42+Degr%C3%A9s+109+rue+du+Faubourg+Poissonni%C3%A8re+75009+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://worldinparis.com/vegan-restaurants-in-paris",
+      "https://www.sluurpy.fr/paris/restaurant/2112978/42-degres"
+    ]
+  },
+  {
+    "name": "Green Farmer's Paris",
+    "address": "49 boulevard de Clichy, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Green Farmer's",
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/green-farmers-paris-220365",
+    "menu_hint": null,
+    "why": "Burgers 100 % vegan (green bacon, green chicken, green fish), aussi bowls, wraps, curry vert. Seconde adresse rue du Faubourg-du-Temple (11e).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à minuit), 4,8 (1 459 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75009+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://www.happycow.net/reviews/green-farmers-faubourg-du-temple-paris-483049"
+    ]
+  },
+  {
+    "name": "L'Embuscade",
+    "address": "47 rue Catherine de la Rochefoucauld, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/lembuscade-paris-203203",
+    "menu_hint": null,
+    "why": "Cuisine afro-caribéenne 100 % vegan (assiettes, bowls, burgers) et bar à rhum le soir.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert, 4,7 (809 avis). Spinach le classe « Fully vegan ».",
+    "sources": [
+      "https://www.google.com/maps/search/L'Embuscade+47+rue+Catherine+de+la+Rochefoucauld+75009+Paris",
+      "https://www.lebonbon.fr/paris/pepites/embuscade-resto-afro-vegan-paris/",
+      "https://www.paris-friendly.fr/afro-vegan-paris-restaurant-embuscade.html",
+      "https://spinach.guide/cities/paris/"
+    ]
+  },
+  {
+    "name": "Wild & The Moon",
+    "address": "4 rue du Helder, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Wild & The Moon",
+    "website": "https://wildandthemoon.fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Café-cantine vegan de chaîne (dans l'hôtel Monsieur Helder), salades et bowls le midi ; attention aux jus et laits végétaux.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 20h, ouvre samedi 9h), 4,3 (1 394 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Wild+and+the+Moon+4+rue+du+Helder+75009+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "MESA de HOY",
+    "address": "68 rue des Martyrs, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://hoyparis.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant végétal d'inspiration mexicaine dans l'hôtel HOY (attention au maïs et à l'avocat).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h), 4,3 (501 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Mesa+HOY+68+rue+des+Martyrs+75009+Paris",
+      "https://numero.com/lifestyle/food/meilleures-adresses-restaurants-vegetariens-paris/",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://parisbymouth.com/mesa-2/"
+    ]
+  },
+  {
+    "name": "La Cantine de Sam",
+    "address": "50 rue Catherine de la Rochefoucauld, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "La Cantine de Sam",
+    "website": "https://lacantinedesam.fr",
+    "happycow": "https://www.happycow.net/reviews/la-cantine-de-sam-paris-205472",
+    "menu_hint": null,
+    "why": "Cantine végétarienne et végétalienne, touches libanaises et méditerranéennes (autres adresses dans le 5e et le 18e).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,8 (1 603 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/La+cantine+de+Sam+50+rue+Catherine+de+la+Rochefoucauld+Paris",
+      "https://www.parisselectbook.com/2025/03/18/la-cantine-de-sam-ladresse-secrete-dune-cuisine-saine-et-savoureuse",
+      "https://www.parisbouge.com/places/5353"
+    ]
+  },
+  {
+    "name": "BABA",
+    "address": "48 rue Catherine de la Rochefoucauld, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Classé « Restaurant végétarien » sur Google ; PlantsPack le dit vegan-friendly (tajines). Offre et statut vegan à confirmer.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,9 (113 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/BABA+48+rue+Catherine+de+la+Rochefoucauld+Paris",
+      "https://www.plantspack.com/place/baba",
+      "https://spinach.guide/venues/baba-3269/"
+    ]
+  },
+  {
+    "name": "SO NAT - Notre Dame de Lorette",
+    "address": "5 rue Bourdaloue, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://sonatparis.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cantine végétarienne et bio (bols complets). La seconde adresse (9 rue de Laborde, 8e) est fermée.",
+    "open_check": "Google Maps consulté le 04/12/2026 : fiche active (ouvre samedi 11h30), 4,7 (624 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/SO+NAT+5+rue+Bourdaloue+75009+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "Pristine",
+    "address": "8 rue de Maubeuge, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://pristineparis.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant végétarien (même équipe que Vivide, gastronomique végétal du 18e).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,6 (559 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Pristine+8+rue+de+Maubeuge+Paris",
+      "https://www.sortiraparis.com/hotel-restaurant/restaurant/guides/149812-restaurants-vegan-vegetaliens-paris"
+    ]
+  },
+  {
+    "name": "Daronne",
+    "address": "21 rue Le Peletier, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Classé « Restaurant végétarien » sur Google, peu d'avis, seulement un Instagram. Offre non vérifiée.",
+    "open_check": "Google Maps consulté le 04/12/2026 : fiche active (ouvre lundi 11h30), 4,8 (39 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Daronne+21+rue+Le+Peletier+Paris"
+    ]
+  },
+  {
+    "name": "Les Tontons Veg",
+    "address": "8 rue de Paradis, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://lestontonsveg.fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Burgers et street food 100 % vegan. Les guides donnent l'ancienne adresse 9 rue de Lancry ; Google indique désormais 8 rue de Paradis.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h), 4,9 (1 436 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Les+Tontons+Veg+8+rue+de+Paradis+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "Jah Jah By Le Tricycle",
+    "address": "11 rue des Petites Écuries, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cuisine afro-caribéenne 100 % vegan, burgers et bowls.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h), 4,7 (2 119 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris",
+      "https://www.theinfatuation.com/paris/guides/best-vegetarian-restaurants-paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "Tien Hiang",
+    "address": "14 rue Bichat, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cantine asiatique végétale (institution depuis 1999), classée végétalienne sur Google et dans la liste vegan du Bonbon ; beaucoup de soja probable.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,5 (2 318 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "Faubourg Daimant",
+    "address": "20 rue du Faubourg Poissonnière, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Daimant",
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/faubourg-daimant-paris-362175",
+    "menu_hint": null,
+    "why": "Cuisine bourgeoise française 100 % végétale, sauces nappantes (Daimant Saint-Honoré, même groupe, est dans le 1er).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à minuit), 4,7 (5 696 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris",
+      "https://www.theinfatuation.com/paris/guides/best-vegetarian-restaurants-paris",
+      "https://www.theinfatuation.com/paris/reviews/faubourg-daimant"
+    ]
+  },
+  {
+    "name": "Bodhi Vegan",
+    "address": "23 avenue Claude Vellefaux, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant vegan d'Asie du Sud-Est (chinois, vietnamien) ; soja probable dans beaucoup de plats.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,7 (1 509 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://worldinparis.com/vegan-restaurants-in-paris"
+    ]
+  },
+  {
+    "name": "Sol Semilla",
+    "address": "23 rue des Vinaigriers, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant et coffee shop vegan, plats diététiques (superaliments).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h), 4,5 (954 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "Le Petit Veg",
+    "address": "23 rue Cail, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/le-petit-veg-paris-277797",
+    "menu_hint": null,
+    "why": "Restaurant indien et népalais 100 % vegan (thali vegan) près de la gare du Nord.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h), 4,7 (589 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Le+Petit+Veg+23+rue+Cail+Paris",
+      "https://spinach.guide/venues/le-petit-veg-3031/"
+    ]
+  },
+  {
+    "name": "Plan D - DWICH & GLACE",
+    "address": "22 rue des Vinaigriers, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Comptoir de sandwichs et glaces (dans la boutique Less is More), cité dans la liste vegan du Bonbon ; statut 100 % vegan à confirmer.",
+    "open_check": "Google Maps consulté le 04/12/2026 : fiche active (ouvre à 12h), 4,7 (780 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Plan+D+22+rue+des+Vinaigriers+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "Vegebowl",
+    "address": "24 rue du Faubourg Saint-Martin, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://vegebowl.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Asiatique végétarien : raviolis, currys et nouilles véganes et végétariens.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,6 (743 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Vegebowl+24+rue+du+Faubourg+Saint-Martin+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "Le Daily Syrien Veggie",
+    "address": "72 rue du Faubourg Saint-Denis, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Le Daily Syrien",
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cuisine syrienne 100 % végétarienne (falafels, houmous, salades, sandwichs) ; citron probable partout. Les autres Daily Syrien (12 rue des Petites Écuries, 55 rue du Faubourg Saint-Denis) ne sont pas présentés comme végétariens.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h30), 4,8 (488 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/daily+syrien+veggie+Paris",
+      "https://www.timeout.com/paris/en/restaurants/100-best-restaurants-vegetarian",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "Fellows",
+    "address": "84 rue du Faubourg Saint-Denis, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Fellows",
+    "website": "https://www.fellows-restaurants.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant végétarien de pâtes fraîches (équipe de Maslow), assiettes 9 à 13 € ; pâtes fraîches souvent aux œufs, à vérifier.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,8 (9 254 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Fellows+84+rue+du+Faubourg+Saint-Denis+Paris",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/313833-fellows-the-maslow-team-s-affordable-vegetarian-fresh-pasta-restaurant",
+      "https://www.lebonbon.fr/paris/actu/fellows-restaurant-pates-vegetarien-ouverture-deuxieme-adresse-paris/"
+    ]
+  },
+  {
+    "name": "Krishna Bhavan",
+    "address": "24 rue Cail, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant indien 100 % végétarien (Inde du Sud : dosas, idlis, thalis).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,1 (2 430 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+indien+v%C3%A9g%C3%A9tarien+Gare+du+Nord+La+Chapelle+Paris+10",
+      "https://www.timeout.fr/paris/restaurants/krishna-bhavan-cail",
+      "https://www.timeout.com/paris/en/restaurants/100-best-restaurants-vegetarian"
+    ]
+  },
+  {
+    "name": "Arya Bhavan",
+    "address": "170 rue du Faubourg Saint-Denis, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://happycow.net/reviews/arya-bhavan-paris-25071",
+    "menu_hint": null,
+    "why": "Végétarien d'Inde du Sud (dosas, idlis, currys), carte vegan bien signalée selon Spinach. À cette adresse se trouvait Saravanaa Bhavan.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,1 (7 594 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+indien+v%C3%A9g%C3%A9tarien+Gare+du+Nord+La+Chapelle+Paris+10",
+      "https://spinach.guide/venues/arya-bhavan-paris-2599/"
+    ]
+  },
+  {
+    "name": "Fossette",
+    "address": "202 rue du Faubourg Saint-Martin, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://fossette-paris.fr",
+    "happycow": null,
+    "menu_hint": "https://fossette-paris.fr",
+    "why": "Traiteur végétarien avec cantine sur place et à emporter, midi seulement (lun-sam 11h-15h) ; carte avec œufs et laitages, peu de vegan visible.",
+    "open_check": "Google Maps consulté le 04/12/2026 : fiche active (ouvre samedi 11h), 4,9 (136 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Fossette+202+rue+du+Faubourg+Saint-Martin+Paris",
+      "https://fossette-paris.fr"
+    ]
+  },
+  {
+    "name": "Bob's Bagels (Bob's Juice Bar)",
+    "address": "15 rue Lucien Sampaix, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://bobsjuicebar.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Petite cantine végétarienne façon Brooklyn : bagels, petits plats, jus frais.",
+    "open_check": "Google Maps consulté le 04/12/2026 : fiche active (ouvre dimanche 9h), 4,6 (243 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Bob's+Juice+Bar+15+rue+Lucien+Sampaix+Paris"
+    ]
+  },
+  {
+    "name": "AMA'VIDA Casa Élysée",
+    "address": "8 rue de Ponthieu, 75008 Paris",
+    "postcode": "75008",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "AMA'VIDA",
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Classé « Restaurant végétarien » sur Google, ouvert en journée en semaine. Type d'offre (café, plats salés ?) non vérifié.",
+    "open_check": "Google Maps consulté le 04/12/2026 : fiche active (ouvre lundi 8h30), 5,0 (90 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/AMA'VIDA+Casa+%C3%89lys%C3%A9e+8+rue+de+Ponthieu+Paris",
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75008+Paris"
+    ]
+  },
+  {
+    "name": "AMA'VIDA Casa Monceau",
+    "address": "21 rue Treilhard, 75008 Paris",
+    "postcode": "75008",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "AMA'VIDA",
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Classé « Restaurant végétarien » sur Google. Type d'offre (café, plats salés ?) non vérifié.",
+    "open_check": "Google Maps (liste de résultats) consulté le 04/12/2026 : fiche active (ouvre lundi 9h), 4,9 (91 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75008+Paris",
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9tarien+75017+Paris"
+    ]
+  },
+  {
+    "name": "Le Potager de Charlotte",
+    "address": "21 rue Rennequin, 75017 Paris",
+    "postcode": "75017",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Le Potager de Charlotte",
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant 100 % végétal, cuisine française élégante, brunch le dimanche selon Mapstr.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,8 (2 187 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+vegan+75017+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://worldinparis.com/vegan-restaurants-in-paris"
+    ]
+  },
+  {
+    "name": "SOBO Restaurant",
+    "address": "99 rue Jouffroy d'Abbans, 75017 Paris",
+    "postcode": "75017",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant vegan d'inspiration asiatique et listening bar, ouvert en septembre 2026 à l'ancienne adresse de Bloom Sushi ; menus midi 19 à 28 €.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,9 (184 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+vegan+75017+Paris",
+      "https://www.parisgourmand.com/restaurant-paris/restaurant-sobo.html",
+      "https://fr.newtable.com/restaurant-sobo-31471.php"
+    ]
+  },
+  {
+    "name": "Maora Restaurant Vegan - Batignolles",
+    "address": "61 rue des Dames, 75017 Paris",
+    "postcode": "75017",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://www.maorarestaurant.com",
+    "happycow": "https://www.happycow.net/reviews/maora-restaurant-paris-451537",
+    "menu_hint": null,
+    "why": "Fusion asiatique 100 % végétale (gyozas, bowls, rolls, soupe de raviolis), à l'ancienne adresse de Bloom Sushi Batignolles ; plats 16 à 19 €.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,7 (867 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+vegan+75017+Paris",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/330727-maora-restaurant-fusion-botanique-asiatique-vegetale-paris-17",
+      "https://spinach.guide/venues/maora-restaurant-batignolles-3579"
+    ]
+  },
+  {
+    "name": "Hank Paris Hoba",
+    "address": "44 rue Bernard Buffet, 75017 Paris",
+    "postcode": "75017",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Hank",
+    "website": "https://hankrestaurant.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Burgers 100 % vegan de la chaîne Hank (parc Clichy-Batignolles). Fiche Google très récente (1 avis).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30) ; adresse listée sur le site officiel.",
+    "sources": [
+      "https://www.google.com/maps/search/Hank+44+rue+Bernard+Buffet+Paris",
+      "https://hankrestaurant.com",
+      "https://worldinparis.com/vegan-restaurants-in-paris"
+    ]
+  },
+  {
+    "name": "La Table Verte",
+    "address": "6 rue Saussier-Leroy, 75017 Paris",
+    "postcode": "75017",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/la-table-verte-paris-40808",
+    "menu_hint": null,
+    "why": "Restaurant végétarien du midi, plat 13,90 €, formule 15,90 € ; peu de choix vegan selon un avis HappyCow.",
+    "open_check": "Google Maps consulté le 04/12/2026 : fiche active (ouvre samedi 10h30), 4,6 (426 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9tarien+75017+Paris",
+      "https://www.lesrestos.com/restaurant/fiche/paris/la-table-verte"
+    ]
+  },
+  {
+    "name": "Taitu Cuisine éthiopienne",
+    "address": "1 bis rue Bleue, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/taitu-cuisine-paris-378693",
+    "menu_hint": "https://spinach.guide/venues/taitu-cuisine-3253/",
+    "why": "Carte vegan séparée, 5 à 10 plats surtout lentilles et légumes : Messa Vegan (12,50 €), Misaka Vegan (12 €), plateau Yetsom Beyaynetu. Tomate possible dans certains wots.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h30), 4,8 (435 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+%C3%A9thiopien+Paris+10+9+17",
+      "https://spinach.guide/venues/taitu-cuisine-3253/"
+    ]
+  },
+  {
+    "name": "Momola",
+    "address": "16 rue Henry Monnier, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": "https://www.lebonbon.fr/paris/cuisine-du-monde/restaurant-tibetain-momola-paris/",
+    "why": "Tibétain : momos « Heavenly Vegan » (shiitake, épinards, oignon rouge), Tselpak (tempura de légumes), Tserile (boulettes de légumes, sauce gingembre à vérifier). Soja possible dans les assaisonnements.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,8 (631 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+n%C3%A9palais+tib%C3%A9tain+Paris+17+9",
+      "https://www.lebonbon.fr/paris/cuisine-du-monde/restaurant-tibetain-momola-paris/",
+      "https://www.parisbouge.com/places/5814"
+    ]
+  },
+  {
+    "name": "Crazy For MoMo",
+    "address": "27 rue Brochant, 75017 Paris",
+    "postcode": "75017",
+    "city": "Paris",
+    "type": "classique",
+    "chain": "Crazy For MoMo",
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Népalais : momos aux légumes et entrées végétariennes selon Le Bonbon ; HappyCow indique que les quatre momos traditionnels sont vegan (adresse Anvers, même enseigne). Carte de cette adresse non lue.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,9 (351 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+n%C3%A9palais+tib%C3%A9tain+Paris+17+9",
+      "https://www.lebonbon.fr/paris/cuisine-asiatique/folie-momo-nepalais-s-empare-paris/",
+      "https://www.happycow.net/reviews/crazy-for-momo-paris-anvers-paris-522310"
+    ]
+  },
+  {
+    "name": "Le Bichat",
+    "address": "11 rue Bichat, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://lebichat.fr",
+    "happycow": null,
+    "menu_hint": "https://spinach.guide/venues/le-bichat-2624",
+    "why": "Cantine bio (statut végétarien non confirmé) jugée « Outstanding for vegans » : bowl vegan (pois chiches, brocoli, blettes, oignons, curcuma), pommes grenaille et frites de patate douce avec mayo vegan (moutarde ?).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,5 (1 241 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris",
+      "https://spinach.guide/venues/le-bichat-2624",
+      "https://www.pariszigzag.fr/bar-restaurant/restaurant/le-bichat-la-tres-belle-cantine-saine-et-pas-chere-du-10eme/"
+    ]
+  },
+  {
+    "name": "Pouliche",
+    "address": "11 rue d'Enghien, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": "https://fr.newtable.com/restaurant-pouliche-4756.php",
+    "why": "Menu végétal le mercredi midi (Michelin : exclusivement végétarien) : soupe de potiron à la sauge, risotto de céleri-rave aux châtaignes et pomme. Mais la même carte citait une stracciatella et une polenta : à vérifier.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,6 (2 933 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Pouliche+11+rue+d'Enghien+Paris",
+      "https://fr.newtable.com/restaurant-pouliche-4756.php",
+      "https://numero.com/lifestyle/food/meilleures-adresses-restaurants-vegetariens-paris/",
+      "https://guide.michelin.com/lu/fr/ile-de-france/paris/restaurant/pouliche"
+    ]
+  },
+  {
+    "name": "Bowly Wood",
+    "address": "3 rue Vignon, 75008 Paris",
+    "postcode": "75008",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://bowlywood-indiankitchen.com",
+    "happycow": null,
+    "menu_hint": "https://bowlywood-indiankitchen.com",
+    "why": "Indien (Inde du Sud) avec une rubrique « Plats Vegans » sur le site ; daal et samosas cités. Plats vegan précis non lus (tomate et graines de moutarde probables).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h), 4,8 (1 733 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Bowly+Wood+3+rue+Vignon+Paris",
+      "https://bowlywood-indiankitchen.com"
+    ]
+  },
+  {
+    "name": "Kaathal",
+    "address": "24 rue Jean Mermoz, 75008 Paris",
+    "postcode": "75008",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://kaathal.fr",
+    "happycow": null,
+    "menu_hint": "https://kaathal.fr",
+    "why": "Indien avec rubriques « Plats Végétariens » et « Plats Vegans » ; Gobi Manchurian (8 €, souvent soja et fécule de maïs), dosas, kottu parotta cités. Plats vegan précis non lus.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,8 (267 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Kaathal+24+rue+Jean+Mermoz+Paris",
+      "https://kaathal.fr"
+    ]
+  },
+  {
+    "name": "Karamna",
+    "address": "77 rue Boissière, 75116 Paris",
+    "postcode": "75116",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://karamna.fr",
+    "happycow": null,
+    "menu_hint": "https://karamna.fr/nos-menus",
+    "why": "Libanais, rien d'étiqueté vegan. Plausibles : mini manouché zaatar, batata harra (citron fréquent), fatayer épinards (sumac, citron ?), salade fattouch. Houmous, taboulé, moutabal exclus (citron, tomate, aubergine).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h), 4,7 (591 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Karamna+77+rue+Boissi%C3%A8re+Paris",
+      "https://karamna.fr/nos-menus"
+    ]
+  },
+  {
+    "name": "Ashiana Neuilly-sur-Seine",
+    "address": "205 avenue Charles de Gaulle, 92200 Neuilly-sur-Seine",
+    "postcode": "92200",
+    "city": "Neuilly-sur-Seine",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/ashiana-neuilly-sur-seine-116680",
+    "menu_hint": null,
+    "why": "Indien jugé très vegan-friendly (3 à 5 plats, carte signalée) : aloo matar vegan, curry de champignons vegan, riz et pains vegan selon HappyCow. Tomate probable dans les currys.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,4 (656 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Ashiana+205+avenue+Charles+de+Gaulle+Neuilly-sur-Seine",
+      "https://spinach.guide/venues/ashiana-43479/"
+    ]
+  },
+  {
+    "name": "MAMÉ Kitchen Neuilly",
+    "address": "154 avenue Charles de Gaulle, 92200 Neuilly-sur-Seine",
+    "postcode": "92200",
+    "city": "Neuilly-sur-Seine",
+    "type": "classique",
+    "chain": "MAMÉ Kitchen",
+    "website": "https://mame-kitchen.com",
+    "happycow": null,
+    "menu_hint": "https://mame-kitchen.com/menu",
+    "why": "Bowls à composer : bases végétales (brocolis rôtis, curry carotte-pois chiche, chou kale, riz), soupe potiron lait de coco citronnelle. Tofu marinara, polenta, sauces (mayo, miel moutarde) exclus.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 21h), 4,7 (191 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/MAM%C3%89+Kitchen+Neuilly+154+avenue+Charles+de+Gaulle",
+      "https://mame-kitchen.com/menu"
+    ]
+  }
+]

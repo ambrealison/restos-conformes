@@ -1,0 +1,228 @@
+[
+  {
+    "name": "Land&Monkeys Beaumarchais",
+    "address": "86 boulevard Beaumarchais, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Land&Monkeys",
+    "website": "https://land-and-monkeys.com",
+    "happycow": "https://www.happycow.net/reviews/land-and-monkeys-paris-198259",
+    "menu_hint": null,
+    "why": "Boulangerie-café 100 % végétale avec offre salée (sandwichs, salades, collations) et places assises. À garder seulement si l'offre salée suffit.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 20:00), catégorie Boulangerie, 4,5/5 (1 835 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Land%26Monkeys+86+boulevard+Beaumarchais+Paris",
+      "https://www.lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/articles/210086-land-monkeys-the-first-100-plant-based-bakery-in-paris"
+    ],
+    "zone": "zone-c",
+    "id": "land-et-monkeys-beaumarchais-11e",
+    "done": false
+  },
+  {
+    "name": "Land&Monkeys Roquette",
+    "address": "158 rue de la Roquette, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Land&Monkeys",
+    "website": "https://land-and-monkeys.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Boulangerie-café 100 % végétale avec offre salée (sandwichs, salades). À garder seulement si l'offre salée suffit.",
+    "open_check": "Résultats Google Maps lus le 04/12/2026 : ouvert (ferme à 20:00), catégorie Boulangerie, 4,4/5 (1 143 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/vegan+Charonne+Voltaire+Paris+11",
+      "https://www.lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ],
+    "zone": "zone-c",
+    "id": "land-et-monkeys-roquette-11e",
+    "done": false
+  },
+  {
+    "name": "Land&Monkeys Père Lachaise",
+    "address": "32 boulevard de Ménilmontant, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Land&Monkeys",
+    "website": "https://land-and-monkeys.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Boulangerie-café 100 % végétale avec offre salée (sandwichs, salades, soupe selon les jours), plus petite que les autres adresses. À garder seulement si l'offre salée suffit.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 20:00), catégorie Boulangerie, 4,5/5 (580 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Land%26Monkeys+P%C3%A8re+Lachaise+32+boulevard+de+M%C3%A9nilmontant",
+      "https://spinach.guide/venues/land-monkeys-pere-lachaise-3616/"
+    ],
+    "zone": "zone-c",
+    "id": "land-et-monkeys-pere-lachaise-20e",
+    "done": false
+  },
+  {
+    "name": "Land&Monkeys Pernety",
+    "address": "85 rue Raymond Losserand, 75014 Paris",
+    "postcode": "75014",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Land&Monkeys",
+    "website": "https://land-and-monkeys.com",
+    "happycow": "https://www.happycow.net/reviews/land-and-monkeys-paris-229580",
+    "menu_hint": null,
+    "why": "Boulangerie-café 100 % vegan avec offre salée (sandwichs, salades préparées, autres plats salés). À retirer si les boulangeries avec offre salée ne comptent pas.",
+    "open_check": "HappyCow : avis du 23/11/2026. Fiche Google non consultée pour cette adresse.",
+    "sources": [
+      "https://www.happycow.net/reviews/land-and-monkeys-paris-229580",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ],
+    "zone": "zone-d",
+    "id": "land-et-monkeys-pernety-14e",
+    "done": false
+  },
+  {
+    "name": "Land&Monkeys Montmartre",
+    "address": "28 rue Ramey, 75018 Paris",
+    "postcode": "75018",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Land&Monkeys",
+    "website": "https://land-and-monkeys.com",
+    "happycow": "https://www.happycow.net/reviews/land-monkeys-paris-437274",
+    "menu_hint": null,
+    "why": "Boulangerie-café 100 % vegan avec offre salée (sandwichs, salades préparées, autres plats salés). À retirer si les boulangeries avec offre salée ne comptent pas.",
+    "open_check": "Google Maps (liste de résultats) : 4,7/5 (879 avis), horaires du jour affichés. HappyCow : avis du 27/11/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/land-monkeys-paris-437274",
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien/@48.8920,2.3480,15z"
+    ],
+    "zone": "zone-d",
+    "id": "land-et-monkeys-montmartre-18e",
+    "done": false
+  },
+  {
+    "name": "Wild & The Moon Saint-Honoré",
+    "address": "19 place du Marché Saint-Honoré, 75001 Paris",
+    "postcode": "75001",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Wild & The Moon",
+    "website": "http://www.wildandthemoon.com",
+    "happycow": "https://www.happycow.net/reviews/wild-and-the-moon-paris-137453",
+    "menu_hint": null,
+    "why": "Café 100 % vegan avec du salé : bowls, banh mi, burgers, grilled cheese végétal, soupe aux champignons, jus.",
+    "open_check": "Fiche Plantspack vérifiée le 25/05/2026 avec horaires ; fiche Spinach sans mention de fermeture (Google 4,2, 2 003 avis).",
+    "sources": [
+      "https://spinach.guide/venues/wild-the-moon-saint-honore-2781/",
+      "https://www.plantspack.com/place/wild-the-moon-paris-3",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ],
+    "zone": "zone-a",
+    "id": "wild-et-the-moon-saint-honore-1er",
+    "done": false
+  },
+  {
+    "name": "Wild & The Moon Marais",
+    "address": "25 rue des Gravilliers, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Wild & The Moon",
+    "website": "http://www.wildandthemoon.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Café 100 % vegan, comptoir et peu de places : Jack's Bowl, banh mi, grilled cheese, pad thaï, salade, jus.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,4, 2 030 avis, ouvert tous les jours), mais The Shopkeepers marque ce magasin comme fermé : à confirmer.",
+    "sources": [
+      "https://spinach.guide/venues/wild-the-moon-2667/",
+      "https://theshopkeepers.com/shops/wild-and-the-moon"
+    ],
+    "zone": "zone-a",
+    "id": "wild-et-the-moon-marais-3e",
+    "done": false
+  },
+  {
+    "name": "Wild & The Moon",
+    "address": "4 rue du Helder, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Wild & The Moon",
+    "website": "https://wildandthemoon.fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Café-cantine vegan de chaîne (dans l'hôtel Monsieur Helder), salades et bowls le midi ; attention aux jus et laits végétaux.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 20h, ouvre samedi 9h), 4,3 (1 394 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Wild+and+the+Moon+4+rue+du+Helder+75009+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ],
+    "zone": "zone-b",
+    "id": "wild-et-the-moon-9e",
+    "done": false
+  },
+  {
+    "name": "Wild & The Moon Amelot",
+    "address": "138 rue Amelot, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Wild & The Moon",
+    "website": "https://wildandthemoon.fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cantine bio végétale et bar à jus (bols, plats à emporter ou sur place). Avocat, agrumes et laits d'amande ou d'avoine probables sur la carte.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 20:30), 4,2/5 (1 148 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Wild+and+the+Moon+138+rue+Amelot+Paris",
+      "https://www.lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ],
+    "zone": "zone-c",
+    "id": "wild-et-the-moon-amelot-11e",
+    "done": false
+  },
+  {
+    "name": "Daimant Saint-Honoré",
+    "address": "24 place du Marché Saint-Honoré, 75001 Paris",
+    "postcode": "75001",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Daimant",
+    "website": "https://www.daimant.co/daimant-saint-honore.html",
+    "happycow": "https://www.happycow.net/reviews/daimant-saint-honore-paris-452617",
+    "menu_hint": null,
+    "why": "Table 100 % végétale de Daimant Collective (Alice Tuyet) : cuisine française de sauces, croquettes de champignons, légumes rôtis.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 2 148 avis) ; avis HappyCow mis à jour le 12/04/2026 ; listé 100 % vegan par Plantspack et My Vegan Travels (avril 2026).",
+    "sources": [
+      "https://spinach.guide/venues/daimant-saint-honore-3585/",
+      "https://www.plantspack.com/vegan-places/france/paris",
+      "https://myvegantravels.com/destinations/vegan-food-paris/",
+      "https://numero.com/lifestyle/food/meilleures-adresses-restaurants-vegetariens-paris/",
+      "https://fr.gaultmillau.com/fr/restaurants/daimant-saint-honore-2507021652"
+    ],
+    "zone": "zone-a",
+    "id": "daimant-saint-honore-1er",
+    "done": false
+  },
+  {
+    "name": "Faubourg Daimant",
+    "address": "20 rue du Faubourg Poissonnière, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Daimant",
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/faubourg-daimant-paris-362175",
+    "menu_hint": null,
+    "why": "Cuisine bourgeoise française 100 % végétale, sauces nappantes (Daimant Saint-Honoré, même groupe, est dans le 1er).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à minuit), 4,7 (5 696 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris",
+      "https://www.theinfatuation.com/paris/guides/best-vegetarian-restaurants-paris",
+      "https://www.theinfatuation.com/paris/reviews/faubourg-daimant"
+    ],
+    "zone": "zone-b",
+    "id": "faubourg-daimant-10e",
+    "done": false
+  }
+]

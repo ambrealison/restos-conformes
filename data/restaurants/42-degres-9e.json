@@ -1,0 +1,85 @@
+{
+  "id": "42-degres-9e",
+  "name": "42 Degrés",
+  "type": "vegan",
+  "cuisine": ["Bistronomie", "Autre"],
+  "address": "109 rue du Faubourg Poissonnière, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant crudivore 100 % végétal : carte saisonnière, menus Signature et Expérience, menu déjeuner qui change chaque jour en semaine. Beaucoup de fruits à coque (noix, amande, noisette) et de crèmes crues.",
+  "tags": ["réservation", "ouvert le lundi"],
+  "price_level": "€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.3, "scale": 5, "count": 1203, "url": "https://www.google.com/maps/search/42+Degr%C3%A9s+109+rue+du+Faubourg+Poissonni%C3%A8re+75009+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://42degres.com",
+    "menu": "https://42degres.com/menu",
+    "google_maps": "https://www.google.com/maps/search/42+Degr%C3%A9s+109+rue+du+Faubourg+Poissonni%C3%A8re+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/42-degres-paris-44057",
+    "instagram": "https://instagram.com/42degres",
+    "reservation": "https://42degres.com/reserver"
+  },
+  "hours": "Lun-sam, 12h-14h et 19h-22h ; fermé le dimanche",
+  "menu": {
+    "source": "https://42degres.com/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          { "name": "Menu Signature", "description": "faux gras et chutney ; burger de champignon portobello, ketchup de betterave & chips de kale ; vegan cheese plate du moment ; cacao cru du Pérou, sauce chocolat", "price": 55, "status": "check", "reason": "Faux gras, frawmages et dessert crus : noix, amande ou citron fréquents" },
+          { "name": "Menu Expérience", "description": "voyage en 5 temps autour des légumes de saison (accord jus lacto-fermentés +7 €)", "price": 58, "status": "check", "reason": "Menu surprise : annoncer toutes les exclusions à la réservation" },
+          { "name": "Menu de déjeuner : entrée + plat ou plat + dessert", "description": "en semaine, menu différent chaque jour", "price": 19, "status": "check", "reason": "Menu du jour : composition à demander sur place" },
+          { "name": "Menu de déjeuner : entrée + plat + dessert", "description": "en semaine, menu différent chaque jour", "price": 22, "status": "check", "reason": "Menu du jour : composition à demander sur place" }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Cresson, souchet & jeunes pousses", "description": "gâteau de souchet, crème de cresson", "price": 10, "status": "check", "reason": "Crème de cresson : citron possible (cuisine crue)" },
+          { "name": "Sous-bois, betterave, mûre, cajou fermentée & shiso", "description": null, "price": 12, "status": "check", "reason": "Cajou fermentée : citron possible ; « sous-bois » non détaillé" },
+          { "name": "Brocoli, sésame & satsuma", "description": "noix d'Amazonie fraîchement râpée", "price": 9, "status": "no", "reason": "Satsuma (mandarine, agrume)" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Cube iodé, bleu océan", "description": "algues fraîches, coco, légumes fermentés, jus marin", "price": 24, "status": "check", "reason": "Jus marin et légumes fermentés : tamari (soja) ou citron possibles" },
+          { "name": "Palet protéiné, chou & sauge", "description": "pomme verte, condiment automnal", "price": 25, "status": "check", "reason": "Base du palet et condiment non précisés (noix, soja ?)" },
+          { "name": "Champi-zotto aux noix", "description": "champignons, pomme & crumesan", "price": 26, "status": "no", "reason": "Noix ; crumesan souvent à l'amande ou aux noix" }
+        ]
+      },
+      {
+        "name": "Vegan cheese plates",
+        "course": "autre",
+        "items": [
+          { "name": "Supplément de crackers & pain cru", "description": null, "price": 4, "status": "check", "reason": "Crackers crus : parfois amande ou tomate séchée" },
+          { "name": "Dégustation de trois frawmages", "description": "crackers & pain", "price": 9, "status": "check", "reason": "Frawmages : base (cajou, amande ?) et citron à vérifier" },
+          { "name": "Ardoise de cinq frawmages et ses condiments", "description": "crackers & pains", "price": 18, "status": "check", "reason": "Frawmages et condiments : base (cajou, amande ?) et citron à vérifier" },
+          { "name": "Fromages à la pièce, 150 g", "description": null, "price": 11, "status": "check", "reason": "Frawmages : base (cajou, amande ?) et citron à vérifier" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Poire, caroube & amande", "description": "biscru aux amandes, caramel de dattes", "price": 11, "status": "no", "reason": "Amande" },
+          { "name": "Finger noisette & chocolat cru", "description": "noisette, sauce cacao cru", "price": 13, "status": "no", "reason": "Noisette" },
+          { "name": "Tarte pomme, cannelle & gingembre", "description": "crème fraîche de cajou", "price": 10, "status": "check", "reason": "Fond de tarte cru souvent amande ou noix ; crème de cajou (citron ?)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme d'emblée : 2 plats à vérifier (Cube iodé, Palet protéiné) et le menu déjeuner du jour. En cuisine crue, demander l'absence de citron, tamari, noix, amande et noisette.",
+  "researched": "2026-12-04"
+}

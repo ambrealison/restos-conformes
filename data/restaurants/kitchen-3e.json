@@ -1,0 +1,98 @@
+{
+  "id": "kitchen-3e",
+  "name": "Kitchen",
+  "type": "vegetarien",
+  "cuisine": ["Cantine healthy", "Brunch"],
+  "address": "74 rue des Gravilliers, 75003 Paris",
+  "postcode": "75003",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Café végétarien ouvert en journée (toasts, pancakes, bols du midi). Plusieurs plats vegan, mais le lait végétal du café est l'avoine et beaucoup de recettes changent chaque jour.",
+  "tags": ["brunch", "à emporter", "ouvert le dimanche", "ouvert le lundi", "sans gluten possible"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.5, "scale": 5, "count": 1413, "url": "https://spinach.guide/venues/kitchen-2594/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://kitchenparis.com",
+    "menu": "https://kitchenparis.com",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Kitchen+Paris&query_place_id=ChIJLya87hpu5kcRTUlhywh-FI4",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/kitchenparis/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 8h-14h30, sam-dim 8h-15h30 ; déjeuner à partir de 11h30",
+  "menu": {
+    "source": "https://kitchenparis.com",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Lunch (dès 11h30)",
+        "course": "plat",
+        "items": [
+          { "name": "Veggie stew (vegan)", "description": "grand bol de riz complet et légumes rôtis, sauce au choix (toutes sans gluten sauf la sauce satay)", "price": 12.5, "status": "check", "reason": "Sauce au choix (satay = arachide) ; légumes rôtis du jour à vérifier" },
+          { "name": "Veggie stew complete", "description": "le même bol avec œuf au plat et avocat", "price": 17, "status": "no", "reason": "Œuf, avocat" },
+          { "name": "Salade du jour", "description": "change chaque jour (ex. quinoa, lentilles et feta, pad thaï, quinoa aux légumes rôtis, bol cru)", "price": 9.5, "status": "check", "reason": "Recette du jour : appeler (feta, citron vert possibles)" },
+          { "name": "Soupe du jour", "description": "change chaque jour (ex. tomate cajou, lentilles indiennes, patate douce thaï, potiron, lentilles vertes champignons)", "price": 8, "status": "check", "reason": "Recette du jour : tomate ou citron vert possibles" }
+        ]
+      },
+      {
+        "name": "Pancakes",
+        "course": "brunch",
+        "items": [
+          { "name": "Pancakes", "description": "2 pancakes à l'américaine, banane, fruits rouges, sirop d'érable, beurre", "price": 12.5, "status": "no", "reason": "Beurre, banane ; pâte non vegan" },
+          { "name": "Pancakes vegan et gluten free", "description": "comme ci-dessus, version vegan et sans gluten", "price": 12.5, "status": "adapt", "reason": "Sans banane ; lait de la pâte à vérifier (avoine au café)" }
+        ]
+      },
+      {
+        "name": "Toasts",
+        "course": "brunch",
+        "items": [
+          { "name": "Pimped toast veggie", "description": "avocat, houmous, feta, œuf", "price": 15.5, "status": "no", "reason": "Avocat, houmous, feta, œuf" },
+          { "name": "Matt's vegan toast", "description": "potiron, champignons de Paris, tofu fumé", "price": 15, "status": "no", "reason": "Tofu fumé (soja)" },
+          { "name": "Avocado toast", "description": null, "price": 11, "status": "no", "reason": "Avocat" },
+          { "name": "Cream cheese", "description": null, "price": 7, "status": "no", "reason": "Fromage frais" },
+          { "name": "Vegan pesto avocado toast", "description": null, "price": 11, "status": "no", "reason": "Avocat" },
+          { "name": "Pesto et mozzarella toast", "description": null, "price": 11, "status": "no", "reason": "Mozzarella" }
+        ]
+      },
+      {
+        "name": "Extras",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Œuf", "description": null, "price": 4, "status": "no", "reason": "Œuf" },
+          { "name": "Féta", "description": null, "price": 3.5, "status": "no", "reason": "Fromage" },
+          { "name": "1/2 avocat", "description": null, "price": 3, "status": "no", "reason": "Avocat" },
+          { "name": "Hummus", "description": null, "price": 5, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Tofu fumé", "description": null, "price": 4, "status": "no", "reason": "Tofu (soja)" },
+          { "name": "Halloumi fries", "description": "avec sweet chili jam", "price": 8.5, "status": "no", "reason": "Halloumi" },
+          { "name": "Peanut butter", "description": "à ajouter à un jus ou un bol", "price": 3, "status": "no", "reason": "Arachide" },
+          { "name": "Purée d'amandes", "description": "à ajouter à un jus ou un bol", "price": 3.5, "status": "no", "reason": "Amande" },
+          { "name": "Protein boost", "description": "à ajouter à un jus ou un bol", "price": 2.5, "status": "check", "reason": "Protéine non précisée (pois, soja ?)" }
+        ]
+      },
+      {
+        "name": "Bols sucrés et desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Berry cup / bowl (vegan)", "description": "petit / grand (13 €)", "price": 6.5, "status": "check", "reason": "Composition non précisée (granola, yaourt, lait végétal ?)" },
+          { "name": "Chia pudding turmeric agave & fruits (vegan, sans gluten)", "description": null, "price": 6.5, "status": "check", "reason": "Lait végétal non précisé (avoine au café) ; fruits du jour" },
+          { "name": "Yogurt coco granola cup (vegan)", "description": null, "price": 5.5, "status": "no", "reason": "Granola (avoine, fruits à coque en général)" },
+          { "name": "Muffin chocolat (gluten free)", "description": null, "price": 4.5, "status": "check", "reason": "Non indiqué vegan (œuf, lait ?)" },
+          { "name": "Cookie", "description": null, "price": 3, "status": "check", "reason": "Non indiqué vegan (œuf, beurre ?)" },
+          { "name": "Banana bread", "description": null, "price": 5, "status": "no", "reason": "Banane" },
+          { "name": "Dessert vegan du jour", "description": null, "price": 6.5, "status": "check", "reason": "Change chaque jour : demander" },
+          { "name": "Protein Ball", "description": null, "price": 4, "status": "check", "reason": "Souvent fruits à coque, avoine ou beurre de cacahuète" },
+          { "name": "Vegan et gluten free Carrot cake", "description": null, "price": 6.5, "status": "check", "reason": "Noix et zeste d'orange fréquents ; glaçage à vérifier" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal sûr : le veggie stew vegan (12,50 €) est possible avec une sauce sans arachide ni agrumes et des légumes rôtis sans tomate, poivron ni aubergine, à demander. Pancakes vegan adaptables sans banane, si la pâte n'est pas au lait d'avoine.",
+  "researched": "2026-12-04"
+}

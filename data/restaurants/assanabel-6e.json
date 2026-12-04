@@ -1,0 +1,115 @@
+{
+  "id": "assanabel-6e",
+  "name": "Assanabel",
+  "type": "classique",
+  "cuisine": ["Libanaise"],
+  "address": "38 rue Jacob, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": 48.855744,
+  "lng": 2.33371,
+  "summary": "Libanais de Saint-Germain (maison fondée en 1988, seconde adresse à République) : mezzés froids et chauds, assiettes de mezzés avec option vegan, grillades. Beaucoup de mezzés végétaux contiennent citron, tomate ou aubergine.",
+  "tags": ["réservation", "à emporter", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 2056, "url": "https://www.google.com/maps/search/?api=1&query=Assanabel+Paris&query_place_id=ChIJYwAPG9hx5kcRGytaynstvv0", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.assanabelparis.com",
+    "menu": "https://www.assanabelparis.com/menu/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Assanabel+Paris&query_place_id=ChIJYwAPG9hx5kcRGytaynstvv0",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/assanabel-paris-458283",
+    "instagram": "https://www.instagram.com/assanabel/",
+    "reservation": "https://bookings.zenchef.com/results?rid=371155&pid=1001"
+  },
+  "hours": "Tous les jours 12h-14h30 et 19h-23h",
+  "menu": {
+    "source": "https://www.assanabelparis.com/menu/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Mezzés froids",
+        "course": "entrée",
+        "items": [
+          { "name": "Hommos Assanabael", "description": "purée de pois chiche, huile de sésame, citron, persil, ail", "price": 9, "status": "no", "reason": "Citron" },
+          { "name": "Hommos", "description": "purée de pois chiche à l'huile de sésame, huile d'olive", "price": 8.5, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Tabouleh", "description": "persil, blé concassé, tomate, cebette, grenade", "price": 8.5, "status": "no", "reason": "Tomate ; citron dans la recette" },
+          { "name": "Moutabal", "description": "caviar d'aubergines, huile de sésame et citron", "price": 9, "status": "no", "reason": "Aubergine, citron" },
+          { "name": "Labne beltoum", "description": "fromage blanc battu à l'ail, menthe, huile d'olive", "price": 8.5, "status": "no", "reason": "Fromage blanc" },
+          { "name": "Chankliche", "description": "salade de fromage, fines herbes, tomate, huile d'olive", "price": 8.5, "status": "no", "reason": "Fromage, tomate" },
+          { "name": "Warak enab", "description": "feuilles de vigne, riz, tomate, persil, citron", "price": 9, "status": "no", "reason": "Tomate, citron" },
+          { "name": "Loubia", "description": "haricots verts cuits dans un concassé de tomates", "price": 8.5, "status": "no", "reason": "Tomate" },
+          { "name": "Moussaka", "description": "aubergine, pois chiche, poivrons, sauce tomate", "price": 9, "status": "no", "reason": "Aubergine, poivron, tomate" },
+          { "name": "Moujadara", "description": "lentilles, oignons, riz", "price": 8.5, "status": "ok", "reason": null },
+          { "name": "Patata hara", "description": "pomme de terre, ail, coriandre", "price": 8.5, "status": "check", "reason": "Souvent du jus de citron dans la recette" },
+          { "name": "Bastarma", "description": "filet de bœuf séché, épices d'orient", "price": 11, "status": "no", "reason": "Bœuf" },
+          { "name": "Makdousse", "description": "mini aubergines farcies aux noix et marinées", "price": 9, "status": "no", "reason": "Aubergine, noix" },
+          { "name": "Habra naye", "description": "tartare libanais : purée viande crue, sauce à l'ail", "price": 13, "status": "no", "reason": "Viande crue" }
+        ]
+      },
+      {
+        "name": "Mezzés chauds",
+        "course": "entrée",
+        "items": [
+          { "name": "Hommos lahmé", "description": "purée de pois chiche, huile de sésame, émincé de veau", "price": 11, "status": "no", "reason": "Veau ; houmous au citron" },
+          { "name": "Kellage", "description": "pain pita au four farci de halloumi, zaatar et tomate", "price": 10, "status": "no", "reason": "Halloumi, tomate" },
+          { "name": "Arayess", "description": "pain pita au four farci de kafta et pignons de pin", "price": 10, "status": "no", "reason": "Viande" },
+          { "name": "Sambousek jebne", "description": "beignets au fromage de brebis", "price": 9, "status": "no", "reason": "Fromage" },
+          { "name": "Sambousek lahme", "description": "beignets à la viande hachée, pignons de pin", "price": 9, "status": "no", "reason": "Viande" },
+          { "name": "Kebbe krass", "description": "coques de blé concassé farcies de viande hachée, noix et pignons de pin", "price": 9, "status": "no", "reason": "Viande, noix" },
+          { "name": "Fatayer", "description": "beignets aux épinards, pignons de pin, sumak", "price": 9, "status": "check", "reason": "Farce aux épinards souvent au citron" },
+          { "name": "Rekak", "description": "feuilleté croustillant au fromage", "price": 9, "status": "no", "reason": "Fromage" },
+          { "name": "Falafel", "description": "purée de pois chiche, coriandre, oignons, sauce tahina", "price": 9, "status": "adapt", "reason": "Sans sauce tahina (citron)" },
+          { "name": "Foul", "description": "fèves assaisonnées, huile d'olive", "price": 9, "status": "check", "reason": "Assaisonnement souvent au citron" },
+          { "name": "Soujouk", "description": "saucisses libanaises légèrement pimentées", "price": 10, "status": "no", "reason": "Viande" },
+          { "name": "Jawanah beltoum", "description": "ailes de poulet, ail, citron", "price": 9, "status": "no", "reason": "Poulet, citron" },
+          { "name": "Fattete Assanabel", "description": "spécialité maison : aubergine, pain, yaourt, viande", "price": 10, "status": "no", "reason": "Viande, yaourt, aubergine" },
+          { "name": "Kafta boulette", "description": "boulettes de viande hachée, champignons frais, mélasse de grenade, citron", "price": 9, "status": "no", "reason": "Viande, citron" }
+        ]
+      },
+      {
+        "name": "Mezzés à partager (prix par personne, option végétarienne ou vegan possible)",
+        "course": "plat",
+        "items": [
+          { "name": "Mezzés pour 1 personne", "description": "assiette composée de mezzés froids et chauds", "price": 27, "status": "adapt", "reason": "Version vegan à composer : moujadara, falafel sans tahina, etc." },
+          { "name": "Mezzés pour 2 personnes", "description": "suggestion du chef / 7 mezzés à choisir", "price": null, "status": "adapt", "reason": "Choisir les mezzés compatibles (moujadara, falafel sans tahina)" },
+          { "name": "Mezzés pour 3 personnes", "description": "suggestion du chef / 10 mezzés à choisir", "price": null, "status": "adapt", "reason": "Choisir les mezzés compatibles (moujadara, falafel sans tahina)" },
+          { "name": "Mezzés pour 4 personnes", "description": "suggestion du chef / 12 plats à choisir", "price": null, "status": "adapt", "reason": "Choisir les mezzés compatibles (moujadara, falafel sans tahina)" },
+          { "name": "Mezzés pour 5 personnes", "description": "suggestion du chef / 14 mezzés à choisir", "price": null, "status": "adapt", "reason": "Choisir les mezzés compatibles (moujadara, falafel sans tahina)" },
+          { "name": "Mezzés pour 6 personnes", "description": "suggestion du chef / 16 mezzés à choisir", "price": null, "status": "adapt", "reason": "Choisir les mezzés compatibles (moujadara, falafel sans tahina)" }
+        ]
+      },
+      {
+        "name": "Grillades",
+        "course": "plat",
+        "items": [
+          { "name": "Grillades Assanabel", "description": "grillade mixte (brochettes agneau, poulet, kafta)", "price": 25, "status": "no", "reason": "Viande" },
+          { "name": "Lahem mechoui", "description": "brochettes d'agneau grillées", "price": 22, "status": "no", "reason": "Agneau" },
+          { "name": "Kafta mechoui", "description": "viande hachée, oignons, persil", "price": 20, "status": "no", "reason": "Viande" },
+          { "name": "Fatayel djaj", "description": "filets de poulet marinés à la libanaise puis sautés", "price": 22, "status": "no", "reason": "Poulet" },
+          { "name": "Djaj mechoui", "description": "un demi-poulet fermier mariné à la libanaise puis grillé", "price": 18, "status": "no", "reason": "Poulet" },
+          { "name": "Chawarma poulet", "description": "filet de poulet coupé en lamelles, mariné et grillé", "price": 19, "status": "no", "reason": "Poulet" },
+          { "name": "Chawarma veau", "description": "aiguillette de veau coupée en lamelles, marinée et grillée", "price": 21, "status": "no", "reason": "Veau" },
+          { "name": "Chich taouk", "description": "brochettes de blanc de poulet mariné puis grillé", "price": 19, "status": "no", "reason": "Poulet" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Backlawa mixte", "description": "assortiment de pâtisseries libanaises", "price": 8.5, "status": "no", "reason": "Pistaches ou noix, beurre fréquent" },
+          { "name": "Ousmalieh (week-end seulement)", "description": "cheveux d'ange recouvrant un cœur de crème de lait", "price": 9, "status": "no", "reason": "Crème de lait" },
+          { "name": "Knefe (week-end seulement)", "description": "cœur fromager coulant recouvert de semoule", "price": 9, "status": "no", "reason": "Fromage" },
+          { "name": "Plateau de fruits frais", "description": "plateau de fruits frais de saison à partager", "price": 20, "status": "check", "reason": "Fruits non précisés : demander sans agrumes, ananas, kiwi, banane" },
+          { "name": "Mouhalabia", "description": "crème à base de lait, parfumée à la fleur d'oranger", "price": 8, "status": "no", "reason": "Lait" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Repas possible en mezzés : moujadara conforme, falafel sans sauce tahina, et à vérifier patata hara, foul et fatayer (citron fréquent). Demander l'assiette ou le plateau de mezzés en version vegan en excluant houmous, taboulé, moutabal et feuilles de vigne. Prix non affichés sur le site : relevés sur Parisgourmand (non vérifiés), qui donne aussi 27 € ou 29,50 € par personne pour les mezzés à partager.",
+  "researched": "2026-12-04"
+}

@@ -1,0 +1,179 @@
+{
+  "id": "maoz-vegetarian-xavier-privas-5e",
+  "name": "Maoz Vegetarian (Xavier Privas)",
+  "type": "vegetarien",
+  "cuisine": [
+    "Moyen-Orient",
+    "Street food"
+  ],
+  "address": "8 rue Xavier Privas, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de falafels de la chaîne Maoz : pita ou barquette à garnir soi-même au bar à salades et sauces en libre-service, frites, couscous, harira. Un avis signale une boisson au yaourt laitier.",
+  "tags": [
+    "à emporter",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 1171,
+      "url": "https://spinach.guide/venues/maoz-vegetarian-2584/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://spinach.guide/venues/maoz-vegetarian-2584/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Maoz%20Vegetarian+Paris&query_place_id=ChIJE8E07eBx5kcRJubC6xdYcwQ",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours, 11h-minuit (d'après Spinach)",
+  "menu": {
+    "source": "https://spinach.guide/venues/maoz-vegetarian-2584/",
+    "source_kind": "autre",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Falafels",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pita falafel + Salade",
+            "description": null,
+            "price": 8,
+            "status": "adapt",
+            "reason": "Garnir sans houmous, aubergine, tomate, poivron ni sauce au citron"
+          },
+          {
+            "name": "Maoz Falafel",
+            "description": null,
+            "price": null,
+            "status": "adapt",
+            "reason": "Garnir sans houmous, aubergine, tomate, poivron ni sauce au citron"
+          },
+          {
+            "name": "Maoz Falafel Humus",
+            "description": null,
+            "price": 8.5,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Maoz Falafel Aubergine",
+            "description": null,
+            "price": 8.5,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Maoz Falafel Royal",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Houmous (citron) et aubergine, d'après l'autre adresse Maoz"
+          },
+          {
+            "name": "Salade Barquette",
+            "description": "Salad Tray",
+            "price": null,
+            "status": "adapt",
+            "reason": "Composer sans houmous, aubergine, tomate, poivron ni sauce au citron"
+          },
+          {
+            "name": "Petit format",
+            "description": null,
+            "price": 8.5,
+            "status": "check",
+            "reason": "Contenu non précisé sur la source"
+          }
+        ]
+      },
+      {
+        "name": "Formule",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Falafel houmous + Salade bar + Frites + Boisson 33cl",
+            "description": "Pita blanche ou complète",
+            "price": 13.5,
+            "status": "adapt",
+            "reason": "Falafel sans houmous ; frites sans mayonnaise ni ketchup"
+          }
+        ]
+      },
+      {
+        "name": "Plats chauds",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Couscous Végétarien",
+            "description": "Avec légumes (raisins, oignon, pois chiches)",
+            "price": 7,
+            "status": "check",
+            "reason": "Bouillon et légumes non précisés : tomate fréquente"
+          }
+        ]
+      },
+      {
+        "name": "Soupe",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Soupe marocaine (Harira)",
+            "description": "Sur place ou à emporter",
+            "price": 4,
+            "status": "no",
+            "reason": "Harira : tomate dans la recette"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Frites",
+            "description": "Mayonnaise / ketchup",
+            "price": 3.5,
+            "status": "adapt",
+            "reason": "Sans mayonnaise ni ketchup"
+          },
+          {
+            "name": "Boulettes de Falafel",
+            "description": null,
+            "price": 4,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Dessert",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Baklava",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Fruits à coque (pistache, noix) et souvent beurre, miel"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "3 plats principaux adaptables (pita falafel, Maoz Falafel, barquette), à garnir soi-même, plus la formule. Éviter houmous, aubergine, tomate, poivron et sauces (tahini au citron) ; couscous à vérifier (tomate ?). Carte lue sur Spinach, pas de site officiel actif.",
+  "researched": "2026-12-04"
+}

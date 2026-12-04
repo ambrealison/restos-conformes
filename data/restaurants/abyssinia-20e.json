@@ -1,0 +1,78 @@
+{
+  "id": "abyssinia-20e",
+  "name": "Abyssinia",
+  "type": "classique",
+  "cuisine": ["Éthiopienne"],
+  "address": "5 rue Martin Garat, 75020 Paris",
+  "postcode": "75020",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant éthiopien, plats servis sur injera : viandes, poisson et assortiments végétariens. Les plats végétariens (Yetsom Beyaynetou, Shiro Wot) ne sont pas annoncés vegan et leurs recettes ne sont pas détaillées.",
+  "tags": ["réservation"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 878, "url": "https://www.google.com/maps/search/Abyssinia+5+rue+Martin+Garat+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.abyssinia.fr/",
+    "menu": "https://www.abyssinia.fr/plats/",
+    "google_maps": "https://www.google.com/maps/search/Abyssinia+5+rue+Martin+Garat+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://www.abyssinia.fr/reservation/"
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.abyssinia.fr/plats/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Tartare Avocat Tomate", "description": "avocat et tomate, oignons, piment vert et gingembre en dés, huile d'olive", "price": 7, "status": "no", "reason": "Avocat et tomate" },
+          { "name": "Salade Abyssinia", "description": "salade verte, tomate, piment vert, gingembre et oignons", "price": 7, "status": "adapt", "reason": "Sans tomate ; demander l'assaisonnement (citron ?)" },
+          { "name": "Azifa", "description": "purée de pois chiche ou de lentilles", "price": 6, "status": "no", "reason": "Azifa : citron (et souvent moutarde) dans la recette" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Plat Dégustation Végétarien Éthiopien", "description": "prix au déjeuner uniquement, hors week-ends et jours fériés", "price": 12.9, "status": "check", "reason": "Végétarien non dit vegan (beurre ?) ; tomate ou citron possibles" },
+          { "name": "Beyaynetou (Plat dégustation) Déjeuner", "description": "prix au déjeuner uniquement, hors week-ends et jours fériés", "price": 13.5, "status": "no", "reason": "Assortiment avec viandes (poulet, bœuf)" },
+          { "name": "Beyaynetou (Diner)", "description": "assortiment de viandes et de légumes : poulet épicé, ragoût de bœuf épicé, pommes de terre, carottes, lentilles, pois cassés, épinards", "price": 17.9, "status": "no", "reason": "Poulet, bœuf" },
+          { "name": "Yetsom Beyaynetou (Diner)", "description": "plat dégustation végétarien : lentilles, pois cassés, pommes de terre, carottes, haricots verts, épinards", "price": 15.9, "status": "check", "reason": "Végétarien non dit vegan (beurre ?) ; tomate ou citron possibles" },
+          { "name": "Shiro Wot", "description": "ragoût traditionnel éthiopien de petits pois jaunes moulus", "price": 14.9, "status": "check", "reason": "Shiro souvent à la tomate ; beurre possible, à demander" },
+          { "name": "Yassa Wot", "description": "poisson mariné et légèrement épicé", "price": 19.9, "status": "no", "reason": "Poisson" },
+          { "name": "Yebegue Tibs", "description": "grillade d'agneau non épicé", "price": 19.9, "status": "no", "reason": "Agneau" },
+          { "name": "Yawaze Tibs", "description": "grillade de bœuf légèrement épicé", "price": 18.9, "status": "no", "reason": "Bœuf" },
+          { "name": "Doro wot", "description": "poulet mariné cuit dans une sauce relevée au piment rouge, oignons et épices", "price": 16.9, "status": "no", "reason": "Poulet" },
+          { "name": "Gored Gored", "description": "bœuf en petits morceaux, piment rouge, beurre aromatisé aux herbes, cuisson bleue", "price": 18.9, "status": "no", "reason": "Bœuf, beurre" },
+          { "name": "Key Wot", "description": "ragoût de bœuf épicé en sauce relevée", "price": 17.5, "status": "no", "reason": "Bœuf" },
+          { "name": "Kitfo", "description": "tartare de bœuf au couteau, piment, beurre aux herbes, poivre", "price": 18.9, "status": "no", "reason": "Bœuf cru, beurre" },
+          { "name": "Kitfo Abyssinia", "description": "tartare de bœuf au couteau, piment vert, gingembre, oignon", "price": 18.9, "status": "no", "reason": "Bœuf cru" },
+          { "name": "Yebere Tibs", "description": "bœuf en petits morceaux grillé, piment vert, oignons, herbes", "price": 17.5, "status": "no", "reason": "Bœuf" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Glaces", "description": "2 boules de glace, parfums différents", "price": 5, "status": "no", "reason": "Glace au lait en général ; demander s'il y a un sorbet" },
+          { "name": "Baklava", "description": "feuilles de pâte beurrées, cacahuètes finement concassées", "price": 6, "status": "no", "reason": "Beurre, cacahuètes" },
+          { "name": "Salade d'orange", "description": "salade d'orange à la menthe", "price": 6, "status": "no", "reason": "Orange" },
+          { "name": "Banane au chocolat", "description": "banane en rondelles habillée de chocolat", "price": 6, "status": "no", "reason": "Banane" },
+          { "name": "Gâteau au chocolat", "description": "gâteau au chocolat fondant", "price": 6, "status": "no", "reason": "Gâteau : œufs et beurre habituels" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable sûr. Trois plats végétariens à vérifier : plat dégustation végétarien (12,90 € au déjeuner en semaine), Yetsom Beyaynetou (15,90 €) et Shiro Wot (14,90 €). Demander une version de jeûne sans beurre, sans tomate ni citron, et la composition de l'injera.",
+  "researched": "2026-12-04"
+}

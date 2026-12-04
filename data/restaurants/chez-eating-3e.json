@@ -1,0 +1,31 @@
+{
+  "id": "chez-eating-3e",
+  "name": "Chez Eating",
+  "type": "vegetarien",
+  "cuisine": ["Asiatique"],
+  "address": "45 rue Volta, 75003 Paris",
+  "postcode": "75003",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petite cantine végétarienne taïwanaise tenue par sa cheffe, avec des plats vegan signalés. Carte courte qui change chaque semaine (plateau façon bento : riz, légumes, pickles et plat), publiée seulement sur Instagram.",
+  "tags": ["à emporter"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 5.0, "scale": 5, "count": 385, "url": "https://www.google.com/maps/search/Chez+Eating+45+rue+Volta+75003+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Chez%20Eating+Paris&query_place_id=ChIJS7juq3dv5kcRnPpYcboCQp8",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/chez_eating/",
+    "reservation": null
+  },
+  "hours": "Mar-jeu 12h-15h, ven-sam 12h-15h et 19h-21h30, fermé dimanche et lundi (Spinach ; Le Marais Mood donne d'autres jours en avril 2026)",
+  "menu": null,
+  "verdict": "Carte introuvable en texte (Instagram seulement, change chaque semaine). Plats cités en 2026 : curry rouge thaï, bibimbap, soupe de rouleaux au tofu, pâtisserie au tofu, eryngii frits ; plusieurs sont au tofu, demander chaque jour un plat vegan sans soja.",
+  "researched": "2026-12-04"
+}

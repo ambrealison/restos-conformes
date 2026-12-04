@@ -1,0 +1,104 @@
+{
+  "id": "hebe-5e",
+  "name": "Hébé",
+  "type": "classique",
+  "cuisine": ["Bistronomie", "Française"],
+  "address": "15 rue Frédéric Sauton, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bistronomie à partager (cheffe Sarah Edouard), menus dégustation composés à la carte et un menu végétarien ou vegan à 65 €. Un plat et un dessert vegan sur la carte, liste des allergènes en ligne.",
+  "tags": ["ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.6, "scale": 5, "count": 1659, "url": "https://rankeat.fr/restaurants/hebe-restaurant-paris-paris", "checked": "2026-12-04" },
+    { "platform": "Gault&Millau", "score": 12, "scale": 20, "count": null, "url": "https://fr.gaultmillau.com/fr/restaurants/hebe-restaurant", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.heberestaurant.com",
+    "menu": "https://www.heberestaurant.com/wp-content/uploads/2026/10/menu-hebe-23-octobre-2026.pdf",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/heberestaurant/",
+    "reservation": null
+  },
+  "hours": "Tous les jours 12h-14h et 19h-23h, fermé le lundi midi (site)",
+  "menu": {
+    "source": "https://www.heberestaurant.com/wp-content/uploads/2026/10/menu-hebe-23-octobre-2026.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          { "name": "Menu végétarien ou végan individuel", "description": "1 entrée vég + 1 plat vég + 1 accompagnement + 1 dessert ou fromage", "price": 65, "status": "check", "reason": "Entrée vegan à la tomate (exclue) : demander une autre entrée" },
+          { "name": "Menu Gourmet individuel", "description": "1 entrée + 1 plat + 1 dessert ou 1 fromage", "price": 71, "status": "no", "reason": "Aucune entrée compatible à la carte" },
+          { "name": "Menu dégustation pour 2 personnes", "description": "6 services à partager (77 € par personne), toute la table passe au menu", "price": 154, "status": "no", "reason": "Trop peu de plats compatibles pour le composer" },
+          { "name": "Menu dégustation pour 3 personnes", "description": "9 ou 10 services à partager (77 € par personne), toute la table passe au menu", "price": 231, "status": "no", "reason": "Trop peu de plats compatibles pour le composer" }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Tomate (vegan)", "description": "à l'ancienne grillée, ail, huile de menthe, pistache, granité d'arak, eau de tomate anisée", "price": 19, "status": "no", "reason": "Tomate, pistache" },
+          { "name": "Cèpes (végétarien)", "description": "en velouté, shiitakés au gingembre, crème montée à la tonka, sarrasin", "price": 25, "status": "no", "reason": "Crème (lait)" },
+          { "name": "Noix de Saint-Jacques", "description": "nacrées, aji amarillo, Granny Smith, huile de piment rouge, maïs", "price": 25, "status": "no", "reason": "Saint-Jacques" },
+          { "name": "Veau", "description": "comme un vitello tonnato, haddock, oignons nouveaux, pickles d'ail, câpres à queue, cébette thaï", "price": 23, "status": "no", "reason": "Veau, poisson" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Céleri (vegan)", "description": "en ravioles, truffe, consommé au kombu royal, pickles de shimeji", "price": 27, "status": "adapt", "reason": "Soja dans un élément retirable (allergènes) : demander lequel" },
+          { "name": "Gnocchis (végétarien)", "description": "snackés, haricots verts, chou-fleur en pickles, crème d'ail confit, crème d'ail noir au gingembre", "price": 28, "status": "no", "reason": "Œufs et lait (liste des allergènes)" },
+          { "name": "Maigre", "description": "à la plancha, guacamole de brocoli, tartare d'algues et huîtres, fumet à la carambole, romanesco en pickles", "price": 42, "status": "no", "reason": "Poisson, huîtres" },
+          { "name": "Cabillaud", "description": "rôti et laqué à la mélasse de grenade, salsa verde au kiwi, jalapenos, épinard", "price": 44, "status": "no", "reason": "Poisson" },
+          { "name": "Poulpe", "description": "grillé, piperade, patate douce, sablé olives noires, jus de poulpe à la gallega", "price": 47, "status": "no", "reason": "Poulpe" },
+          { "name": "Suprême de volaille", "description": "fermière label rouge rôti, sauce chien, condiment au tamarin, riz croustillant au colombo", "price": 38, "status": "no", "reason": "Volaille" },
+          { "name": "Pluma de porc ibérique", "description": "grillée, aubergine, condiment thaï au concombre, miso, jus de viande à la citronnelle et kombawa", "price": 42, "status": "no", "reason": "Porc" },
+          { "name": "Bavette de bœuf", "description": "Black Angus, pak choï braisé, menthe, espuma paloise, jus corsé", "price": 46, "status": "no", "reason": "Bœuf" }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Aubergine grillée", "description": "avec miso, roquette, sésame noir et grenade", "price": 6, "status": "no", "reason": "Aubergine, miso (soja)" },
+          { "name": "Pommes de terre grenaille", "description": "rôties et beurre persillade", "price": 6, "status": "adapt", "reason": "Sans beurre persillade" },
+          { "name": "Mesclun", "description": "avec vinaigrette thaï, pickles de graines de moutarde et oignons frits", "price": 6, "status": "adapt", "reason": "Sans vinaigrette thaï (poisson) ni pickles de moutarde" }
+        ]
+      },
+      {
+        "name": "Desserts et fromage",
+        "course": "dessert",
+        "items": [
+          { "name": "Avocat", "description": "crémeux, espuma de lait fermenté à l'eau de rose, sablé à la pistache, vinaigrette huile d'olive et miel", "price": 17, "status": "no", "reason": "Avocat, lait, pistache, miel" },
+          { "name": "Chocolat", "description": "en ganache à la cardamome, financier, cacahuètes caramélisées et en glace", "price": 17, "status": "no", "reason": "Œufs, lait, cacahuètes" },
+          { "name": "Blanc-manger coco (vegan)", "description": "avec génoise aux amandes, ananas flambé aux baies de Timut et citron vert, sorbet coco", "price": 17, "status": "adapt", "reason": "Sans génoise (amande, soja) ni ananas au citron vert" },
+          { "name": "Duo de fromages", "description": "Pélardon et tomme au fenugrec, compotée de figues au balsamique et miel à l'estragon", "price": 20, "status": "no", "reason": "Fromage, miel" }
+        ]
+      },
+      {
+        "name": "Menu midi (mardi au samedi, carte du 13 octobre)",
+        "course": "formule",
+        "items": [
+          { "name": "Entrée + plat ou plat + dessert", "description": null, "price": 28, "status": "no", "reason": "Aucune entrée ni plat végétal" },
+          { "name": "Entrée + plat + dessert", "description": null, "price": 35, "status": "no", "reason": "Aucune entrée ni plat végétal" },
+          { "name": "Oeuf parfait, champignons de Paris, lard grillé, émulsion au pain grillé", "description": "entrée", "price": null, "status": "no", "reason": "Œuf, lard" },
+          { "name": "Échine de porc, ketchup de betterave, courge rôtie", "description": "plat au choix", "price": null, "status": "no", "reason": "Porc" },
+          { "name": "Lieu noir grillé, risotto au panais, beurre blanc fumé", "description": "plat au choix", "price": null, "status": "no", "reason": "Poisson, beurre" },
+          { "name": "Poire pochée au gingembre, crumble de cacao, glace au sésame noir", "description": "dessert", "price": null, "status": "check", "reason": "Crumble (beurre ?) et glace (lait ?) à vérifier" }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable : Céleri en ravioles (vegan), en retirant l'élément au soja signalé par la liste des allergènes. Dessert blanc-manger coco sans génoise ni ananas ; accompagnements grenaille sans beurre ou mesclun nu. L'entrée vegan est à la tomate : demander une alternative pour le menu vegan à 65 €. La page web montre aussi une entrée Chou-fleur (citron confit) et un potimarron (féta, miel) absents du PDF du 23 octobre.",
+  "researched": "2026-12-04"
+}

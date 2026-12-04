@@ -1,0 +1,133 @@
+{
+  "id": "gourou-11e",
+  "name": "Gourou",
+  "type": "classique",
+  "cuisine": ["Indienne", "Street food"],
+  "address": "42 rue Léon Frot, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": 48.8557339,
+  "lng": 2.3868329,
+  "summary": "Restaurant indien (chaat, tandoor, biryanis, currys) ouvert à l'automne 2025, qui sert aussi poulet et paneer. Plusieurs plats sans viande, mais aucun n'est marqué vegan et beaucoup contiennent yaourt, graines de moutarde, citron vert ou amandes et pistaches.",
+  "tags": ["réservation", "à emporter", "ouvert le lundi", "ouvert le dimanche"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 9862, "url": "https://www.google.com/maps/place/Gourou/@48.8557339,2.3868329,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66d007241da1b:0xf71bc538a396b409!8m2!3d48.8557339!4d2.3868329!16s%2Fg%2F11xp62ckrh", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.gourouindianfood.fr",
+    "menu": "https://gouroucharonne.zelty-order.fr/restaurants/8841",
+    "google_maps": "https://www.google.com/maps/place/Gourou/@48.8557339,2.3868329,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66d007241da1b:0xf71bc538a396b409!8m2!3d48.8557339!4d2.3868329!16s%2Fg%2F11xp62ckrh",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/gourou_indianfoodco",
+    "reservation": null
+  },
+  "hours": "Lun-ven, 12h-14h30 et 18h30-22h30 ; sam-dim, 12h-22h30",
+  "menu": {
+    "source": "https://gouroucharonne.zelty-order.fr/restaurants/8841",
+    "source_kind": "autre",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Lunch",
+        "course": "plat",
+        "items": [
+          { "name": "BOL DU JOUR VEGE", "description": "riz, dal, salad, curry, chaat, chutney, selon les envies du chef, plat végétarien", "price": 15, "status": "check", "reason": "Composé au jour le jour : yaourt, ghee, tomate ou moutarde fréquents" },
+          { "name": "BOL DU JOUR POULET", "description": "riz, dal, salad, curry, chaat, chutney, selon les envies du chef", "price": 15, "status": "no", "reason": "Poulet" }
+        ]
+      },
+      {
+        "name": "Chaat",
+        "course": "entrée",
+        "items": [
+          { "name": "PAKORA DE COURGE", "description": "beignets de courge butternut à la farine de pois chiche, chutney coriandre-coco", "price": 6, "status": "check", "reason": "Chutney coriandre-coco : citron ou graines de moutarde fréquents" },
+          { "name": "MASALA VADAI", "description": "falafels de lentilles corail, raïta", "price": 7, "status": "adapt", "reason": "Sans raïta (yaourt)" },
+          { "name": "ALOO SAMOSSAS", "description": "deux samossas aux légumes rôtis, graines de moutarde, chutney mangue-gingembre", "price": 6, "status": "no", "reason": "Graines de moutarde dans la farce" },
+          { "name": "CHICKEN SAMOSSAS", "description": "deux samossas au poulet tikka, pomme de terre et oignons, chutney tamarin", "price": 7, "status": "no", "reason": "Poulet" },
+          { "name": "VADA PAU", "description": "brioche farcie d'une boulette de pomme de terre en tempura de pois chiches, chutneys, pickles de piment", "price": 8, "status": "no", "reason": "Brioche (beurre, œufs habituels) ; farce souvent aux graines de moutarde" }
+        ]
+      },
+      {
+        "name": "Salads",
+        "course": "entrée",
+        "items": [
+          { "name": "CHANAS CHAAT", "description": "pois chiches, concombre, vermicelles, grenade, sauce yaourt", "price": 7, "status": "adapt", "reason": "Sans sauce yaourt ; citron fréquent dans le chaat, à demander" },
+          { "name": "BHEL PURI", "description": "riz soufflé, carottes, mangue verte, oignons rouges, cacahuètes, menthe", "price": 8, "status": "adapt", "reason": "Sans cacahuètes ; citron fréquent dans le bhel, à demander" }
+        ]
+      },
+      {
+        "name": "Tandoor",
+        "course": "entrée",
+        "items": [
+          { "name": "GOBI TIKKA", "description": "chou-fleur mariné au yaourt et épices tikka", "price": 8, "status": "no", "reason": "Marinade au yaourt" },
+          { "name": "TANDOORI SQUASH", "description": "courge butternut marinée aux épices tandoori", "price": 8, "status": "check", "reason": "Marinade tandoori souvent au yaourt et au citron" },
+          { "name": "POULET TIKKA", "description": "haut de cuisse de poulet mariné au yaourt et épices tikka", "price": 11, "status": "no", "reason": "Poulet, yaourt" }
+        ]
+      },
+      {
+        "name": "Biryani",
+        "course": "plat",
+        "items": [
+          { "name": "BIRYANI LÉGUMES RÔTIS", "description": "riz basmati sauté aux oignons frits, graines de moutarde, herbes fraîches, citron vert, noix de cajou et raïta, légumes rôtis", "price": 15, "status": "no", "reason": "Graines de moutarde et citron vert dans le riz ; raïta (yaourt)" },
+          { "name": "BIRYANI PANEER GRILLÉ", "description": "riz basmati sauté aux oignons frits, graines de moutarde, herbes fraîches, citron vert, noix de cajou et raïta, paneer", "price": 16, "status": "no", "reason": "Paneer (fromage) ; moutarde, citron vert" },
+          { "name": "BIRYANI POULET GRILLÉ", "description": "riz basmati sauté aux oignons frits, graines de moutarde, herbes fraîches, citron vert, noix de cajou et raïta, poulet grillé", "price": 18, "status": "no", "reason": "Poulet" }
+        ]
+      },
+      {
+        "name": "Curry",
+        "course": "plat",
+        "items": [
+          { "name": "PALAK PANEER", "description": "fromage frais maison grillé, sauce crémeuse aux épinards frais, moutarde, chips d'échalote", "price": 15, "status": "no", "reason": "Paneer (fromage), moutarde" },
+          { "name": "BUTTER CHICKEN", "description": "poulet grillé au four tandoor, mijoté dans une sauce crémeuse à la tomate, amandes et cajous", "price": 14, "status": "no", "reason": "Poulet, sauce tomate, amandes" },
+          { "name": "CHANAS CURRY", "description": "curry de pois chiches, courges et oignons rôtis au tandoor, chips d'oignon, cajous, coriandre", "price": 14, "status": "check", "reason": "Curry de pois chiches souvent à la tomate ; crème ou ghee possibles" },
+          { "name": "DAL PALAK TADKA", "description": "curry de lentilles corail au lait de coco, épinards frais, oignons, noix de cajou, huile épicée", "price": 14, "status": "check", "reason": "Tadka souvent aux graines de moutarde ; tomate possible dans le dal" },
+          { "name": "MURGH KORMA", "description": "poulet grillé au four tandoor, sauce crémeuse au curcuma, amandes et pistaches", "price": 14, "status": "no", "reason": "Poulet, amandes, pistaches" },
+          { "name": "PANEER KORMA", "description": "fromage frais maison grillé, sauce crémeuse au curcuma, amandes et pistaches", "price": 15, "status": "no", "reason": "Paneer (fromage), amandes, pistaches" },
+          { "name": "GOBI BUTTER", "description": "chou-fleur grillé au four tandoor, sauce crémeuse à la tomate, amandes et cajous", "price": 14, "status": "no", "reason": "Sauce tomate crémeuse, amandes" }
+        ]
+      },
+      {
+        "name": "Naans & Bread",
+        "course": "accompagnement",
+        "items": [
+          { "name": "NAAN NATURE", "description": null, "price": 2.5, "status": "no", "reason": "Pâte à naan habituellement au yaourt ou au lait" },
+          { "name": "GARLIC NAAN", "description": null, "price": 3, "status": "no", "reason": "Pâte à naan habituellement au yaourt ou au lait" },
+          { "name": "CHEESE NAAN", "description": null, "price": 3.5, "status": "no", "reason": "Fromage" },
+          { "name": "GARLIC CHEESE NAAN", "description": null, "price": 4, "status": "no", "reason": "Fromage" },
+          { "name": "LADI PAV", "description": "brioche maison", "price": 3, "status": "no", "reason": "Brioche (beurre, œufs habituels)" }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          { "name": "PULAO RICE", "description": "riz pilaf aux épices, cajous, amandes et pistaches", "price": 2.5, "status": "no", "reason": "Amandes et pistaches" },
+          { "name": "SAAG", "description": "épinards sautés au fromage frais", "price": 6, "status": "no", "reason": "Fromage frais" },
+          { "name": "DAL COCO", "description": "curry de lentilles corail mijoté au lait de coco, chips d'échalote", "price": 5, "status": "check", "reason": "Dal : tomate, ghee ou graines de moutarde fréquents" },
+          { "name": "KACHUMBER RAITA", "description": "yaourt au concombre, ail, menthe et coriandre", "price": 4, "status": "no", "reason": "Yaourt" }
+        ]
+      },
+      {
+        "name": "Chutneys",
+        "course": "accompagnement",
+        "items": [
+          { "name": "3 CHUTNEYS", "description": "trois chutneys au choix", "price": 3, "status": "check", "reason": "Chutneys au choix : citron ou moutarde fréquents, à demander" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "GULAB JAMUM", "description": "beignets au sirop de rose et citron vert", "price": 6, "status": "no", "reason": "Pâte au lait habituelle ; sirop au citron vert" },
+          { "name": "HOLI CUSTARD", "description": "crème caramel infusée à la vanille et cardamome noire", "price": 6, "status": "no", "reason": "Crème caramel (lait, œufs)" },
+          { "name": "MOA AU CHOCOLAT", "description": "mousse au chocolat, riz soufflé caramélisé, coco râpée", "price": 8, "status": "check", "reason": "Mousse au chocolat souvent aux œufs ou à la crème, à demander" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable sûr : le bol du jour végé, le Chanas Curry et le Dal Palak Tadka sont à vérifier (tomate, crème ou ghee, graines de moutarde). En entrée : Masala Vadai sans raïta, Bhel Puri sans cacahuètes. Éviter naans, biryanis et riz pulao.",
+  "researched": "2026-12-04"
+}

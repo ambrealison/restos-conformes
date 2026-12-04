@@ -1,0 +1,31 @@
+{
+  "id": "on-partage-cantine-cafeinee-11e",
+  "name": "On Partage - Cantine Caféinée",
+  "type": "vegetarien",
+  "cuisine": ["Cantine healthy", "Brunch"],
+  "address": "137 bis rue de Charonne, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine-café végétarienne, bio et de saison (petit-déjeuner, déjeuner, goûter, brunch le week-end), carte souvent renouvelée. Part vegan non confirmée : crème, fromage et œuf fréquents selon les avis.",
+  "tags": ["brunch"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 459, "url": "https://www.google.com/maps/search/On+Partage+Cantine+Caf%C3%A9in%C3%A9e+137+bis+rue+de+Charonne", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/On+Partage+Cantine+Caf%C3%A9in%C3%A9e+137+bis+rue+de+Charonne",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/onpartage/",
+    "reservation": null
+  },
+  "hours": "Mar-sam 9h-17h (Newtable)",
+  "menu": null,
+  "verdict": "Carte introuvable en texte (publiée sur Instagram) : aucun plat vérifiable. Le plat du jour végétarien contient souvent œuf, crème ou fromage selon les avis : demander s'il existe une option vegan ce jour-là.",
+  "researched": "2026-12-04"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "fief-fait-ici-en-france-11e",
+  "name": "FIEF (Fait Ici En France)",
+  "type": "classique",
+  "cuisine": ["Gastronomique", "Française"],
+  "address": "44 rue de la Folie-Méricourt, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant gastronomique étoilé (selon HappyCow) qui ne sert que des produits de France métropolitaine, en menus imposés en 5 temps le soir en semaine. Le menu « Amour Végétal » est décrit comme entièrement vegan dans des avis HappyCow de 2026, mais le site ne détaille pas les plats.",
+  "tags": ["réservation", "gastronomique"],
+  "price_level": "€€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 1366, "url": "https://www.google.com/maps/search/FIEF+44+rue+de+la+Folie-M%C3%A9ricourt+Paris", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 4, "scale": 5, "count": 13, "url": "https://www.happycow.net/reviews/fief-paris-196752", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://fiefrestaurant.fr",
+    "menu": "https://fiefrestaurant.fr/fr/produits/menu-et-carte/menu-et-carte",
+    "google_maps": "https://www.google.com/maps/search/FIEF+44+rue+de+la+Folie-M%C3%A9ricourt+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/fief-paris-196752",
+    "instagram": "https://www.instagram.com/fiefrestaurant",
+    "reservation": "https://fiefrestaurant.fr/fr/reservations"
+  },
+  "hours": "Lun-ven, 19h-21h45",
+  "menu": {
+    "source": "https://fiefrestaurant.fr/fr/produits/menu-et-carte/menu-et-carte",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          { "name": "Menu Amour Végétal en 5 temps", "description": "accords 3 verres en option : 30 € sans alcool, 50 € ou 90 € avec vins", "price": 95, "status": "check", "reason": "Plats non publiés ; vegan selon avis HappyCow, signaler les exclusions" },
+          { "name": "Menu Omnivore Conscient en 5 temps", "description": null, "price": 110, "status": "no", "reason": "Menu omnivore (produits animaux)" },
+          { "name": "Grand menu dégustation au comptoir d'hôtes", "description": "service à 20h", "price": 170, "status": "check", "reason": "Plats non publiés ; version végétale non annoncée" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat confirmé : seul le Menu Amour Végétal (95 €) est possible, et ses plats changent sans être publiés. À la réservation, confirmer qu'il est vegan et signaler soja, agrumes, fruits à coque (pistache, noisette, noix, amande), tomate, asperge, etc.",
+  "researched": "2026-12-04"
+}

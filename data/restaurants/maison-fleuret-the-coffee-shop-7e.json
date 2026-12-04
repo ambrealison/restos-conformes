@@ -1,0 +1,31 @@
+{
+  "id": "maison-fleuret-the-coffee-shop-7e",
+  "name": "Maison Fleuret (The Coffee Shop)",
+  "type": "vegetarien",
+  "cuisine": ["Brunch", "Cantine healthy"],
+  "address": "30 rue des Saints-Pères, 75007 Paris",
+  "postcode": "75007",
+  "city": "Paris",
+  "lat": 48.855446,
+  "lng": 2.330832,
+  "summary": "Coffee shop d'une école de pâtisserie, installé dans une ancienne librairie de Saint-Germain. Carte de saison à tendance végétarienne, préparée sur place, avec quelques plats vegan selon les clients.",
+  "tags": ["ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 233, "url": "https://www.google.com/maps/search/?api=1&query=Maison%20Fleuret%20Ateliers%20Parisiens+Paris&query_place_id=ChIJ3UFLtzBx5kcRCvNDCnLS2Ss", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://maisonfleuret.fr/fr/pages/the-coffee-shop",
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Maison%20Fleuret%20Ateliers%20Parisiens+Paris&query_place_id=ChIJ3UFLtzBx5kcRCvNDCnLS2Ss",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/maison-fleuret-paris-410682",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 9h-18h30, dim 9h30-18h30 (site) ; sans réservation",
+  "menu": null,
+  "verdict": "Carte introuvable : le site dit seulement qu'elle change avec les saisons, sans liste de plats. Les clients citent un bowl de sarrasin, un chia pudding et une nice cream à la banane (exclue) ; Time Out (2024) donne des plats chauds de 14 à 20 €. Demander sur place le plat vegan du jour et le lait végétal utilisé (avoine ou amande fréquents).",
+  "researched": "2026-12-04"
+}

@@ -1,0 +1,220 @@
+[
+  {
+    "name": "Graines du Jour",
+    "address": "110 rue Mouffetard, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://www.grainesdujour.fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Café vegan japonais centré sur le tofu (soja omniprésent) et les desserts vegan. Fermé le mardi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 520 avis) ; listé 100 % vegan par Plantspack.",
+    "sources": [
+      "https://spinach.guide/venues/graines-du-jour-2945/",
+      "https://www.plantspack.com/vegan-places/france/paris"
+    ],
+    "zone": "zone-a",
+    "id": "graines-du-jour-5e",
+    "done": false
+  },
+  {
+    "name": "Café L'îlebrairie & Co",
+    "address": "5 rue de Condé, 75006 Paris",
+    "postcode": "75006",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Café-librairie taïwanais végétarien, nouilles vegan. Fermé le lundi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 664 avis), Instagram listé.",
+    "sources": [
+      "https://spinach.guide/venues/cafe-l-ilebrairie-co-3578/"
+    ],
+    "zone": "zone-a",
+    "id": "cafe-l-ilebrairie-et-co-6e",
+    "done": false
+  },
+  {
+    "name": "Maison Fleuret (The Coffee Shop)",
+    "address": "30 rue des Saints-Pères, 75007 Paris",
+    "postcode": "75007",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://maisonfleuret.fr/fr/pages/the-coffee-shop",
+    "happycow": "https://www.happycow.net/reviews/maison-fleuret-paris-410682",
+    "menu_hint": null,
+    "why": "Café végétarien dans une ancienne librairie : bowl de sarrasin, déjeuner vegan, plats chauds 14-20 € (Time Out).",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 233 avis), ouvert tous les jours.",
+    "sources": [
+      "https://spinach.guide/venues/maison-fleuret-3414/",
+      "https://parisjetaime.com/restaurant/maison-fleuret-the-coffee-shop-p4167",
+      "https://www.timeout.fr/paris/restaurants/maison-fleuret"
+    ],
+    "zone": "zone-a",
+    "id": "maison-fleuret-the-coffee-shop-7e",
+    "done": false
+  },
+  {
+    "name": "Arpège",
+    "address": "84 rue de Varenne, 75007 Paris",
+    "postcode": "75007",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.alain-passard.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Trois étoiles d'Alain Passard, sans viande ni poisson depuis l'été 2025, seul le miel de ses ruches reste (The Infatuation). Gault&Millau affiche encore des plats poisson et volaille : contradiction à lever. Très cher.",
+    "open_check": "The Infatuation du 06/08/2026 et Gault&Millau 2026 ; fiche Spinach sans mention de fermeture (Google 4,6, 2 800 avis), fermé le week-end.",
+    "sources": [
+      "https://www.theinfatuation.com/paris/reviews/arpege",
+      "https://fr.gaultmillau.com/en/restaurants/l-arpege",
+      "https://spinach.guide/venues/arpege-2666/"
+    ],
+    "zone": "zone-a",
+    "id": "arpege-7e",
+    "done": false
+  },
+  {
+    "name": "Didon",
+    "address": "8 rue du Dragon, 75006 Paris",
+    "postcode": "75006",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "http://didonrestaurant.com",
+    "happycow": "https://www.happycow.net/reviews/didon-paris-405853",
+    "menu_hint": "https://spinach.guide/venues/didon-3356/",
+    "why": "Bistronomie au feu de bois aux accents libanais ; toujours une entrée, un plat et un dessert vegan signalés (HappyCow). Carte vue au 13/10 : artichaut confit et grillé (vegan sur demande), poire caramélisée au chou-fleur ; le plat tomate-ananas est exclu.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 1 235 avis).",
+    "sources": [
+      "https://spinach.guide/venues/didon-3356/",
+      "https://fr.gaultmillau.com/en/restaurants/didon-"
+    ],
+    "zone": "zone-a",
+    "id": "didon-6e",
+    "done": false
+  },
+  {
+    "name": "Hébé",
+    "address": "15 rue Frédéric Sauton, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": "https://fr.gaultmillau.com/fr/restaurants/hebe-restaurant",
+    "why": "Franco-méditerranéen (carte signée Michel Portos) ; Gault&Millau 2026 dit le dessert et « plusieurs plats de la carte » vegan, sans les nommer ; la carte imprimée cite une tatin de pomme à la crème de cajou.",
+    "open_check": "Critique Gault&Millau 2026 (12/20) ; Tripadvisor 4,7 (1 427 avis, via Tripaligner) ; note Google non vue.",
+    "sources": [
+      "https://fr.gaultmillau.com/fr/restaurants/hebe-restaurant",
+      "https://tripaligner.com/countries/france-18/destinations/paris-3865/places/hebe-15147797"
+    ],
+    "zone": "zone-a",
+    "id": "hebe-5e",
+    "done": false
+  },
+  {
+    "name": "Assanabel",
+    "address": "38 rue Jacob, 75006 Paris",
+    "postcode": "75006",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://www.assanabelparis.com",
+    "happycow": "https://www.happycow.net/reviews/assanabel-paris-458283",
+    "menu_hint": null,
+    "why": "Libanais chic ; mezze vegan cités par HappyCow : houmous, taboulé, moutabal, feuilles de vigne, moujadara, falafel ; l'équipe compose un plateau vegan (Spinach). Beaucoup de mezze au citron : à trier.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 2 056 avis), ouvert tous les jours midi et soir.",
+    "sources": [
+      "https://spinach.guide/venues/assanabel-3610/"
+    ],
+    "zone": "zone-a",
+    "id": "assanabel-6e",
+    "done": false
+  },
+  {
+    "name": "Chez Le Libanais",
+    "address": "35 rue Saint-André-des-Arts, 75006 Paris",
+    "postcode": "75006",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Street food libanaise, 5 à 10 plats vegan selon Spinach : foul (fèves, huile d'olive, menthe), sandwich makali (légumes grillés et marinés), falafel saj. Spinach rattache aussi « Crêperie Chez Germain » (33 rue Saint-André-des-Arts) à la même enseigne.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,4, 2 753 avis).",
+    "sources": [
+      "https://spinach.guide/venues/chez-le-libanais-2615/",
+      "https://spinach.guide/venues/creperie-chez-germain-2807/"
+    ],
+    "zone": "zone-a",
+    "id": "chez-le-libanais-6e",
+    "done": false
+  },
+  {
+    "name": "Rani Mahal",
+    "address": "9 rue Saint-Augustin, 75002 Paris",
+    "postcode": "75002",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Indien du Nord, 3 à 5 currys vegan selon Spinach ; carte non lue : tomate et ghee à vérifier.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 786 avis), fermé le dimanche.",
+    "sources": [
+      "https://spinach.guide/venues/rani-mahal-2589/"
+    ],
+    "zone": "zone-a",
+    "id": "rani-mahal-2e",
+    "done": false
+  },
+  {
+    "name": "Joon",
+    "address": "13 rue Commines, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://restaurantjoon.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Népalais : momos, thukpa, tofu tarkari, 3 à 5 plats vegan sur demande selon Spinach. Carte non lue.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 1 238 avis), ouvert tous les jours.",
+    "sources": [
+      "https://spinach.guide/venues/joon-3582/"
+    ],
+    "zone": "zone-a",
+    "id": "joon-3e",
+    "done": false
+  },
+  {
+    "name": "Godjo",
+    "address": "8 rue de l'École Polytechnique, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "http://www.godjo.com",
+    "happycow": "https://www.happycow.net/reviews/godjo-paris-22092",
+    "menu_hint": null,
+    "why": "Seul éthiopien trouvé dans la zone : assiette végétarienne (ye tsom) sur injera, lentilles et légumes. Prudence : Spinach juge les options vegan faibles, beurre incertain, poisson signalé une fois dans un plat végétarien.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,4, 1 067 avis) ; article Sortiraparis récent sur le restaurant.",
+    "sources": [
+      "https://spinach.guide/venues/restaurant-godjo-2598/",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/357124-godjo-the-ethiopian-restaurant-for-sharing-a-meal-in-the-latin-quarter"
+    ],
+    "zone": "zone-a",
+    "id": "godjo-5e",
+    "done": false
+  }
+]

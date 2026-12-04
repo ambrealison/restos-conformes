@@ -1,0 +1,229 @@
+[
+  {
+    "name": "Season Square",
+    "address": "3 rue Louise Weiss, 75013 Paris",
+    "postcode": "75013",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://season-square.com",
+    "happycow": "https://www.happycow.net/reviews/season-square-paris-83791",
+    "menu_hint": null,
+    "why": "Cantine 100 % vegan depuis 2016 : soupes du jour, burgers et frites, croquettes de pomme de terre, pâtes, bowls riz complet ou quinoa. Midi seulement (lun-sam 12h-14h30) selon HappyCow.",
+    "open_check": "Google Maps : fiche active, horaires affichés, 4,7/5 (757 avis). HappyCow : fiche mise à jour par le restaurant le 13/07/2026, avis du 22/09/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/season-square-paris-83791",
+      "https://www.google.com/maps/search/Season+Square+3+rue+Louise+Weiss+75013+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://www.sortiraparis.com/hotel-restaurant/restaurant/guides/149812-restaurants-vegan-vegetaliens-paris"
+    ],
+    "zone": "zone-d",
+    "id": "season-square-13e",
+    "done": false
+  },
+  {
+    "name": "Le Chat-Rivari Café",
+    "address": "40 boulevard Auguste Blanqui, 75013 Paris",
+    "postcode": "75013",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://catcafeparis.fr",
+    "happycow": "https://www.happycow.net/reviews/chat-rivari-cafe-paris-476068",
+    "menu_hint": null,
+    "why": "Bar à chats 100 % vegan (chats à l'adoption avec un refuge) : boissons, cookies, muffins et tartes salées. Mer-dim 12h-19h, temps sur place limité à environ 1 h (HappyCow). Offre salée réduite.",
+    "open_check": "Google Maps : horaires affichés, 4,6/5 (278 avis), avis d'il y a 3 semaines. HappyCow : avis du 25/11/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/chat-rivari-cafe-paris-476068",
+      "https://www.google.com/maps/search/Chat-Rivari+Cafe+40+boulevard+Auguste+Blanqui+75013+Paris"
+    ],
+    "zone": "zone-d",
+    "id": "le-chat-rivari-cafe-13e",
+    "done": false
+  },
+  {
+    "name": "Buja Végétarien",
+    "address": "19 rue du Père Guérin, 75013 Paris",
+    "postcode": "75013",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://buja-restaurant.eatbu.com",
+    "happycow": "https://www.happycow.net/reviews/buja-vegetarien-paris-209891",
+    "menu_hint": null,
+    "why": "Asiatique végétarien, chef thaï : currys au lait de coco, nouilles sautées, salades, quelques plats vietnamiens (bo bun, nems). Cuisine thaïe : arachide, citron vert et soja fréquents, à vérifier.",
+    "open_check": "Google Maps : ouvert, 4,8/5 (724 avis), réservation TheFork. HappyCow : avis du 13/09/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/buja-vegetarien-paris-209891",
+      "https://www.google.com/maps/search/Buja+Vegetarien+19+rue+du+Pere+Guerin+75013+Paris",
+      "https://www.eat-list.fr/paris-13-75013/restaurant-vegetarien-91"
+    ],
+    "zone": "zone-d",
+    "id": "buja-vegetarien-13e",
+    "done": false
+  },
+  {
+    "name": "Bếp Việt",
+    "address": "14 rue Caillaux, 75013 Paris",
+    "postcode": "75013",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://bepviet.fr",
+    "happycow": "https://www.happycow.net/reviews/bep-viet-paris-400829",
+    "menu_hint": null,
+    "why": "Vietnamien végétarien, plats à l'œuf signalés : pho, salade de fleur de bananier, beignets d'enoki, « calamar », « poisson » et « canard » végétaux. Soja et citron vert probables, à vérifier.",
+    "open_check": "Google Maps : ouvert, 4,6/5 (692 avis). HappyCow : fiche mise à jour le 27/08/2026, avis du 22/10/2026. Cité par Time Out (article du 31/08/2026).",
+    "sources": [
+      "https://www.happycow.net/reviews/bep-viet-paris-400829",
+      "https://www.google.com/maps/search/Bep+Viet+14+rue+Caillaux+75013+Paris",
+      "https://timeout.fr/paris/restaurant/restos-vegetariens"
+    ],
+    "zone": "zone-d",
+    "id": "bep-viet-13e",
+    "done": false
+  },
+  {
+    "name": "La Bonne Heure",
+    "address": "72 rue du Moulin des Prés, 75013 Paris",
+    "postcode": "75013",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://labonneheure.org",
+    "happycow": "https://www.happycow.net/reviews/la-bonne-heure-paris-197917",
+    "menu_hint": null,
+    "why": "Petit restaurant bio à carte de saison, présenté par Google comme proposant des plats végétaliens ; HappyCow signale des desserts non vegan (mai 2025). Réservation demandée.",
+    "open_check": "Google Maps : ouvert, 4,6/5 (352 avis). HappyCow : avis du 31/08/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/la-bonne-heure-paris-197917",
+      "https://www.google.com/maps/search/La+Bonne+Heure+72+rue+du+Moulin+des+Pres+75013+Paris"
+    ],
+    "zone": "zone-d",
+    "id": "la-bonne-heure-13e",
+    "done": false
+  },
+  {
+    "name": "Apna Punjab",
+    "address": "136 boulevard Vincent Auriol, 75013 Paris",
+    "postcode": "75013",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/apna-punjab-paris-408145",
+    "menu_hint": null,
+    "why": "Indien végétarien (carte entièrement végétarienne selon un avis Google de novembre 2026). Vegan douteux : HappyCow dit les currys adaptables (sans beurre, ghee, crème), mais un avis de mars 2026 dit ghee ou fromage partout.",
+    "open_check": "Google Maps : ouvert, 4,5/5 (162 avis), avis d'il y a 2 semaines. HappyCow : fiche mise à jour le 25/11/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/apna-punjab-paris-408145",
+      "https://www.google.com/maps/search/Apna+Punjab+136+boulevard+Vincent+Auriol+75013+Paris"
+    ],
+    "zone": "zone-d",
+    "id": "apna-punjab-13e",
+    "done": false
+  },
+  {
+    "name": "Maison Sūkoon",
+    "address": "142 avenue du Maine, 75014 Paris",
+    "postcode": "75014",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://maisonsukoon.com",
+    "happycow": "https://www.happycow.net/reviews/maison-sukoon-paris-204582",
+    "menu_hint": null,
+    "why": "Restaurant 100 % végétal, cuisine française et du monde, gâteaux et lunch box. Menu festif 100 % végétal du 1er au 31 décembre 2026 (message du propriétaire sur Google).",
+    "open_check": "Google Maps : ouvert, 4,8/5 (847 avis), message de décembre 2026. HappyCow : avis du 27/11/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/maison-sukoon-paris-204582",
+      "https://www.google.com/maps/search/Maison+Sukoon+142+avenue+du+Maine+75014+Paris",
+      "https://www.eat-list.fr/paris-14-75014/restaurant-vegetarien-91"
+    ],
+    "zone": "zone-d",
+    "id": "maison-sukoon-14e",
+    "done": false
+  },
+  {
+    "name": "Maison Binder",
+    "address": "43 rue Hallé, 75014 Paris",
+    "postcode": "75014",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://maisonbinder.fr",
+    "happycow": "https://www.happycow.net/reviews/maison-binder-paris-329498",
+    "menu_hint": null,
+    "why": "Végétarien de saison, assiettes à partager, carte qui change chaque mois ; plats au fromage adaptables en vegan selon HappyCow. Le propriétaire annonce sur Google quelques jours de congés (dates non lues).",
+    "open_check": "Google Maps : statut ouvert, 4,8/5 (1 061 avis), réservation Zenchef. HappyCow : avis du 30/10/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/maison-binder-paris-329498",
+      "https://www.google.com/maps/search/Maison+Binder+43+rue+Halle+75014+Paris"
+    ],
+    "zone": "zone-d",
+    "id": "maison-binder-14e",
+    "done": false
+  },
+  {
+    "name": "La Cop1ne",
+    "address": "1 place Alice Guy, 75014 Paris",
+    "postcode": "75014",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://lacop1ne.fr",
+    "happycow": "https://www.happycow.net/reviews/la-cop1ne-paris-480629",
+    "menu_hint": null,
+    "why": "Cantine végétarienne associative tenue par des bénévoles, menu du jour, prix très bas (tarifs étudiants). Options vegan limitées selon Spinach.",
+    "open_check": "Google Maps : ouvert, 5,0/5 (191 avis), avis d'il y a un mois (visite en octobre). Spinach la marque fermée définitivement, ce que Google contredit : à confirmer.",
+    "sources": [
+      "https://www.happycow.net/reviews/la-cop1ne-paris-480629",
+      "https://www.google.com/maps/search/La+Cop1ne+1+Place+Alice+Guy+75014+Paris",
+      "https://spinach.guide/venues/la-cop1ne-243495/"
+    ],
+    "zone": "zone-d",
+    "id": "la-cop1ne-14e",
+    "done": false
+  },
+  {
+    "name": "Restaurant Végé",
+    "address": "122 rue du Théâtre, 75015 Paris",
+    "postcode": "75015",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://restaurantvege.fr",
+    "happycow": "https://www.happycow.net/reviews/restaurant-vege-paris-114605",
+    "menu_hint": null,
+    "why": "Végétarien d'inspiration turque et moyen-orientale : petites assiettes, çiğ köfte, falafels, wraps, salades ; demander les options vegan.",
+    "open_check": "Google Maps : ouvert, 4,7/5 (1 866 avis). HappyCow : avis du 21/10/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/restaurant-vege-paris-114605",
+      "https://www.google.com/maps/search/Vege+122+rue+du+Theatre+75015+Paris",
+      "https://www.eat-list.fr/paris-15-75015/restaurant-vegetarien-91"
+    ],
+    "zone": "zone-d",
+    "id": "restaurant-vege-15e",
+    "done": false
+  },
+  {
+    "name": "Vege Brancion",
+    "address": "68 rue Brancion, 75015 Paris",
+    "postcode": "75015",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/vege-brancion-paris-276840",
+    "menu_hint": null,
+    "why": "Végétarien méditerranéen et moyen-oriental : çiğ köfte, falafels, houmous, caviar d'aubergine, aubergine farcie. Semble être une seconde adresse de Végé selon HappyCow (lien non confirmé).",
+    "open_check": "Google Maps : ouvert, 4,8/5 (283 avis), horaires modifiés par appel il y a une semaine. HappyCow : fiche mise à jour le 18/11/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/vege-brancion-paris-276840",
+      "https://www.google.com/maps/search/Vege+Brancion+68+rue+Brancion+75015+Paris"
+    ],
+    "zone": "zone-d",
+    "id": "vege-brancion-15e",
+    "done": false
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "id": "veggie-lovers-4e",
+  "name": "Veggie Lovers",
+  "type": "vegetarien",
+  "cuisine": ["Moyen-Orient"],
+  "address": "77 rue Saint-Martin, 75004 Paris",
+  "postcode": "75004",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant syrien végétarien de fatteh et de mezze ; le site indique que tous les plats existent en version vegan. Le citron, l'aubergine et les amandes reviennent dans beaucoup de recettes.",
+  "tags": ["réservation", "terrasse", "ouvert le dimanche", "ouvert le lundi", "adapté aux groupes"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 504, "url": "https://spinach.guide/venues/veggie-lovers-3270/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.veggie-lovers-restaurant-paris.fr/",
+    "menu": "https://www.veggie-lovers-restaurant-paris.fr/la-carte-veggie-lovers-restaurant-paris-vegetarian-friendly",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Veggie%20lovers+Paris&query_place_id=ChIJ-VQ7RTdv5kcRlUA3LAr6-_s",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://www.veggie-lovers-restaurant-paris.fr/booking-restopro"
+  },
+  "hours": "Lun et mer-dim 12h-14h30 et 18h-22h30, fermé le mardi",
+  "menu": {
+    "source": "https://www.veggie-lovers-restaurant-paris.fr/la-carte-veggie-lovers-restaurant-paris-vegetarian-friendly",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Nos plats (servis avec crudités ; tous disponibles en version vegan)",
+        "course": "plat",
+        "items": [
+          { "name": "L'amour de la famille", "description": "aubergine, courgette, chou-fleur, pomme de terre, pois chiches, mélasse de grenade, persil, cumin, amandes grillées, yaourt, crème de sésame, citron, pain grillé", "price": 16.9, "status": "no", "reason": "Aubergine, amandes, citron" },
+          { "name": "Composez votre fateh", "description": "pain grillé, yaourt, crème de sésame, pois chiches, deux garnitures au choix (aubergine, courgette, pomme de terre, chou-fleur)", "price": 15.9, "status": "check", "reason": "Sans aubergine ; yaourt végétal (soja ?) et citron dans la sauce ?" },
+          { "name": "Grandpa eggplant", "description": "aubergine rôtie à la sauce tomate, oignons cuits, mélasse de grenade, persil, amandes grillées, yaourt, crème de sésame, citron, pain grillé", "price": 14.9, "status": "no", "reason": "Aubergine, sauce tomate" },
+          { "name": "Grandma chickpea", "description": "pois chiches, cumin, mélasse de grenade, persil, amandes grillées, yaourt, crème de sésame, citron, pain grillé, huile d'olive", "price": 14.9, "status": "adapt", "reason": "Sans amandes ni citron (vérifier la sauce) ; yaourt végétal ?" },
+          { "name": "Mrs falafel", "description": "falafels, mélasse de grenade, sumac, yaourt, crème de sésame, citron, pain grillé", "price": 14.9, "status": "adapt", "reason": "Sans citron (vérifier la sauce) ; yaourt végétal ?" },
+          { "name": "Mr Fava beans", "description": "fèves, pois chiches, tomate, persil, citron, ail, cumin, huile d'olive, avec ou sans yaourt", "price": 12.9, "status": "no", "reason": "Tomate et citron dans le foul" }
+        ]
+      },
+      {
+        "name": "Nos mezze",
+        "course": "entrée",
+        "items": [
+          { "name": "Aunt pesto hummus", "description": "houmous au pesto, citron, huile d'olive", "price": 8, "status": "no", "reason": "Houmous au citron" },
+          { "name": "Uncle beet hummus", "description": "houmous à la betterave, citron, huile d'olive", "price": 8, "status": "no", "reason": "Houmous au citron" },
+          { "name": "Cousin classic hummus", "description": "houmous classique, citron, huile d'olive", "price": 8, "status": "no", "reason": "Houmous au citron" },
+          { "name": "Son Makdous salad", "description": "caviar d'aubergines, légumes, mélasse de grenade, noix, huile d'olive", "price": 8, "status": "no", "reason": "Aubergine, noix" },
+          { "name": "Daughter Labneh", "description": "yaourt grec, menthe, thym, nigelle, huile d'olive", "price": 8, "status": "check", "reason": "Version vegan sur demande : base du yaourt non précisée" },
+          { "name": "Sister Halloumi", "description": "halloumi (lait de chèvre et de brebis), tomate, concombre, nigelle, huile d'olive", "price": 8, "status": "no", "reason": "Halloumi, tomate" },
+          { "name": "Brother Potato", "description": "pommes de terre sautées aux épices, sauce blanche", "price": 8, "status": "adapt", "reason": "Sauce blanche à part (yaourt, citron ?)" },
+          { "name": "Nephew Mouhamara", "description": "boulgour, oignon, noix, crème de sésame, mélasse de grenade, cumin, huile d'olive", "price": 8, "status": "no", "reason": "Noix" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Baklawa oriental pistache", "description": null, "price": 6.5, "status": "no", "reason": "Pistache" },
+          { "name": "Sahlab", "description": "pudding méditerranéen à la vanille et à la fleur d'oranger", "price": 5, "status": "check", "reason": "Fleur d'oranger ; lait végétal de la version vegan ?" }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats principaux adaptables (Grandma chickpea et Mrs falafel, 14,90 €) et le fateh à composer (courgette, pomme de terre ou chou-fleur) à vérifier. Demander la version vegan, sans amandes, et si le citron est dans la sauce yaourt-sésame.",
+  "researched": "2026-12-04"
+}

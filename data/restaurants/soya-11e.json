@@ -1,0 +1,91 @@
+{
+  "id": "soya-11e",
+  "name": "Soya",
+  "type": "vegan",
+  "cuisine": ["Cantine healthy", "Fusion"],
+  "address": "20 rue de la Pierre Levée, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine bio 100 % végétale près de République, cuisine fusion (mezze, curry, bibimbap, lasagne) et brunch buffet le dimanche. Le soja, l'arachide et la noisette sont très présents.",
+  "tags": ["brunch", "réservation", "à emporter", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.6, "scale": 5, "count": 1732, "url": "https://www.google.com/maps/search/Soya+20+rue+de+la+Pierre+Lev%C3%A9e+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.soya-cantine-bio.fr/",
+    "menu": "https://www.soya-cantine-bio.fr/menus-carte/",
+    "google_maps": "https://www.google.com/maps/search/Soya+20+rue+de+la+Pierre+Lev%C3%A9e+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/soya-paris-21929",
+    "instagram": "https://www.instagram.com/soyacantinebio/",
+    "reservation": null
+  },
+  "hours": "Lun-sam 12h-15h et 19h-23h, dim 11h30-16h (brunch)",
+  "menu": {
+    "source": "https://www.soya-cantine-bio.fr/menus-carte/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Houmous au Dukkah", "description": "Crèmes de pois chiches et sésame, gomasio d'épices et graines torréfiées", "price": 9, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Soupe du jour / Gaspacho", "description": null, "price": 8, "status": "check", "reason": "Soupe variable ; le gaspacho contient de la tomate" },
+          { "name": "Caviar de tofu au Pesto", "description": "Crème de tofu lactofermenté, persil, cébette, citron, pesto à la noix de cajou", "price": 10, "status": "no", "reason": "Tofu (soja), citron" },
+          { "name": "Salade Composée du Jour", "description": "Mesclun, crudités et légumes vapeur, légumineuses, céréales sans gluten, assaisonnement à part", "price": 10, "status": "check", "reason": "Crudités et légumineuses du jour à vérifier (tomate, soja ?)" },
+          { "name": "Nuggets de tempeh x 6 pièces", "description": "Tempeh mariné (tamari), servi avec véganaise", "price": 12, "status": "no", "reason": "Tempeh, tamari (soja)" },
+          { "name": "Soyafels x 6 pièces & véganaise", "description": "Croquettes de tofu frais, légumes, oignon, persil", "price": 12, "status": "no", "reason": "Tofu (soja)" },
+          { "name": "Makis x 6 pièces & sauce tamari", "description": "Nori, riz, « thon » ou « saumon » végétal, avocat, mayonnaise au yaourt de soja, moutarde", "price": 12, "status": "no", "reason": "Avocat, soja, moutarde" },
+          { "name": "Tartare d'algues fraîches", "description": "Dulse, laitue de mer, câpres, cornichons, gingembre frais, sésame grillé", "price": 11, "status": "check", "reason": "Tartare d'algues souvent relevé au citron ; cornichons (moutarde ?)" },
+          { "name": "Rouleaux de Printemps x 2 pièces", "description": "Feuille de riz, vermicelle, citronnelle, chou, carotte, arachide, protéine de soja, sauce aigre-douce", "price": 9, "status": "no", "reason": "Arachide, soja" },
+          { "name": "Mozza'Cajou", "description": "Noix de cajou, tapioca, huile de coco, levure maltée", "price": 12, "status": "check", "reason": "Fromage de cajou : citron ou acide citrique fréquents" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Maxi Salade", "description": "Mesclun, crudités et légumes de saison vapeur, légumineuses, assaisonnement à part", "price": 18, "status": "check", "reason": "Crudités, légumes et légumineuses du jour à vérifier ; sauce à part" },
+          { "name": "Plat du Jour", "description": null, "price": 20, "status": "check", "reason": "Non détaillé : demander la composition" },
+          { "name": "Lasagne", "description": "Tempeh et protéine de soja, légumes, sauce tomate, béchamel végétale, pesto de cajou", "price": 19, "status": "no", "reason": "Soja, sauce tomate" },
+          { "name": "Grand Mezze", "description": "Houmous, caviar végétal et pesto de cajou, makis, soyafels, véganaise, légumes", "price": 22, "status": "no", "reason": "Houmous, makis (avocat, soja), soyafels (soja)" },
+          { "name": "Bi Bim Bap", "description": "Riz, champignons, légumes, aiguillettes ou tofu, omelette de féverole, nori, sésame, sauce teriyaki", "price": 20, "status": "no", "reason": "Tofu ou aiguillettes, sauce teriyaki (soja)" },
+          { "name": "Curry Masala & Riz basmati", "description": "Sauce cajou et lait de coco, garam masala, gingembre, curcuma, légumes de saison, protéine végétale", "price": 20, "status": "check", "reason": "Protéine végétale non précisée (soja ?) ; légumes du jour" },
+          { "name": "Salade Thaï", "description": "Vermicelle, protéine de soja, citronnelle, arachide, légumes, sauce aigre-douce", "price": 19, "status": "no", "reason": "Soja, arachide" },
+          { "name": "Le Mezze", "description": "Houmous, caviar végétal et pesto de cajou, champignons à l'huile, crudités et légumes", "price": 18, "status": "no", "reason": "Houmous (citron), caviar de tofu (soja, citron)" }
+        ]
+      },
+      {
+        "name": "Desserts (sans gluten)",
+        "course": "dessert",
+        "items": [
+          { "name": "Fruits Frais", "description": "Selon arrivage", "price": 8, "status": "check", "reason": "Fruits selon arrivage (agrumes, banane, kiwi ?)" },
+          { "name": "Crumble aux fruits de saison", "description": "Fruits de saison, noisettes torréfiées, rapadura", "price": 8, "status": "no", "reason": "Noisettes" },
+          { "name": "Verrine du Jour", "description": "Tofu soyeux, chocolat noir, vanille, noisettes torréfiées", "price": 9, "status": "no", "reason": "Tofu (soja), noisettes" },
+          { "name": "Carrot Cake", "description": "Aux 4 épices ; allergène fruits à coque", "price": 8, "status": "check", "reason": "Fruit à coque non précisé (noix fréquente)" },
+          { "name": "Moelleux au chocolat noir & fleur de sel", "description": "Crème de cajou, gianduja, tuile de sésame", "price": 10, "status": "no", "reason": "Gianduja (noisette)" },
+          { "name": "Cookie Chocolat Noisette", "description": "Chocolat noir et noisettes", "price": 3.5, "status": "no", "reason": "Noisettes" },
+          { "name": "Cookie Beurre de Cacahuète, Chocolat Noir et Fleur de Sel", "description": null, "price": 3.5, "status": "no", "reason": "Cacahuète" }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          { "name": "Formule Entrée + Plat", "description": "Déjeuner lun-ven, 12h-15h ; entrée au choix (dont salade : crudités, légumes vapeur, céréale sans gluten, légumineuses, huile d'olive, vinaigre de cidre)", "price": 25, "status": "check", "reason": "Possible avec salade + maxi salade ou curry, à vérifier" },
+          { "name": "Formule Plat + Dessert", "description": "Déjeuner lun-ven, infusion détox incluse", "price": 25, "status": "check", "reason": "Dessert : seuls les fruits frais peuvent convenir" },
+          { "name": "Formule Entrée + Plat + Dessert", "description": "Déjeuner lun-ven, infusion détox incluse", "price": 32, "status": "check", "reason": "Plat et dessert à vérifier comme à la carte" },
+          { "name": "Formule brunch BIO 100 % végétal", "description": "Buffet en libre-service le dimanche, un jus ou un verre de vin, boissons chaudes", "price": 35, "status": "check", "reason": "Buffet variable : vérifier chaque plat" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme garanti : maxi salade (assaisonnement à part), curry masala et plat du jour sont à vérifier (légumes du jour, protéine végétale). Les autres plats contiennent soja, arachide, tomate ou citron.",
+  "researched": "2026-12-04"
+}

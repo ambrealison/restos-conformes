@@ -1,0 +1,71 @@
+{
+  "id": "bonnard-3e",
+  "name": "Bonnard",
+  "type": "vegetarien",
+  "cuisine": ["Bistronomie", "Française"],
+  "address": "18 rue des Gravilliers, 75003 Paris",
+  "postcode": "75003",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bistrot végétarien de saison et vins biologiques. La carte de décembre 2026 (sur le site) ne marque aucun plat vegan et chaque plat contient au moins un exclu ou un ingrédient à vérifier.",
+  "tags": ["réservation", "cadre soigné"],
+  "price_level": "€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 1804, "url": "https://spinach.guide/venues/bonnard-2954/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.bonnard-marais.com/",
+    "menu": "https://bonnard-marais.com/menu/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Bonnard+Paris&query_place_id=ChIJW1nxLYtv5kcRd_2eAsxTqMo",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/bonnard_marais/",
+    "reservation": "https://bonnard-marais.com/reserver/"
+  },
+  "hours": "Lun-jeu 18h30-23h30, ven-sam 12h-15h et 18h30-23h30, fermé le dimanche ; fermé 25-27 décembre et 1er janvier",
+  "menu": {
+    "source": "https://bonnard-marais.com/wp-content/uploads/2026/12/Copie-de-BONNARD_menu_site_internet-02-12-2026.docx-Google-Docs_page-0001-724x1024.jpg",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-02",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Crémeux de chicon et de raifort", "description": "endives Carmine braisées, cuites et crues, condiment de poire et de macis, tuile de raifort, noix au caramel de soja, huile verte, jeunes pousses de radis", "price": 14, "status": "no", "reason": "Noix au caramel de soja ; crémeux (crème ?)" },
+          { "name": "Carottes fanes rôties au tamarin", "description": "crème de maïs à la moutarde, purée de carottes épicée, condiment de graines de chia, d'amarante et de noix de pécan au vinaigre de carottes, jeunes pousses de moutarde", "price": 15, "status": "no", "reason": "Crème de maïs à la moutarde" },
+          { "name": "Foie Graal", "description": "mousseline de céleri-rave à la cannelle et aux cèpes séchés, palet de céleri-rave et jus de pomme, chutney de coing et de céleri-rave, crumble de noisettes", "price": 16, "status": "no", "reason": "Crumble de noisettes" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Arancini au riz de Camargue", "description": "palet de butternut confit au sumac, mousseline de butternut et shiatsu au kaki, pickles de butternut, condiment au miso, noisettes torréfiées, zeste d'orange", "price": 24, "status": "no", "reason": "Miso (soja), noisettes, zeste d'orange" },
+          { "name": "Noix de pleurote du panicaut aux algues", "description": "purée de chou-fleur au beurre iodé, condiment vinaigré d'échalotes et d'algues, confiture et tuiles aux algues", "price": 26, "status": "no", "reason": "Purée au beurre iodé (beurre)" },
+          { "name": "Ballotine végétale aux champignons forestiers", "description": "purée de topinambour au café, jus corsé, pesto d'ortie et de persil", "price": 27, "status": "check", "reason": "Pesto (fromage, fruits à coque ?), purée et jus à vérifier" }
+        ]
+      },
+      {
+        "name": "Fromage",
+        "course": "autre",
+        "items": [
+          { "name": "Gâteau au roquefort", "description": "crème veloutée de céleri-branche, brunoise de Granny Smith et de céleri-branche, tuile croustillante aux olives vertes, condiment à la lie de saké et aux olives vertes, éclats de roquefort", "price": 15, "status": "no", "reason": "Roquefort" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Ganache de cacao à la mélasse de grenade", "description": "purée de betterave à l'hibiscus, billes de betterave au pamplemousse, pamplemousse frais et givré, caramel de betterave à la baie de Timut", "price": 14, "status": "no", "reason": "Pamplemousse" },
+          { "name": "Panna cotta à la verveine", "description": "confiture de tomates immatures, crumble et tuile aux noisettes, curd de yuzu et citron vert, gel de sudachi, jeunes pousses de basilic", "price": 15, "status": "no", "reason": "Tomate, noisettes, yuzu, citron vert" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable sur la carte du 02/12/2026 ; seule la ballotine végétale (27 €) est à vérifier (pesto, purée, jus). Paris by Mouth (2025) parle d'une option vegan à chaque plat : la demander en réservant.",
+  "researched": "2026-12-04"
+}

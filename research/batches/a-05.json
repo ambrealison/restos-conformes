@@ -1,0 +1,224 @@
+[
+  {
+    "name": "Sol Semilla",
+    "address": "23 rue des Vinaigriers, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant et coffee shop vegan, plats diététiques (superaliments).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h), 4,5 (954 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ],
+    "zone": "zone-b",
+    "id": "sol-semilla-10e",
+    "done": false
+  },
+  {
+    "name": "Le Petit Veg",
+    "address": "23 rue Cail, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/le-petit-veg-paris-277797",
+    "menu_hint": null,
+    "why": "Restaurant indien et népalais 100 % vegan (thali vegan) près de la gare du Nord.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h), 4,7 (589 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Le+Petit+Veg+23+rue+Cail+Paris",
+      "https://spinach.guide/venues/le-petit-veg-3031/"
+    ],
+    "zone": "zone-b",
+    "id": "le-petit-veg-10e",
+    "done": false
+  },
+  {
+    "name": "Plan D - DWICH & GLACE",
+    "address": "22 rue des Vinaigriers, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Comptoir de sandwichs et glaces (dans la boutique Less is More), cité dans la liste vegan du Bonbon ; statut 100 % vegan à confirmer.",
+    "open_check": "Google Maps consulté le 04/12/2026 : fiche active (ouvre à 12h), 4,7 (780 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Plan+D+22+rue+des+Vinaigriers+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ],
+    "zone": "zone-b",
+    "id": "plan-d-dwich-et-glace-10e",
+    "done": false
+  },
+  {
+    "name": "Vegebowl",
+    "address": "24 rue du Faubourg Saint-Martin, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://vegebowl.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Asiatique végétarien : raviolis, currys et nouilles véganes et végétariens.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,6 (743 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Vegebowl+24+rue+du+Faubourg+Saint-Martin+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ],
+    "zone": "zone-b",
+    "id": "vegebowl-10e",
+    "done": false
+  },
+  {
+    "name": "Krishna Bhavan",
+    "address": "24 rue Cail, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant indien 100 % végétarien (Inde du Sud : dosas, idlis, thalis).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,1 (2 430 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+indien+v%C3%A9g%C3%A9tarien+Gare+du+Nord+La+Chapelle+Paris+10",
+      "https://www.timeout.fr/paris/restaurants/krishna-bhavan-cail",
+      "https://www.timeout.com/paris/en/restaurants/100-best-restaurants-vegetarian"
+    ],
+    "zone": "zone-b",
+    "id": "krishna-bhavan-10e",
+    "done": false
+  },
+  {
+    "name": "Arya Bhavan",
+    "address": "170 rue du Faubourg Saint-Denis, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://happycow.net/reviews/arya-bhavan-paris-25071",
+    "menu_hint": null,
+    "why": "Végétarien d'Inde du Sud (dosas, idlis, currys), carte vegan bien signalée selon Spinach. À cette adresse se trouvait Saravanaa Bhavan.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,1 (7 594 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+indien+v%C3%A9g%C3%A9tarien+Gare+du+Nord+La+Chapelle+Paris+10",
+      "https://spinach.guide/venues/arya-bhavan-paris-2599/"
+    ],
+    "zone": "zone-b",
+    "id": "arya-bhavan-10e",
+    "done": false
+  },
+  {
+    "name": "Fossette",
+    "address": "202 rue du Faubourg Saint-Martin, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://fossette-paris.fr",
+    "happycow": null,
+    "menu_hint": "https://fossette-paris.fr",
+    "why": "Traiteur végétarien avec cantine sur place et à emporter, midi seulement (lun-sam 11h-15h) ; carte avec œufs et laitages, peu de vegan visible.",
+    "open_check": "Google Maps consulté le 04/12/2026 : fiche active (ouvre samedi 11h), 4,9 (136 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Fossette+202+rue+du+Faubourg+Saint-Martin+Paris",
+      "https://fossette-paris.fr"
+    ],
+    "zone": "zone-b",
+    "id": "fossette-10e",
+    "done": false
+  },
+  {
+    "name": "Bob's Bagels (Bob's Juice Bar)",
+    "address": "15 rue Lucien Sampaix, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://bobsjuicebar.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Petite cantine végétarienne façon Brooklyn : bagels, petits plats, jus frais.",
+    "open_check": "Google Maps consulté le 04/12/2026 : fiche active (ouvre dimanche 9h), 4,6 (243 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Bob's+Juice+Bar+15+rue+Lucien+Sampaix+Paris"
+    ],
+    "zone": "zone-b",
+    "id": "bob-s-bagels-bob-s-juice-bar-10e",
+    "done": false
+  },
+  {
+    "name": "SOBO Restaurant",
+    "address": "99 rue Jouffroy d'Abbans, 75017 Paris",
+    "postcode": "75017",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant vegan d'inspiration asiatique et listening bar, ouvert en septembre 2026 à l'ancienne adresse de Bloom Sushi ; menus midi 19 à 28 €.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,9 (184 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+vegan+75017+Paris",
+      "https://www.parisgourmand.com/restaurant-paris/restaurant-sobo.html",
+      "https://fr.newtable.com/restaurant-sobo-31471.php"
+    ],
+    "zone": "zone-b",
+    "id": "sobo-restaurant-17e",
+    "done": false
+  },
+  {
+    "name": "Maora Restaurant Vegan - Batignolles",
+    "address": "61 rue des Dames, 75017 Paris",
+    "postcode": "75017",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://www.maorarestaurant.com",
+    "happycow": "https://www.happycow.net/reviews/maora-restaurant-paris-451537",
+    "menu_hint": null,
+    "why": "Fusion asiatique 100 % végétale (gyozas, bowls, rolls, soupe de raviolis), à l'ancienne adresse de Bloom Sushi Batignolles ; plats 16 à 19 €.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,7 (867 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+vegan+75017+Paris",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/330727-maora-restaurant-fusion-botanique-asiatique-vegetale-paris-17",
+      "https://spinach.guide/venues/maora-restaurant-batignolles-3579"
+    ],
+    "zone": "zone-b",
+    "id": "maora-restaurant-vegan-batignolles-17e",
+    "done": false
+  },
+  {
+    "name": "La Table Verte",
+    "address": "6 rue Saussier-Leroy, 75017 Paris",
+    "postcode": "75017",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/la-table-verte-paris-40808",
+    "menu_hint": null,
+    "why": "Restaurant végétarien du midi, plat 13,90 €, formule 15,90 € ; peu de choix vegan selon un avis HappyCow.",
+    "open_check": "Google Maps consulté le 04/12/2026 : fiche active (ouvre samedi 10h30), 4,6 (426 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9tarien+75017+Paris",
+      "https://www.lesrestos.com/restaurant/fiche/paris/la-table-verte"
+    ],
+    "zone": "zone-b",
+    "id": "la-table-verte-17e",
+    "done": false
+  }
+]

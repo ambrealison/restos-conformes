@@ -1,0 +1,150 @@
+{
+  "id": "habesha-15e",
+  "name": "Habesha",
+  "type": "classique",
+  "cuisine": [
+    "Éthiopienne",
+    "Africaine"
+  ],
+  "address": "19 rue Copreaux, 75015 Paris",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": 48.8417736,
+  "lng": 2.3069471,
+  "summary": "Petit restaurant éthiopien familial près du métro Volontaires : ragoûts et grillades servis sur injera, à manger avec les doigts. Un seul plat sans viande, l'assortiment végétarien.",
+  "tags": [
+    "réservation",
+    "à emporter",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 874,
+      "url": "https://www.google.com/maps/place/Habesha/@48.8417736,2.3069471,17z/data=!3m1!4b1!4m6!3m5!1s0x47e6703981a87f4f:0xd79f8c4584ce7e15!8m2!3d48.8417736!4d2.3069471!16s%2Fg%2F1tgz9nv3",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "TheFork",
+      "score": 9.7,
+      "scale": 10,
+      "count": 1506,
+      "url": "https://www.thefork.fr/restaurant/habesha-r15769",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://habesha-restaurant.fr/",
+    "menu": "https://habesha-restaurant.fr/carte",
+    "google_maps": "https://www.google.com/maps/place/Habesha/@48.8417736,2.3069471,17z/data=!3m1!4b1!4m6!3m5!1s0x47e6703981a87f4f:0xd79f8c4584ce7e15!8m2!3d48.8417736!4d2.3069471!16s%2Fg%2F1tgz9nv3",
+    "thefork": "https://www.thefork.fr/restaurant/habesha-r15769",
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://www.thefork.fr/restaurant/habesha-r15769"
+  },
+  "hours": "Soir tous les jours, midi du mardi au dimanche",
+  "menu": {
+    "source": "https://habesha-restaurant.fr/carte",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Azifa",
+            "description": "à base de lentilles cassées",
+            "price": 4.0,
+            "status": "no",
+            "reason": "Azifa : citron et souvent moutarde dans la recette"
+          },
+          {
+            "name": "Salade",
+            "description": "avec piments verts et oignons",
+            "price": 5.0,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (citron fréquent)"
+          },
+          {
+            "name": "Avocat",
+            "description": "tomates, oignons, huile d'olive, jus de citron",
+            "price": 5.0,
+            "status": "no",
+            "reason": "Avocat, tomates et jus de citron"
+          }
+        ]
+      },
+      {
+        "name": "Plats signature",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Formule Découverte",
+            "description": "assortiment de plats de viande et de plats végétariens",
+            "price": 18.5,
+            "status": "no",
+            "reason": "Viande, lait et œufs dans l'assortiment"
+          },
+          {
+            "name": "Doro Wot",
+            "description": "poulet en sauce aux épices d'Éthiopie, servi avec aïb",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Poulet et fromage (aïb)"
+          },
+          {
+            "name": "Grillade De Viande De Bœuf",
+            "description": null,
+            "price": 17.5,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Grillade De Viande De Mouton",
+            "description": null,
+            "price": 18.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Kitfo",
+            "description": null,
+            "price": 18.5,
+            "status": "no",
+            "reason": "Bœuf cru au beurre aux herbes"
+          },
+          {
+            "name": "Qäy Wot",
+            "description": null,
+            "price": 17.5,
+            "status": "no",
+            "reason": "Bœuf et fromage (aïb)"
+          },
+          {
+            "name": "Mintchet Abish",
+            "description": null,
+            "price": 17.5,
+            "status": "no",
+            "reason": "Viande hachée et fromage (aïb)"
+          },
+          {
+            "name": "Plat Végétarien",
+            "description": "assortiment : lentilles, petits pois cassés, lentilles corail, chou blanc, carottes, haricots, betterave, pomme de terre, épinards",
+            "price": 16.5,
+            "status": "check",
+            "reason": "Demander : sans beurre épicé, ragoûts sans tomate, betterave sans citron"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable affiché. Le plat végétarien (assortiment sur injera, sans mention lait ni œuf sur la carte) est à vérifier : beurre épicé (niter kibbeh), tomate dans les ragoûts de lentilles, citron dans la betterave, farine de l'injera. Pas de dessert à la carte actuellement.",
+  "researched": "2026-12-04"
+}

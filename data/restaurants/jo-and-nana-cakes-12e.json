@@ -1,0 +1,31 @@
+{
+  "id": "jo-and-nana-cakes-12e",
+  "name": "Jo and Nana Cakes",
+  "type": "vegan",
+  "cuisine": ["Brunch", "Autre"],
+  "address": "14 rue Abel, 75012 Paris",
+  "postcode": "75012",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Pâtisserie et salon de thé 100 % végétal (layer cakes, pâtisserie française, plats salés et brunch le week-end). Activité en pause : boutique temporairement fermée depuis le 30 novembre 2026 selon le site.",
+  "tags": ["brunch"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 4.5, "scale": 5, "count": 925, "url": "https://www.google.com/maps/search/Jo+and+Nana+Cakes+14+rue+Abel+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://joandnanacakes.com",
+    "menu": "https://joandnanacakes.com/salon-de-the/",
+    "google_maps": "https://www.google.com/maps/search/Jo+and+Nana+Cakes+14+rue+Abel+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/jo-and-nana-cakes-paris-104440",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Temporairement fermé depuis le 30/11/2026 (auparavant cuisine du jeudi au lundi jusqu'à 15h)",
+  "menu": null,
+  "verdict": "Fermé temporairement depuis le 30 novembre 2026 (pause annoncée sur le site, reprise non datée). Carte du salon de thé introuvable (le lien du menu en ligne renvoie une erreur) : aucun plat vérifiable. L'atelier utilise fruits à coque, soja, moutarde et arachide.",
+  "researched": "2026-12-04"
+}

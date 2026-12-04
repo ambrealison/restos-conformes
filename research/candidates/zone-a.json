@@ -1,0 +1,878 @@
+[
+  {
+    "name": "Daimant Saint-Honoré",
+    "address": "24 place du Marché Saint-Honoré, 75001 Paris",
+    "postcode": "75001",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Daimant",
+    "website": "https://www.daimant.co/daimant-saint-honore.html",
+    "happycow": "https://www.happycow.net/reviews/daimant-saint-honore-paris-452617",
+    "menu_hint": null,
+    "why": "Table 100 % végétale de Daimant Collective (Alice Tuyet) : cuisine française de sauces, croquettes de champignons, légumes rôtis.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 2 148 avis) ; avis HappyCow mis à jour le 12/04/2026 ; listé 100 % vegan par Plantspack et My Vegan Travels (avril 2026).",
+    "sources": [
+      "https://spinach.guide/venues/daimant-saint-honore-3585/",
+      "https://www.plantspack.com/vegan-places/france/paris",
+      "https://myvegantravels.com/destinations/vegan-food-paris/",
+      "https://numero.com/lifestyle/food/meilleures-adresses-restaurants-vegetariens-paris/",
+      "https://fr.gaultmillau.com/fr/restaurants/daimant-saint-honore-2507021652"
+    ]
+  },
+  {
+    "name": "Wild & The Moon Saint-Honoré",
+    "address": "19 place du Marché Saint-Honoré, 75001 Paris",
+    "postcode": "75001",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Wild & The Moon",
+    "website": "http://www.wildandthemoon.com",
+    "happycow": "https://www.happycow.net/reviews/wild-and-the-moon-paris-137453",
+    "menu_hint": null,
+    "why": "Café 100 % vegan avec du salé : bowls, banh mi, burgers, grilled cheese végétal, soupe aux champignons, jus.",
+    "open_check": "Fiche Plantspack vérifiée le 25/05/2026 avec horaires ; fiche Spinach sans mention de fermeture (Google 4,2, 2 003 avis).",
+    "sources": [
+      "https://spinach.guide/venues/wild-the-moon-saint-honore-2781/",
+      "https://www.plantspack.com/place/wild-the-moon-paris-3",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "Maisie Café",
+    "address": "32 rue du Mont Thabor, 75001 Paris",
+    "postcode": "75001",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "http://maisiecafe.com",
+    "happycow": "https://www.happycow.net/reviews/maisie-cafe-paris-87876",
+    "menu_hint": null,
+    "why": "Café vegan et sans gluten : bowls falafel, tartes épinards-champignons, pizzettas, soupes, salades. Fermé le dimanche.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 3,9, 314 avis) ; listé 100 % vegan par Plantspack.",
+    "sources": [
+      "https://spinach.guide/venues/maisie-cafe-2700/",
+      "https://www.doitinparis.com/fr/nouvelle-cantine-detox-parisienne-21938"
+    ]
+  },
+  {
+    "name": "Maslow 1er (Pont Neuf)",
+    "address": "14 quai de la Mégisserie, 75001 Paris",
+    "postcode": "75001",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Maslow",
+    "website": "https://maslow-restaurants.com",
+    "happycow": "https://www.happycow.net/reviews/maslow-paris-352973",
+    "menu_hint": null,
+    "why": "Petites assiettes végétariennes à partager face à la Seine, environ la moitié de la carte vegan et signalée.",
+    "open_check": "Site officiel consulté : liste Maslow 1er et Maslow Temple ; guide My Vegan Travels d'avril 2026 ; visite Paris by Mouth de juin 2025.",
+    "sources": [
+      "https://maslow-restaurants.com",
+      "https://myvegantravels.com/destinations/vegan-food-paris/",
+      "https://parisbymouth.substack.com/p/vegetarian-in-paris",
+      "https://doitinparis.com/fr/restaurants-veggies-vegan-paris-26579"
+    ]
+  },
+  {
+    "name": "Mannie",
+    "address": "32 rue Coquillière, 75001 Paris",
+    "postcode": "75001",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.manniegroupe.com/",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Street food 100 % végétarienne (burgers végé), options vegan. Fermé le dimanche.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,9, 963 avis) ; cité dans les guides Sortiraparis mis à jour en 2026.",
+    "sources": [
+      "https://spinach.guide/venues/mannie-3479/",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/guides/272185-vegetarian-restaurants-paris",
+      "https://doitinparis.com/fr/restaurants-veggies-vegan-paris-26579"
+    ]
+  },
+  {
+    "name": "Adam et Eve Café",
+    "address": "41 rue Saint-Honoré, 75001 Paris",
+    "postcode": "75001",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.adametevecafe.fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cantine végétarienne bio, nombreux plats vegan : bibimbap vegan, curry rouge thaï, boulettes de tofu, soupe du jour.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 704 avis), ouvert du lundi au samedi.",
+    "sources": [
+      "https://spinach.guide/venues/adam-et-eve-cafe-restaurant-vegetarien-2601/"
+    ]
+  },
+  {
+    "name": "Kocha",
+    "address": "34 rue Coquillière, 75001 Paris",
+    "postcode": "75001",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.lacantinekocha.fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Street food égyptienne végétarienne, surtout à emporter ; options vegan limitées selon Spinach.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,9, 390 avis), fermé le dimanche.",
+    "sources": [
+      "https://spinach.guide/venues/kocha-street-food-egyptienne-256550/"
+    ]
+  },
+  {
+    "name": "Nagerkovil Arya Bhavan (Louvre)",
+    "address": "3 rue des Pyramides, 75001 Paris",
+    "postcode": "75001",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Nagerkovil Arya Bhavan",
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Indien du Sud 100 % végétarien : dosas, thalis, plats vegan et jaïns (étiquetage jugé inégal par les avis).",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,1, 469 avis) ; fiche Plantspack.",
+    "sources": [
+      "https://spinach.guide/venues/nagerkovil-arya-bhavan-louvre-3516/",
+      "https://www.plantspack.com/place/arya-bhavan-paris-2"
+    ]
+  },
+  {
+    "name": "Saveurs Veget'halles",
+    "address": "41 rue des Bourdonnais, 75001 Paris",
+    "postcode": "75001",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/vegethalles-paris-13798",
+    "menu_hint": "https://www.eat-list.fr/paris-1-75001/restaurant-vegetarien-91/saveurs-veget-halles-62243?menu=1",
+    "why": "Cantine végétale près de Châtelet : burger vegan, pokés, pâtes maison, plats asiatiques, plat du jour. Dite vegan par Time Out et Le Bonbon, végétarienne avec repas 100 % vegan possible selon eat-list.",
+    "open_check": "Aucune fermeture signalée (eat-list, Time Out, Le Bonbon), mais aucun avis daté 2025 ou 2026 trouvé : statut à confirmer.",
+    "sources": [
+      "https://www.eat-list.fr/paris-1-75001/restaurant-vegetarien-91/saveurs-veget-halles-62243",
+      "https://www.timeout.com/paris/en/restaurants/saveurs-vegethalles",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://www.privateaser.com/lieu/62650-veget-halles"
+    ]
+  },
+  {
+    "name": "Furahaa",
+    "address": "78 rue Réaumur, 75002 Paris",
+    "postcode": "75002",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Furahaa",
+    "website": "https://www.furahaa.com",
+    "happycow": "https://www.happycow.net/reviews/furahaa-vegan-chalet-paris-193569",
+    "menu_hint": null,
+    "why": "Fast-food 100 % vegan : burgers, burritos, frites ; équipe en partie sourde (langue des signes).",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 1 807 avis) mais horaires affichés incohérents ; listé 100 % vegan par Plantspack.",
+    "sources": [
+      "https://spinach.guide/venues/furahaa-vegan-2881/",
+      "https://www.plantspack.com/vegan-places/france/paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "Tekés",
+    "address": "4 bis rue Saint-Sauveur, 75002 Paris",
+    "postcode": "75002",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Végétarien israélien d'Assaf Granit, légumes cuits au feu de bois et sur braises, assiettes à partager, brunch.",
+    "open_check": "Critique L'Essentiel du 22/05/2026 ; Gault&Millau 2026 (12/20) ; guide The Infatuation d'août 2026 ; Le Fooding mai 2026.",
+    "sources": [
+      "https://www.lessentiel.fr/paris/bonnes-adresses/2026-05-22/nous-avons-teste-tekes-la-table-vege-et-solaire-dassaf-granit",
+      "https://fr.gaultmillau.com/fr/restaurants/tekes",
+      "https://www.theinfatuation.com/paris/guides/best-vegetarian-restaurants-paris",
+      "https://lefooding.com/nos-meilleures-adresses/nos-meilleurs-restaurants-vegetariens-a-paris"
+    ]
+  },
+  {
+    "name": "Qasti Green",
+    "address": "41 rue des Jeûneurs, 75002 Paris",
+    "postcode": "75002",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Qasti",
+    "website": "https://www.qasti.fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Libanais végétarien d'Alan Geaam : mezze avec carte vegan, chawarma végétarien, brunch buffet le dimanche.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 1 118 avis) ; critique Gault&Millau 2026 ; Guide Michelin.",
+    "sources": [
+      "https://spinach.guide/venues/qasti-green-3285/",
+      "https://fr.gaultmillau.com/fr/restaurants/qasti-green",
+      "https://guide.michelin.com/en/ile-de-france/paris/restaurant/qasti-green",
+      "https://doitinparis.com/fr/restaurants-veggies-vegan-paris-26579"
+    ]
+  },
+  {
+    "name": "Conscience - Vietnam in Paris",
+    "address": "14 rue d'Alexandrie, 75002 Paris",
+    "postcode": "75002",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://www.consciencevip.com/",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Vietnamien 100 % vegan : pho, bánh xèo, bánh cuốn. Fermé le dimanche.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,9, 320 avis) ; listé 100 % vegan par Plantspack.",
+    "sources": [
+      "https://spinach.guide/venues/conscience-vietnam-in-paris-47633/",
+      "https://www.plantspack.com/vegan-places/france/paris"
+    ]
+  },
+  {
+    "name": "Kapunka Vegan",
+    "address": "4 rue de Damiette, 75002 Paris",
+    "postcode": "75002",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Kapunka",
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/kapunka-vegan-paris-126050",
+    "menu_hint": null,
+    "why": "Cantine thaïe 100 % vegan et sans gluten : currys, satay de tofu, pad thaï, riz gluant à la mangue.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,6, 801 avis), lien de réservation Zenchef listé.",
+    "sources": [
+      "https://spinach.guide/venues/kapunka-vegan-2766/",
+      "https://www.timeout.fr/paris/restaurants/kapunka-vegan-1",
+      "https://www.doitinparis.com/fr/kapunka-vegan-restaurant-thai-23923"
+    ]
+  },
+  {
+    "name": "Cantine de Lotus",
+    "address": "7 rue de la Michodière, 75002 Paris",
+    "postcode": "75002",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "http://cantinedelotus.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Asiatique végétarien à base de simili-viandes, plats vegan signalés sur la carte. Fermé le dimanche.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 1 671 avis).",
+    "sources": [
+      "https://spinach.guide/venues/cantine-de-lotus-2902/"
+    ]
+  },
+  {
+    "name": "Le Goûter Parisien",
+    "address": "32 rue du Caire, 75002 Paris",
+    "postcode": "75002",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/le-gouter-parisien-ile-de-france-496438",
+    "menu_hint": null,
+    "why": "Café 100 % vegan avec du salé : banh mi (tofu ou simili), ramen, sandwichs, viennoiseries. Fermé le lundi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 5,0, 111 avis), compte Instagram listé.",
+    "sources": [
+      "https://spinach.guide/venues/le-gouter-parisien-232407/"
+    ]
+  },
+  {
+    "name": "Cloud Cakes",
+    "address": "6 rue Mandar, 75002 Paris",
+    "postcode": "75002",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "http://www.cloudcakes.fr",
+    "happycow": "https://www.happycow.net/reviews/cloud-cakes-paris-80175",
+    "menu_hint": null,
+    "why": "Café-pâtisserie 100 % vegan avec du salé sur place : burrito du matin, soupe au potimarron, salades, quiche, sandwichs, brunch.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 2 090 avis), ouvert tous les jours ; listé par Plantspack.",
+    "sources": [
+      "https://spinach.guide/venues/cloud-cakes-2669/",
+      "https://myvegantravels.com/destinations/vegan-food-paris/",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "Castro",
+    "address": "55 rue des Archives, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/castro-paris-516208",
+    "menu_hint": "https://spinach.guide/venues/castro-258084/",
+    "why": "Pitas méditerranéennes 100 % vegan (falafel), à la même adresse que l'ancien Hank Burger. Surtout le midi, du mardi au samedi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 5,0, 74 avis), carte vérifiée le 13/07, données rafraîchies le 04/12/2026 ; listé par Plantspack.",
+    "sources": [
+      "https://spinach.guide/venues/castro-258084/",
+      "https://www.plantspack.com/vegan-places/france/paris"
+    ]
+  },
+  {
+    "name": "Riz Riz Marais",
+    "address": "221 rue Saint-Martin, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Riz Riz",
+    "website": "http://riz-riz.com",
+    "happycow": "https://www.happycow.net/reviews/riz-riz-paris-112938",
+    "menu_hint": null,
+    "why": "Cuisine 100 % végétale et sans gluten autour du riz, influences asiatiques, gaufres de patate douce.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,6, 1 689 avis).",
+    "sources": [
+      "https://spinach.guide/venues/riz-riz-marais-2753/",
+      "https://www.pariszigzag.fr/?p=80030"
+    ]
+  },
+  {
+    "name": "Ground to Grow",
+    "address": "28 rue Chapon, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/ground-to-grow-paris-302402",
+    "menu_hint": null,
+    "why": "Café-restaurant vegan avec studio de yoga : lasagnes maison, bowls, empanadas, pancakes, brunch, surtout sans gluten. Ouvert en journée.",
+    "open_check": "Plantspack indique « last checked 30 Nov 2026 » ; guide cafés Sortiraparis mis à jour le 03/06/2026.",
+    "sources": [
+      "https://www.plantspack.com/place/ground-to-grow-paris",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/guides/273390-cafes-coffee-shops-vegan-vegetarian-paris",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/articles/293221-ground-to-grow-the-vegan-restaurant-and-yoga-studio-in-the-marais"
+    ]
+  },
+  {
+    "name": "Wild & The Moon Marais",
+    "address": "25 rue des Gravilliers, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Wild & The Moon",
+    "website": "http://www.wildandthemoon.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Café 100 % vegan, comptoir et peu de places : Jack's Bowl, banh mi, grilled cheese, pad thaï, salade, jus.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,4, 2 030 avis, ouvert tous les jours), mais The Shopkeepers marque ce magasin comme fermé : à confirmer.",
+    "sources": [
+      "https://spinach.guide/venues/wild-the-moon-2667/",
+      "https://theshopkeepers.com/shops/wild-and-the-moon"
+    ]
+  },
+  {
+    "name": "Maslow Temple",
+    "address": "32 rue de Picardie, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Maslow",
+    "website": "https://maslow-restaurants.com",
+    "happycow": "https://www.happycow.net/reviews/maslow-temple-paris-457419",
+    "menu_hint": null,
+    "why": "Petites assiettes végétariennes à partager avec carte vegan, face au Carreau du Temple (ouvert en avril 2025).",
+    "open_check": "Site officiel consulté ; fiche Spinach sans mention de fermeture (Google 4,9, 9 979 avis).",
+    "sources": [
+      "https://spinach.guide/venues/maslow-temple-3607/",
+      "https://maslow-restaurants.com",
+      "https://numero.com/lifestyle/food/meilleures-adresses-restaurants-vegetariens-paris/"
+    ]
+  },
+  {
+    "name": "Bonnard",
+    "address": "18 rue des Gravilliers, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.bonnard-marais.com/",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Bistrot végétarien de saison, une option vegan à chaque plat selon Paris by Mouth. Fermé le dimanche.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 1 804 avis) ; cité dans les guides Sortiraparis de 2026.",
+    "sources": [
+      "https://spinach.guide/venues/bonnard-2954/",
+      "https://parisbymouth.substack.com/p/vegetarian-in-paris",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/guides/310563-restaurants-for-the-2026-meat-free-day-in-paris-our-top-vegetarian-picks"
+    ]
+  },
+  {
+    "name": "Kitchen",
+    "address": "74 rue des Gravilliers, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://kitchenparis.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Café végétarien.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 1 413 avis).",
+    "sources": [
+      "https://spinach.guide/venues/kitchen-2594/"
+    ]
+  },
+  {
+    "name": "Chez Eating",
+    "address": "45 rue Volta, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Taïwanais végétarien avec carte vegan. Fermé dimanche et lundi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 5,0, 382 avis), Instagram listé.",
+    "sources": [
+      "https://spinach.guide/venues/chez-eating-3206/"
+    ]
+  },
+  {
+    "name": "Le Potager du Marais",
+    "address": "26 rue Saint-Paul, 75004 Paris",
+    "postcode": "75004",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://lepotagerdumarais.website",
+    "happycow": "https://www.happycow.net/reviews/le-potager-du-marais-paris-4106",
+    "menu_hint": null,
+    "why": "Bistrot vegan de classiques français (soupe à l'oignon, bourguignon de seitan). Fermé lundi et mardi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,3, 2 018 avis) ; sélection Gault&Millau 2026.",
+    "sources": [
+      "https://spinach.guide/venues/le-potager-du-marais-2586/",
+      "https://fr.gaultmillau.com/fr/restaurants/le-potager-du-marais"
+    ]
+  },
+  {
+    "name": "B.Better",
+    "address": "26 rue Beautreillis, 75004 Paris",
+    "postcode": "75004",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://bbetterparis.fr",
+    "happycow": "https://www.happycow.net/reviews/bbetter-paris-248110",
+    "menu_hint": null,
+    "why": "Tapas, barbecue, tex-mex et burgers 100 % végétaux. Fermé dimanche et lundi selon HappyCow.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 1 572 avis) ; guides Sortiraparis 2026 ; My Vegan Travels avril 2026.",
+    "sources": [
+      "https://spinach.guide/venues/b-better-2979/",
+      "https://myvegantravels.com/destinations/vegan-food-paris/",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/guides/272185-vegetarian-restaurants-paris"
+    ]
+  },
+  {
+    "name": "Naya Studio",
+    "address": "26 rue des Tournelles, 75004 Paris",
+    "postcode": "75004",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://nayastudio.paris",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Déjeuner ayurvédique 100 % vegan à côté d'un studio de yoga : assiette du jour (soupe, dal, légumes rôtis, quinoa). Lundi-vendredi, 9h-15h.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 96 avis) ; guide cafés Sortiraparis du 03/06/2026.",
+    "sources": [
+      "https://spinach.guide/venues/naya-studio-2920/",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/guides/273390-cafes-coffee-shops-vegan-vegetarian-paris"
+    ]
+  },
+  {
+    "name": "Bloom Sushi Marais",
+    "address": "3 rue de Turenne, 75004 Paris",
+    "postcode": "75004",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Bloom Sushi",
+    "website": "https://bloomsushi.fr",
+    "happycow": "https://www.happycow.net/reviews/bloom-sushi-marais-france-506439",
+    "menu_hint": "https://spinach.guide/venues/bloom-sushi-marais-252876/",
+    "why": "Japonais 100 % vegan : sushis, omakase, gyozas, ramen, donburi, katsu de portobello.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,9, 285 avis), ouvert tous les jours ; listé par Plantspack.",
+    "sources": [
+      "https://spinach.guide/venues/bloom-sushi-marais-252876/",
+      "https://www.plantspack.com/vegan-places/france/paris"
+    ]
+  },
+  {
+    "name": "Ginsburger Vegetarian Superstar",
+    "address": "13 rue du Roi de Sicile, 75004 Paris",
+    "postcode": "75004",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://ginsburger.com",
+    "happycow": "https://www.happycow.net/reviews/ginsburger-vegetarian-superstar-paris-338957",
+    "menu_hint": null,
+    "why": "Bar à burgers végé et coffee shop (burgers, frites, salade César vegan). Spinach le dit 100 % vegan, HappyCow végétarien.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,6, 1 066 avis) ; avis HappyCow mis à jour le 22/03/2026 ; guides Sortiraparis 2026.",
+    "sources": [
+      "https://spinach.guide/venues/ginsburger-3160/",
+      "https://www.sortiraparis.com/hotel-restaurant/restaurant/articles/303932-ginsburger-vegetarian-superstar-le-restaurant-de-burgers-veges-qui-dechirent",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/guides/310563-restaurants-for-the-2026-meat-free-day-in-paris-our-top-vegetarian-picks"
+    ]
+  },
+  {
+    "name": "Veggie Lovers",
+    "address": "77 rue Saint-Martin, 75004 Paris",
+    "postcode": "75004",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.veggie-lovers-restaurant-paris.fr/",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Mezze syriens végétariens. Fermé le mardi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 504 avis).",
+    "sources": [
+      "https://spinach.guide/venues/veggie-lovers-3270/"
+    ]
+  },
+  {
+    "name": "Le Grenier de Notre-Dame",
+    "address": "18 rue de la Bûcherie, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/le-grenier-de-notre-dame-paris-3523",
+    "menu_hint": null,
+    "why": "Pionnier végétarien et macrobiotique (1978), plats vegan nombreux ; Parisgourmand parle d'une carte entièrement vegan, HappyCow d'un mélange végétarien et vegan.",
+    "open_check": "Guide Le Bonbon mis à jour en février 2026 avec horaires ; aucune fermeture signalée.",
+    "sources": [
+      "https://www.lebonbon.fr/paris/veggie/top-restaurant-vegetarien-paris/",
+      "https://www.parisgourmand.com/restaurant-paris/le-grenier-de-notre-dame.html",
+      "https://www.petitfute.com/v17231-17300-paris-75005/c1165-restaurants/c1248-specialites/c123-restaurant-vegetarien/648116-le-grenier-de-notre-dame.html"
+    ]
+  },
+  {
+    "name": "Veganil",
+    "address": "39 rue Jussieu, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/veganil-paris-427338",
+    "menu_hint": null,
+    "why": "Fast-food égyptien 100 % vegan : koshari, lasagnes de lentilles, burgers falafel. Fermé le dimanche.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 273 avis).",
+    "sources": [
+      "https://spinach.guide/venues/veganil-3477/"
+    ]
+  },
+  {
+    "name": "Graines du Jour",
+    "address": "110 rue Mouffetard, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://www.grainesdujour.fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Café vegan japonais centré sur le tofu (soja omniprésent) et les desserts vegan. Fermé le mardi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 520 avis) ; listé 100 % vegan par Plantspack.",
+    "sources": [
+      "https://spinach.guide/venues/graines-du-jour-2945/",
+      "https://www.plantspack.com/vegan-places/france/paris"
+    ]
+  },
+  {
+    "name": "Maoz Vegetarian (Xavier Privas)",
+    "address": "8 rue Xavier Privas, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Maoz",
+    "website": "http://www.maozusa.com/restaurants/locations/paris",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Comptoir falafel et bar à salades en libre-service, peu de places : pitas, assiettes falafel-houmous, couscous végétarien, harira. Une boisson au yaourt laitier signalée.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 1 171 avis), ouvert tous les jours.",
+    "sources": [
+      "https://spinach.guide/venues/maoz-vegetarian-2584/"
+    ]
+  },
+  {
+    "name": "La Cantine de Sam",
+    "address": "4 rue des Fossés Saint-Marcel, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "La Cantine de Sam",
+    "website": "https://lacantinedesam.fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Libanais végétarien : falafel, burger vegan, bowls. Fermé le dimanche.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,6, 303 avis).",
+    "sources": [
+      "https://spinach.guide/venues/la-cantine-de-sam-3133/"
+    ]
+  },
+  {
+    "name": "Nagerkovil Arya Bhavan (Notre-Dame)",
+    "address": "25 rue Galande, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Nagerkovil Arya Bhavan",
+    "website": "https://nkaryabhavan.fr",
+    "happycow": "https://www.happycow.net/reviews/nagerkovil-arya-bhavan-paris-454629",
+    "menu_hint": null,
+    "why": "Indien du Sud 100 % végétarien : dosas, plats vegan et jaïns signalés. Fermé le lundi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,1, 165 avis) ; fiche Plantspack.",
+    "sources": [
+      "https://spinach.guide/venues/nagerkovil-arya-bhavan-3594/",
+      "https://www.plantspack.com/place/arya-bhavan-paris-france-1"
+    ]
+  },
+  {
+    "name": "Maoz (Saint-André-des-Arts)",
+    "address": "36 rue Saint-André-des-Arts, 75006 Paris",
+    "postcode": "75006",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Maoz",
+    "website": "http://www.maozusa.com/restaurants/locations/paris",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Comptoir falafel, salades en libre-service, couscous et soupe vegan, quelques tabourets ; quelques garnitures non vegan selon les avis.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 636 avis), ouvert tous les jours. Spinach indique 75005, les autres sources 75006.",
+    "sources": [
+      "https://spinach.guide/venues/maoz-saint-andre-des-arts-2596/",
+      "https://www.doitinparis.com/en/maoz-les-as-du-falafel-100-vegetarien-15010"
+    ]
+  },
+  {
+    "name": "Fellows Saint-Germain",
+    "address": "2 rue Félibien, 75006 Paris",
+    "postcode": "75006",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Fellows",
+    "website": "https://fellows-restaurants.com/etablissement/fellows-saint-germain",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Pâtes fraîches maison, restaurant végétarien avec carte vegan (5 à 10 plats selon Spinach), plats adaptables en vegan selon HappyCow.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 3 981 avis), ouvert tous les jours ; Fellows cité dans les guides Sortiraparis 2026.",
+    "sources": [
+      "https://spinach.guide/venues/fellows-saint-germain-268374/",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/guides/310563-restaurants-for-the-2026-meat-free-day-in-paris-our-top-vegetarian-picks"
+    ]
+  },
+  {
+    "name": "Café L'îlebrairie & Co",
+    "address": "5 rue de Condé, 75006 Paris",
+    "postcode": "75006",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Café-librairie taïwanais végétarien, nouilles vegan. Fermé le lundi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 664 avis), Instagram listé.",
+    "sources": [
+      "https://spinach.guide/venues/cafe-l-ilebrairie-co-3578/"
+    ]
+  },
+  {
+    "name": "Maison Fleuret (The Coffee Shop)",
+    "address": "30 rue des Saints-Pères, 75007 Paris",
+    "postcode": "75007",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://maisonfleuret.fr/fr/pages/the-coffee-shop",
+    "happycow": "https://www.happycow.net/reviews/maison-fleuret-paris-410682",
+    "menu_hint": null,
+    "why": "Café végétarien dans une ancienne librairie : bowl de sarrasin, déjeuner vegan, plats chauds 14-20 € (Time Out).",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 233 avis), ouvert tous les jours.",
+    "sources": [
+      "https://spinach.guide/venues/maison-fleuret-3414/",
+      "https://parisjetaime.com/restaurant/maison-fleuret-the-coffee-shop-p4167",
+      "https://www.timeout.fr/paris/restaurants/maison-fleuret"
+    ]
+  },
+  {
+    "name": "Arpège",
+    "address": "84 rue de Varenne, 75007 Paris",
+    "postcode": "75007",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.alain-passard.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Trois étoiles d'Alain Passard, sans viande ni poisson depuis l'été 2025, seul le miel de ses ruches reste (The Infatuation). Gault&Millau affiche encore des plats poisson et volaille : contradiction à lever. Très cher.",
+    "open_check": "The Infatuation du 06/08/2026 et Gault&Millau 2026 ; fiche Spinach sans mention de fermeture (Google 4,6, 2 800 avis), fermé le week-end.",
+    "sources": [
+      "https://www.theinfatuation.com/paris/reviews/arpege",
+      "https://fr.gaultmillau.com/en/restaurants/l-arpege",
+      "https://spinach.guide/venues/arpege-2666/"
+    ]
+  },
+  {
+    "name": "Didon",
+    "address": "8 rue du Dragon, 75006 Paris",
+    "postcode": "75006",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "http://didonrestaurant.com",
+    "happycow": "https://www.happycow.net/reviews/didon-paris-405853",
+    "menu_hint": "https://spinach.guide/venues/didon-3356/",
+    "why": "Bistronomie au feu de bois aux accents libanais ; toujours une entrée, un plat et un dessert vegan signalés (HappyCow). Carte vue au 13/10 : artichaut confit et grillé (vegan sur demande), poire caramélisée au chou-fleur ; le plat tomate-ananas est exclu.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 1 235 avis).",
+    "sources": [
+      "https://spinach.guide/venues/didon-3356/",
+      "https://fr.gaultmillau.com/en/restaurants/didon-"
+    ]
+  },
+  {
+    "name": "Hébé",
+    "address": "15 rue Frédéric Sauton, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": "https://fr.gaultmillau.com/fr/restaurants/hebe-restaurant",
+    "why": "Franco-méditerranéen (carte signée Michel Portos) ; Gault&Millau 2026 dit le dessert et « plusieurs plats de la carte » vegan, sans les nommer ; la carte imprimée cite une tatin de pomme à la crème de cajou.",
+    "open_check": "Critique Gault&Millau 2026 (12/20) ; Tripadvisor 4,7 (1 427 avis, via Tripaligner) ; note Google non vue.",
+    "sources": [
+      "https://fr.gaultmillau.com/fr/restaurants/hebe-restaurant",
+      "https://tripaligner.com/countries/france-18/destinations/paris-3865/places/hebe-15147797"
+    ]
+  },
+  {
+    "name": "Assanabel",
+    "address": "38 rue Jacob, 75006 Paris",
+    "postcode": "75006",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://www.assanabelparis.com",
+    "happycow": "https://www.happycow.net/reviews/assanabel-paris-458283",
+    "menu_hint": null,
+    "why": "Libanais chic ; mezze vegan cités par HappyCow : houmous, taboulé, moutabal, feuilles de vigne, moujadara, falafel ; l'équipe compose un plateau vegan (Spinach). Beaucoup de mezze au citron : à trier.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 2 056 avis), ouvert tous les jours midi et soir.",
+    "sources": [
+      "https://spinach.guide/venues/assanabel-3610/"
+    ]
+  },
+  {
+    "name": "Chez Le Libanais",
+    "address": "35 rue Saint-André-des-Arts, 75006 Paris",
+    "postcode": "75006",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Street food libanaise, 5 à 10 plats vegan selon Spinach : foul (fèves, huile d'olive, menthe), sandwich makali (légumes grillés et marinés), falafel saj. Spinach rattache aussi « Crêperie Chez Germain » (33 rue Saint-André-des-Arts) à la même enseigne.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,4, 2 753 avis).",
+    "sources": [
+      "https://spinach.guide/venues/chez-le-libanais-2615/",
+      "https://spinach.guide/venues/creperie-chez-germain-2807/"
+    ]
+  },
+  {
+    "name": "Rani Mahal",
+    "address": "9 rue Saint-Augustin, 75002 Paris",
+    "postcode": "75002",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Indien du Nord, 3 à 5 currys vegan selon Spinach ; carte non lue : tomate et ghee à vérifier.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 786 avis), fermé le dimanche.",
+    "sources": [
+      "https://spinach.guide/venues/rani-mahal-2589/"
+    ]
+  },
+  {
+    "name": "Joon",
+    "address": "13 rue Commines, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://restaurantjoon.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Népalais : momos, thukpa, tofu tarkari, 3 à 5 plats vegan sur demande selon Spinach. Carte non lue.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 1 238 avis), ouvert tous les jours.",
+    "sources": [
+      "https://spinach.guide/venues/joon-3582/"
+    ]
+  },
+  {
+    "name": "Ryukishin Eiffel",
+    "address": "20 rue de l'Exposition, 75007 Paris",
+    "postcode": "75007",
+    "city": "Paris",
+    "type": "classique",
+    "chain": "Ryukishin",
+    "website": null,
+    "happycow": null,
+    "menu_hint": "https://spinach.guide/venues/ryukishin-eiffel-2917/",
+    "why": "Ramen avec carte vegan : ramen ail, shiitake ou truffe sur bouillon de légumes, tempura de légumes, gyozas de légumes, edamame. Soja probable dans les bouillons.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 447 avis), carte vérifiée le 2/02, fermé dimanche et lundi.",
+    "sources": [
+      "https://spinach.guide/venues/ryukishin-eiffel-2917/"
+    ]
+  },
+  {
+    "name": "Judy",
+    "address": "18 rue de Fleurus, 75006 Paris",
+    "postcode": "75006",
+    "city": "Paris",
+    "type": "classique",
+    "chain": "Judy",
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/judy-paris-84085",
+    "menu_hint": null,
+    "why": "Cantine « qualitarienne » sans gluten, en majorité végétale : bowls, salades, curry thaï végétarien, desserts vegan signalés. Statut 100 % végétarien non confirmé (90 % en 2016).",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 2 592 avis), ouvert tous les jours en journée.",
+    "sources": [
+      "https://spinach.guide/venues/judy-2694/",
+      "https://www.visitparisregion.com/fr/judy"
+    ]
+  },
+  {
+    "name": "Godjo",
+    "address": "8 rue de l'École Polytechnique, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "http://www.godjo.com",
+    "happycow": "https://www.happycow.net/reviews/godjo-paris-22092",
+    "menu_hint": null,
+    "why": "Seul éthiopien trouvé dans la zone : assiette végétarienne (ye tsom) sur injera, lentilles et légumes. Prudence : Spinach juge les options vegan faibles, beurre incertain, poisson signalé une fois dans un plat végétarien.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,4, 1 067 avis) ; article Sortiraparis récent sur le restaurant.",
+    "sources": [
+      "https://spinach.guide/venues/restaurant-godjo-2598/",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/357124-godjo-the-ethiopian-restaurant-for-sharing-a-meal-in-the-latin-quarter"
+    ]
+  }
+]

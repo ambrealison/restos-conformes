@@ -1,0 +1,157 @@
+{
+  "id": "bowly-wood-8e",
+  "name": "Bowly Wood",
+  "type": "classique",
+  "cuisine": ["Indienne"],
+  "address": "3 rue Vignon, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant indien (saveurs du nord de l'Inde) : bowls avec riz basmati, currys, dosas et naans. Rubrique « Veggie/Vegan options » sans indication de ce qui est vegan.",
+  "tags": ["réservation", "livraison", "à emporter", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 1733, "url": "https://www.google.com/maps/search/Bowly+Wood+3+rue+Vignon+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://bowlywood-indiankitchen.com",
+    "menu": "https://bowlywood-indiankitchen.com/order",
+    "google_maps": "https://www.google.com/maps/search/Bowly+Wood+3+rue+Vignon+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/bowlywood_indiankitchen/",
+    "reservation": "https://booking.delicity.com/bowly-wood-indian-kitchen-paris"
+  },
+  "hours": "Tous les jours, 11h30-22h",
+  "menu": {
+    "source": "https://bowlywood-indiankitchen.com/order",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Frites Curry Sauce", "description": "Frites servies avec une sauce curry indienne", "price": 4.9, "status": "check", "reason": "Sauce curry non détaillée : demander les frites sans sauce" },
+          { "name": "Samosa 2 pièces", "description": "Samosa végétarien, servis avec salade (indisponible le 04/12/2026)", "price": 4.9, "status": "check", "reason": "Végétarien : pâte (beurre ?) et salade (tomate, vinaigrette ?)" },
+          { "name": "Rolls 2 pièces végétarien", "description": "Feuille croustillante maison (la description en ligne cite du poulet)", "price": 4.9, "status": "check", "reason": "Description incohérente (poulet) : composition à demander" },
+          { "name": "Rolls 2 pièces poulet", "description": "Feuille croustillante maison, poulet épicé, herbes fraîches", "price": 4.9, "status": "no", "reason": "Poulet" },
+          { "name": "Poulet tikka", "description": "Poulet désossé mariné façon tandoori", "price": 6.9, "status": "no", "reason": "Poulet" },
+          { "name": "Seekh Kebab Poulet", "description": "Kebab indien au poulet", "price": 4.9, "status": "no", "reason": "Poulet" },
+          { "name": "Chicken PopCorn", "description": "Morceaux de poulet panés et frits", "price": 6.9, "status": "no", "reason": "Poulet" },
+          { "name": "Iftar Chicken", "description": "Poulet frit épicé mariné (indisponible le 04/12/2026)", "price": 6.9, "status": "no", "reason": "Poulet" },
+          { "name": "Calamar Rings", "description": "Anneaux de calamars frits, sauces indiennes", "price": 6.9, "status": "no", "reason": "Calamar" }
+        ]
+      },
+      {
+        "name": "Composez votre Bowly Wood (avec riz basmati)",
+        "course": "plat",
+        "items": [
+          { "name": "Butter masala", "description": "Sauce au beurre doux, cajou et amande", "price": 15.9, "status": "no", "reason": "Beurre, amande" },
+          { "name": "Curry madras spicy", "description": "Sauce du chef", "price": 15.9, "status": "check", "reason": "Sauce non détaillée (tomate, crème ?) et protéine au choix à demander" },
+          { "name": "Bombay-vindaloo", "description": "Sauce base oignon, tomates et pommes de terre", "price": 15.9, "status": "no", "reason": "Tomates" },
+          { "name": "Goa coco", "description": "Sauce korma, cajou et amande", "price": 15.9, "status": "no", "reason": "Amande ; korma souvent à la crème" },
+          { "name": "Tikka masalaa", "description": "Sauce tomate, oignons, poivrons et coriandre", "price": 15.9, "status": "no", "reason": "Tomate, poivrons" }
+        ]
+      },
+      {
+        "name": "Bowls Maharaja",
+        "course": "plat",
+        "items": [
+          { "name": "Butter masala", "description": "Sauce au beurre doux, cajou et amande", "price": 19.9, "status": "no", "reason": "Beurre, amande" },
+          { "name": "Curry madras spicy", "description": "Sauce du chef", "price": 19.9, "status": "check", "reason": "Sauce non détaillée (tomate, crème ?) et protéine au choix à demander" },
+          { "name": "Bombay-vindaloo", "description": "Sauce base oignon, tomates et pommes de terre", "price": 19.9, "status": "no", "reason": "Tomates" },
+          { "name": "Goa coco", "description": "Sauce korma, cajou et amande", "price": 19.9, "status": "no", "reason": "Amande ; korma souvent à la crème" },
+          { "name": "Tikka masalaa", "description": "Sauce tomate, oignons, poivrons et coriandre", "price": 19.9, "status": "no", "reason": "Tomate, poivrons" }
+        ]
+      },
+      {
+        "name": "Veggie/Vegan options (avec riz basmati)",
+        "course": "plat",
+        "items": [
+          { "name": "Plain Dal", "description": "Dal jaune avec riz", "price": 11.9, "status": "check", "reason": "Dal souvent à la tomate, au ghee ou aux graines de moutarde" },
+          { "name": "Channa Masala", "description": "Pois chiches avec sauce indienne et riz", "price": 11.9, "status": "no", "reason": "Chana masala : tomate dans la recette classique" },
+          { "name": "Dal épinard", "description": "Lentilles, épinard, sauce indienne, crème fraîche", "price": 11.9, "status": "no", "reason": "Crème fraîche" },
+          { "name": "Mix légumes", "description": null, "price": 11.9, "status": "check", "reason": "Légumes et sauce non précisés (tomate, poivron, crème ?)" },
+          { "name": "Dal-makini", "description": "Lentilles noires avec curry", "price": 11.9, "status": "no", "reason": "Dal makhani : beurre, crème et tomate (recette classique)" },
+          { "name": "Bharta", "description": "Aubergine avec curry", "price": 11.9, "status": "no", "reason": "Aubergine" },
+          { "name": "Palak panneer", "description": "Épinard, paneer, curry", "price": 12.9, "status": "no", "reason": "Paneer (fromage)" },
+          { "name": "Matar Paneer", "description": "Pois et paneer, sauce à base de tomate", "price": 12.9, "status": "no", "reason": "Paneer, tomate" },
+          { "name": "Paneer tikka Masala", "description": "Fromage indien, sauce tomate, crème fraîche", "price": 12.9, "status": "no", "reason": "Paneer, tomate, crème" },
+          { "name": "Paneer Butter Masala", "description": "Fromage indien, sauce crème fraîche et amande", "price": 12.9, "status": "no", "reason": "Paneer, crème, amande" },
+          { "name": "Paneer Bhurji", "description": "Paneer émietté, oignons, tomates, piments verts", "price": 12.9, "status": "no", "reason": "Paneer, tomates" },
+          { "name": "Veg Briyani", "description": "Riz basmati, légumes variés, épices", "price": 12.9, "status": "check", "reason": "Biryani souvent au ghee ; amandes ou yaourt possibles" },
+          { "name": "Rajma Masala", "description": "Haricots rouges, sauce à base de tomates, oignons, ail, gingembre", "price": 12.9, "status": "no", "reason": "Sauce à base de tomates" }
+        ]
+      },
+      {
+        "name": "Plats Signatures (avec riz basmati)",
+        "course": "plat",
+        "items": [
+          { "name": "Butter chicken", "description": "Sauce beurre, cajou, amande", "price": 12.9, "status": "no", "reason": "Poulet, beurre" },
+          { "name": "Poulet Tikka Masala", "description": "Poulet, sauce épicée", "price": 12.9, "status": "no", "reason": "Poulet" },
+          { "name": "Poulet Goa Coco", "description": "Poulet, sauce au lait de coco", "price": 12.9, "status": "no", "reason": "Poulet" },
+          { "name": "Bœuf keema", "description": "Viande hachée, curry", "price": 12.9, "status": "no", "reason": "Bœuf" },
+          { "name": "Poulet Curry Madras", "description": "Filet de poulet, curry madras", "price": 12.9, "status": "no", "reason": "Poulet" },
+          { "name": "Bœuf vindaloo", "description": "Bœuf mariné, tomate, oignons", "price": 13.9, "status": "no", "reason": "Bœuf, tomate" },
+          { "name": "Poulet Palak", "description": "Poulet, sauce crémeuse aux épinards", "price": 13.9, "status": "no", "reason": "Poulet, crème" },
+          { "name": "Poulet biryani", "description": "Riz et viande, raïta", "price": 13.9, "status": "no", "reason": "Poulet" },
+          { "name": "Saumon coco", "description": "Sauce lait de coco, curry", "price": 14.9, "status": "no", "reason": "Saumon" },
+          { "name": "Crevette malai", "description": "Sauce lait de coco, curry", "price": 14.9, "status": "no", "reason": "Crevettes" },
+          { "name": "Agneau Curry Madras", "description": "Épaule d'agneau, curry madras", "price": 14.9, "status": "no", "reason": "Agneau" },
+          { "name": "Agneau Briyani", "description": "Riz basmati, agneau, épices", "price": 14.9, "status": "no", "reason": "Agneau" }
+        ]
+      },
+      {
+        "name": "Salades Indiennes",
+        "course": "plat",
+        "items": [
+          { "name": "Salade Crevettes Avocat", "description": "Avocat, oignons rouges, oignons frits, concombres, laitue, sauce Caesar", "price": 13.9, "status": "no", "reason": "Crevettes, avocat, sauce Caesar" },
+          { "name": "Salade Poulet Tikka", "description": "Avocat, oignons rouges, oignons frits, concombres, laitue, sauce Caesar", "price": 12.9, "status": "no", "reason": "Poulet, avocat" },
+          { "name": "Salade Panneer Tikka", "description": "Avocat, oignons rouges, oignons frits, concombres, laitue, sauce Caesar", "price": 12.9, "status": "no", "reason": "Paneer, avocat, sauce Caesar" },
+          { "name": "Salade Saumon Tikka", "description": "Avocat, oignons rouges, oignons frits, concombres, laitue, sauce Caesar", "price": 13.9, "status": "no", "reason": "Saumon, avocat" }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Naan Nature", "description": "Pain indien", "price": 2.5, "status": "check", "reason": "Naan souvent au yaourt ou au lait" },
+          { "name": "Naan beurre", "description": "Pain indien au beurre", "price": 3, "status": "no", "reason": "Beurre" },
+          { "name": "Naan Fromage", "description": "Pain indien au fromage", "price": 3, "status": "no", "reason": "Fromage" },
+          { "name": "Naan ail", "description": "Pain indien à l'ail", "price": 3, "status": "check", "reason": "Naan souvent au yaourt ou au lait ; beurre ?" },
+          { "name": "Naan Fromage+Ail", "description": "Pain indien, fromage et ail", "price": 3.5, "status": "no", "reason": "Fromage" },
+          { "name": "Riz Safran", "description": "Riz basmati", "price": 2.5, "status": "ok", "reason": null },
+          { "name": "Riz Masala", "description": "Riz, légumes et épices", "price": 3.5, "status": "check", "reason": "Légumes et épices non précisés (tomate, ghee ?)" }
+        ]
+      },
+      {
+        "name": "Dosa",
+        "course": "plat",
+        "items": [
+          { "name": "Masala dosa", "description": "Crêpe de riz et lentilles noires fermentés, curry de pommes de terre épicé", "price": 11.9, "status": "check", "reason": "Pommes de terre masala : graines de moutarde fréquentes ; chutneys ?" },
+          { "name": "Panner masala dosa", "description": "Garniture épicée au paneer", "price": 12.9, "status": "no", "reason": "Paneer" },
+          { "name": "Cheese Dosa", "description": "Garnie de fromage fondant", "price": 12.9, "status": "no", "reason": "Fromage" },
+          { "name": "Butter Chicken Dosa", "description": "Garnie de butter chicken", "price": 12.9, "status": "no", "reason": "Poulet, beurre" },
+          { "name": "Bœuf Keema Dosa", "description": "Garnie de bœuf keema", "price": 12.9, "status": "no", "reason": "Bœuf" },
+          { "name": "Egg Dosa", "description": "Garnie d'œufs", "price": 12.9, "status": "no", "reason": "Œufs" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Gulab Jumun 2pcs", "description": "Boulettes de pâte frites, sirop à la cardamome", "price": 3.5, "status": "no", "reason": "Gulab jamun : lait (recette classique)" },
+          { "name": "Rasgulla 2pcs", "description": "Boules de fromage frais (chhena) au sirop", "price": 3.5, "status": "no", "reason": "Fromage frais" },
+          { "name": "Naan Nutella", "description": "Pain indien au Nutella", "price": 3.5, "status": "no", "reason": "Nutella : noisette, lait" },
+          { "name": "Gâteau Indien", "description": "Gâteau de semoule", "price": 3.5, "status": "check", "reason": "Gâteau de semoule : ghee ou lait probables" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable : la rubrique veggie/vegan ne précise pas ce qui est vegan. À vérifier : Plain Dal, Mix légumes, Veg Briyani, Masala dosa (tomate, ghee, graines de moutarde). Le riz safran passe.",
+  "researched": "2026-12-04"
+}

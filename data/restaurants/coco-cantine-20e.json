@@ -1,0 +1,67 @@
+{
+  "id": "coco-cantine-20e",
+  "name": "Coco Cantine",
+  "type": "vegetarien",
+  "cuisine": ["Cantine healthy"],
+  "address": "29 rue du Soleil, 75020 Paris",
+  "postcode": "75020",
+  "city": "Paris",
+  "lat": 48.874063,
+  "lng": 2.395437,
+  "summary": "Cantine associative de Place des Fêtes (prix différenciés selon les moyens, adhésion à prix libre) : un menu unique par jour, au moins végétarien et souvent vegan, cuisiné contre le gaspillage. Le mardi, au moins un menu vegan garanti.",
+  "tags": ["midi seulement", "ouvert le lundi", "terrasse"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 47, "url": "https://www.google.com/maps/search/restaurant+vegan+75020+Paris", "checked": "2026-12-04" },
+    { "platform": "Spinach", "score": 5.0, "scale": 5, "count": null, "url": "https://spinach.guide/venues/coco-cantine-238596/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://cococantine.com",
+    "menu": "https://cococantine.com/2026/11/30/quest-ce-quon-mange-menus-de-la-semaine-du-30-novembre-2026/",
+    "google_maps": "https://www.google.com/maps/search/restaurant+vegan+75020+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/coco-cantine-paris-484675",
+    "instagram": "https://www.instagram.com/lacococantine",
+    "reservation": null
+  },
+  "hours": "Déjeuner lun-jeu 12h30-14h30 ; buvette ven-sam 18h30-minuit selon les bénévoles",
+  "menu": {
+    "source": "https://cococantine.com/2026/11/30/quest-ce-quon-mange-menus-de-la-semaine-du-30-novembre-2026/",
+    "source_kind": "site officiel",
+    "as_of": "2026-11-30",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées (semaine du 30 novembre 2026)",
+        "course": "entrée",
+        "items": [
+          { "name": "Velouté de saison", "description": "Lundi 30/11 et mardi 01/12", "price": null, "status": "check", "reason": "Recette non précisée (crème, beurre ?)" },
+          { "name": "Velouté de courge rôtie au sirop d'érable et noisette", "description": "Mercredi 02/12", "price": null, "status": "no", "reason": "Noisette" },
+          { "name": "Velouté de pois cassés aux poireaux", "description": "Jeudi 03/12", "price": null, "status": "check", "reason": "Crème ou beurre possibles" }
+        ]
+      },
+      {
+        "name": "Plats (semaine du 30 novembre 2026)",
+        "course": "plat",
+        "items": [
+          { "name": "Lasagnes veggy", "description": "Lundi 30/11", "price": null, "status": "no", "reason": "Lasagnes : sauce tomate, béchamel et fromage habituels" },
+          { "name": "Légûmes rôti, sauce tahin (V) (SG)", "description": "Mardi 01/12, végétalien et sans gluten", "price": null, "status": "check", "reason": "Sauce tahin souvent au citron ; légumes rôtis non précisés" },
+          { "name": "Nouilles sauce cacahuète (option œuf)", "description": "Mercredi 02/12", "price": null, "status": "no", "reason": "Sauce cacahuète" },
+          { "name": "Crumble de navets, salade", "description": "Jeudi 03/12", "price": null, "status": "check", "reason": "Crumble (beurre, avoine, fruits à coque ?) ; vinaigrette" }
+        ]
+      },
+      {
+        "name": "Desserts (semaine du 30 novembre 2026)",
+        "course": "dessert",
+        "items": [
+          { "name": "Gâteau aux pommes", "description": "Lundi 30/11 et mardi 01/12", "price": null, "status": "check", "reason": "Œufs, beurre ou lait possibles (cantine végétarienne)" },
+          { "name": "Pana cota sésame noir", "description": "Mercredi 02/12", "price": null, "status": "check", "reason": "Crème laitière ou végétale ?" },
+          { "name": "Dessert de jano", "description": "Jeudi 03/12", "price": null, "status": "check", "reason": "Composition non précisée" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Menu unique qui change chaque jour, publié chaque semaine sur le blog. Semaine du 30/11 : aucun plat principal sûr ; le plat vegan du mardi (légumes rôtis, sauce tahin) était à vérifier (citron dans la sauce, légumes). Viser le mardi (menu vegan garanti) et demander la composition.",
+  "researched": "2026-12-04"
+}

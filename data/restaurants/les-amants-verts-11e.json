@@ -1,0 +1,99 @@
+{
+  "id": "les-amants-verts-11e",
+  "name": "Les Amants Verts",
+  "type": "vegetarien",
+  "cuisine": ["Thaïlandaise"],
+  "address": "50 rue de la Folie-Regnault, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Thaïlandais végétarien (ancien Q Bar) à base de tofu et de simili-viandes, presque tout vegan sauf l'omelette du pad thaï. Cuisine thaï très chargée en soja, combava, citron vert et arachide.",
+  "tags": ["réservation", "ouvert le dimanche", "ouvert le lundi", "livraison"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 98, "url": "https://www.google.com/maps/search/Les+Amants+Verts+50+rue+de+la+Folie-Regnault+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.lesamantsverts.fr/",
+    "menu": "https://www.lesamantsverts.fr/#menu",
+    "google_maps": "https://www.google.com/maps/search/Les+Amants+Verts+50+rue+de+la+Folie-Regnault+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/les-amants-verts-paris-488561",
+    "instagram": "https://www.instagram.com/qbarparis/",
+    "reservation": "https://www.lesamantsverts.fr/#reservation"
+  },
+  "hours": "Tous les jours 10h30-14h30 et 18h-22h30",
+  "menu": {
+    "source": "https://www.lesamantsverts.fr/#menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Tom kha", "description": "Soupe au galanga, combava et lait de coco, trois champignons, tofu", "price": 11, "status": "no", "reason": "Tofu (soja) ; combava (agrume)" },
+          { "name": "Tom yam", "description": "Soupe piquante à la citronnelle, galanga et combava, crevettes végétariennes, tofu", "price": 11, "status": "no", "reason": "Tofu (soja) ; combava (agrume)" },
+          { "name": "Yam neua végé", "description": "Salade de bœuf végétarien grillé à la citronnelle", "price": 12, "status": "no", "reason": "Bœuf végétal (soja probable) ; salade thaï au citron vert" },
+          { "name": "Som tam", "description": "Salade de papaye verte épicée au citron vert", "price": 12, "status": "no", "reason": "Citron vert" },
+          { "name": "Yam makheux", "description": "Salade d'aubergine grillée à la thaï", "price": 12, "status": "no", "reason": "Aubergine" },
+          { "name": "Satay tofu yang takhai", "description": "Brochette de bœuf végé à la citronnelle", "price": 12, "status": "no", "reason": "Tofu (soja) ; satay souvent sauce cacahuète" },
+          { "name": "Satay hed eryngii", "description": "Brochette de champignons eryngii grillés, sauce cacahuète, concombre", "price": 12, "status": "check", "reason": "Sans sauce cacahuète ; marinade satay souvent à la sauce soja" },
+          { "name": "Hed énoki tod", "description": "Beignet de champignons enoki, sauce sésame", "price": 12, "status": "check", "reason": "Sauce sésame souvent au soja ; pâte à beignet non précisée" },
+          { "name": "Pheuxk tod", "description": "Beignet au taro", "price": 12, "status": "check", "reason": "Pâte (œuf ?) et sauce d'accompagnement non précisées" },
+          { "name": "Po piak", "description": "Rouleaux thaï végétariens", "price": 10, "status": "check", "reason": "Farce non précisée (souvent tofu, sauce soja)" },
+          { "name": "Tong sai platter", "description": "Assortiment d'entrées à partager, pour 2 personnes", "price": 28, "status": "check", "reason": "Assortiment non détaillé (satay, rouleaux ?)" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Phad med mameung", "description": "Wok de crevettes végétariennes aux noix de cajou", "price": 16, "status": "check", "reason": "Crevettes végétales (soja ?) ; sauce de wok souvent au soja" },
+          { "name": "Phad kra phaow", "description": "Wok de soja haché au basilic", "price": 16, "status": "no", "reason": "Soja haché" },
+          { "name": "Phad khi mao", "description": "Wok de légumes et champignons façon Phuket, galanga, feuilles de combava, poivre frais", "price": 16, "status": "check", "reason": "Feuilles de combava (agrume) ; sauce de wok souvent au soja" },
+          { "name": "Phad khing", "description": "Wok de légumes et champignons au gingembre", "price": 16, "status": "check", "reason": "Sauce de wok souvent à la sauce soja" },
+          { "name": "Pha rad prik", "description": "Filet de poisson végé façon thaï (protéine de soja enveloppée d'algue frite), sauce trois saveurs", "price": 23, "status": "no", "reason": "Protéine de soja" },
+          { "name": "Ped makham", "description": "Filet de canard végé, sauce tamarin", "price": 18, "status": "check", "reason": "Canard végétal (soja ou blé ?) ; sauce tamarin souvent au soja" },
+          { "name": "Pha lo tofu", "description": "Porc végé, tofu et champignons parfumés aux 5 épices", "price": 17, "status": "no", "reason": "Tofu (soja)" },
+          { "name": "Kana moou krob", "description": "Poitrine de porc végé croustillant sautée au brocoli thaï", "price": 17, "status": "check", "reason": "Porc végétal (soja ?) ; sauce souvent au soja" },
+          { "name": "Thaï bo bun", "description": null, "price": 16, "status": "check", "reason": "Composition non précisée ; bo bun souvent citron vert et cacahuètes" },
+          { "name": "Phad Thaï", "description": "Nouilles sautées, sauce tamarin, enveloppées dans une omelette", "price": 17, "status": "no", "reason": "Œuf (omelette)" },
+          { "name": "Khao phad saparot kung", "description": "Riz sauté à l'ananas et aux crevettes végétariennes", "price": 17, "status": "no", "reason": "Ananas" },
+          { "name": "Kaeng khiến warn", "description": "Curry vert au lait de coco, tofu, bambou, brocolis, courgette, carotte, champignons eryngii, basilic thaï", "price": 16, "status": "no", "reason": "Tofu (soja) ; pâte de curry vert souvent au combava" },
+          { "name": "Kaeng massaman", "description": "Curry massaman au lait de coco, pommes de terre, patate douce, taro, aubergine, cacahuètes, pois chiches, tofu", "price": 16, "status": "no", "reason": "Aubergine, cacahuètes, tofu" },
+          { "name": "Kaeng pet ped yang", "description": "Curry rouge au lait de coco, canard végé, ananas, longane, tomate, courgette, carotte, basilic thaï", "price": 16, "status": "no", "reason": "Ananas, tomate" }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Riz thaï parfumé", "description": null, "price": 3, "status": "ok", "reason": null },
+          { "name": "Riz gluant", "description": null, "price": 3, "status": "ok", "reason": null },
+          { "name": "Nouilles sautées", "description": null, "price": 3, "status": "check", "reason": "Souvent sautées à la sauce soja" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Flan thaï au lait de coco", "description": null, "price": 8, "status": "check", "reason": "Flan : souvent aux œufs" },
+          { "name": "Nems chocolat banane", "description": null, "price": 9, "status": "no", "reason": "Banane" },
+          { "name": "Délice de mangue au riz gluant", "description": null, "price": 9.5, "status": "ok", "reason": null },
+          { "name": "Mi-cuit chocolat, glace vanille", "description": null, "price": 8, "status": "check", "reason": "Mi-cuit souvent œufs et beurre ; glace non précisée" },
+          { "name": "Glace thaï", "description": null, "price": 8, "status": "check", "reason": "Base non précisée (lait, coco ?)" },
+          { "name": "Bouchées à la noix de coco", "description": null, "price": 11, "status": "check", "reason": "Composition non précisée" },
+          { "name": "Perles de tapioca à la mangue et lait de coco", "description": null, "price": 9, "status": "ok", "reason": null },
+          { "name": "Fruits exotiques frais selon saison", "description": null, "price": 9, "status": "check", "reason": "Selon saison : ananas, kiwi ou agrumes possibles" },
+          { "name": "Panna cotta thaï", "description": "Au fruit de la passion, lait de coco et fruit du moment", "price": 9, "status": "check", "reason": "Fruit du moment et gélifiant non précisés" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme sans vérification. À demander : phad khing (légumes au gingembre) avec une sauce sans soja, ou phad khi mao sans combava, avec du riz. Currys (tofu, combava, cacahuète, tomate) et pad thaï (œuf) exclus. Desserts possibles : riz gluant à la mangue, perles de tapioca à la mangue.",
+  "researched": "2026-12-04"
+}

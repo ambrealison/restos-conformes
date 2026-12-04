@@ -1,0 +1,693 @@
+{
+  "id": "land-et-monkeys-beaumarchais-11e",
+  "name": "Land&Monkeys Beaumarchais",
+  "type": "vegan",
+  "cuisine": [
+    "Autre"
+  ],
+  "address": "86 boulevard Beaumarchais, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": 48.8593847,
+  "lng": 2.3679775,
+  "summary": "Boulangerie-café 100 % végétale de la chaîne Land&Monkeys : pains, viennoiseries, pâtisseries et offre salée (sandwichs, salades, quiches, plats chauds, soupes). Le site liste les produits sans prix ni ingrédients ; la fiche allergènes de la marque (automne-hiver 2026) indique soja et moutarde dans la plupart des plats salés.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 1835,
+      "url": "https://www.google.com/maps/search/Land%26Monkeys+86+boulevard+Beaumarchais+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "HappyCow",
+      "score": 5.0,
+      "scale": 5,
+      "count": 357,
+      "url": "https://www.happycow.net/reviews/land-and-monkeys-paris-198259",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.land-and-monkeys.com/boulangerie/landmonkeys-beaumarchais/",
+    "menu": "https://www.land-and-monkeys.com/nos-produits/",
+    "google_maps": "https://www.google.com/maps/place/Land%26Monkeys+Beaumarchais/@48.8593882,2.3654026,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66d4b28a00a57:0xc69b4371d681e95c!8m2!3d48.8593847!4d2.3679775!16s%2Fg%2F11j20gz88b",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/land-and-monkeys-paris-198259",
+    "instagram": "https://www.instagram.com/land_and_monkeys/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 7h30-20h ; sam-dim 8h-19h30",
+  "menu": {
+    "source": "https://www.land-and-monkeys.com/nos-produits/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Produits salés",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bagel Forestier",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et moutarde (fiche allergènes, ligne Forestier)"
+          },
+          {
+            "name": "Sunny Club sandwich",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Fruit à coque non précisé (fiche allergènes), composition non publiée"
+          },
+          {
+            "name": "Sweet bacon sandwich",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et moutarde (fiche allergènes)"
+          },
+          {
+            "name": "Sandwich Rustique",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Sandwich mexicain",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Sandwich Fermier",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et moutarde (fiche allergènes)"
+          },
+          {
+            "name": "Sandwich Marin",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde (fiche allergènes)"
+          },
+          {
+            "name": "Sandwich Lyonnais",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde (fiche allergènes)"
+          },
+          {
+            "name": "Sandwich montagnard",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée (fiche allergènes : lupin, lait coché, à vérifier)"
+          },
+          {
+            "name": "Hot dog",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et moutarde (fiche allergènes)"
+          },
+          {
+            "name": "Wrap chicken",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Absent de la fiche allergènes ; « chicken » végétal souvent au soja"
+          },
+          {
+            "name": "Focaccia oignons lardons",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Chili Sin Carne",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Chili : tomate dans la recette"
+          },
+          {
+            "name": "Couscous",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Bouillon de couscous souvent à la tomate et au poivron"
+          },
+          {
+            "name": "Curry de légumes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Curry souvent à la tomate ; recette non publiée"
+          },
+          {
+            "name": "Pâtes aux champignons",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde (fiche allergènes)"
+          },
+          {
+            "name": "Émincé forestier",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde (fiche allergènes)"
+          },
+          {
+            "name": "Salade rustique",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Salade paysanne",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et moutarde (fiche allergènes)"
+          },
+          {
+            "name": "Pesto pasta salade",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et fruit à coque (fiche allergènes)"
+          },
+          {
+            "name": "Pink salade",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Quiche poireau butternut",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Quiche champignons pomme de terre",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Bagel nordique",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Salade carotte épinard",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Salade lentilles butternut",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde (fiche allergènes)"
+          },
+          {
+            "name": "Salade de soba",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes, ligne Soba légumes)"
+          },
+          {
+            "name": "Soupe butternut",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Soupe brocoli",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Croissant jambon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Jambon végétal : soja (fiche allergènes)"
+          },
+          {
+            "name": "Croque Monsieur",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          }
+        ]
+      },
+      {
+        "name": "Pains",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Baguette tradition",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Baguette 5 graines",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Graines non précisées"
+          },
+          {
+            "name": "Brique petit épeautre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pavé complet graines",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Graines non précisées"
+          },
+          {
+            "name": "Pavé complet",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tourte au levain",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Brique sans gluten",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Farines sans gluten non précisées (maïs fréquent)"
+          },
+          {
+            "name": "Nutri seigle",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Pain de mie",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée (le pain bun contient du soja)"
+          },
+          {
+            "name": "Foccacia tomates olives",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Foccacia zaatar",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Trad choc",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Chocolat : lécithine de soja fréquente"
+          },
+          {
+            "name": "Muffin",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Petit pain aux oignons",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sans gluten : farines non précisées (maïs fréquent)"
+          },
+          {
+            "name": "Petit pain tomates olives",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          }
+        ]
+      },
+      {
+        "name": "Brioches & Viennoiseries",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Croissant",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pain au chocolat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Pain suisse",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Chausson aux pommes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Viennoise chocolat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Viennoise nature",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Babka choco noisette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Noisette ; soja"
+          },
+          {
+            "name": "Babka pistache",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Pistache ; soja"
+          },
+          {
+            "name": "Cinnamon roll",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et fruit à coque (fiche allergènes)"
+          },
+          {
+            "name": "Brioche chocolat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Brioche nature",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Dirty Pudding",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et fruit à coque (fiche allergènes)"
+          },
+          {
+            "name": "Croissant aux amandes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Amande"
+          },
+          {
+            "name": "Pain au chocolat aux amandes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Amande ; soja"
+          },
+          {
+            "name": "Beignet framboise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et fruit à coque (fiche allergènes, beignet garni)"
+          },
+          {
+            "name": "Beignet pâte à tartiner",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Pâte à tartiner (noisette) ; soja"
+          }
+        ]
+      },
+      {
+        "name": "Pâtisseries",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Cookie pécan chocolat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Cookie 3 chocolats",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Chimp cookie",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Tartelette Azahar",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Fruit à coque non précisé (fiche allergènes), composition non publiée"
+          },
+          {
+            "name": "Tartelette Cancan",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Flan pistache",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Pistache ; soja"
+          },
+          {
+            "name": "Flan vanille",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Eclair chocolat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Flan marbré",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Absent de la fiche allergènes ; les autres flans contiennent du soja"
+          },
+          {
+            "name": "Brownie",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Tarte citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Cheesecake framboise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Moon bread",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Tarte abricots",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes, tarte fine abricot)"
+          },
+          {
+            "name": "Tarte pommes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes, tarte fine pomme)"
+          },
+          {
+            "name": "Tarte poire choco",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes, tarte fine poire)"
+          },
+          {
+            "name": "Madeleine Chocolat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Madeleine Citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron ; soja"
+          },
+          {
+            "name": "Carotte Cake",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Carrot cake : noix et orange fréquentes ; recette non publiée"
+          },
+          {
+            "name": "Cake marbré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Banana bread",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Banane ; soja"
+          },
+          {
+            "name": "Mousse chocolat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (fiche allergènes)"
+          },
+          {
+            "name": "Macarons",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Macaron : amande"
+          },
+          {
+            "name": "Granola",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Granola : avoine"
+          },
+          {
+            "name": "Chia framboise",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Lait végétal non précisé"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Seules les soupes (butternut, brocoli) semblent possibles parmi les plats salés ; sandwichs, salades, quiches et focaccias contiennent presque tous du soja ou de la moutarde (fiche allergènes). Demander la composition du curry, du couscous, du wrap chicken, du Sunny Club et du sandwich montagnard. Côté boulangerie : baguette tradition, pavé complet, tourte au levain, croissant. Prix non visibles en ligne.",
+  "researched": "2026-12-04"
+}

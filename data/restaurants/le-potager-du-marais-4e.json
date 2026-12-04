@@ -1,0 +1,101 @@
+{
+  "id": "le-potager-du-marais-4e",
+  "name": "Le Potager du Marais",
+  "type": "vegan",
+  "cuisine": ["Française"],
+  "address": "26 rue Saint-Paul, 75004 Paris",
+  "postcode": "75004",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bistrot 100 % vegan de classiques français (soupe à l'oignon, bourguignon de seitan), sélectionné par Gault&Millau 2026. Le site ne donne pas les prix des plats ; ardoise de saison.",
+  "tags": ["terrasse", "sans gluten possible"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.3, "scale": 5, "count": 2018, "url": "https://spinach.guide/venues/le-potager-du-marais-2586/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://lepotagerdumarais.website",
+    "menu": "https://le-potager-du-marais.menueat.net/menu",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Le%20Potager%20du%20Marais+Paris&query_place_id=ChIJq9d9nhxu5kcRYSqWhta2fx8",
+    "thefork": null,
+    "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d952562-Reviews-Le_Potager_du_Marais-Paris_Ile_de_France.html",
+    "happycow": "https://www.happycow.net/reviews/le-potager-du-marais-paris-4106",
+    "instagram": "https://www.instagram.com/lepotagerdumarais/",
+    "reservation": null
+  },
+  "hours": "Mer-dim 12h-15h et 19h-22h30, fermé lundi et mardi ; réservation par téléphone (01 57 40 98 57)",
+  "menu": {
+    "source": "https://le-potager-du-marais.menueat.net/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Vegan hors d'oeuvres and appetizers",
+        "course": "entrée",
+        "items": [
+          { "name": "Vegetable Soup Of The Day", "description": "soupe de légumes du jour", "price": 8, "status": "check", "reason": "Recette du jour : tomate ou crème végétale possibles" },
+          { "name": "Chickpea Puree", "description": "purée de pois chiches", "price": 8, "status": "check", "reason": "Type houmous : citron fréquent" },
+          { "name": "Artichoke Cream", "description": "crème d'artichaut", "price": 8, "status": "check", "reason": "Base de la crème (cajou, soja ?) et citron possibles" },
+          { "name": "Green Salad", "description": "salade verte", "price": 6, "status": "check", "reason": "Vinaigrette souvent citron ou moutarde" },
+          { "name": "Raw Vegetable Plate", "description": "assiette de crudités", "price": 8, "status": "check", "reason": "Vinaigrette ; tomate ou poivron possibles" },
+          { "name": "Mushroom Pâté", "description": "pâté végétal aux champignons (« pâté forestier » selon Gault&Millau)", "price": 8, "status": "check", "reason": "Pâté végétal : base non précisée (noix, soja ?)" },
+          { "name": "French Onion Soup", "description": "soupe à l'oignon gratinée au fromage d'amande fondant (texte du site)", "price": 9.5, "status": "adapt", "reason": "Sans fromage d'amande gratiné ; bouillon à vérifier" },
+          { "name": "Roast Potatoe With Olive Tapenade, Sprout And Hazelnut Pesto", "description": "pomme de terre rôtie, tapenade, graines germées, pistou aux noisettes", "price": 9.5, "status": "adapt", "reason": "Sans pesto aux noisettes ; tapenade (citron ?) à vérifier" },
+          { "name": "Seaweed Tartare", "description": "tartare d'algues, vinaigrette au citron (texte du site)", "price": 10, "status": "no", "reason": "Vinaigrette au citron" },
+          { "name": "Tartinade Plate", "description": "assiette de tartinades", "price": 15, "status": "check", "reason": "Tartinades non précisées (houmous, noix ?)" }
+        ]
+      },
+      {
+        "name": "Vegan salad",
+        "course": "plat",
+        "items": [
+          { "name": "Raw Vegetable Salad", "description": "salade de crudités", "price": 16.5, "status": "check", "reason": "Vinaigrette ; tomate ou poivron possibles" },
+          { "name": "Hot Vegan Cheese Salad", "description": "salade au fromage vegan chaud", "price": 17, "status": "check", "reason": "Fromage végétal non précisé (amande ?) ; vinaigrette" },
+          { "name": "Auvergne Salad", "description": "salade auvergnate", "price": 18, "status": "check", "reason": "Composition non précisée ; noix et fromage végétal possibles" }
+        ]
+      },
+      {
+        "name": "Plats principaux (texte du site, sans prix)",
+        "course": "plat",
+        "items": [
+          { "name": "Bourguignon de seitan", "description": "mijoté au vin rouge avec champignons et légumes racines", "price": null, "status": "check", "reason": "Seitan : marinade souvent au soja ; sauce à vérifier" },
+          { "name": "Blanquette végétalienne", "description": "servie avec un gratin dauphinois", "price": null, "status": "check", "reason": "Crème végétale non précisée (soja ?) ; citron fréquent" },
+          { "name": "Cassoulet aux algues", "description": "légumineuses et saveurs marines", "price": null, "status": "check", "reason": "Cassoulet : tomate fréquente dans la sauce" },
+          { "name": "Galette de sarrasin", "description": "garnie de légumes croquants, servie avec une salade fraîche", "price": null, "status": "check", "reason": "Garniture et vinaigrette à vérifier" }
+        ]
+      },
+      {
+        "name": "Plats relevés par Gault&Millau 2026",
+        "course": "plat",
+        "items": [
+          { "name": "Lasagnes aux épinards et éclats de noix, gratinées au fromage", "description": null, "price": 18, "status": "no", "reason": "Éclats de noix" },
+          { "name": "Roulé de lupin à la florentine et aux champignons, sauce à l'estragon", "description": null, "price": 18, "status": "check", "reason": "Sauce et florentine : crème végétale non précisée (soja ?)" }
+        ]
+      },
+      {
+        "name": "Extras",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Olive", "description": null, "price": 1.5, "status": "ok", "reason": null },
+          { "name": "Walnuts", "description": "noix", "price": 1.5, "status": "no", "reason": "Noix" }
+        ]
+      },
+      {
+        "name": "Vegan desserts and pastries",
+        "course": "dessert",
+        "items": [
+          { "name": "Caramelized Upside-Down Apple Tart", "description": "tarte tatin", "price": 8.5, "status": "ok", "reason": null },
+          { "name": "Chocolate Mousse", "description": "mousse au chocolat noir sans lait", "price": 7, "status": "check", "reason": "Base de la mousse non précisée (soja ?)" },
+          { "name": "Crème Brûlée With Apricot", "description": "crème brûlée végétalienne aux abricots", "price": 8.5, "status": "check", "reason": "Crème végétale non précisée (soja, amande ?)" },
+          { "name": "Carrot Cake With Walnuts", "description": "gâteau aux carottes et aux noix", "price": 8.5, "status": "no", "reason": "Noix" },
+          { "name": "Red Berry Crumble With Chestnut Flour", "description": "crumble aux fruits rouges, farine de châtaigne", "price": 8.5, "status": "check", "reason": "Crumble : amande ou avoine possibles" },
+          { "name": "Chocolate Cake With Chestnut Flour And Vanilla Custard", "description": "gâteau au chocolat, farine de châtaigne, crème anglaise", "price": 8.5, "status": "check", "reason": "Crème anglaise : lait végétal non précisé" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal sûr : les plats (bourguignon de seitan, blanquette, roulé de lupin, salades) sont tous à vérifier (marinade soja, crème végétale, vinaigrette). Entrées adaptables : soupe à l'oignon sans fromage d'amande, pomme de terre rôtie sans pesto aux noisettes ; tarte tatin conforme.",
+  "researched": "2026-12-04"
+}

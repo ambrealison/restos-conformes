@@ -1,0 +1,80 @@
+{
+  "id": "graines-du-jour-5e",
+  "name": "Graines du Jour",
+  "type": "vegan",
+  "cuisine": ["Japonaise", "Asiatique"],
+  "address": "110 rue Mouffetard, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": 48.840761,
+  "lng": 2.349601,
+  "summary": "Café et atelier 100 % vegan qui fabrique son tofu et ses laits de soja et d'amande : déjeuner zen unique autour du tofu, desserts taïwanais et pâtisseries. Presque tout repose sur le soja ou l'amande.",
+  "tags": ["à emporter", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 4.5, "scale": 5, "count": 520, "url": "https://www.google.com/maps/search/?api=1&query=Graines%20du%20Jour+Paris&query_place_id=ChIJg-qNrolx5kcRmdrYEs5CV44", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.grainesdujour.fr",
+    "menu": "https://www.grainesdujour.fr/_files/ugd/2b8572_3605dc6ba2bb42aca65461ddd04ade61.pdf",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Graines%20du%20Jour+Paris&query_place_id=ChIJg-qNrolx5kcRmdrYEs5CV44",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://instagram.com/grainesdujour",
+    "reservation": null
+  },
+  "hours": "Lun, jeu et ven 11h-19h ; mer et dim 13h30-19h ; sam 10h-19h ; fermé le mardi (Spinach). Déjeuner zen du mercredi au dimanche, pas de cuisine lundi et mardi (site).",
+  "menu": {
+    "source": "https://www.grainesdujour.fr/_files/ugd/2b8572_3605dc6ba2bb42aca65461ddd04ade61.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Cuisine zen (déjeuner)",
+        "course": "plat",
+        "items": [
+          { "name": "Menu unique du jour", "description": "à base du tofu maison et de légumes frais du marché, change tous les jours (mercredi à dimanche)", "price": null, "status": "no", "reason": "Construit autour du tofu maison (soja)" }
+        ]
+      },
+      {
+        "name": "Desserts taïwanais et coupes",
+        "course": "dessert",
+        "items": [
+          { "name": "Fleur de tofu", "description": "tofu soyeux dans une sauce sucrée, haricots azuki, perles de tapioca, cacahuètes moelleuses, chaud ou glacé", "price": 9, "status": "no", "reason": "Tofu soyeux (soja), cacahuètes" },
+          { "name": "Ai-yu", "description": "gelée de graines de figue de Taïwan, fruit de la passion, boule de sorbet parfumé au zeste de citron", "price": 9, "status": "adapt", "reason": "Sans sorbet au citron ; sirop de la gelée à vérifier (citron fréquent)" },
+          { "name": "Duo : ai-yu + fleur de tofu", "description": "sorbet au zeste de citron, perles de tapioca, tranche de citron", "price": 9, "status": "no", "reason": "Tofu (soja), citron" },
+          { "name": "Coupe glacée Matcha", "description": "crème glacée au lait de soja maison, fraises fraîches, haricots azuki, perles de tapioca, bonbons japonais", "price": 11, "status": "no", "reason": "Glace au lait de soja" },
+          { "name": "Coupe glacée Sésame noir", "description": "crème glacée au lait de soja maison, cerises fraîches, cacahuètes moelleuses, riz soufflé, pistaches concassées", "price": 11, "status": "no", "reason": "Lait de soja, cerises, cacahuètes, pistaches" }
+        ]
+      },
+      {
+        "name": "Pâtisseries maison",
+        "course": "dessert",
+        "items": [
+          { "name": "Muffin", "description": "myrtille / chocolat / agrumes / patate douce violette & azuki, à base de tofu soyeux et de poudre d'amande", "price": 5, "status": "no", "reason": "Tofu (soja) et amande" },
+          { "name": "Brioche", "description": "chocolat / sésame noir et azuki, faite avec le lait de soja maison", "price": 5, "status": "no", "reason": "Lait de soja" },
+          { "name": "Biscuit sicilien aux amandes", "description": "poudre d'amande et tofu soyeux, parfumé au citron", "price": 4, "status": "no", "reason": "Amande, soja, citron" },
+          { "name": "Gâteau au chocolat", "description": "à base de tofu soyeux et cacao pur", "price": 5.5, "status": "no", "reason": "Tofu soyeux (soja)" },
+          { "name": "Cake au thé noir", "description": "à base de tofu soyeux", "price": 5, "status": "no", "reason": "Tofu soyeux (soja)" },
+          { "name": "Cookie", "description": "pépites de chocolat, matcha et okara d'amande", "price": 4.5, "status": "no", "reason": "Okara d'amande" },
+          { "name": "Deluxe matcha cookie", "description": "pépites de chocolat, matcha de haute qualité et okara d'amande", "price": 5, "status": "no", "reason": "Okara d'amande" },
+          { "name": "Tartelette", "description": "citron / chocolat noir", "price": 6, "status": "no", "reason": "Pâtisseries au lait de soja ou à l'okara d'amande (site)" },
+          { "name": "Tartelette aux fruits de saison", "description": "à la crème pâtissière maison", "price": 7, "status": "no", "reason": "Crème pâtissière au lait végétal maison (soja ou amande)" },
+          { "name": "Flan vanille", "description": "fait avec le lait de soja maison", "price": 6, "status": "no", "reason": "Lait de soja" }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          { "name": "Menu goûter", "description": "une pâtisserie + une boisson au choix, remise de 0,50 €", "price": null, "status": "no", "reason": "Pâtisseries au soja ou à l'amande" },
+          { "name": "Menu découverte", "description": "une fleur de tofu, une glace ou un ai-yu + une boisson au choix, remise de 1 €", "price": null, "status": "adapt", "reason": "Avec l'ai-yu sans sorbet au citron et un thé" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal possible : le déjeuner unique est construit autour du tofu (soja) et toutes les pâtisseries contiennent soja ou amande. Seul l'ai-yu sans sorbet au citron peut convenir (demander si le sirop contient du citron). Carte PDF de juillet 2024, prix sur place.",
+  "researched": "2026-12-04"
+}

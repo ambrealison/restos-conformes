@@ -1,0 +1,32 @@
+{
+  "id": "pistil-11e",
+  "name": "Pistil",
+  "type": "vegetarien",
+  "cuisine": ["Cantine healthy"],
+  "address": "12 rue Léchevin, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Café-cantine végétarien de la Ménagerie de verre : menu de saison et anti-gaspi qui change chaque jour, avec des propositions vegan.",
+  "tags": ["midi seulement"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 5.0, "scale": 5, "count": 79, "url": "https://www.google.com/maps/search/Pistil+12+rue+L%C3%A9chevin+Paris", "checked": "2026-12-04" },
+    { "platform": "Time Out", "score": 5, "scale": 5, "count": null, "url": "https://www.timeout.fr/paris/restaurants/pistil", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://pistil.paris",
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Pistil+12+rue+L%C3%A9chevin+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/pistil.paris/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 10h-16h, déjeuner 12h-14h30 (site) ; Google indique aussi une ouverture le samedi à 10h",
+  "menu": null,
+  "verdict": "Carte du jour non publiée en texte (menu quotidien, probablement annoncé sur Instagram) : aucun plat vérifiable. Demander la proposition vegan du jour et sa composition (soja, tomate, agrumes, fruits à coque).",
+  "researched": "2026-12-04"
+}

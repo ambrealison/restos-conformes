@@ -1,0 +1,114 @@
+{
+  "id": "bodhi-vegan-10e",
+  "name": "Bodhi Vegan",
+  "type": "vegan",
+  "cuisine": ["Vietnamienne", "Chinoise"],
+  "address": "23 avenue Claude Vellefaux, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cuisine d'Asie du Sud-Est 100 % vegan, surtout vietnamienne, depuis 2017. Le restaurant précise que tous ses simili-carnés (« poulet », « bœuf », « poisson ») sont faits de protéines de soja texturées.",
+  "tags": ["livraison", "à emporter", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 1509, "url": "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris", "checked": "2026-12-04" },
+    { "platform": "Spinach", "score": 5.0, "scale": 5, "count": null, "url": "https://spinach.guide/venues/bodhi-vegan-2724/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://bodhivegan.fr",
+    "menu": "https://bodhivegan.fr/order",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/bodhi_vegan/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h30-14h30 et 18h30-22h30 ; sam 12h-15h et 18h30-22h30 ; dim 18h30-22h30",
+  "menu": {
+    "source": "https://bodhivegan.fr/order",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "28. Rouleau de printemps", "description": "vermicelles de riz, bi végétarien, tofu, germes de soja, menthe et salade", "price": 7, "status": "no", "reason": "Tofu (soja)" },
+          { "name": "05. Mini pancakes vietnamiens", "description": "farine de riz, lait de coco et graines de haricot vert", "price": 8, "status": "check", "reason": "Sauce d'accompagnement non précisée (soja, citron vert ?)" },
+          { "name": "33. Tempura", "description": "6 beignets aux « crevettes », mayo vegan maison", "price": 9, "status": "no", "reason": "Simili-crevette (protéines de soja selon le site)" },
+          { "name": "34. Salade à la mangue", "description": "mangue, chou blanc, poivron, carotte, échalote", "price": 10, "status": "adapt", "reason": "Sans poivron ; sauce à vérifier (citron vert, soja ?)" },
+          { "name": "07. Samoussa", "description": "2 pièces, pomme de terre, poivron, haricot et carotte", "price": 7, "status": "no", "reason": "Poivron dans la farce" },
+          { "name": "25. Nems", "description": "4 pièces, taro, vermicelles de soja, carotte et protéines de soja", "price": 7, "status": "no", "reason": "Protéines de soja" },
+          { "name": "31. Raviolis frits", "description": "4 pièces, saveur « viande » hachée, champignons parfumés et carottes, sauce séparée", "price": 7, "status": "no", "reason": "Simili-viande (protéines de soja)" },
+          { "name": "24. « Poulet » frit", "description": "saveur « poulet », poivre et sel", "price": 9.5, "status": "no", "reason": "Simili-poulet (protéines de soja)" },
+          { "name": "32. Raviolis bánh cuôn", "description": "saveur « viande » hachée, champignons noirs et germes de soja", "price": 9, "status": "no", "reason": "Simili-viande (protéines de soja)" },
+          { "name": "29. Raviolis aux « crevettes »", "description": "4 pièces, saveur « crevette », carotte et champignons d'or", "price": 7, "status": "no", "reason": "Simili-crevette (protéines de soja selon le site)" },
+          { "name": "01. Potage pékinois", "description": "champignons noirs, vermicelles de soja, bambou, tofu, protéine de soja et coriandre", "price": 7, "status": "no", "reason": "Tofu, protéine de soja" },
+          { "name": "06. Potage au lait de coco", "description": "« crevettes », tomate, champignons de paille, « poulet », jeune maïs et ananas", "price": 7, "status": "no", "reason": "Tomate, maïs, ananas, simili-carnés au soja" },
+          { "name": "27. Rouleau impérial", "description": "bambou, champignons d'or et champignons parfumés", "price": 7, "status": "check", "reason": "Farce et sauce d'accompagnement à vérifier (soja ?)" },
+          { "name": "26. Rouleaux thaï", "description": "4 pièces, taro, pomme de terre, haricot et curry thaï", "price": 7, "status": "check", "reason": "Pâte de curry thaï : combava (agrume) fréquent" },
+          { "name": "02. Potage aux asperges", "description": "tofu, asperge, « jambon », protéine de soja", "price": 7, "status": "no", "reason": "Asperge, tofu, protéine de soja" },
+          { "name": "16. Salade vietnamienne", "description": "chou blanc, ananas, poivron, carotte, tomate, « jambon », cacahuètes, menthe et batavia", "price": 10, "status": "no", "reason": "Ananas, poivron, tomate, cacahuètes, simili-jambon" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "43. Marmite au « poulet » caramélisé", "description": "échalote, lait de coco et gingembre", "price": 11, "status": "no", "reason": "Simili-poulet (protéines de soja)" },
+          { "name": "93. Vermicelles de riz au « bœuf » à la citronnelle", "description": "saveur « bœuf », citronnelle, oignons, tofu, soja, cacahuètes, concombre et menthe", "price": 12.5, "status": "no", "reason": "Simili-bœuf, tofu, cacahuètes" },
+          { "name": "95. Bò bún", "description": "vermicelles de riz, nems, salade, concombre, cacahuètes, menthe, tofu et germes de soja, sauce nuoc mam", "price": 12.5, "status": "no", "reason": "Nems et tofu (soja), cacahuètes" },
+          { "name": "77. « Canard » laqué et son riz", "description": "saveur « canard » cuisiné avec sauce soja sucrée, riz blanc", "price": 12.5, "status": "no", "reason": "Sauce soja, simili-canard" },
+          { "name": "91. « Bœuf » et son riz loc lak", "description": "tomate, oignon, poivron, ananas, sauce saté", "price": 12.5, "status": "no", "reason": "Tomate, poivron, ananas, sauce saté" },
+          { "name": "73. « Bœuf » au poivre noir", "description": "poivrons, gingembre, piments séchés, céleri et carotte", "price": 10.5, "status": "no", "reason": "Simili-bœuf (soja), poivrons" },
+          { "name": "60. « Poulet » et tofu sautés au curry", "description": "« poulet », tofu, lait de coco, gingembre, citronnelle", "price": 10.5, "status": "no", "reason": "Simili-poulet et tofu (soja)" },
+          { "name": "48. Marmite à la « crevette » caramélisée", "description": "« crevettes », tofu, ananas", "price": 11, "status": "no", "reason": "Tofu, ananas" },
+          { "name": "09. Soupe pho", "description": "rubans de riz, « bœuf », « jambon », tofu, germe de soja, menthe, citron et basilic", "price": 12.5, "status": "no", "reason": "Simili-carnés et tofu (soja), citron" },
+          { "name": "45. « Poulet » grillé sur plaque chauffante", "description": "gingembre, poivron, tofu, champignons noirs, bambou et pois gourmands", "price": 12, "status": "no", "reason": "Simili-poulet et tofu (soja), poivron" },
+          { "name": "79. « Porc » laqué et son riz", "description": "saveur « porc » cuisiné avec sauce soja sucrée, riz blanc", "price": 12.5, "status": "no", "reason": "Sauce soja, simili-porc" },
+          { "name": "66. « Poulet » sauté au basilic", "description": "tofu, poivron, champignons de Paris et bambou", "price": 10.5, "status": "no", "reason": "Simili-poulet et tofu (soja), poivron" },
+          { "name": "58. Tofu à la sauce piquante", "description": "tofu et protéine de soja biologique", "price": 10.5, "status": "no", "reason": "Tofu, protéine de soja" },
+          { "name": "75A. « Poulet » au gingembre", "description": "protéines de soja saveur « poulet », sauce au gingembre", "price": 10.5, "status": "no", "reason": "Protéines de soja" },
+          { "name": "75B. Tofu au gingembre", "description": "tofu cuisiné avec une sauce au gingembre", "price": 10.5, "status": "no", "reason": "Tofu (soja)" },
+          { "name": "64. « Poulet » au curry", "description": "poivron, bambou, tofu, pomme de terre, champignons de Paris, tomate et ananas", "price": 10.5, "status": "no", "reason": "Soja, poivron, tomate, ananas" },
+          { "name": "40. Marmite aux boulettes de légumes", "description": "tofu, trio de champignons, bambou, jeunes maïs, chou de Chine, carotte, radis blanc, boulettes de légumes", "price": 10.5, "status": "no", "reason": "Tofu, maïs" },
+          { "name": "70. « Bœuf » à la sauce saté", "description": "champignons de Paris, bambou, courgette et poivron", "price": 10.5, "status": "no", "reason": "Simili-bœuf (soja), sauce saté, poivron" },
+          { "name": "69. « Poulet » sauté à la citronnelle", "description": "protéines de soja saveur « poulet » à la citronnelle", "price": 10.5, "status": "no", "reason": "Protéines de soja" }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          { "name": "81. Riz nature", "description": "une portion", "price": 3, "status": "ok", "reason": null },
+          { "name": "82. Riz gluant", "description": "une portion", "price": 4, "status": "ok", "reason": null },
+          { "name": "50. Nouilles sautées", "description": "carottes, bambou, germes de soja, batavia, tofu et saveur « jambon »", "price": 9, "status": "no", "reason": "Tofu, simili-jambon (soja)" },
+          { "name": "85. Riz cantonais", "description": "saveur « jambon », tofu, carottes et petits pois", "price": 8, "status": "no", "reason": "Tofu, simili-jambon (soja)" },
+          { "name": "87. Légumes chop suey", "description": "mélange de légumes sautés", "price": 10.5, "status": "check", "reason": "Sauce de cuisson souvent à la sauce soja" },
+          { "name": "89. Riz thaïlandais", "description": "saveur « poulet », ananas, carotte, tofu, basilic et sauce thaï", "price": 8.5, "status": "no", "reason": "Ananas, tofu, simili-poulet" },
+          { "name": "97. Pâtes de riz sautées à la thaïlandaise", "description": "saveur « jambon », germes de soja, poivrons, champignons de Paris et sauce thaï", "price": 12.5, "status": "no", "reason": "Poivrons, simili-jambon (soja)" },
+          { "name": "86. Riz singapourien", "description": "« poulet », tofu, petits pois, carottes, tomates et ananas", "price": 8.5, "status": "no", "reason": "Tofu, tomates, ananas" },
+          { "name": "94. Vermicelles de riz singapour", "description": "portion individuelle", "price": 12, "status": "check", "reason": "Recette non précisée (sauce soja, simili-carnés ?)" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "G1. Gâteau poire abricot", "description": "portion individuelle", "price": 6.5, "status": "check", "reason": "Lait végétal et poudre d'amande à vérifier" },
+          { "name": "G2. Cheesecake et son coulis", "description": "portion individuelle", "price": 6.5, "status": "check", "reason": "Base (soja ou cajou ?), citron fréquent, coulis non précisé" },
+          { "name": "G3. Gâteau au chocolat", "description": "portion individuelle", "price": 6.5, "status": "check", "reason": "Lait végétal et poudre d'amande à vérifier" },
+          { "name": "D2. Brioches à la purée de graines de lotus", "description": "2 pièces à la vapeur", "price": 5.5, "status": "ok", "reason": null },
+          { "name": "D4. Boules de coco", "description": "pâte de riz fourrée à l'arachide et noix de coco râpée, 2 pièces", "price": 6, "status": "no", "reason": "Arachide" },
+          { "name": "D6. Nougat chinois", "description": "contient du sésame", "price": 5, "status": "check", "reason": "Nougat chinois souvent aux cacahuètes" },
+          { "name": "D9. Riz gluant au taro", "description": "lait de coco et cacahuètes", "price": 7, "status": "adapt", "reason": "Sans cacahuètes" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme : le restaurant indique que tous ses simili-carnés sont à base de protéines de soja texturées, et le tofu est partout. Possibles : riz nature, riz gluant, brioches au lotus, riz gluant au taro sans cacahuètes ; à vérifier : légumes chop suey, vermicelles Singapour, mini pancakes. Prix de la commande en ligne du site.",
+  "researched": "2026-12-04"
+}

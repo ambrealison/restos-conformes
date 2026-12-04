@@ -1,0 +1,215 @@
+{
+  "id": "fellows-10e",
+  "name": "Fellows",
+  "type": "vegetarien",
+  "cuisine": [
+    "Italienne"
+  ],
+  "address": "84 rue du Faubourg Saint-Denis, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Première adresse de Fellows (groupe Maslow) : pâtes fraîches maison, carte entièrement végétarienne avec quelques plats vegan ou « veganisables ».",
+  "tags": [
+    "réservation",
+    "terrasse",
+    "adapté aux groupes"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 9254,
+      "url": "https://www.google.com/maps/search/Fellows+84+rue+du+Faubourg+Saint-Denis+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://fellows-restaurants.com/etablissement/fellows-faubourg-saint-denis/",
+    "menu": "https://fellows-restaurants.com/wp-content/uploads/2026/01/FR_MIDI_FELLOWSFSD_NEW-18.pdf",
+    "google_maps": "https://maps.app.goo.gl/cDiVf6V4juFLnewG6",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/fellows_restaurants/",
+    "reservation": "https://www.sevenrooms.com/explore/fellowparis/reservations/create/search/?venues=fellowparis%2Cfellowsstgermain%2C&lang=fr"
+  },
+  "hours": "12h-23h en continu, dernière commande 22h30",
+  "menu": {
+    "source": "https://fellows-restaurants.com/wp-content/uploads/2026/01/FR_MIDI_FELLOWSFSD_NEW-18-1.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pastas",
+        "course": "plat",
+        "items": [
+          {
+            "name": "French onion",
+            "description": "Maxi pappardelle, compotée d'oignon, crème fraîche, croûtons de focaccia, tomme du Béarn",
+            "price": 14,
+            "status": "no",
+            "reason": "Crème fraîche, tomme du Béarn"
+          },
+          {
+            "name": "Ragû",
+            "description": "Pappardelle, bolognaise de champignon longuement mijotée au vin rouge",
+            "price": 14,
+            "status": "no",
+            "reason": "Bolognaise : tomate dans la recette (plat dit veganisable)"
+          },
+          {
+            "name": "Citron",
+            "description": "Vermicelli, crème d'amande au citron, épinards, chapelure à l'ail",
+            "price": 14,
+            "status": "no",
+            "reason": "Crème d'amande au citron (plat vegan)"
+          },
+          {
+            "name": "Cacio e zaatar",
+            "description": "Pici, tommette basque, zaatar, sésame, poivre",
+            "price": 14,
+            "status": "no",
+            "reason": "Fromage (tommette basque)"
+          },
+          {
+            "name": "Beurre-fromage",
+            "description": "Pici, émulsion fromage fumé, beurre, pickles de moutarde",
+            "price": 14,
+            "status": "no",
+            "reason": "Fromage, beurre, pickles de moutarde"
+          },
+          {
+            "name": "Brillat-Truffe",
+            "description": "Pici, crème Brillat-Savarin, truffe, poudre de champignon, ciboulette",
+            "price": 14,
+            "status": "no",
+            "reason": "Fromage (Brillat-Savarin)"
+          },
+          {
+            "name": "Harissa",
+            "description": "Pappardelle, sauce tomate, harissa maison, piment guajillo",
+            "price": 14,
+            "status": "no",
+            "reason": "Sauce tomate (plat dit veganisable)"
+          }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Champignon Izakaya mariné, poutargue d'oeuf",
+            "description": null,
+            "price": 8,
+            "status": "no",
+            "reason": "Poutargue d'œuf ; marinade souvent au soja"
+          },
+          {
+            "name": "Butternut aguachile, sauce citrus & spicy",
+            "description": null,
+            "price": 8,
+            "status": "no",
+            "reason": "Sauce aux agrumes (plat vegan)"
+          },
+          {
+            "name": "Guacamole de brocoli, chermoula garam masala & maïs rôti",
+            "description": null,
+            "price": 8,
+            "status": "no",
+            "reason": "Maïs rôti ; guacamole et chermoula habituellement au citron"
+          },
+          {
+            "name": "Focaccia, tartare de tomate, tomme du Béarn",
+            "description": null,
+            "price": 8,
+            "status": "no",
+            "reason": "Tartare de tomate, fromage"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mousse au chocolat, huile d'olive, fleur de sel & piment",
+            "description": null,
+            "price": 8,
+            "status": "no",
+            "reason": "Non marquée vegan (œufs probables)"
+          },
+          {
+            "name": "Cheesecake basque, mélilot",
+            "description": null,
+            "price": 8,
+            "status": "no",
+            "reason": "Fromage frais, œufs"
+          },
+          {
+            "name": "Panna cotta coco, marmelade de citron jaune",
+            "description": null,
+            "price": 8,
+            "status": "adapt",
+            "reason": "Sans marmelade de citron (dessert marqué vegan)"
+          },
+          {
+            "name": "Rocher glacé, pralin amande",
+            "description": null,
+            "price": 8,
+            "status": "no",
+            "reason": "Pralin amande"
+          },
+          {
+            "name": "Ice cream - 2 boules (amande)",
+            "description": null,
+            "price": 8,
+            "status": "no",
+            "reason": "Amande"
+          },
+          {
+            "name": "Affogato (amande)",
+            "description": null,
+            "price": 8,
+            "status": "no",
+            "reason": "Amande"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Side + Pasta ou Pasta + Dessert",
+            "description": null,
+            "price": 21,
+            "status": "no",
+            "reason": "Aucune pâte conforme"
+          },
+          {
+            "name": "Side + Pasta + Dessert",
+            "description": null,
+            "price": 25,
+            "status": "no",
+            "reason": "Aucune pâte conforme"
+          },
+          {
+            "name": "Kids menu",
+            "description": "1 pasta tomate + 1 mousse ou 1 panna cotta",
+            "price": 14,
+            "status": "no",
+            "reason": "Pâtes à la tomate"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal possible : les pâtes vegan ou veganisables sont à la tomate (Ragû, Harissa) ou au citron et à l'amande (Citron). Seul dessert possible : panna cotta coco sans la marmelade de citron.",
+  "researched": "2026-12-04"
+}

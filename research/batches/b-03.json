@@ -1,0 +1,228 @@
+[
+  {
+    "name": "Maoz Vegetarian (Xavier Privas)",
+    "address": "8 rue Xavier Privas, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Maoz",
+    "website": "http://www.maozusa.com/restaurants/locations/paris",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Comptoir falafel et bar à salades en libre-service, peu de places : pitas, assiettes falafel-houmous, couscous végétarien, harira. Une boisson au yaourt laitier signalée.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 1 171 avis), ouvert tous les jours.",
+    "sources": [
+      "https://spinach.guide/venues/maoz-vegetarian-2584/"
+    ],
+    "zone": "zone-a",
+    "id": "maoz-vegetarian-xavier-privas-5e",
+    "done": false
+  },
+  {
+    "name": "Maoz (Saint-André-des-Arts)",
+    "address": "36 rue Saint-André-des-Arts, 75006 Paris",
+    "postcode": "75006",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Maoz",
+    "website": "http://www.maozusa.com/restaurants/locations/paris",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Comptoir falafel, salades en libre-service, couscous et soupe vegan, quelques tabourets ; quelques garnitures non vegan selon les avis.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 636 avis), ouvert tous les jours. Spinach indique 75005, les autres sources 75006.",
+    "sources": [
+      "https://spinach.guide/venues/maoz-saint-andre-des-arts-2596/",
+      "https://www.doitinparis.com/en/maoz-les-as-du-falafel-100-vegetarien-15010"
+    ],
+    "zone": "zone-a",
+    "id": "maoz-saint-andre-des-arts-6e",
+    "done": false
+  },
+  {
+    "name": "Fellows Saint-Germain",
+    "address": "2 rue Félibien, 75006 Paris",
+    "postcode": "75006",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Fellows",
+    "website": "https://fellows-restaurants.com/etablissement/fellows-saint-germain",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Pâtes fraîches maison, restaurant végétarien avec carte vegan (5 à 10 plats selon Spinach), plats adaptables en vegan selon HappyCow.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,8, 3 981 avis), ouvert tous les jours ; Fellows cité dans les guides Sortiraparis 2026.",
+    "sources": [
+      "https://spinach.guide/venues/fellows-saint-germain-268374/",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/guides/310563-restaurants-for-the-2026-meat-free-day-in-paris-our-top-vegetarian-picks"
+    ],
+    "zone": "zone-a",
+    "id": "fellows-saint-germain-6e",
+    "done": false
+  },
+  {
+    "name": "Fellows",
+    "address": "84 rue du Faubourg Saint-Denis, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Fellows",
+    "website": "https://www.fellows-restaurants.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant végétarien de pâtes fraîches (équipe de Maslow), assiettes 9 à 13 € ; pâtes fraîches souvent aux œufs, à vérifier.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,8 (9 254 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Fellows+84+rue+du+Faubourg+Saint-Denis+Paris",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/313833-fellows-the-maslow-team-s-affordable-vegetarian-fresh-pasta-restaurant",
+      "https://www.lebonbon.fr/paris/actu/fellows-restaurant-pates-vegetarien-ouverture-deuxieme-adresse-paris/"
+    ],
+    "zone": "zone-b",
+    "id": "fellows-10e",
+    "done": false
+  },
+  {
+    "name": "Le Potager de Charlotte",
+    "address": "12 rue Louise-Émilie de la Tour d'Auvergne, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Le Potager de Charlotte",
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant 100 % végétal, cuisine française raffinée (bistronomie), aussi sans gluten selon The Infatuation.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,7 (2 386 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75009+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://www.theinfatuation.com/paris/guides/best-vegetarian-restaurants-paris",
+      "https://worldinparis.com/vegan-restaurants-in-paris"
+    ],
+    "zone": "zone-b",
+    "id": "le-potager-de-charlotte-9e",
+    "done": false
+  },
+  {
+    "name": "Le Potager de Charlotte",
+    "address": "21 rue Rennequin, 75017 Paris",
+    "postcode": "75017",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Le Potager de Charlotte",
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Restaurant 100 % végétal, cuisine française élégante, brunch le dimanche selon Mapstr.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,8 (2 187 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+vegan+75017+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://worldinparis.com/vegan-restaurants-in-paris"
+    ],
+    "zone": "zone-b",
+    "id": "le-potager-de-charlotte-17e",
+    "done": false
+  },
+  {
+    "name": "AMA'VIDA Casa Élysée",
+    "address": "8 rue de Ponthieu, 75008 Paris",
+    "postcode": "75008",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "AMA'VIDA",
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Classé « Restaurant végétarien » sur Google, ouvert en journée en semaine. Type d'offre (café, plats salés ?) non vérifié.",
+    "open_check": "Google Maps consulté le 04/12/2026 : fiche active (ouvre lundi 8h30), 5,0 (90 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/AMA'VIDA+Casa+%C3%89lys%C3%A9e+8+rue+de+Ponthieu+Paris",
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75008+Paris"
+    ],
+    "zone": "zone-b",
+    "id": "ama-vida-casa-elysee-8e",
+    "done": false
+  },
+  {
+    "name": "AMA'VIDA Casa Monceau",
+    "address": "21 rue Treilhard, 75008 Paris",
+    "postcode": "75008",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "AMA'VIDA",
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Classé « Restaurant végétarien » sur Google. Type d'offre (café, plats salés ?) non vérifié.",
+    "open_check": "Google Maps (liste de résultats) consulté le 04/12/2026 : fiche active (ouvre lundi 9h), 4,9 (91 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75008+Paris",
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9tarien+75017+Paris"
+    ],
+    "zone": "zone-b",
+    "id": "ama-vida-casa-monceau-8e",
+    "done": false
+  },
+  {
+    "name": "Chez Funda - Voltaire",
+    "address": "170 avenue Ledru-Rollin, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "classique",
+    "chain": "Chez Funda",
+    "website": "https://chezfunda.fr/fr",
+    "happycow": "https://www.happycow.net/reviews/chez-funda-paris-158224",
+    "menu_hint": "https://chezfunda.fr/fr/services",
+    "why": "Kurde et méditerranéen « (presque) tout végétarien » : un seul plat à la viande (moussaka au bœuf), d'où le type classique. 9 plats marqués Végan sur la carte : houmous, taboulé, caviar d'aubergine, baba ganoush, moussaka à l'aubergine, salade et assiette de falafels, assiette de çig köfte, imam bayildi. Beaucoup contiennent citron, tomate ou aubergine ; à trier.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 00:00), catégorie Restaurant végétarien, 4,8/5 (764 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Chez+Funda+Voltaire+170+avenue+Ledru-Rollin+Paris",
+      "https://chezfunda.fr/fr",
+      "https://chezfunda.fr/fr/services"
+    ],
+    "zone": "zone-c",
+    "id": "chez-funda-voltaire-11e",
+    "done": false
+  },
+  {
+    "name": "Chez Funda - Le Village",
+    "address": "38 allée Vivaldi, 75012 Paris",
+    "postcode": "75012",
+    "city": "Paris",
+    "type": "classique",
+    "chain": "Chez Funda",
+    "website": "https://chezfundalevillage.fr/fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Deuxième adresse de Chez Funda, se dit « essentiellement végétarien » (donc probablement le même plat au bœuf qu'à Voltaire). Carte non lue (page https://chezfundalevillage.fr/fr/services) ; d'après la carte de Voltaire, plusieurs plats vegan mais souvent citron, tomate ou aubergine.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 23:00), catégorie Restaurant méditerranéen, 4,9/5 (268 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Chez+Funda+Le+Village+38+all%C3%A9e+Vivaldi+Paris",
+      "https://chezfundalevillage.fr/fr"
+    ],
+    "zone": "zone-c",
+    "id": "chez-funda-le-village-12e",
+    "done": false
+  },
+  {
+    "name": "Qasti Green",
+    "address": "41 rue des Jeûneurs, 75002 Paris",
+    "postcode": "75002",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Qasti",
+    "website": "https://www.qasti.fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Libanais végétarien d'Alan Geaam : mezze avec carte vegan, chawarma végétarien, brunch buffet le dimanche.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,5, 1 118 avis) ; critique Gault&Millau 2026 ; Guide Michelin.",
+    "sources": [
+      "https://spinach.guide/venues/qasti-green-3285/",
+      "https://fr.gaultmillau.com/fr/restaurants/qasti-green",
+      "https://guide.michelin.com/en/ile-de-france/paris/restaurant/qasti-green",
+      "https://doitinparis.com/fr/restaurants-veggies-vegan-paris-26579"
+    ],
+    "zone": "zone-a",
+    "id": "qasti-green-2e",
+    "done": false
+  }
+]

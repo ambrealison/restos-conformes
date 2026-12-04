@@ -1,0 +1,69 @@
+{
+  "id": "le-daily-syrien-veggie-10e",
+  "name": "Le Daily Syrien Veggie",
+  "type": "vegetarien",
+  "cuisine": ["Moyen-Orient"],
+  "address": "72 rue du Faubourg Saint-Denis, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Adresse végétarienne du Daily Syrien : assiettes de mezzés (falafels, houmous, taboulé, moussaka), salades et desserts orientaux. Citron, tomate et aubergine sont dans presque tous les plats.",
+  "tags": ["terrasse", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 488, "url": "https://www.google.com/maps/search/daily+syrien+veggie+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.ledailysyrien.com",
+    "menu": "https://www.ledailysyrien.com/carte-du-daily-syrien-veggie",
+    "google_maps": "https://www.google.com/maps/search/daily+syrien+veggie+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/le-daily-syrien-veggie-paris-164588",
+    "instagram": "https://instagram.com/ledailysyrien",
+    "reservation": null
+  },
+  "hours": "Lun-mar 11h-15h et 18h-23h ; mer-ven 11h-15h et 18h-23h30 ; sam 11h-23h30 ; dim 11h-23h",
+  "menu": {
+    "source": "https://www.ledailysyrien.com/carte-du-daily-syrien-veggie",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Nos assiettes",
+        "course": "plat",
+        "items": [
+          { "name": "Foul", "description": "Fèves, pois chiches, tomates, crème de sésame, cumin, persil, ail, citron, huile d'olive", "price": 16, "status": "no", "reason": "Tomates, citron" },
+          { "name": "Végétarienne", "description": "Falafel, hommos, taboulé, caviar d'aubergine, salade lentille, citron, un chausson aux épinards, un chausson fromage, huile d'olive", "price": 18, "status": "no", "reason": "Houmous, taboulé, caviar d'aubergine, fromage" },
+          { "name": "Veggan", "description": "Falafel, hommos, taboulé, moussakaa, moujadara, caviar de courgettes, feuilles de vigne, ail, citron, huile d'olive", "price": 18, "status": "no", "reason": "Houmous (citron), taboulé (tomate), moussaka (aubergine)" },
+          { "name": "Fata", "description": "Pois chiches entiers, hommos, pita grillé, cumin, yaourt, crème de sésame, noix de cajou, ail, huile d'olive", "price": 16, "status": "no", "reason": "Yaourt, houmous" },
+          { "name": "Zaatar", "description": "Galettes au thym, labneh, makdousse, olives, sumak, concombres, salade tomates", "price": 18, "status": "no", "reason": "Labneh, makdousse (aubergine), tomates" }
+        ]
+      },
+      {
+        "name": "Nos salades veggie",
+        "course": "plat",
+        "items": [
+          { "name": "Salade Falafel", "description": "Salade mixte, tomates cerises, 5 boulettes de falafel aux pois chiches, concombre, mélasse de grenade, crème de sésame, thym, menthe, radis, persil, citron, oignons", "price": 15, "status": "adapt", "reason": "Sans tomates cerises ni citron ; crème de sésame souvent citronnée" },
+          { "name": "Salade Fatouche", "description": "Salade mixte, tomates cerises, concombre, thym, sumak, menthe, pita croustillante, mélasse de grenade, huile d'olive, citron", "price": 15, "status": "adapt", "reason": "Sans tomates cerises ni citron (assaisonnement mélasse et huile)" },
+          { "name": "Salade Fêta", "description": "Salade mixte, tomates cerises, 2 cigares de fêta, fromage fêta, radis, concombre, sumak, mélasse de grenade, noix, huile d'olive, citron, thym, menthe", "price": 15, "status": "no", "reason": "Feta, noix" }
+        ]
+      },
+      {
+        "name": "Nos desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Mouhallabié", "description": "Flan au lait vanillé parfumé à la fleur d'oranger et éclats de pistache", "price": 6.5, "status": "no", "reason": "Lait, pistache" },
+          { "name": "baklawa", "description": "feuilleté à base d'amandes et de sirop de miel et de pistache", "price": 6.5, "status": "no", "reason": "Amandes, pistache, miel" },
+          { "name": "Halawet el jibn", "description": "pâte à base de semoule et de fromage, garnie de crème et de sirop de miel", "price": 6.5, "status": "no", "reason": "Fromage, crème, miel" },
+          { "name": "dessert vegan", "description": "Flan à l'orange, éclats de noix de coco", "price": 6.5, "status": "no", "reason": "Orange" },
+          { "name": "Riz au lait", "description": "Riz au lait vanillé parfumé", "price": 6.5, "status": "no", "reason": "Lait" }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats principaux adaptables : Salade Falafel et Salade Fatouche, sans tomates cerises ni citron ; demander une crème de sésame sans citron ou la retirer. Aucune assiette ni dessert conforme.",
+  "researched": "2026-12-04"
+}

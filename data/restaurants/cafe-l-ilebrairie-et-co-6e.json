@@ -1,0 +1,56 @@
+{
+  "id": "cafe-l-ilebrairie-et-co-6e",
+  "name": "Café L'îlebrairie & Co",
+  "type": "vegetarien",
+  "cuisine": ["Asiatique"],
+  "address": "5 rue de Condé, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": 48.851359,
+  "lng": 2.338335,
+  "summary": "Café-librairie taïwanais végétarien : petites assiettes, nouilles froides au sésame, onigiri, mochis et cafés. La plupart des assiettes lues sont à la sauce soja.",
+  "tags": ["ouvert le dimanche"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 664, "url": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20L%E2%80%99%C3%AElebrairie%20%26%20Co.+Paris&query_place_id=ChIJ_de6YgBx5kcRvnBZpCOIxEY", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://spinach.guide/venues/cafe-l-ilebrairie-co-3578/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20L%E2%80%99%C3%AElebrairie%20%26%20Co.+Paris&query_place_id=ChIJ_de6YgBx5kcRvnBZpCOIxEY",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://instagram.com/lilebrairie.paris",
+    "reservation": null
+  },
+  "hours": "Mar-ven 9h-19h, sam 9h-19h30, dim 9h-19h ; fermé le lundi",
+  "menu": {
+    "source": "https://spinach.guide/venues/cafe-l-ilebrairie-co-3578/",
+    "source_kind": "autre",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Petites assiettes",
+        "course": "entrée",
+        "items": [
+          { "name": "Pickled kohlrabi (or cucumber) salad", "description": "chou-rave (ou concombre) en pickles", "price": 6, "status": "check", "reason": "Marinade non détaillée : sauce soja possible" },
+          { "name": "Broccoli or rice vegetables", "description": "champignon noir / carotte / concombre / oignon, huile de sésame, sauce soja, coriandre, ail", "price": 6, "status": "no", "reason": "Sauce soja" },
+          { "name": "Fresh tomato", "description": "sauce soja et gingembre", "price": 6, "status": "no", "reason": "Tomate, sauce soja" },
+          { "name": "Miso Soup", "description": "daikon, tofu, oignon, algues", "price": 8.5, "status": "no", "reason": "Miso et tofu (soja)" }
+        ]
+      },
+      {
+        "name": "Douceurs",
+        "course": "dessert",
+        "items": [
+          { "name": "Taro or azuki bean mochi", "description": "mochi au taro ou aux haricots azuki", "price": 6.5, "status": "check", "reason": "Recette non détaillée : lait ou beurre possibles" },
+          { "name": "Black sesame steamed cake", "description": "gâteau vapeur au sésame noir", "price": null, "status": "check", "reason": "Servi une fois avec de la crème fouettée : recette à vérifier" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte lue seulement en partie (relevé Spinach d'une photo du menu, 22 septembre) : aucun plat principal confirmé. Les nouilles froides au sésame, les onigiri et le riz gluant aux shiitakés cités par les clients ne sont pas détaillés ; demander s'ils sont sans sauce soja ni arachide. Le plat vegan du jour change.",
+  "researched": "2026-12-04"
+}

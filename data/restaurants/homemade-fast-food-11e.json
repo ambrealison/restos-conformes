@@ -1,0 +1,79 @@
+{
+  "id": "homemade-fast-food-11e",
+  "name": "Homemade Fast-Food",
+  "type": "classique",
+  "cuisine": ["Burgers"],
+  "address": "144 boulevard Voltaire, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit fast-food de burgers maison (bœuf, poulet) avec un burger vegan, le Magic végan, sur pain bao avec steak végétal maison. Selon HappyCow, sept autres burgers marqués d'un astérisque sur la carte peuvent être faits vegan sur demande.",
+  "tags": ["à emporter", "terrasse", "ouvert le lundi"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 645, "url": "https://www.google.com/maps/search/Homemade+Fast-Food+144+boulevard+Voltaire+Paris", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 3.5, "scale": 5, "count": 3, "url": "https://www.happycow.net/reviews/homemade-fast-food-paris-435621", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://delicity.com/homemade-fast-food-paris",
+    "menu": "https://delicity.com/homemade-fast-food-paris",
+    "google_maps": "https://www.google.com/maps/search/Homemade+Fast-Food+144+boulevard+Voltaire+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/homemade-fast-food-paris-435621",
+    "instagram": "https://www.instagram.com/homemadefastfoodoff",
+    "reservation": null
+  },
+  "hours": "12h-22h selon Spinach ; ouverture le dimanche à confirmer",
+  "menu": {
+    "source": "https://delicity.com/homemade-fast-food-paris",
+    "source_kind": "autre",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Classiques burgers",
+        "course": "plat",
+        "items": [
+          { "name": "Homemade giant", "description": "2 steaks 75 g, cheddar, salade, oignons et sauce", "price": 10, "status": "no", "reason": "Bœuf, cheddar" },
+          { "name": "Homemade big mac", "description": "2 steaks 75 g, cheddar, salade, oignons, cornichons et sauce", "price": 10, "status": "no", "reason": "Bœuf, cheddar" },
+          { "name": "Homemade Mcchicken", "description": "steak de poulet frit, salade et sauce", "price": 10, "status": "no", "reason": "Poulet" },
+          { "name": "Homemade whopp", "description": "steak 150 g, salade, tomates, oignons, cornichons, mayonnaise et ketchup", "price": 10, "status": "no", "reason": "Bœuf, mayonnaise, tomate, ketchup" },
+          { "name": "Homemade colonel", "description": "filet de poulet frit, cheddar, salade et sauce au poivre", "price": 10, "status": "no", "reason": "Poulet, cheddar" },
+          { "name": "Homemade cheeseburger", "description": "steak 75 g, cheddar, oignons, cornichons, ketchup et moutarde", "price": 6, "status": "no", "reason": "Bœuf, cheddar, ketchup, moutarde" }
+        ]
+      },
+      {
+        "name": "Signatures burgers",
+        "course": "plat",
+        "items": [
+          { "name": "Le français", "description": "2 steaks 75 g, comté, oignons confits, champignons et sauce à la truffe", "price": 12, "status": "no", "reason": "Bœuf, comté" },
+          { "name": "L'américain", "description": "2 steaks 75 g, cheddar, bacon, oignons confits, oignons frits et sauce au bacon", "price": 12, "status": "no", "reason": "Bœuf, bacon, cheddar" },
+          { "name": "Le suisse", "description": "2 steaks 75 g, raclette, oignons frits, oignons confits, salade, bacon et sauce au poivre", "price": 12, "status": "no", "reason": "Bœuf, bacon, raclette" },
+          { "name": "Magic végan", "description": "bun bao, 2 steaks végétaux 75 g, oignons confits, cornichons, champignons et sauce végan", "price": 10, "status": "check", "reason": "Steak végétal maison (soja ?), sauce vegan (moutarde, tomate ?) à vérifier" },
+          { "name": "L'italien", "description": "2 steaks 75 g, mozzarella, tomates séchées, salade et sauce au pesto", "price": 12, "status": "no", "reason": "Bœuf, mozzarella, tomates séchées, pesto" }
+        ]
+      },
+      {
+        "name": "Extras",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Frites maison", "description": null, "price": 3.5, "status": "check", "reason": "Huile de friture à demander (arachide possible)" },
+          { "name": "Tenders x3", "description": null, "price": 4.5, "status": "no", "reason": "Poulet" },
+          { "name": "Tenders x6", "description": null, "price": 7.5, "status": "no", "reason": "Poulet" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Riz au lait", "description": null, "price": 4, "status": "no", "reason": "Lait" },
+          { "name": "Tiramisu", "description": "parfum au choix", "price": 4, "status": "no", "reason": "Mascarpone, œufs" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme sans vérification. Le Magic végan (10 €) est à confirmer : composition du steak végétal (soja ?), de la sauce vegan (moutarde, tomate ?) et du cheddar végétal. Les autres burgers faisables en vegan ne sont pas identifiés en ligne ; demander aussi l'huile des frites.",
+  "researched": "2026-12-04"
+}

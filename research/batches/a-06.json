@@ -1,0 +1,229 @@
+[
+  {
+    "name": "Taitu Cuisine éthiopienne",
+    "address": "1 bis rue Bleue, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/taitu-cuisine-paris-378693",
+    "menu_hint": "https://spinach.guide/venues/taitu-cuisine-3253/",
+    "why": "Carte vegan séparée, 5 à 10 plats surtout lentilles et légumes : Messa Vegan (12,50 €), Misaka Vegan (12 €), plateau Yetsom Beyaynetu. Tomate possible dans certains wots.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h30), 4,8 (435 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+%C3%A9thiopien+Paris+10+9+17",
+      "https://spinach.guide/venues/taitu-cuisine-3253/"
+    ],
+    "zone": "zone-b",
+    "id": "taitu-cuisine-ethiopienne-9e",
+    "done": false
+  },
+  {
+    "name": "Momola",
+    "address": "16 rue Henry Monnier, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": "https://www.lebonbon.fr/paris/cuisine-du-monde/restaurant-tibetain-momola-paris/",
+    "why": "Tibétain : momos « Heavenly Vegan » (shiitake, épinards, oignon rouge), Tselpak (tempura de légumes), Tserile (boulettes de légumes, sauce gingembre à vérifier). Soja possible dans les assaisonnements.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,8 (631 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+n%C3%A9palais+tib%C3%A9tain+Paris+17+9",
+      "https://www.lebonbon.fr/paris/cuisine-du-monde/restaurant-tibetain-momola-paris/",
+      "https://www.parisbouge.com/places/5814"
+    ],
+    "zone": "zone-b",
+    "id": "momola-9e",
+    "done": false
+  },
+  {
+    "name": "Le Bichat",
+    "address": "11 rue Bichat, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://lebichat.fr",
+    "happycow": null,
+    "menu_hint": "https://spinach.guide/venues/le-bichat-2624",
+    "why": "Cantine bio (statut végétarien non confirmé) jugée « Outstanding for vegans » : bowl vegan (pois chiches, brocoli, blettes, oignons, curcuma), pommes grenaille et frites de patate douce avec mayo vegan (moutarde ?).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,5 (1 241 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris",
+      "https://spinach.guide/venues/le-bichat-2624",
+      "https://www.pariszigzag.fr/bar-restaurant/restaurant/le-bichat-la-tres-belle-cantine-saine-et-pas-chere-du-10eme/"
+    ],
+    "zone": "zone-b",
+    "id": "le-bichat-10e",
+    "done": false
+  },
+  {
+    "name": "Pouliche",
+    "address": "11 rue d'Enghien, 75010 Paris",
+    "postcode": "75010",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": "https://fr.newtable.com/restaurant-pouliche-4756.php",
+    "why": "Menu végétal le mercredi midi (Michelin : exclusivement végétarien) : soupe de potiron à la sauge, risotto de céleri-rave aux châtaignes et pomme. Mais la même carte citait une stracciatella et une polenta : à vérifier.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,6 (2 933 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Pouliche+11+rue+d'Enghien+Paris",
+      "https://fr.newtable.com/restaurant-pouliche-4756.php",
+      "https://numero.com/lifestyle/food/meilleures-adresses-restaurants-vegetariens-paris/",
+      "https://guide.michelin.com/lu/fr/ile-de-france/paris/restaurant/pouliche"
+    ],
+    "zone": "zone-b",
+    "id": "pouliche-10e",
+    "done": false
+  },
+  {
+    "name": "Bowly Wood",
+    "address": "3 rue Vignon, 75008 Paris",
+    "postcode": "75008",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://bowlywood-indiankitchen.com",
+    "happycow": null,
+    "menu_hint": "https://bowlywood-indiankitchen.com",
+    "why": "Indien (Inde du Sud) avec une rubrique « Plats Vegans » sur le site ; daal et samosas cités. Plats vegan précis non lus (tomate et graines de moutarde probables).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h), 4,8 (1 733 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Bowly+Wood+3+rue+Vignon+Paris",
+      "https://bowlywood-indiankitchen.com"
+    ],
+    "zone": "zone-b",
+    "id": "bowly-wood-8e",
+    "done": false
+  },
+  {
+    "name": "Kaathal",
+    "address": "24 rue Jean Mermoz, 75008 Paris",
+    "postcode": "75008",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://kaathal.fr",
+    "happycow": null,
+    "menu_hint": "https://kaathal.fr",
+    "why": "Indien avec rubriques « Plats Végétariens » et « Plats Vegans » ; Gobi Manchurian (8 €, souvent soja et fécule de maïs), dosas, kottu parotta cités. Plats vegan précis non lus.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,8 (267 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Kaathal+24+rue+Jean+Mermoz+Paris",
+      "https://kaathal.fr"
+    ],
+    "zone": "zone-b",
+    "id": "kaathal-8e",
+    "done": false
+  },
+  {
+    "name": "Karamna",
+    "address": "77 rue Boissière, 75116 Paris",
+    "postcode": "75116",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://karamna.fr",
+    "happycow": null,
+    "menu_hint": "https://karamna.fr/nos-menus",
+    "why": "Libanais, rien d'étiqueté vegan. Plausibles : mini manouché zaatar, batata harra (citron fréquent), fatayer épinards (sumac, citron ?), salade fattouch. Houmous, taboulé, moutabal exclus (citron, tomate, aubergine).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h), 4,7 (591 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Karamna+77+rue+Boissi%C3%A8re+Paris",
+      "https://karamna.fr/nos-menus"
+    ],
+    "zone": "zone-b",
+    "id": "karamna-16e",
+    "done": false
+  },
+  {
+    "name": "Ashiana Neuilly-sur-Seine",
+    "address": "205 avenue Charles de Gaulle, 92200 Neuilly-sur-Seine",
+    "postcode": "92200",
+    "city": "Neuilly-sur-Seine",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/ashiana-neuilly-sur-seine-116680",
+    "menu_hint": null,
+    "why": "Indien jugé très vegan-friendly (3 à 5 plats, carte signalée) : aloo matar vegan, curry de champignons vegan, riz et pains vegan selon HappyCow. Tomate probable dans les currys.",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 22h30), 4,4 (656 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Ashiana+205+avenue+Charles+de+Gaulle+Neuilly-sur-Seine",
+      "https://spinach.guide/venues/ashiana-43479/"
+    ],
+    "zone": "zone-b",
+    "id": "ashiana-neuilly-sur-seine-neuilly",
+    "done": false
+  },
+  {
+    "name": "Soya",
+    "address": "20 rue de la Pierre Levée, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "http://www.soya-cantine-bio.fr/",
+    "happycow": "https://www.happycow.net/reviews/soya-paris-21929",
+    "menu_hint": null,
+    "why": "Cantine bio 100 % végétale près de République, cuisine fusion (Italie, Liban, Maroc, Asie), brunch à volonté le week-end.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 23:00), catégorie Restaurant végétalien, 4,6/5 (1 732 avis). Cité dans Time Out (31/08/2026).",
+    "sources": [
+      "https://www.google.com/maps/search/Soya+20+rue+de+la+Pierre+Lev%C3%A9e+Paris",
+      "https://www.timeout.fr/paris/restaurant/restos-vegetariens",
+      "https://www.happycow.net/reviews/soya-paris-21929"
+    ],
+    "zone": "zone-c",
+    "id": "soya-11e",
+    "done": false
+  },
+  {
+    "name": "The Friendly Kitchen",
+    "address": "8 rue Popincourt, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "http://www.the-friendly-kitchen.com/",
+    "happycow": "https://www.happycow.net/reviews/the-friendly-kitchen-paris-186776",
+    "menu_hint": null,
+    "why": "Bistrot 100 % végétalien et sans gluten, plats aux saveurs internationales, vins bio.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 21:30), catégorie Restaurant végétalien, 4,8/5 (1 948 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/the+friendly+kitchen+8+rue+Popincourt+Paris",
+      "https://www.lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://vegan.paris/arrondissements/paris-11/"
+    ],
+    "zone": "zone-c",
+    "id": "the-friendly-kitchen-11e",
+    "done": false
+  },
+  {
+    "name": "Mori Café",
+    "address": "2 rue des Taillandiers, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://www.moricafeparis.com/",
+    "happycow": "https://www.happycow.net/reviews/mori-cafe-paris-206105",
+    "menu_hint": null,
+    "why": "Café japonais 100 % végétal près de Bastille (ramen, tantanmen, tofu pimenté), petite carte. Attention : cuisine japonaise, soja probable dans beaucoup de plats.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 21:00), catégorie Restaurant végétalien, 4,8/5 (761 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Mori+caf%C3%A9+2+rue+des+Taillandiers+Paris",
+      "https://www.lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://fr.newtable.com/restaurants-vegetarien-paris-75011.php"
+    ],
+    "zone": "zone-c",
+    "id": "mori-cafe-11e",
+    "done": false
+  }
+]

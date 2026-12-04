@@ -1,0 +1,283 @@
+{
+  "id": "faubourg-daimant-10e",
+  "name": "Faubourg Daimant",
+  "type": "vegan",
+  "cuisine": [
+    "Française",
+    "Bistronomie"
+  ],
+  "address": "20 rue du Faubourg Poissonnière, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Maison 100 % végétale de Daimant Collective, cuisine bourgeoise française de sauces en assiettes à partager. La carte affiche les allergènes de chaque plat.",
+  "tags": [
+    "réservation",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 5696,
+      "url": "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "HappyCow",
+      "score": 4.5,
+      "scale": 5,
+      "count": 118,
+      "url": "https://www.happycow.net/reviews/faubourg-daimant-paris-362175",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.daimant.co/faubourg-daimant.html",
+    "menu": "https://www.daimant.co/carte/faubourg-daimant.html",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/faubourg-daimant-paris-362175",
+    "instagram": "https://www.instagram.com/daimant.co/",
+    "reservation": "https://www.daimant.co/reserver-faubourg-daimant.html"
+  },
+  "hours": "Tous les jours, déjeuner et dîner",
+  "menu": {
+    "source": "https://www.daimant.co/carte/faubourg-daimant.html",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Premiers plaisirs",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Rillettes du Puy",
+            "description": "Pâté rustique de lentilles fondues dans leur jus.",
+            "price": 7,
+            "status": "no",
+            "reason": "Soja et moutarde (allergènes de la carte)"
+          },
+          {
+            "name": "Cappuccino de champignons",
+            "description": "Comme un nuage onctueux, gressin feuilleté.",
+            "price": 6,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Petit potager à saucer",
+            "description": "Crudo de légumes du moment, trois sauces à deviner.",
+            "price": 7,
+            "status": "adapt",
+            "reason": "Moutarde dans les sauces : demander lesquelles ; légumes à vérifier"
+          },
+          {
+            "name": "Spécialité de la maison : les croquettes cochonnes (2 pièces)",
+            "description": "Farce maison à la pâte de soja fumée, délicate gelée, fine panure croustillante et sauce ravigote liée.",
+            "price": 7,
+            "status": "no",
+            "reason": "Pâte de soja fumée ; moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Les assiettes : plaisirs canailles",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pain dodu, juste sorti du four",
+            "description": "Pétri maison, crème de pois chiches, condiment tomates séchées et olives, basilic.",
+            "price": 11,
+            "status": "no",
+            "reason": "Tomates séchées ; soja (allergènes de la carte)"
+          },
+          {
+            "name": "Cordon bleu, tombée d'épinards",
+            "description": "Céleri-rave pané et fondant, cœur crémeux, sauce émulsionnée moutarde et vin blanc.",
+            "price": 15,
+            "status": "no",
+            "reason": "Soja et moutarde (sauce moutarde)"
+          },
+          {
+            "name": "Chou farci, jus signature à la truffe",
+            "description": "Farce goûteuse des sous-bois, jus de carcasses de légumes truffé, mousseline de pomme de terre.",
+            "price": 17,
+            "status": "no",
+            "reason": "Soja (allergènes de la carte)"
+          },
+          {
+            "name": "Pasta al ragù tomaté",
+            "description": "Indécentes paccherotti en sauce mijotée, éclats de polpette, pleurote laquée, pecorino réinventé.",
+            "price": 14,
+            "status": "no",
+            "reason": "Sauce tomate ; soja"
+          }
+        ]
+      },
+      {
+        "name": "Les assiettes : plaisirs délicats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Carpaccio d'hiver",
+            "description": "Betteraves bicolores, gelée de vinaigre de framboise, vinaigrette aux agrumes, câpres.",
+            "price": 10,
+            "status": "adapt",
+            "reason": "Sans vinaigrette aux agrumes (agrumes, moutarde)"
+          },
+          {
+            "name": "Carottes laquées de la fane à la pointe",
+            "description": "Sauce barbecue au jus de carotte en deux textures, pointe de gingembre, ricotta d'amandes.",
+            "price": 15,
+            "status": "adapt",
+            "reason": "Sans ricotta d'amandes ; sauce barbecue à vérifier"
+          },
+          {
+            "name": "Caviar d'algues bretonnes spécial réserve",
+            "description": "Petits boudins de pomme de terre, crème crue, aneth.",
+            "price": 17,
+            "status": "no",
+            "reason": "Arachide et soja (allergènes de la carte)"
+          },
+          {
+            "name": "Monochrome vert",
+            "description": "Tête de brocoli grillée, compotée de fenouil, velouté de poireau nappant.",
+            "price": 11,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Caresse de chou-fleur",
+            "description": "Médaillons rôtis, velours à la vanille, parures en émulsion, estragon.",
+            "price": 14,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Menu expérience",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu expérience",
+            "description": "Une sélection d'assiettes à partager, choisie pour vous et adaptée au nombre de convives. À commander par l'ensemble de la table.",
+            "price": 47,
+            "status": "check",
+            "reason": "Sélection du chef : annoncer toutes les exclusions"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Maxi cookie chaud et glace vanille (pour 2)",
+            "description": "Cookie aux pépites de chocolat tout juste sorti du four, fleur de sel, boule de glace vanille LaCrèma (Alix Grousset x Daimant Co, jusqu'au 23 décembre).",
+            "price": 18,
+            "status": "no",
+            "reason": "Soja et fruit à coque (allergènes de la carte)"
+          },
+          {
+            "name": "Snickers Daimant",
+            "description": "Lingot chocolat, crème légère à l'arachide, cacahuètes chouchous, caramel miso et fleur de sel.",
+            "price": 11,
+            "status": "no",
+            "reason": "Arachide ; soja (miso)"
+          },
+          {
+            "name": "Folle pistache",
+            "description": "Ravioles délicates à la pistache, crème fleur d'oranger, financier amande, pistaches fraîches, sirop cardamome verte et cannelle.",
+            "price": 12,
+            "status": "no",
+            "reason": "Pistache, amande, fleur d'oranger ; soja"
+          },
+          {
+            "name": "Les fruits du moment en tacos sucrés",
+            "description": "Crêpes façon tacos, fruits frais et caramélisés, diplomate, gel acidulé au cidre, sarrasin soufflé.",
+            "price": 11,
+            "status": "no",
+            "reason": "Soja (allergènes de la carte)"
+          }
+        ]
+      },
+      {
+        "name": "Menu déjeuner, entrées (lun-ven hors fériés ; plat 20 €, entrée-plat ou plat-dessert 25 €, entrée-plat-dessert 29 €)",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Velouté butternut, croûtons à l'ail, huile fumée, sirop d'érable",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâté rustique de lentilles, toasts",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et moutarde (allergènes de la carte)"
+          }
+        ]
+      },
+      {
+        "name": "Menu déjeuner, plat au choix",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bun au tofu mariné-pané, coleslaw et sauce BBQ, servi avec salade et pommes de terre rôties",
+            "description": null,
+            "price": 20,
+            "status": "no",
+            "reason": "Tofu (soja) ; moutarde"
+          },
+          {
+            "name": "Spaghetti à la bolognaise longuement mijotée",
+            "description": null,
+            "price": 20,
+            "status": "no",
+            "reason": "Bolognaise : tomate ; soja"
+          },
+          {
+            "name": "Notre grande salade : suprêmes maison croustillants, patates douces et maïs rôtis, pickles de carotte, croûtons, pecorino réinventé",
+            "description": null,
+            "price": 20,
+            "status": "no",
+            "reason": "Maïs ; soja et moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Menu déjeuner, desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Les fruits du moment en tacos sucrés",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (allergènes de la carte)"
+          },
+          {
+            "name": "Ganache chocolat, huile d'olive, citron vert, piment d'Espelette & tuile dentelle",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron vert ; soja"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 assiettes conformes (Monochrome vert, Caresse de chou-fleur) et 2 adaptables : carpaccio d'hiver sans vinaigrette aux agrumes, carottes laquées sans ricotta d'amandes (sauce barbecue à vérifier). Assiettes à partager, en prévoir deux. Menu déjeuner : aucun plat possible. Entrées : cappuccino de champignons, velouté butternut (déjeuner).",
+  "researched": "2026-12-04"
+}

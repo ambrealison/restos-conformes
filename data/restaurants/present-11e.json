@@ -1,0 +1,102 @@
+{
+  "id": "present-11e",
+  "name": "Présent",
+  "type": "vegan",
+  "cuisine": ["Bistronomie", "Française"],
+  "address": "13bis avenue Parmentier, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bistrot 100 % végétal de l'équipe d'Aujourd'hui Demain : petites et grandes assiettes de bistrot, brunch le week-end. Beaucoup de simili et de sauces (miso, maïs, tomate, moutarde) : aucun plat principal sûr sans vérification.",
+  "tags": ["réservation", "brunch", "ouvert le dimanche", "sans gluten possible"],
+  "price_level": "€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.6, "scale": 5, "count": 311, "url": "https://www.google.com/maps/search/Pr%C3%A9sent+13bis+avenue+Parmentier+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://present-paris.com/",
+    "menu": "https://present-paris.com/wp-content/uploads/2026/10/menu_soir_Present_2026_10_30.pdf",
+    "google_maps": "https://www.google.com/maps/search/Pr%C3%A9sent+13bis+avenue+Parmentier+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/present-paris-488510",
+    "instagram": "https://www.instagram.com/present.paris",
+    "reservation": "https://www.covermanager.com/reserve/module_restaurant/restaurant-present/french"
+  },
+  "hours": "Mar 17h-23h, mer-jeu 12h-minuit, ven 12h-0h30, sam 11h-0h30, dim 11h-16h30 (carte du soir dès 19h)",
+  "menu": {
+    "source": "https://present-paris.com/wp-content/uploads/2026/10/menu_soir_Present_2026_10_30.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-10-30",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Petites assiettes",
+        "course": "entrée",
+        "items": [
+          { "name": "Pâté cornichons", "description": "Champignons, figues, noix", "price": 6, "status": "no", "reason": "Noix" },
+          { "name": "Ceviche", "description": "Litchi, jalapeno, gingembre", "price": 8, "status": "no", "reason": "Ceviche : marinade au citron vert habituelle" },
+          { "name": "Creamcheese", "description": "Crème fouettée, radis, concombre, huile d'olive", "price": 8, "status": "check", "reason": "Fromage frais végétal non précisé (soja, cajou ? citron ?)" },
+          { "name": "Fried Chicky", "description": "Pleurotes panés, corn flakes, sauces ranch & buffalo", "price": 11, "status": "no", "reason": "Panure aux corn flakes (maïs)" },
+          { "name": "Croque Monsieur", "description": "Sauce ranch", "price": 12, "status": "check", "reason": "Jambon et fromage végétaux non précisés ; ranch = mayo (soja, moutarde ?)" },
+          { "name": "Frites", "description": "Sauce ranch", "price": 6, "status": "adapt", "reason": "Sans sauce ranch (mayo vegan : soja, moutarde ?)" },
+          { "name": "Cordon bleu", "description": "Chapelure aux herbes, crème ciboulette", "price": 11, "status": "check", "reason": "Simili et fromage végétal non précisés (soja ?)" },
+          { "name": "Effiloché au vin rouge", "description": "Filet confit, échalotes, gondino, cerfeuil", "price": 13, "status": "check", "reason": "Filet végétal et gondino (fromage végétal) : bases non précisées" },
+          { "name": "Polpette", "description": "Boulettes, sauce tomate, gondino", "price": 13, "status": "no", "reason": "Sauce tomate" }
+        ]
+      },
+      {
+        "name": "Grandes assiettes",
+        "course": "plat",
+        "items": [
+          { "name": "Mozza de l'automne", "description": "Butternut au miso, crème de potimarron, champignons eringi poelés, éclats de marrons", "price": 20, "status": "no", "reason": "Butternut au miso (soja)" },
+          { "name": "Bourguignon", "description": "Champignons, carottes, oignons grelots, pommes grenailles, avec un bol de riz blanc", "price": 21, "status": "check", "reason": "Sauce au vin souvent relevée à la sauce soja ou au concentré de tomate" },
+          { "name": "Pasta façon mac'n'cheese carbonara", "description": "Mafaldine, sauce « cheddar » nappante façon cheddar, lardons grillés, oignons caramélisés, gondino, champignons frais", "price": 18, "status": "check", "reason": "Lardons végétaux (souvent soja) ; sauce cheddar (moutarde, citron ?)" }
+        ]
+      },
+      {
+        "name": "Spécialités du weekend (samedi et dimanche midi)",
+        "course": "brunch",
+        "items": [
+          { "name": "Toast brunch", "description": "Brioche toastée, brouillade, chair à « saucisse », pico de gallo, sirop de moutarde, pickles", "price": 16, "status": "no", "reason": "Pico de gallo (tomate), sirop de moutarde" },
+          { "name": "Brioche perdue", "description": "Brioche perdue, crème fouettée, confit de fruits rouges, cerises, mûres et groseilles fraiches, amandes, sucre glace", "price": 16, "status": "no", "reason": "Cerises, amandes" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Baba (au rhum ?)", "description": "Pêches, crème fouettée à la vanille, confit de pommes, coulis poire et chaï (rhum sur demande, 13 €)", "price": 12, "status": "no", "reason": "Pêches" },
+          { "name": "Profiteroles", "description": "Glace pistache, sauce chocolat", "price": 11, "status": "no", "reason": "Glace pistache" },
+          { "name": "Pavlova", "description": "Confit de fruits rouges, crème fouettée à la vanille, poudre de fraise", "price": 10, "status": "check", "reason": "Meringue et crème fouettée végétales : bases non précisées" },
+          { "name": "Fudge", "description": "Fudge au chocolat, chouchou, crème diplomate cacahuète, streusel aux amandes, crème anglaise caramelisée", "price": 12, "status": "no", "reason": "Cacahuète, amandes" },
+          { "name": "Tiramisu", "description": null, "price": 10, "status": "check", "reason": "Crème végétale non précisée (soja, cajou ?)" },
+          { "name": "Crumble", "description": "Pommes caramélisées, glace vanille et fève tonka", "price": 10, "status": "check", "reason": "Pâte à crumble (avoine, amande ?) et glace végétale non précisées" }
+        ]
+      },
+      {
+        "name": "Petits gâteaux",
+        "course": "dessert",
+        "items": [
+          { "name": "Cheesecake", "description": "Marbré au matcha", "price": 5, "status": "check", "reason": "Base souvent cajou et citron, ou soja" },
+          { "name": "Cake noisettes", "description": "Glaçage chocolat rocher", "price": 5, "status": "no", "reason": "Noisettes" },
+          { "name": "Banana bread", "description": "Aux pépites de chocolat", "price": 5, "status": "no", "reason": "Banane" },
+          { "name": "Fondant au chocolat", "description": "Crème anglaise caramel", "price": 7, "status": "check", "reason": "Crème anglaise : lait végétal non précisé (soja, avoine ?)" },
+          { "name": "Affogato", "description": "Glace vanille et fève tonka, grué, graines d'amarante caramélisées", "price": 7, "status": "check", "reason": "Glace végétale : base non précisée (soja, avoine ?)" }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          { "name": "Petite formule du midi (en semaine)", "description": "Petite assiette au choix (effiloché au vin rouge, polpette, croque monsieur, cordon bleu, fried chicky) + accompagnement au choix (pâtes, riz, frites, salade) avec sauce au choix (tomate, « cheddar », huile d'olive, ranch, ketchup / moutarde) + boisson", "price": 21, "status": "check", "reason": "Prendre effiloché, croque ou cordon bleu (à vérifier), sauce huile d'olive" },
+          { "name": "Grande formule du midi (en semaine)", "description": "Petite formule + dessert au choix (fondant au chocolat et crème anglaise caramel, petit crumble aux pommes caramélisées, affogato café et glace maison vanille tonka)", "price": 25, "status": "check", "reason": "Assiette et dessert à vérifier (voir la carte)" },
+          { "name": "Formule brunch (le week-end)", "description": "Boisson + plat au choix (pasta façon mac'n'cheese carbonara, toast brunch, brioche perdue) + dessert au choix", "price": 30, "status": "check", "reason": "Seul plat envisageable : la pasta, à vérifier (lardons, sauce cheddar)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable sans vérification. À demander : le bourguignon (sauce soja ou tomate dans la sauce ?) et la pasta (base des lardons végétaux et de la sauce cheddar). Frites possibles sans sauce ranch. Le tartare végétal (tempeh) de la carte n'était servi que jusqu'au 9/11.",
+  "researched": "2026-12-04"
+}

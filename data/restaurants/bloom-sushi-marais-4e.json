@@ -1,0 +1,141 @@
+{
+  "id": "bloom-sushi-marais-4e",
+  "name": "Bloom Sushi Marais",
+  "type": "vegan",
+  "cuisine": ["Japonaise"],
+  "address": "3 rue de Turenne, 75004 Paris",
+  "postcode": "75004",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Sushis et plats japonais 100 % végétaux (carte hiver 2026). Soja (edamame, tofu, miso, teriyaki), avocat et yuzu sont partout ; quelques rolls et plats s'adaptent.",
+  "tags": ["réservation", "à emporter", "livraison", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 285, "url": "https://spinach.guide/venues/bloom-sushi-marais-252876/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://bloomsushi.fr",
+    "menu": "https://bloomsushi.fr/wp-content/uploads/2026/10/MARAIS-FOOD-HIVER-2026.pdf",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/bloom-sushi-marais-france-506439",
+    "instagram": null,
+    "reservation": "https://bookings.zenchef.com/results?rid=384604&pid=1001"
+  },
+  "hours": "Tous les jours, 12h-14h et 19h-22h",
+  "menu": {
+    "source": "https://bloomsushi.fr/wp-content/uploads/2026/10/MARAIS-FOOD-HIVER-2026.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Japanese tapas",
+        "course": "entrée",
+        "items": [
+          { "name": "Edamame", "description": null, "price": 5, "status": "no", "reason": "Soja" },
+          { "name": "Soupe Miso", "description": null, "price": 5, "status": "no", "reason": "Miso (soja)" },
+          { "name": "Gyozas aux légumes (3 pièces)", "description": "Sauce kimchi & amandes", "price": 6, "status": "adapt", "reason": "Sans sauce kimchi-amandes ; farce souvent au soja (tofu, sauce soja)" },
+          { "name": "Frites de patate douce", "description": "Sauce kimchi & amandes, épinards frits", "price": 6, "status": "adapt", "reason": "Sans la sauce kimchi-amandes" },
+          { "name": "Cauliflower tempura", "description": "Sauce épicée", "price": 6, "status": "check", "reason": "Sauce épicée non détaillée ; pâte à tempura parfois à la fécule de maïs" },
+          { "name": "Salade de chou", "description": "Chou blanc, salicorne, kiwi, menthe, noix de cajou, vinaigrette sésame", "price": 8, "status": "adapt", "reason": "Sans kiwi ; vinaigrette sésame souvent à la sauce soja" },
+          { "name": "Tofu kurakka", "description": "Shiitake, pleurote, avocat, tofu, chips, cébette, sauce & condiment miso-truffe", "price": 9, "status": "no", "reason": "Tofu, miso, avocat" }
+        ]
+      },
+      {
+        "name": "Inari (2 pièces)",
+        "course": "entrée",
+        "items": [
+          { "name": "Tamago", "description": "\"Œuf et caviar\" végétal, sauce wasabi", "price": 8, "status": "no", "reason": "Inari : poche de tofu frit (soja)" },
+          { "name": "Tuna", "description": "Thon végétal, sauce wasabi", "price": 8, "status": "no", "reason": "Inari : poche de tofu frit (soja)" },
+          { "name": "Kuri", "description": "Kimchi, châtaigne, shiitake, gel à l'ail noir", "price": 8, "status": "no", "reason": "Inari : poche de tofu frit (soja)" }
+        ]
+      },
+      {
+        "name": "Crispy rice (2 pièces)",
+        "course": "entrée",
+        "items": [
+          { "name": "Aki", "description": "Butternut, châtaigne, pomme verte, avocat, fukujinzuke, sauce tahini", "price": 8, "status": "adapt", "reason": "Sans avocat ni fukujinzuke (pickles à la sauce soja) ; tahini : citron ?" },
+          { "name": "Champignon", "description": "Shiitake, pleurote, avocat, sauce truffe", "price": 8, "status": "adapt", "reason": "Sans avocat ; sauce truffe non détaillée" },
+          { "name": "Lobster", "description": "Tartare de lobster végétal, cébette, sauce épicée", "price": 8, "status": "check", "reason": "Lobster végétal et sauce épicée non détaillés (soja ?)" }
+        ]
+      },
+      {
+        "name": "California (8 pièces)",
+        "course": "plat",
+        "items": [
+          { "name": "Tuna bliss", "description": "Thon végétal, avocat, sésame wasabi, sauce yuzu", "price": 12, "status": "no", "reason": "Sauce yuzu (agrume), avocat ; thon végétal non précisé" },
+          { "name": "Inari Roll", "description": "Inari, pakchoï, pleurote tempura, cream cheese, carotte pickles, sauce teriyaki", "price": 13, "status": "no", "reason": "Inari (tofu), teriyaki (soja)" },
+          { "name": "Kimbap", "description": "Kimchi, daïkon, cébette tempura, shiitake, avocat, feuille de shiso, sauce kimchi, amandes torréfiées", "price": 13, "status": "no", "reason": "Avocat, amandes" },
+          { "name": "Pineapple kiss", "description": "Patate douce, ananas, piment Padrón, cébette, avocat, sauce épicée", "price": 12, "status": "no", "reason": "Ananas, avocat" },
+          { "name": "Ebi fry", "description": "Crevette végétale panée, avocat, sésame, sauce épicée", "price": 12, "status": "no", "reason": "Avocat ; crevette végétale non précisée" },
+          { "name": "Philadelphia", "description": "Zalmon sashimi, feta végétale, tomate séchée, concombre, avocat, câpres, sauce yuzu", "price": 12, "status": "no", "reason": "Tomate séchée, avocat, yuzu" },
+          { "name": "Serori", "description": "Céleri rave confit au ponzu, avocat, daïkon, sauce wasabi", "price": 13, "status": "no", "reason": "Ponzu (agrume, soja), avocat" },
+          { "name": "Forest bump", "description": "Enoki frit, tofu fumé, shiitake teriyaki, sauce à l'ail noir", "price": 13, "status": "no", "reason": "Tofu fumé, teriyaki (soja)" },
+          { "name": "Nasu Miso Flambé", "description": "Aubergine, épinard, tomate séchée, crème de miso flambée", "price": 12, "status": "no", "reason": "Aubergine, tomate, miso" }
+        ]
+      },
+      {
+        "name": "Omakase",
+        "course": "formule",
+        "items": [
+          { "name": "Omakase Solo", "description": "Soupe miso ou edamame, gyozas (3 pièces), sushis (14 pièces)", "price": 38, "status": "no", "reason": "Miso ou edamame imposés ; sushis au choix du chef" },
+          { "name": "Omakase Duo", "description": "Soupe miso ou edamame, gyozas (6 pièces), sushis (28 pièces)", "price": 75, "status": "no", "reason": "Miso ou edamame imposés ; sushis au choix du chef" }
+        ]
+      },
+      {
+        "name": "Crunchy (4 pièces)",
+        "course": "plat",
+        "items": [
+          { "name": "Winter Crunch", "description": "Butternut, châtaigne, pomme verte, avocat, fukujinzuke, sauce tahini", "price": 10, "status": "adapt", "reason": "Sans avocat ni fukujinzuke (pickles à la sauce soja) ; tahini : citron ?" },
+          { "name": "Mister Crunch", "description": "Shiitake, pleurote, avocat, masago arare, sauce truffe", "price": 10, "status": "adapt", "reason": "Sans avocat ; arare et sauce truffe à vérifier (soja ?)" }
+        ]
+      },
+      {
+        "name": "Futomaki (5 pièces)",
+        "course": "plat",
+        "items": [
+          { "name": "Rainbow", "description": "Oeuf végétal, chou rouge pickles, carotte, concombre, daïkon, salicorne, sauce kimchi", "price": 11, "status": "check", "reason": "Œuf végétal souvent à base de tofu (soja) : demander" },
+          { "name": "Curry Katsu", "description": "Patate douce, mini maïs, daïkon, fukujinzuke, avocat, sauce curry", "price": 11, "status": "no", "reason": "Mini maïs, avocat, fukujinzuke (soja)" }
+        ]
+      },
+      {
+        "name": "Maki spring roll",
+        "course": "plat",
+        "items": [
+          { "name": "Soba Blossom (6 pièces)", "description": "Nouilles Soba, mesclun, concombre, mangue, pomme, menthe, carotte, sauce sésame", "price": 10, "status": "check", "reason": "Sauce sésame souvent à la sauce soja" },
+          { "name": "Lobster Crunch (5 pièces)", "description": "Lobster végétal, cébette, avocat, piment Padrón, chou pickles, sauce pesto rouge", "price": 11, "status": "no", "reason": "Pesto rouge (tomate, souvent fruits à coque), avocat" },
+          { "name": "Coriander (8 pièces)", "description": "Coriandre, avocat, carotte, chou rouge pickles, daïkon, concombre, oignon frit, sauce épicée", "price": 11, "status": "adapt", "reason": "Sans avocat ; sauce épicée non détaillée" },
+          { "name": "Midori (8 pièces)", "description": "Pomme, wakame, edamame, cream cheese, concombre, salicorne, menthe", "price": 12, "status": "adapt", "reason": "Sans edamame ; cream cheese végétal non précisé (soja ?)" },
+          { "name": "Moulin rouge (8 pièces)", "description": "Tartare de betterave, pomme, avocat, cébette, sauce yuzu", "price": 12, "status": "adapt", "reason": "Sans avocat ni sauce yuzu ; assaisonnement du tartare à vérifier" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Ramen", "description": "Nouilles Udon, bouillon miso-sésame, tofu, mini-maïs, shiitake, cébette, pakchoï, mayu", "price": 18, "status": "no", "reason": "Bouillon miso, tofu, mini-maïs" },
+          { "name": "Donburi", "description": "Shiitake teriyaki, avocat, gingembre frit, fukujinzuke & riz blanc parfumé", "price": 18, "status": "no", "reason": "Shiitake teriyaki (soja), avocat, fukujinzuke" },
+          { "name": "Portobello Katsu", "description": "Champignon portobello pané, sauce tonkatsu & riz blanc parfumé", "price": 17, "status": "adapt", "reason": "Sauce tonkatsu à part (tomate, soja) ; demander la panure" },
+          { "name": "Salade Soba", "description": "Nouilles Soba, mesclun, pousses d'épinards, carotte, cébette, shiitake, edamame, chou rouge, oignons frits, noix de cajou, sauce sésame", "price": 17, "status": "adapt", "reason": "Sans edamame ; sauce sésame souvent à la sauce soja" },
+          { "name": "Poké", "description": "Riz, tartare de champignons, chou rouge, mangue, carotte, edamame, kimchi, salade mesclun, sauce sésame", "price": 18, "status": "adapt", "reason": "Sans edamame ; sauce sésame et tartare souvent à la sauce soja" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Mousse au chocolat", "description": "Amandes torréfiées", "price": 9, "status": "adapt", "reason": "Sans amandes ; base de la mousse non précisée (soja ?)" },
+          { "name": "Gyozas aux pommes (5 pièces)", "description": "Sauce caramel miso", "price": 8, "status": "adapt", "reason": "Sans sauce caramel miso (soja)" },
+          { "name": "Crème brûlée matcha", "description": "Fleurs séchées", "price": 8, "status": "check", "reason": "Crème végétale non précisée (soja, avoine ?)" },
+          { "name": "Mango sticky rice (5 pièces)", "description": "Riz gluant, noix de coco, mangue, citron vert", "price": 8, "status": "adapt", "reason": "Sans citron vert" },
+          { "name": "Mochi glacé", "description": null, "price": 4, "status": "check", "reason": "Parfum et glace non précisés" }
+        ]
+      }
+    ]
+  },
+  "verdict": "3 plats chauds adaptables (Portobello Katsu sans sauce tonkatsu, Salade Soba et Poké sans edamame) et plusieurs rolls sans avocat (Coriander, Moulin rouge, Mister Crunch). Demander la sauce sésame sans soja, ce qui est rare en cuisine japonaise.",
+  "researched": "2026-12-04"
+}

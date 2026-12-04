@@ -1,0 +1,165 @@
+{
+  "id": "vege-saveurs-12e",
+  "name": "Végé'Saveurs",
+  "type": "vegetarien",
+  "cuisine": ["Chinoise", "Vietnamienne"],
+  "address": "29 rue de Charenton, 75012 Paris",
+  "postcode": "75012",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Asiatique végétarien près de Bastille (sans œuf ni alcool) : simili « poulet », « bœuf », « porc », « poisson » à base de protéine de soja texturée, tofu dans la plupart des plats. Petits prix.",
+  "tags": ["à emporter", "ouvert le lundi"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 1176, "url": "https://www.google.com/maps/search/V%C3%A9g%C3%A9'saveurs+29+rue+de+Charenton+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "http://vege-saveurs.com/",
+    "menu": "http://vege-saveurs.com/menu",
+    "google_maps": "https://www.google.com/maps/search/V%C3%A9g%C3%A9'saveurs+29+rue+de+Charenton+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/vege-saveurs-paris-60048",
+    "instagram": "https://www.instagram.com/vegesaveursparis/",
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h30-14h30 et 18h30-22h30, fermé dimanche",
+  "menu": {
+    "source": "http://vege-saveurs.com/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Salades",
+        "course": "entrée",
+        "items": [
+          { "name": "18 Salade aux choux", "description": "Choux blanc, carotte", "price": 6.5, "status": "check", "reason": "Assaisonnement non précisé (sauce soja, citron ?)" },
+          { "name": "15 Salade maison", "description": "Tomate, germes de soja, carotte, batavia, « jambon », concombre, vinaigrette", "price": 6.5, "status": "no", "reason": "Jambon végétal (soja), tomate" },
+          { "name": "16 Salade vietnamienne (légèrement épicée)", "description": "Ananas, poivron, carotte, tomate, soja, « jambon », cacahuète, menthe, batavia", "price": 6.5, "status": "no", "reason": "Ananas, poivron, tomate, soja, cacahuète" }
+        ]
+      },
+      {
+        "name": "Potages",
+        "course": "entrée",
+        "items": [
+          { "name": "P01 Potage pékinois (aigre et piquant)", "description": "Champignons noirs, vermicelles de soja, bambou, tofu, « jambon », coriandre", "price": 6, "status": "no", "reason": "Tofu et jambon végétal (soja)" },
+          { "name": "P03 Potage aux vermicelles", "description": "Vermicelles de soja, champignons noirs, bambou, tofu, « poulet », batavia, tomate", "price": 6, "status": "no", "reason": "Tofu, simili-poulet (soja), tomate" },
+          { "name": "P06 Potage thaï au lait de coco", "description": "« Crevettes », lait de coco, tomate, champignons paille, « poulet », jeune maïs, ananas", "price": 6, "status": "no", "reason": "Simili (soja), tomate, maïs, ananas" }
+        ]
+      },
+      {
+        "name": "Fritures",
+        "course": "entrée",
+        "items": [
+          { "name": "F19 Tofu frit", "description": "Tofu, poivre, sel", "price": 6.5, "status": "no", "reason": "Tofu (soja)" },
+          { "name": "F20 « Poisson » frit (4 pièces)", "description": null, "price": 6.5, "status": "no", "reason": "Simili-poisson (protéine de soja)" },
+          { "name": "F21 Assortiment chaud", "description": "Nems « poulet », « poisson », « steak », raviolis frits", "price": 9, "status": "no", "reason": "Simili-viandes (soja)" },
+          { "name": "F23 « Steak » pané", "description": "« Steak » pané, frites, salade, ketchup", "price": 8, "status": "no", "reason": "Simili-viande (soja) ; ketchup (tomate)" },
+          { "name": "F24 « Poulet » frit", "description": "« Poulet », poivre, sel", "price": 8, "status": "no", "reason": "Simili-poulet (soja)" }
+        ]
+      },
+      {
+        "name": "Raviolis, rouleaux et pâtes",
+        "course": "entrée",
+        "items": [
+          { "name": "F25 Nêms au « poulet » (4 pièces)", "description": "Taro, vermicelles de soja, champignons noirs, « poulet », carotte", "price": 6, "status": "no", "reason": "Simili-poulet (soja)" },
+          { "name": "F28 Rouleau de printemps", "description": "Germe de soja, menthe, bi végétarien, tofu, vermicelles, salade", "price": 6, "status": "no", "reason": "Tofu (soja)" },
+          { "name": "F30 Raviolis grillés (4 pièces)", "description": "« Viande hachée », champignons parfumés, chou chinois", "price": 6, "status": "no", "reason": "Haché végétal (soja)" },
+          { "name": "F31 Raviolis frits (4 pièces)", "description": "« Viande hachée », champignons parfumés, carotte", "price": 6, "status": "no", "reason": "Haché végétal (soja)" },
+          { "name": "F32 Raviolis vietnamiens", "description": "« Viande hachée », champignons noirs, champignons parfumés", "price": 7, "status": "no", "reason": "Haché végétal (soja)" },
+          { "name": "F35 Makis", "description": "Riz, carottes, navets, batavia, algues, tofu", "price": 7, "status": "no", "reason": "Tofu (soja)" }
+        ]
+      },
+      {
+        "name": "Plats sautés",
+        "course": "plat",
+        "items": [
+          { "name": "64 « Poulet » au curry", "description": "« Poulet », poivrons, ananas, tomate, mini maïs, champignons de Paris", "price": 9.5, "status": "no", "reason": "Simili (soja), poivrons, ananas, tomate, maïs" },
+          { "name": "55 Brocolis sautés", "description": "Brocolis, bambou, carotte, champignons noirs", "price": 9.5, "status": "check", "reason": "Sauce de wok souvent à la sauce soja" },
+          { "name": "58 Tofu à la sauce piquante", "description": "Tofu, champignons parfumés, « viande hachée »", "price": 8.5, "status": "no", "reason": "Tofu et haché végétal (soja)" },
+          { "name": "66 Tofu sauté au basilic", "description": "Tofu, poivron, champignons de Paris, bambou, basilic", "price": 9.5, "status": "no", "reason": "Tofu (soja), poivron" },
+          { "name": "67 Tofu et « poulet » sauté aux légumes", "description": "Tofu, « poulet », légumes verts", "price": 9.5, "status": "no", "reason": "Tofu, simili-poulet (soja)" },
+          { "name": "69 « Poulet » à la citronnelle", "description": "« Poulet », citronnelle, poivrons", "price": 9.5, "status": "no", "reason": "Simili-poulet (soja), poivrons" },
+          { "name": "70 « Porc » à la sauce saté", "description": "« Porc », champignons de Paris, bambou, courgette, poivron", "price": 9.5, "status": "no", "reason": "Simili-porc (soja), sauce saté (arachide), poivron" },
+          { "name": "71 « Boeuf » sauté à l'oignon", "description": "« Boeuf », oignons", "price": 9.5, "status": "no", "reason": "Simili-bœuf (soja)" },
+          { "name": "73 « Boeuf » au poivre noir", "description": "« Bœuf », poivron, poivre noir, gingembre, piments séchés, céleri, carotte", "price": 9.5, "status": "no", "reason": "Simili-bœuf (soja), poivron" },
+          { "name": "74 « Poulet » aux noix de cajou", "description": "« Poulet », noix de cajou, bambou, poivron, mini maïs, carotte, courgette", "price": 9.5, "status": "no", "reason": "Simili-poulet (soja), poivron, maïs" },
+          { "name": "77 « Canard » laqué à la sauce brune", "description": "« Canard », sauce d'huître végétale", "price": 8.5, "status": "no", "reason": "Simili (soja probable) ; sauce d'huître végétale souvent au soja" }
+        ]
+      },
+      {
+        "name": "Plaque chauffante",
+        "course": "plat",
+        "items": [
+          { "name": "45 « Poulet » grillé sur plaque chauffante", "description": "« Poulet », gingembre, poivrons, tofu, champignons noirs, bambou", "price": 11, "status": "no", "reason": "Simili-poulet et tofu (soja), poivrons" },
+          { "name": "47 « Boeuf » à la citronnelle sur plaque chauffante", "description": "« Boeuf », citronnelle, poivron, tofu, courgettes", "price": 11, "status": "no", "reason": "Simili-bœuf et tofu (soja), poivron" }
+        ]
+      },
+      {
+        "name": "Marmites",
+        "course": "plat",
+        "items": [
+          { "name": "041 Ragoût végétal", "description": "Tofu, vermicelles de soja, champignons d'or, bambou, mini maïs, chou chinois, champignons noirs, radis blanc, champignons parfumés", "price": 10, "status": "no", "reason": "Tofu (soja), mini maïs" },
+          { "name": "043 Marmite de « poulet » caramélisé", "description": "« Poulet », échalote, lait de coco, gingembre", "price": 10, "status": "no", "reason": "Simili-poulet (soja)" },
+          { "name": "043b Marmite de « boeuf » au poivre noir", "description": null, "price": 10, "status": "no", "reason": "Simili-bœuf (soja)" }
+        ]
+      },
+      {
+        "name": "Soupes aux nouilles et vermicelles",
+        "course": "plat",
+        "items": [
+          { "name": "39 Marmite de nouilles au « bœuf » dans leur sauce saté", "description": "« Bœuf », chou chinois, champignons de Paris, tofu, cacahuète", "price": 12.5, "status": "no", "reason": "Simili et tofu (soja), cacahuète" },
+          { "name": "09 Soupe Phô", "description": "Pâtes rubans de riz, « bœuf », « jambon », boulettes de « bœuf », tofu, menthe, citron", "price": 12.5, "status": "no", "reason": "Simili et tofu (soja), citron" },
+          { "name": "13 « Poulet » au lait de coco avec nouilles (thaï)", "description": "« Poulet », champignons paille, ananas, poivron, bambou, tomate", "price": 12.5, "status": "no", "reason": "Simili (soja), ananas, poivron, tomate" },
+          { "name": "95 Bobun", "description": "Nêms, salade, « bœuf », oignons, concombre, cacahuètes, menthe, tofu, soja, vermicelles de riz", "price": 11.5, "status": "no", "reason": "Simili et tofu (soja), cacahuètes" },
+          { "name": "96 Pâte de riz sautée vietnamienne", "description": "« Poulet », légumes verts, bambou, carotte, soja, tofu", "price": 9, "status": "no", "reason": "Simili et tofu (soja)" },
+          { "name": "56 Vermicelles aux légumes", "description": "Vermicelles, légumes variés", "price": 7, "status": "check", "reason": "Légumes et sauce non précisés (sauce soja ?)" }
+        ]
+      },
+      {
+        "name": "Riz et nouilles",
+        "course": "plat",
+        "items": [
+          { "name": "R084 Riz gluant au « poulet » dans une feuille de lotus", "description": "Riz gluant, « poulet », marrons, champignons parfumés", "price": 11, "status": "no", "reason": "Simili-poulet (soja)" },
+          { "name": "R085 Riz cantonais", "description": "« Jambon », tofu, carotte, petit pois", "price": 6.5, "status": "no", "reason": "Jambon végétal et tofu (soja)" },
+          { "name": "R089 Riz thaïlandais", "description": "« Poulet », tomate, ananas, carotte, tofu, basilic", "price": 6.5, "status": "no", "reason": "Simili et tofu (soja), tomate, ananas" },
+          { "name": "R091 Riz au « boeuf » Lok Lak", "description": "« Boeuf », tomate, citronnelle, oignon", "price": 11, "status": "no", "reason": "Simili-bœuf (soja), tomate" },
+          { "name": "050 Nouilles sautées", "description": "« Jambon », carotte, bambou, germes de soja, batavia", "price": 7, "status": "no", "reason": "Jambon végétal (soja) ; sauce souvent au soja" }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          { "name": "R081 Riz nature", "description": null, "price": 3, "status": "ok", "reason": null },
+          { "name": "R082 Riz gluant", "description": null, "price": 3.5, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          { "name": "Menu Midi (lundi-vendredi, hors jours fériés)", "description": "Entrée au choix (salade aux choux, potage aux vermicelles, nêms « poulet » x3, raviolis frits x3) + plat au choix (tofu sauté au basilic, « porc » sauce saté, « boeuf » à l'oignon, « poulet » aux noix de cajou) + riz nature", "price": 12.5, "status": "no", "reason": "Tous les plats au choix sont à base de soja" },
+          { "name": "Menu Enfant A", "description": "2 nêms + nouilles sautées ou riz cantonais, nougat chinois ou litchis au sirop", "price": 8, "status": "no", "reason": "Nems, nouilles et riz au simili de soja" },
+          { "name": "Menu Enfant B", "description": "« Steak » pané + frites, nougat chinois ou litchis au sirop", "price": 8, "status": "no", "reason": "Simili-steak (soja)" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "D02 Litchis au sirop", "description": null, "price": 4, "status": "ok", "reason": null },
+          { "name": "D03 Nougat chinois", "description": null, "price": 4, "status": "check", "reason": "Nougat au sésame : arachide parfois ajoutée" },
+          { "name": "D06 Banane au lait de coco", "description": null, "price": 5, "status": "no", "reason": "Banane" },
+          { "name": "D08 Boules de coco", "description": null, "price": 5, "status": "check", "reason": "Farce souvent arachide ou sésame" },
+          { "name": "D09 Brioche à la purée de graines de lotus", "description": null, "price": 5, "status": "check", "reason": "Pâte non précisée (lait ?)" },
+          { "name": "D11 Boulettes de riz gluant", "description": null, "price": 5, "status": "check", "reason": "Farce souvent sésame noir ou arachide" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme sans vérification : simili-viandes (protéine de soja) et tofu dans presque tous les plats. À demander : brocolis sautés (n° 55) ou vermicelles aux légumes (n° 56) sans sauce soja, avec du riz nature. Dessert possible : litchis au sirop.",
+  "researched": "2026-12-04"
+}

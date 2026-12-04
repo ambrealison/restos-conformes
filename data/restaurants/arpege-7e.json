@@ -1,0 +1,98 @@
+{
+  "id": "arpege-7e",
+  "name": "Arpège",
+  "type": "vegetarien",
+  "cuisine": ["Gastronomique", "Française"],
+  "address": "84 rue de Varenne, 75007 Paris",
+  "postcode": "75007",
+  "city": "Paris",
+  "lat": 48.855762,
+  "lng": 2.317092,
+  "summary": "Table trois étoiles d'Alain Passard, entièrement végétale depuis le 21 juillet 2025 (légumes, fruits, herbes, fleurs) mais avec le miel de ses ruches. Carte d'automne et menus déjeuner et dîner très chers.",
+  "tags": ["réservation", "gastronomique"],
+  "price_level": "€€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.6, "scale": 5, "count": 2800, "url": "https://www.google.com/maps/search/?api=1&query=Arp%C3%A8ge+Paris&query_place_id=ChIJQ-oAFypw5kcR2T9NszPcZO4", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.alain-passard.com",
+    "menu": "https://www.alain-passard.com/wp-content/uploads/2026/10/CARTE-Automne.pdf",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Arp%C3%A8ge+Paris&query_place_id=ChIJQ-oAFypw5kcR2T9NszPcZO4",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://bookings.zenchef.com/results?rid=354036&lang=fr"
+  },
+  "hours": "Lun-ven 12h-14h30 et 19h30-22h30 ; fermé le week-end",
+  "menu": {
+    "source": "https://www.alain-passard.com/wp-content/uploads/2026/10/CARTE-Automne.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Grands crus du potager (à la carte ; prix dégustation entre parenthèses)",
+        "course": "plat",
+        "items": [
+          { "name": "Mesclun de Sylvain fleuri aux herbes fines & ail Arno", "description": "Amandes torréfiées à la fleur de sel (dégustation 60 €)", "price": 75, "status": "adapt", "reason": "Sans amandes (souvent dans l'assaisonnement) : demander une autre sauce" },
+          { "name": "Marqueterie pourpre au curry vert, navet Sweet Bell", "description": "Verveine citronnelle (dégustation 64 €)", "price": 80, "status": "check", "reason": "Curry vert : souvent citron vert ou combava" },
+          { "name": "Transparence de tomates arc-en-ciel", "description": "À l'ombre sucrée du figuier (dégustation 72 €)", "price": 90, "status": "no", "reason": "Tomate" },
+          { "name": "Tajine oignons Sturon et coings du verger", "description": "Feuilles aux amandes (dégustation 80 €)", "price": 100, "status": "adapt", "reason": "Sans les feuilles aux amandes ; citron confit possible dans le tajine" },
+          { "name": "Betteraves Chioggia, Albina Vereduna, Golden", "description": "Fleuries à l'estragon & shiso pourpre (dégustation 80 €)", "price": 100, "status": "check", "reason": "Miel des ruches utilisé en cuisine : à confirmer" },
+          { "name": "Échalotes Longor dorées, poivron & romarin", "description": "Risotto fantaisie automnal (dégustation 84 €)", "price": 105, "status": "no", "reason": "Poivron" },
+          { "name": "Ratatouille aux herbes fines", "description": "Tapenade d'olives noires et agrumes confits (dégustation 92 €)", "price": 115, "status": "no", "reason": "Ratatouille (tomate, aubergine, poivron), agrumes" },
+          { "name": "Poireaux Saint-Victor & poires Jeanne d'Arc", "description": "Châtaignes du Bois du Breuil, Calvados (dégustation 95 €)", "price": 120, "status": "check", "reason": "Miel des ruches utilisé en cuisine : à confirmer" },
+          { "name": "Courgettes fleurs au poivron Horizon", "description": "Douceur pimentée Habanero (dégustation 95 €)", "price": 120, "status": "no", "reason": "Poivron" }
+        ]
+      },
+      {
+        "name": "Symphonie d'automne (à la carte ; prix dégustation entre parenthèses)",
+        "course": "dessert",
+        "items": [
+          { "name": "Trilogie pastel", "description": "Glace rose, céladon & ivoire (dégustation 28 €)", "price": 35, "status": "no", "reason": "Glaces au lait d'amande maison" },
+          { "name": "Flambée de fruits du verger à l'eau-de-vie", "description": "Parfum glacé verveine (dégustation 36 €)", "price": 45, "status": "adapt", "reason": "Sans le glacé (lait d'amande) ; fruits du verger à préciser" },
+          { "name": "Rhubarbe rouge acidulée au vin de paille", "description": "Potager du Bois Giroult (dégustation 36 €)", "price": 45, "status": "check", "reason": "Miel ou glace au lait d'amande possibles" },
+          { "name": "Chocolat obscur, neige saponaire & pistaches de Bronte", "description": "Menthe poivrée (dégustation 44 €)", "price": 55, "status": "adapt", "reason": "Sans pistaches" },
+          { "name": "Tomates confites aux 12 saveurs", "description": "Depuis 1986 (dégustation 55 €)", "price": 65, "status": "no", "reason": "Tomate" }
+        ]
+      },
+      {
+        "name": "Menu déjeuner « Feuillage & maraîchage » (260 €, selon les récoltes)",
+        "course": "formule",
+        "items": [
+          { "name": "Menu déjeuner complet", "description": "9 temps, prix net service compris", "price": 260, "status": "adapt", "reason": "4 temps sur 9 avec exclus (noisette, poivron, tomate, agrumes) : prévenir" },
+          { "name": "Velouté fanes de radis, thym & nuage courge Patidou", "description": "Symphonie fantaisie du jardinier", "price": null, "status": "check", "reason": "Velouté : base lait d'amande déjà servie (été 2026)" },
+          { "name": "Marqueterie du potager, radis multicolores & curry vert", "description": "Géranium Rosat", "price": null, "status": "check", "reason": "Curry vert : souvent citron vert ou combava" },
+          { "name": "Poireaux Saint-Victor & poires Jeanne d'Arc", "description": "Châtaignes du Gros Chesnay", "price": null, "status": "check", "reason": "Miel des ruches utilisé en cuisine : à confirmer" },
+          { "name": "Feuilles & fleurs, pralin noisettes du Piémont à la fleur de sel", "description": "Mesclun & roquette, parfum de raifort et d'ail Arno", "price": null, "status": "adapt", "reason": "Sans pralin de noisettes : demander un autre assaisonnement" },
+          { "name": "Lingots frais Borlotto, saveur rosé iodée d'algue Dulse", "description": "Poivron & pleurottes jaunes", "price": null, "status": "adapt", "reason": "Sans poivron" },
+          { "name": "Épinards Palco, ail boucané au foin & curcuma du Bois Giroult", "description": "Rutabaga & shiitaké", "price": null, "status": "check", "reason": "Miel des ruches utilisé en cuisine : à confirmer" },
+          { "name": "Topinambour, navet, carotte, radis, échalote, chou flower sprout, eryngii et sauge", "description": "Jardinière arlequin", "price": null, "status": "check", "reason": "Miel des ruches utilisé en cuisine : à confirmer" },
+          { "name": "Coings géants de Vranja, tomates vertes & kumquat confit", "description": "Flambés à l'eau-de-vie naturelle abricot et romarin", "price": null, "status": "no", "reason": "Tomates vertes, kumquat (agrume)" },
+          { "name": "Pomme Opale et citron rose en voile de blé d'été", "description": "Cuite sur la pierre", "price": null, "status": "no", "reason": "Citron" }
+        ]
+      },
+      {
+        "name": "Menu dîner « Feuillage & maraîchage » (380 €, selon les récoltes)",
+        "course": "formule",
+        "items": [
+          { "name": "Menu dîner complet", "description": "11 temps, prix net service compris", "price": 380, "status": "adapt", "reason": "5 temps sur 11 avec exclus (noisette, poivron, moutarde, agrumes, tomate)" },
+          { "name": "Velouté chou Kale, coriandre & nuage courge Blue Ballet", "description": "Symphonie fantaisie du jardinier", "price": null, "status": "check", "reason": "Velouté : base lait d'amande déjà servie (été 2026)" },
+          { "name": "Marqueterie du potager, radis multicolores & curry vert", "description": "Géranium Rosat", "price": null, "status": "check", "reason": "Curry vert : souvent citron vert ou combava" },
+          { "name": "Poireaux Saint-Victor & poires Jeanne d'Arc", "description": "Châtaignes du Gros Chesnay", "price": null, "status": "check", "reason": "Miel des ruches utilisé en cuisine : à confirmer" },
+          { "name": "Feuilles & fleurs, pralin de noisettes du Piémont à la fleur de sel", "description": "Mesclun & roquette, parfum de raifort et d'ail Arno", "price": null, "status": "adapt", "reason": "Sans pralin de noisettes : demander un autre assaisonnement" },
+          { "name": "Navet, carotte, radis, échalote, ail, chou, flower sprout, tétragone, Black Pearl et sauge", "description": "Jardinière arlequin", "price": null, "status": "check", "reason": "« Black Pearl » non précisé ; miel des ruches possible" },
+          { "name": "Lingots frais Borlotto, saveur rosé iodée d'algue dulse", "description": "Oseille Large de Belleville & poivron", "price": null, "status": "adapt", "reason": "Sans poivron" },
+          { "name": "Betteraves de pleine terre, parfum vert persil, moutarde fuchsia", "description": "Pomme de terre & thym", "price": null, "status": "adapt", "reason": "Sans moutarde fuchsia" },
+          { "name": "Épinards Palco, ail boucané au foin, rutabaga & shiitakés", "description": "Curcuma du Bois Giroult", "price": null, "status": "check", "reason": "Miel des ruches utilisé en cuisine : à confirmer" },
+          { "name": "Écrin du divin céleri Monarch & aneth", "description": "Sauce diable", "price": null, "status": "check", "reason": "Sauce diable : souvent moutarde ou tomate" },
+          { "name": "Coings géants de Vranja, tomates vertes & kumquat confit", "description": "Flambés à l'eau-de-vie naturelle abricot et romarin", "price": null, "status": "no", "reason": "Tomates vertes, kumquat (agrume)" },
+          { "name": "Pomme Opale et main de Bouddha en voile de blé d'été", "description": "Cuite sur la pierre", "price": null, "status": "no", "reason": "Main de Bouddha (agrume)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "À la carte, 2 plats adaptables (mesclun sans amandes, tajine sans feuilles aux amandes) et 3 à vérifier ; aucun n'est sûr tel quel. Le miel des ruches est utilisé en cuisine : le dire à la réservation, avec noisette, amande (glaces et veloutés au lait d'amande), poivron, agrumes et tomate pour adapter les menus déjeuner (260 €) ou dîner (380 €). Gault&Millau affiche encore poisson et volaille, mais les cartes officielles de novembre 2026 sont entièrement végétales.",
+  "researched": "2026-12-04"
+}

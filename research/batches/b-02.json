@@ -1,0 +1,228 @@
+[
+  {
+    "name": "La Cantine de Sam",
+    "address": "4 rue des Fossés Saint-Marcel, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "La Cantine de Sam",
+    "website": "https://lacantinedesam.fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Libanais végétarien : falafel, burger vegan, bowls. Fermé le dimanche.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,6, 303 avis).",
+    "sources": [
+      "https://spinach.guide/venues/la-cantine-de-sam-3133/"
+    ],
+    "zone": "zone-a",
+    "id": "la-cantine-de-sam-5e",
+    "done": false
+  },
+  {
+    "name": "La Cantine de Sam",
+    "address": "50 rue Catherine de la Rochefoucauld, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "La Cantine de Sam",
+    "website": "https://lacantinedesam.fr",
+    "happycow": "https://www.happycow.net/reviews/la-cantine-de-sam-paris-205472",
+    "menu_hint": null,
+    "why": "Cantine végétarienne et végétalienne, touches libanaises et méditerranéennes (autres adresses dans le 5e et le 18e).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à 23h), 4,8 (1 603 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/La+cantine+de+Sam+50+rue+Catherine+de+la+Rochefoucauld+Paris",
+      "https://www.parisselectbook.com/2025/03/18/la-cantine-de-sam-ladresse-secrete-dune-cuisine-saine-et-savoureuse",
+      "https://www.parisbouge.com/places/5353"
+    ],
+    "zone": "zone-b",
+    "id": "la-cantine-de-sam-9e",
+    "done": false
+  },
+  {
+    "name": "La Cantine de Sam",
+    "address": "6 rue Androuet, 75018 Paris",
+    "postcode": "75018",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "La Cantine de Sam",
+    "website": "https://lacantinedesam.fr",
+    "happycow": "https://www.happycow.net/reviews/la-cantine-de-sam-paris-456826",
+    "menu_hint": null,
+    "why": "Végétarien d'inspiration libanaise (3e adresse de l'enseigne), dans le concept store Alley : burgers, bowls, sandwichs, desserts, plusieurs options vegan. Citron fréquent dans la cuisine libanaise.",
+    "open_check": "Google Maps : ouvert, 4,6/5 (359 avis). HappyCow : avis du 18/10/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/la-cantine-de-sam-paris-456826",
+      "https://www.google.com/maps/search/La+Cantine+de+Sam+6+rue+Androuet+75018+Paris"
+    ],
+    "zone": "zone-d",
+    "id": "la-cantine-de-sam-18e",
+    "done": false
+  },
+  {
+    "name": "Green Farmer's Paris",
+    "address": "49 boulevard de Clichy, 75009 Paris",
+    "postcode": "75009",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Green Farmer's",
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/green-farmers-paris-220365",
+    "menu_hint": null,
+    "why": "Burgers 100 % vegan (green bacon, green chicken, green fish), aussi bowls, wraps, curry vert. Seconde adresse rue du Faubourg-du-Temple (11e).",
+    "open_check": "Google Maps consulté le 04/12/2026 : ouvert (ferme à minuit), 4,8 (1 459 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75009+Paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://www.happycow.net/reviews/green-farmers-faubourg-du-temple-paris-483049"
+    ],
+    "zone": "zone-b",
+    "id": "green-farmer-s-paris-9e",
+    "done": false
+  },
+  {
+    "name": "Green Farmer's Paris 11",
+    "address": "54 rue du Faubourg du Temple, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Green Farmer's",
+    "website": "https://greenfarmers-vegan.com/",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Fast-food 100 % végétal (burgers, nuggets, frites).",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 00:00), catégorie Restaurant végétalien, 4,6/5 (566 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Green+Farmer's+Paris+11+54+rue+du+Faubourg+du+Temple",
+      "https://greenfarmers-vegan.com/restaurant/green-farmers-vegan-burger-paris-11/"
+    ],
+    "zone": "zone-c",
+    "id": "green-farmer-s-paris-11-11e",
+    "done": false
+  },
+  {
+    "name": "Green Farmer's Nation",
+    "address": "257 rue du Faubourg Saint-Antoine, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Green Farmer's",
+    "website": "https://greenfarmers-vegan.com/",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Nouvelle adresse de la chaîne de burgers 100 % vegan, entre Nation et Faidherbe, ouverture annoncée pour la fin octobre 2026.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 00:00), 5,0/5 (23 avis), message du propriétaire « nouveau restaurant Green Farmer's 100% Vegan ».",
+    "sources": [
+      "https://www.google.com/maps/search/Green+Farmer's+Nation+257+rue+du+Faubourg+Saint-Antoine",
+      "https://greenfarmers-vegan.com/restaurant/green-farmers-paris-faubourg-saint-antoine/",
+      "https://greenfarmers-vegan.com/restaurant-vegan-nation-bastille-faubourg-saint-antoine/"
+    ],
+    "zone": "zone-c",
+    "id": "green-farmer-s-nation-11e",
+    "done": false
+  },
+  {
+    "name": "Maslow 1er (Pont Neuf)",
+    "address": "14 quai de la Mégisserie, 75001 Paris",
+    "postcode": "75001",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Maslow",
+    "website": "https://maslow-restaurants.com",
+    "happycow": "https://www.happycow.net/reviews/maslow-paris-352973",
+    "menu_hint": null,
+    "why": "Petites assiettes végétariennes à partager face à la Seine, environ la moitié de la carte vegan et signalée.",
+    "open_check": "Site officiel consulté : liste Maslow 1er et Maslow Temple ; guide My Vegan Travels d'avril 2026 ; visite Paris by Mouth de juin 2025.",
+    "sources": [
+      "https://maslow-restaurants.com",
+      "https://myvegantravels.com/destinations/vegan-food-paris/",
+      "https://parisbymouth.substack.com/p/vegetarian-in-paris",
+      "https://doitinparis.com/fr/restaurants-veggies-vegan-paris-26579"
+    ],
+    "zone": "zone-a",
+    "id": "maslow-1er-pont-neuf-1er",
+    "done": false
+  },
+  {
+    "name": "Maslow Temple",
+    "address": "32 rue de Picardie, 75003 Paris",
+    "postcode": "75003",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Maslow",
+    "website": "https://maslow-restaurants.com",
+    "happycow": "https://www.happycow.net/reviews/maslow-temple-paris-457419",
+    "menu_hint": null,
+    "why": "Petites assiettes végétariennes à partager avec carte vegan, face au Carreau du Temple (ouvert en avril 2025).",
+    "open_check": "Site officiel consulté ; fiche Spinach sans mention de fermeture (Google 4,9, 9 979 avis).",
+    "sources": [
+      "https://spinach.guide/venues/maslow-temple-3607/",
+      "https://maslow-restaurants.com",
+      "https://numero.com/lifestyle/food/meilleures-adresses-restaurants-vegetariens-paris/"
+    ],
+    "zone": "zone-a",
+    "id": "maslow-temple-3e",
+    "done": false
+  },
+  {
+    "name": "Nagerkovil Arya Bhavan (Louvre)",
+    "address": "3 rue des Pyramides, 75001 Paris",
+    "postcode": "75001",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Nagerkovil Arya Bhavan",
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Indien du Sud 100 % végétarien : dosas, thalis, plats vegan et jaïns (étiquetage jugé inégal par les avis).",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,1, 469 avis) ; fiche Plantspack.",
+    "sources": [
+      "https://spinach.guide/venues/nagerkovil-arya-bhavan-louvre-3516/",
+      "https://www.plantspack.com/place/arya-bhavan-paris-2"
+    ],
+    "zone": "zone-a",
+    "id": "nagerkovil-arya-bhavan-louvre-1er",
+    "done": false
+  },
+  {
+    "name": "Nagerkovil Arya Bhavan (Notre-Dame)",
+    "address": "25 rue Galande, 75005 Paris",
+    "postcode": "75005",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": "Nagerkovil Arya Bhavan",
+    "website": "https://nkaryabhavan.fr",
+    "happycow": "https://www.happycow.net/reviews/nagerkovil-arya-bhavan-paris-454629",
+    "menu_hint": null,
+    "why": "Indien du Sud 100 % végétarien : dosas, plats vegan et jaïns signalés. Fermé le lundi.",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,1, 165 avis) ; fiche Plantspack.",
+    "sources": [
+      "https://spinach.guide/venues/nagerkovil-arya-bhavan-3594/",
+      "https://www.plantspack.com/place/arya-bhavan-paris-france-1"
+    ],
+    "zone": "zone-a",
+    "id": "nagerkovil-arya-bhavan-notre-dame-5e",
+    "done": false
+  },
+  {
+    "name": "Furahaa",
+    "address": "78 rue Réaumur, 75002 Paris",
+    "postcode": "75002",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Furahaa",
+    "website": "https://www.furahaa.com",
+    "happycow": "https://www.happycow.net/reviews/furahaa-vegan-chalet-paris-193569",
+    "menu_hint": null,
+    "why": "Fast-food 100 % vegan : burgers, burritos, frites ; équipe en partie sourde (langue des signes).",
+    "open_check": "Fiche Spinach sans mention de fermeture (Google 4,7, 1 807 avis) mais horaires affichés incohérents ; listé 100 % vegan par Plantspack.",
+    "sources": [
+      "https://spinach.guide/venues/furahaa-vegan-2881/",
+      "https://www.plantspack.com/vegan-places/france/paris",
+      "https://lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ],
+    "zone": "zone-a",
+    "id": "furahaa-2e",
+    "done": false
+  }
+]

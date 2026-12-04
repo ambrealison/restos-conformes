@@ -1,0 +1,76 @@
+{
+  "id": "pristine-9e",
+  "name": "Pristine",
+  "type": "vegetarien",
+  "cuisine": ["Bistronomie"],
+  "address": "8 rue de Maubeuge, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant végétarien de produits de producteurs, carte courte qui change souvent. Aucun plat n'est indiqué vegan : comté, beurre, miel et fruits à coque reviennent souvent.",
+  "tags": ["réservation", "ouvert le lundi"],
+  "price_level": "€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.6, "scale": 5, "count": 559, "url": "https://www.google.com/maps/search/Pristine+8+rue+de+Maubeuge+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://pristineparis.com",
+    "menu": "https://pristineparis.com/menu",
+    "google_maps": "https://www.google.com/maps/search/Pristine+8+rue+de+Maubeuge+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/pristine.paris/",
+    "reservation": "https://bookings.zenchef.com/results?rid=361838&pid=1001"
+  },
+  "hours": "Déjeuner jeu-sam, dîner lun-sam ; fermé le dimanche",
+  "menu": {
+    "source": "https://img1.wsimg.com/blobby/go/40e52682-b7b7-4b93-aa5d-53cfb528016a/downloads/0dfaa239-07f8-4f9c-b94c-8b356a5a1b33/Menu%20Pristine%20Soir.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          { "name": "Menu du soir : entrée, plat & dessert", "description": null, "price": 39, "status": "no", "reason": "Aucune entrée ni aucun dessert sans exclusion" },
+          { "name": "Menu du midi : entrée, plat & dessert", "description": null, "price": 29, "status": "no", "reason": "Aucune entrée ni aucun dessert sans exclusion" },
+          { "name": "Menu du midi : entrée & plat ou plat & dessert", "description": null, "price": 26, "status": "no", "reason": "Aucune entrée ni aucun dessert sans exclusion" }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Tomates anciennes & cerises brûlées, muhammara, noix, pain frit", "description": null, "price": 14, "status": "no", "reason": "Tomate, cerise, muhammara (poivron, noix)" },
+          { "name": "Poivron à la flamme, condiment ail confit, sauce saté", "description": null, "price": 14, "status": "no", "reason": "Poivron ; sauce saté (arachide)" },
+          { "name": "Tarte aux champignons, tonka, noisette", "description": null, "price": 15, "status": "no", "reason": "Noisette ; pâte à tarte souvent au beurre" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Arancini à la crème de courgette, comté, basilic citron", "description": null, "price": 21, "status": "no", "reason": "Comté ; citron" },
+          { "name": "Pleurotes à la braise, smashed potatoes, sauce chimichurri, piment", "description": null, "price": 22, "status": "check", "reason": "Beurre possible (cuisine végétarienne) ; chimichurri parfois au citron" },
+          { "name": "Aubergines fumées, gribiche de mais, poivron pickles, chips de maïs", "description": "version du soir", "price": 21, "status": "no", "reason": "Aubergine, maïs, poivron ; gribiche (moutarde, œuf ?)" },
+          { "name": "Aubergines fumées, crème de mais, poivron pickles, câpres frits", "description": "version du midi", "price": null, "status": "no", "reason": "Aubergine, maïs, poivron" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Ice Cream Sandwich au beurre noisette & miel de sarrasin", "description": null, "price": 10, "status": "no", "reason": "Beurre, miel, noisette" },
+          { "name": "Religieuse à la grue de cacao, dulce de leche, praliné noisette", "description": null, "price": 10, "status": "no", "reason": "Dulce de leche (lait), praliné noisette, pâte à choux" },
+          { "name": "Macaron au pavot, sorbet citron vert et basilic, crème au citron", "description": null, "price": 10, "status": "no", "reason": "Macaron (amande, blanc d'œuf), citron vert, citron" },
+          { "name": "Fromages de la ferme de Sainte Colombe", "description": null, "price": 10, "status": "no", "reason": "Fromage" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme d'emblée : seul le plat de pleurotes à la braise est à vérifier (demander sans beurre et la recette du chimichurri). Menus PDF du 6 octobre 2026 ; la carte change souvent.",
+  "researched": "2026-12-04"
+}

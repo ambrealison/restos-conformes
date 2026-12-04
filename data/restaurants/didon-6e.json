@@ -1,0 +1,95 @@
+{
+  "id": "didon-6e",
+  "name": "Didon",
+  "type": "classique",
+  "cuisine": ["Bistronomie", "Française"],
+  "address": "8 rue du Dragon, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": 48.853769,
+  "lng": 2.331112,
+  "summary": "Bistronomie au charbon de bois (chef consultant Michel Portos), plats à partager surtout carnés. La carte signale un plat, une entrée et un dessert vegan, et la liste des allergènes est en ligne.",
+  "tags": ["réservation", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 1235, "url": "https://www.google.com/maps/search/?api=1&query=Didon+Paris&query_place_id=ChIJmUnWNT1x5kcR8EL2VvKUH1Q", "checked": "2026-12-04" },
+    { "platform": "Gault&Millau", "score": 13, "scale": 20, "count": null, "url": "https://fr.gaultmillau.com/en/restaurants/didon-", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "http://didonrestaurant.com",
+    "menu": "https://didonrestaurant.com/wp-content/uploads/2026/11/menu-didon-19-nov-2026.pdf",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Didon+Paris&query_place_id=ChIJmUnWNT1x5kcR8EL2VvKUH1Q",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/didon-paris-405853",
+    "instagram": "https://www.instagram.com/didon.restaurant/",
+    "reservation": "https://bookings.zenchef.com/results?rid=356335&pid=1001"
+  },
+  "hours": "Lun 19h-22h30 ; mar-jeu 12h-14h et 19h-22h30 ; ven-sam 12h-14h30 et 19h-23h ; dim 12h-14h30 et 19h-22h30",
+  "menu": {
+    "source": "https://didonrestaurant.com/wp-content/uploads/2026/11/menu-didon-19-nov-2026.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Broccolini (végétarien)", "description": "grillé, crème persillade, hollandaise au pamplemousse, jaune d'œuf confit", "price": 20, "status": "no", "reason": "Œuf, hollandaise au pamplemousse" },
+          { "name": "Courge Jack Be Little (végan, sans gluten)", "description": "rôtie et farcie, céleri-rave, agrumes, livèche, graines de courge, sauce de céleri réduite et façon soupe à l'oignon", "price": 22, "status": "no", "reason": "Agrumes ; moutarde (liste des allergènes)" },
+          { "name": "Gambas", "description": "en tacos aux deux saveurs, vierge tomate, bisque, aguachile, concombre", "price": 24, "status": "no", "reason": "Gambas" },
+          { "name": "Magret de canard", "description": "mariné et cuit au sel fumé, vinaigrette de miel à l'orange, émulsion de baie rose, betterave et raisin muscat en pickles, mûre", "price": 24, "status": "no", "reason": "Canard" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Artichaut (végan)", "description": "confit et grillé, fromage frais végétal herbacé, condiment à la grecque, raisin vert, émulsion barigoule, croûtons", "price": 25, "status": "adapt", "reason": "Sans émulsion barigoule (soja) ; citron du condiment à vérifier" },
+          { "name": "Risotto (végétarien)", "description": "aux champignons, pleurote grise, pickles de girolles, noix, gel vin jaune, émulsion ciboulette", "price": 29, "status": "no", "reason": "Lait, noix" },
+          { "name": "Cuissot de chevreuil", "description": "en filet, mini légumes racines, pickles de navet, groseille, jus de gibier (à partager 114 €)", "price": 57, "status": "no", "reason": "Chevreuil" },
+          { "name": "Onglet de bœuf", "description": "grillé, échalotte farcie, cèpe, topinambour, pruneaux, jus infusé aux quetsches", "price": 45, "status": "no", "reason": "Bœuf" },
+          { "name": "Tomahawk maturé 40 jours", "description": "de bœuf Salers/Angus grillé, enokis grillés, sauce au poivre ou au bleu ou chimichurri (à partager)", "price": 157, "status": "no", "reason": "Bœuf" },
+          { "name": "Agneau", "description": "épaule grillée à partager, confite aux épices, chimichurri à la menthe", "price": 129, "status": "no", "reason": "Agneau" },
+          { "name": "Canette", "description": "filet grillé, carottes fanes, daïkon, gel orange sanguine, jus aux cinq épices (à partager 76 €)", "price": 39, "status": "no", "reason": "Canette" },
+          { "name": "Daurade", "description": "grillée en papillon, fumet de poisson corsé, condiment aji colombiano", "price": 43, "status": "no", "reason": "Poisson" },
+          { "name": "Bar", "description": "entier grillé au charbon de bois, miso, citron, cébette, sabayon à l'asiatique (à partager)", "price": 107, "status": "no", "reason": "Poisson" }
+        ]
+      },
+      {
+        "name": "Garnitures",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Frites en triple cuisson", "description": "vapeur, tournesol, graisse de bœuf", "price": 6, "status": "no", "reason": "Graisse de bœuf" },
+          { "name": "Sucrine grillée", "description": "labné citronné, zaatar, sumac", "price": 5, "status": "adapt", "reason": "Sans labné citronné (lait, citron) ; vinaigrette à vérifier" },
+          { "name": "Chou rôti", "description": "sauce sésame, condiment épinard et citron confit, chips de pain libanais", "price": 7, "status": "adapt", "reason": "Sans sauce sésame (œuf) ni condiment au citron confit" }
+        ]
+      },
+      {
+        "name": "Fromage et desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Camembert", "description": "grand cru du Pays d'Auge en deux textures, coing, poivre de Timut, roquette, duo de noisettes (18 € / 32 €)", "price": 18, "status": "no", "reason": "Fromage, noisettes" },
+          { "name": "Poire (vegan et sans gluten)", "description": "caramélisée, chou-fleur au macis en deux textures, gingembre, pain d'épices", "price": 16, "status": "adapt", "reason": "Sans pain d'épices (soja) ni granola (fruits à coque)" },
+          { "name": "Baba", "description": "au Calvados, déclinaisons de Granny Smith, gingembre, pistaches torréfiées, chantilly à la vanille", "price": 19, "status": "no", "reason": "Œufs, lait, pistaches" },
+          { "name": "Chocolat", "description": "fondant en gâteau, ganache blanche à la menthe, fraises, tuile et sorbet de fraise à la menthe", "price": 18, "status": "no", "reason": "Œufs, lait, soja" }
+        ]
+      },
+      {
+        "name": "Menu midi (mardi au vendredi)",
+        "course": "formule",
+        "items": [
+          { "name": "Entrée + plat ou plat + dessert", "description": "menu midi du 17 novembre 2026", "price": 28, "status": "no", "reason": "Aucune option végétale ce jour-là" },
+          { "name": "Entrée + plat + dessert", "description": "menu midi du 17 novembre 2026", "price": 35, "status": "no", "reason": "Aucune option végétale ce jour-là" },
+          { "name": "Trio de crème en chaud et froid, betterave grillée, halloumi, carotte, fenouil rôti", "description": "entrée", "price": null, "status": "no", "reason": "Crème, halloumi" },
+          { "name": "Risotto de langues d'oiseau au comté, échine de porc grillée, crème de parmesan à l'ail émulsionné", "description": "plat au choix", "price": null, "status": "no", "reason": "Porc, fromage" },
+          { "name": "Saumon grillé, beurre rouge, poireaux en deux façons", "description": "plat au choix", "price": null, "status": "no", "reason": "Saumon, beurre" },
+          { "name": "Feuilleté à la cannelle, crème de mascarpone comme un Fontainebleau, ceviche de kaki", "description": "dessert", "price": null, "status": "no", "reason": "Mascarpone" }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable : l'artichaut vegan sans émulsion barigoule (soja d'après la liste des allergènes), en demandant si le condiment à la grecque contient du citron. Dessert poire sans pain d'épices ni granola ; garnitures sucrine sans labné et chou rôti sans sauce ni citron confit. Entrée vegan (courge) exclue : agrumes et moutarde. Menu midi sans option.",
+  "researched": "2026-12-04"
+}

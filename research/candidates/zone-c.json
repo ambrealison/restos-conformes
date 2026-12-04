@@ -1,0 +1,552 @@
+[
+  {
+    "name": "Soya",
+    "address": "20 rue de la Pierre Levée, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "http://www.soya-cantine-bio.fr/",
+    "happycow": "https://www.happycow.net/reviews/soya-paris-21929",
+    "menu_hint": null,
+    "why": "Cantine bio 100 % végétale près de République, cuisine fusion (Italie, Liban, Maroc, Asie), brunch à volonté le week-end.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 23:00), catégorie Restaurant végétalien, 4,6/5 (1 732 avis). Cité dans Time Out (31/08/2026).",
+    "sources": [
+      "https://www.google.com/maps/search/Soya+20+rue+de+la+Pierre+Lev%C3%A9e+Paris",
+      "https://www.timeout.fr/paris/restaurant/restos-vegetariens",
+      "https://www.happycow.net/reviews/soya-paris-21929"
+    ]
+  },
+  {
+    "name": "The Friendly Kitchen",
+    "address": "8 rue Popincourt, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "http://www.the-friendly-kitchen.com/",
+    "happycow": "https://www.happycow.net/reviews/the-friendly-kitchen-paris-186776",
+    "menu_hint": null,
+    "why": "Bistrot 100 % végétalien et sans gluten, plats aux saveurs internationales, vins bio.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 21:30), catégorie Restaurant végétalien, 4,8/5 (1 948 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/the+friendly+kitchen+8+rue+Popincourt+Paris",
+      "https://www.lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://vegan.paris/arrondissements/paris-11/"
+    ]
+  },
+  {
+    "name": "Mori Café",
+    "address": "2 rue des Taillandiers, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://www.moricafeparis.com/",
+    "happycow": "https://www.happycow.net/reviews/mori-cafe-paris-206105",
+    "menu_hint": null,
+    "why": "Café japonais 100 % végétal près de Bastille (ramen, tantanmen, tofu pimenté), petite carte. Attention : cuisine japonaise, soja probable dans beaucoup de plats.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 21:00), catégorie Restaurant végétalien, 4,8/5 (761 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Mori+caf%C3%A9+2+rue+des+Taillandiers+Paris",
+      "https://www.lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://fr.newtable.com/restaurants-vegetarien-paris-75011.php"
+    ]
+  },
+  {
+    "name": "Présent",
+    "address": "13bis avenue Parmentier, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://present-paris.com/",
+    "happycow": "https://www.happycow.net/reviews/present-paris-488510",
+    "menu_hint": null,
+    "why": "Bistrot entièrement vegan de l'équipe d'Aujourd'hui Demain (qui y a transféré son service de restaurant), classiques de bistrot en version végétale.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 00:30), catégorie Restaurant végétalien, 4,6/5 (311 avis). Critique Time Out du 05/05/2026, liste Time Out du 31/08/2026.",
+    "sources": [
+      "https://www.google.com/maps/search/Pr%C3%A9sent+13bis+avenue+Parmentier+Paris",
+      "https://www.timeout.fr/paris/restaurants/present",
+      "https://aujourdhui-demain.com",
+      "https://www.leshardis.com/2026/04/nouveaux-restaurants-vegetariens-paris/"
+    ]
+  },
+  {
+    "name": "Green Farmer's Paris 11",
+    "address": "54 rue du Faubourg du Temple, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Green Farmer's",
+    "website": "https://greenfarmers-vegan.com/",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Fast-food 100 % végétal (burgers, nuggets, frites).",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 00:00), catégorie Restaurant végétalien, 4,6/5 (566 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Green+Farmer's+Paris+11+54+rue+du+Faubourg+du+Temple",
+      "https://greenfarmers-vegan.com/restaurant/green-farmers-vegan-burger-paris-11/"
+    ]
+  },
+  {
+    "name": "Green Farmer's Nation",
+    "address": "257 rue du Faubourg Saint-Antoine, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Green Farmer's",
+    "website": "https://greenfarmers-vegan.com/",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Nouvelle adresse de la chaîne de burgers 100 % vegan, entre Nation et Faidherbe, ouverture annoncée pour la fin octobre 2026.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 00:00), 5,0/5 (23 avis), message du propriétaire « nouveau restaurant Green Farmer's 100% Vegan ».",
+    "sources": [
+      "https://www.google.com/maps/search/Green+Farmer's+Nation+257+rue+du+Faubourg+Saint-Antoine",
+      "https://greenfarmers-vegan.com/restaurant/green-farmers-paris-faubourg-saint-antoine/",
+      "https://greenfarmers-vegan.com/restaurant-vegan-nation-bastille-faubourg-saint-antoine/"
+    ]
+  },
+  {
+    "name": "Wild & The Moon Amelot",
+    "address": "138 rue Amelot, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Wild & The Moon",
+    "website": "https://wildandthemoon.fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cantine bio végétale et bar à jus (bols, plats à emporter ou sur place). Avocat, agrumes et laits d'amande ou d'avoine probables sur la carte.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 20:30), 4,2/5 (1 148 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Wild+and+the+Moon+138+rue+Amelot+Paris",
+      "https://www.lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "Land&Monkeys Beaumarchais",
+    "address": "86 boulevard Beaumarchais, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Land&Monkeys",
+    "website": "https://land-and-monkeys.com",
+    "happycow": "https://www.happycow.net/reviews/land-and-monkeys-paris-198259",
+    "menu_hint": null,
+    "why": "Boulangerie-café 100 % végétale avec offre salée (sandwichs, salades, collations) et places assises. À garder seulement si l'offre salée suffit.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 20:00), catégorie Boulangerie, 4,5/5 (1 835 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Land%26Monkeys+86+boulevard+Beaumarchais+Paris",
+      "https://www.lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/brunch-cafe-tea-time/articles/210086-land-monkeys-the-first-100-plant-based-bakery-in-paris"
+    ]
+  },
+  {
+    "name": "Land&Monkeys Roquette",
+    "address": "158 rue de la Roquette, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Land&Monkeys",
+    "website": "https://land-and-monkeys.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Boulangerie-café 100 % végétale avec offre salée (sandwichs, salades). À garder seulement si l'offre salée suffit.",
+    "open_check": "Résultats Google Maps lus le 04/12/2026 : ouvert (ferme à 20:00), catégorie Boulangerie, 4,4/5 (1 143 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/vegan+Charonne+Voltaire+Paris+11",
+      "https://www.lebonbon.fr/paris/les-tops-food-et-drink/restaurants-vegans-paris/"
+    ]
+  },
+  {
+    "name": "Acai and You - Brunch & Coffee",
+    "address": "70 rue Saint-Maur, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Açaï & You",
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Café-brunch (bols d'açaï, toasts). Classé « Restaurant végétalien » par Google, mais statut 100 % vegan non confirmé par une autre source ; bols souvent à la banane.",
+    "open_check": "Résultats Google Maps lus le 04/12/2026 : fiche active, « Fermé · Ouvre à 10:00 sam. », catégorie Restaurant végétalien, 4,9/5 (399 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/vegan+R%C3%A9publique+Parmentier+Paris+11",
+      "https://www.google.com/maps/search/caf%C3%A9+vegan+75011+Paris"
+    ]
+  },
+  {
+    "name": "Comptoir Veggie",
+    "address": "75 avenue Ledru-Rollin, 75012 Paris",
+    "postcode": "75012",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "http://www.comptoirveggie.com/",
+    "happycow": "https://www.happycow.net/reviews/comptoir-veggie-paris-98252",
+    "menu_hint": null,
+    "why": "Cantine-coffee shop 100 % vegan près du marché d'Aligre : buddha bowls, toasts, sandwichs, pâtisseries. Ouvert en journée seulement.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : fiche active, « Fermé · Ouvre à 10:00 sam. », catégorie Restaurant végétalien, 4,6/5 (579 avis). Cité par Sortiraparis (mis à jour le 16/03/2026).",
+    "sources": [
+      "https://www.google.com/maps/search/Comptoir+Veggie+75+avenue+Ledru-Rollin+Paris",
+      "https://www.sortiraparis.com/en/where-to-eat-in-paris/restaurant/articles/269101-comptoir-veggie-the-vegan-canteen-of-the-12th-arrondissement",
+      "https://www.yonder.fr/gastronomie/restaurants/meilleurs-restaurants-vegetariens-paris-vege",
+      "https://vegan.paris/arrondissements/paris-12/"
+    ]
+  },
+  {
+    "name": "Jo and Nana Cakes",
+    "address": "14 rue Abel, 75012 Paris",
+    "postcode": "75012",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": null,
+    "website": "https://joandnanacakes.com",
+    "happycow": "https://www.happycow.net/reviews/jo-and-nana-cakes-paris-104440",
+    "menu_hint": null,
+    "why": "Pâtisserie-salon de thé 100 % vegan qui sert aussi un brunch (selon HappyCow). Cas limite : à exclure si l'offre salée est absente.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : fiche active, « Fermé · Ouvre à 10:30 sam. », catégorie Restaurant de desserts, 4,5/5 (925 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Jo+and+Nana+Cakes+14+rue+Abel+Paris",
+      "https://www.happycow.net/reviews/jo-and-nana-cakes-paris-104440",
+      "https://vegan.paris/arrondissements/paris-12/"
+    ]
+  },
+  {
+    "name": "Land&Monkeys Père Lachaise",
+    "address": "32 boulevard de Ménilmontant, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "vegan",
+    "chain": "Land&Monkeys",
+    "website": "https://land-and-monkeys.com",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Boulangerie-café 100 % végétale avec offre salée (sandwichs, salades, soupe selon les jours), plus petite que les autres adresses. À garder seulement si l'offre salée suffit.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 20:00), catégorie Boulangerie, 4,5/5 (580 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Land%26Monkeys+P%C3%A8re+Lachaise+32+boulevard+de+M%C3%A9nilmontant",
+      "https://spinach.guide/venues/land-monkeys-pere-lachaise-3616/"
+    ]
+  },
+  {
+    "name": "Didi",
+    "address": "88 rue Jean-Pierre Timbaud, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.tien-hiang.fr/",
+    "happycow": "https://www.happycow.net/reviews/didi-paris-412635",
+    "menu_hint": null,
+    "why": "Petit frère de Tien Hiang : asiatique végétarien, carte à 99 % vegan (seule la marmite contient du fromage). Raviolis, riz sauté, pho, faux satay : soja probable dans beaucoup de plats.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 23:00), catégorie Restaurant végétarien, 4,9/5 (194 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Didi+88+rue+Jean-Pierre+Timbaud+Paris",
+      "https://lefooding.com/restaurants/didi",
+      "https://spinach.guide/venues/didi-3427/"
+    ]
+  },
+  {
+    "name": "Les Amants Verts",
+    "address": "50 rue de la Folie-Regnault, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.lesamantsverts.fr/",
+    "happycow": "https://www.happycow.net/reviews/les-amants-verts-paris-488561",
+    "menu_hint": "https://www.lesamantsverts.fr/#menu",
+    "why": "Thaïlandais végétarien (ex-Q Bar, anciennement 155 rue de la Roquette), presque tout vegan selon HappyCow, œuf dans le pad thaï. Cuisine thaï : citron vert, arachide, soja probables.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 22:30), 4,8/5 (98 avis). Site : ouvert tous les jours 10h30-14h30 et 18h-22h30.",
+    "sources": [
+      "https://www.google.com/maps/search/Les+Amants+Verts+50+rue+de+la+Folie-Regnault+Paris",
+      "https://www.lesamantsverts.fr/",
+      "https://www.leshardis.com/2026/04/nouveaux-restaurants-vegetariens-paris/"
+    ]
+  },
+  {
+    "name": "Pistil",
+    "address": "12 rue Léchevin, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://pistil.paris",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cantine végétarienne de marché dans la Ménagerie de verre, déjeuner et brunch du samedi, propositions vegan et sans gluten.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : fiche active, « Fermé · Ouvre à 10:00 sam. », 5,0/5 (79 avis) ; message du propriétaire du 4 sept. 2026 (« Toujours végétarien, des propositions vegan »). Le Fooding (16/05/2026), Time Out (31/08/2026).",
+    "sources": [
+      "https://www.google.com/maps/search/Pistil+12+rue+L%C3%A9chevin+Paris",
+      "https://lefooding.com/nos-meilleures-adresses/nos-meilleurs-restaurants-vegetariens-a-paris",
+      "https://www.timeout.fr/paris/restaurants/pistil"
+    ]
+  },
+  {
+    "name": "On Partage - Cantine Caféinée",
+    "address": "137 bis rue de Charonne, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://www.instagram.com/onpartage/",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cantine-café végétarienne, bio et de saison (petit-déjeuner, déjeuner, goûter), carte souvent renouvelée. Part vegan inconnue.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : fiche active, « Fermé · Ouvre à 09:00 sam. », 4,8/5 (459 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/On+Partage+Cantine+Caf%C3%A9in%C3%A9e+137+bis+rue+de+Charonne",
+      "https://mapstr.com/place/ocsLV0gSOz",
+      "https://fr.newtable.com/restaurant-on-partage-5610.php"
+    ]
+  },
+  {
+    "name": "La Cantine Incognito",
+    "address": "74 rue de Charonne, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://lacantineincognito.com",
+    "happycow": null,
+    "menu_hint": "https://lacantineincognito.com",
+    "why": "« Cantine végétale et populaire », midi seulement, carte du jour (bols de saison, légumes, œufs). Végétarien probable mais pas affirmé noir sur blanc ; part vegan inconnue.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : fiche active, « Fermé · Ouvre à 11:30 lun. », 4,7/5 (79 avis). Site : lundi-vendredi 11h30-14h30.",
+    "sources": [
+      "https://www.google.com/maps/search/La+Cantine+Incognito+74+rue+de+Charonne+Paris",
+      "https://lacantineincognito.com"
+    ]
+  },
+  {
+    "name": "Végé'Saveurs",
+    "address": "29 rue de Charenton, 75012 Paris",
+    "postcode": "75012",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "http://vege-saveurs.com/",
+    "happycow": "https://www.happycow.net/reviews/vege-saveurs-paris-60048",
+    "menu_hint": null,
+    "why": "Asiatique végétarien près de Bastille, carte presque entièrement vegan (un plat au lait). Soja probable dans beaucoup de plats.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 22:30), 4,7/5 (1 176 avis). Cité par Paris Zigzag (mis à jour le 01/12/2026).",
+    "sources": [
+      "https://www.google.com/maps/search/V%C3%A9g%C3%A9'saveurs+29+rue+de+Charenton+Paris",
+      "https://www.pariszigzag.fr/bar-restaurant/restaurant/restaurant-vegetarien-vegan-paris/",
+      "https://www.happycow.net/reviews/vege-saveurs-paris-60048"
+    ]
+  },
+  {
+    "name": "Le Mezze du Chef çig köfte",
+    "address": "80 rue de Ménilmontant, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://lemezzeduchefcigkofte.com/",
+    "happycow": "https://www.happycow.net/reviews/le-mezze-du-chef-paris-68837",
+    "menu_hint": null,
+    "why": "Turc et kurde 100 % végétarien, beaucoup d'options vegan : çiğ köfte, mezze, kumpir, soupe, börek. Tomate et poivron fréquents dans la cuisine turque.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 01:00), 4,6/5 (913 avis). Time Out (31/08/2026).",
+    "sources": [
+      "https://www.google.com/maps/search/Le+Mezze+du+chef+%C3%A7ig+k%C3%B6fte+80+rue+de+M%C3%A9nilmontant",
+      "https://www.timeout.fr/paris/restaurants/le-mezze-du-chef-cig-koefte",
+      "https://www.timeout.fr/paris/restaurant/restos-vegetariens"
+    ]
+  },
+  {
+    "name": "Coco Cantine",
+    "address": "29 rue du Soleil, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/coco-cantine-paris-484675",
+    "menu_hint": null,
+    "why": "Cantine de quartier (associative, trois niveaux de prix), plats au moins végétariens et souvent vegan, à partir d'invendus du marché ; carte du jour.",
+    "open_check": "Résultats Google Maps lus le 04/12/2026 : ouvert (ferme à 20:30), catégorie Restaurant végétarien, 4,9/5 (47 avis). Horaires Spinach : déjeuner mer-jeu, soir ven-sam.",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+vegan+75020+Paris",
+      "https://spinach.guide/venues/coco-cantine-238596/",
+      "https://www.happycow.net/reviews/coco-cantine-paris-484675"
+    ]
+  },
+  {
+    "name": "Cantine des Pyrénées",
+    "address": "77 rue de la Mare, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cantine solidaire toujours végétarienne, prix libre (4 € conseillés), déjeuner du lundi au vendredi. Part vegan inconnue.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : fiche active, « Fermé · Ouvre à 12:00 lun. », 4,5/5 (31 avis). Mon Petit 20e (28/01/2025).",
+    "sources": [
+      "https://www.google.com/maps/search/Cantine+des+Pyr%C3%A9n%C3%A9es+77+rue+de+la+Mare+Paris",
+      "https://monpetit20e.com/restos-vegetariens-ou-vegetaliens/"
+    ]
+  },
+  {
+    "name": "La Flèche d'Or (cantine)",
+    "address": "102 bis rue de Bagnolet, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "vegetarien",
+    "chain": null,
+    "website": "https://flechedor.org",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Cantine toujours végétarienne de la salle de concert associative, prix libre (7 à 12 € conseillés pour entrée, plat, dessert), midi du mercredi au samedi selon Mon Petit 20e. Incertain : maintien de la cantine non vérifié en 2026.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : lieu actif (catégorie Salle de spectacles, pas de mention de fermeture), mais la fiche ne parle pas de la cantine. Dernière source sur la cantine : Mon Petit 20e du 28/01/2025.",
+    "sources": [
+      "https://www.google.com/maps/search/Fl%C3%A8che+d'Or+102+bis+rue+de+Bagnolet+Paris",
+      "https://monpetit20e.com/restos-vegetariens-ou-vegetaliens/"
+    ]
+  },
+  {
+    "name": "FIEF (Fait Ici En France)",
+    "address": "44 rue de la Folie-Méricourt, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://fiefrestaurant.fr",
+    "happycow": "https://www.happycow.net/reviews/fief-paris-196752",
+    "menu_hint": "https://fiefrestaurant.fr/fr/produits/menu-et-carte/menu-et-carte",
+    "why": "Gastronomique : « Menu Amour Végétal en 5 temps » à 95 € à côté du menu omnivore, le soir du lundi au vendredi. Le site ne dit pas si ce menu est strictement vegan (produits laitiers ou œufs possibles) et ne détaille pas les plats.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 21:45), catégorie Restaurant gastronomique, 4,8/5 (1 366 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/FIEF+44+rue+de+la+Folie-M%C3%A9ricourt+Paris",
+      "https://fiefrestaurant.fr",
+      "https://fiefrestaurant.fr/fr/produits/menu-et-carte/menu-et-carte",
+      "https://www.yonder.fr/gastronomie/restaurants/meilleurs-restaurants-vegetariens-paris-vege"
+    ]
+  },
+  {
+    "name": "Chez Funda - Voltaire",
+    "address": "170 avenue Ledru-Rollin, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "classique",
+    "chain": "Chez Funda",
+    "website": "https://chezfunda.fr/fr",
+    "happycow": "https://www.happycow.net/reviews/chez-funda-paris-158224",
+    "menu_hint": "https://chezfunda.fr/fr/services",
+    "why": "Kurde et méditerranéen « (presque) tout végétarien » : un seul plat à la viande (moussaka au bœuf), d'où le type classique. 9 plats marqués Végan sur la carte : houmous, taboulé, caviar d'aubergine, baba ganoush, moussaka à l'aubergine, salade et assiette de falafels, assiette de çig köfte, imam bayildi. Beaucoup contiennent citron, tomate ou aubergine ; à trier.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 00:00), catégorie Restaurant végétarien, 4,8/5 (764 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Chez+Funda+Voltaire+170+avenue+Ledru-Rollin+Paris",
+      "https://chezfunda.fr/fr",
+      "https://chezfunda.fr/fr/services"
+    ]
+  },
+  {
+    "name": "Chez Funda - Le Village",
+    "address": "38 allée Vivaldi, 75012 Paris",
+    "postcode": "75012",
+    "city": "Paris",
+    "type": "classique",
+    "chain": "Chez Funda",
+    "website": "https://chezfundalevillage.fr/fr",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Deuxième adresse de Chez Funda, se dit « essentiellement végétarien » (donc probablement le même plat au bœuf qu'à Voltaire). Carte non lue (page https://chezfundalevillage.fr/fr/services) ; d'après la carte de Voltaire, plusieurs plats vegan mais souvent citron, tomate ou aubergine.",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 23:00), catégorie Restaurant méditerranéen, 4,9/5 (268 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Chez+Funda+Le+Village+38+all%C3%A9e+Vivaldi+Paris",
+      "https://chezfundalevillage.fr/fr"
+    ]
+  },
+  {
+    "name": "Gourou",
+    "address": "42 rue Léon Frot, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://www.gourouindianfood.fr",
+    "happycow": null,
+    "menu_hint": "https://www.gourouindianfood.fr",
+    "why": "Indien (sert du poulet), « bonne sélection de plats végétariens et vegan » selon Sortiraparis. Plats sans produit animal listé sur le site : pakora de courge (farine de pois chiche, chutney tamarin), aloo samossas (graines de moutarde, à vérifier), tandoori de courge (marinade à vérifier), bhel puri (arachide). Aucun plat marqué vegan sur la page lue.",
+    "open_check": "Pas de fiche Google lue (budget de recherche épuisé). Restaurant ouvert à l'automne 2025 au 42 rue Léon Frot (Sortiraparis), site actif.",
+    "sources": [
+      "https://www.gourouindianfood.fr",
+      "https://www.sortiraparis.com/hotel-restaurant/restaurant/articles/331039-gourou-le-delicieux-restaurant-indien-aux-allures-de-bazar-traditionnel-a-paris",
+      "https://www.leshardis.com/2026/04/nouveaux-restaurants-vegetariens-paris/"
+    ]
+  },
+  {
+    "name": "East Mamma",
+    "address": "133 rue du Faubourg Saint-Antoine, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "classique",
+    "chain": "Big Mamma",
+    "website": "https://www.bigmammagroup.com/fr/trattorias/east-mamma",
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Trattoria du groupe Big Mamma, le site annonce des « options pour les végétariens, les végétaliens » à signaler à la réservation. Carte en ligne illisible (https://menu.bigmammagroup.com/east?service=all) : plats vegan non vérifiés.",
+    "open_check": "Pas de fiche Google lue (budget de recherche épuisé). Page officielle Big Mamma active ; listée par vegan.paris (données OSM du 02/12/2026).",
+    "sources": [
+      "https://www.bigmammagroup.com/fr/trattorias/east-mamma",
+      "https://vegan.paris/arrondissements/paris-11/"
+    ]
+  },
+  {
+    "name": "Homemade Fast-Food",
+    "address": "144 boulevard Voltaire, 75011 Paris",
+    "postcode": "75011",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/homemade-fast-food-paris-435621",
+    "menu_hint": null,
+    "why": "Burgers maison (sert de la viande). Burger « Magic Vegan » (steak végétal maison, pain bao, cheddar végétal, oignons confits, pickles, champignons, sauce vegan) et 7 autres burgers faisables en vegan sur demande selon HappyCow. Cheddar végétal et sauces à vérifier (soja, moutarde).",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 22:00), 4,9/5 (645 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Homemade+Fast-Food+144+boulevard+Voltaire+Paris",
+      "https://spinach.guide/venues/homemade-fast-food-3515"
+    ]
+  },
+  {
+    "name": "Abyssinia",
+    "address": "5 rue Martin Garat, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": "https://www.abyssinia.fr/",
+    "happycow": null,
+    "menu_hint": "https://www.abyssinia.fr/",
+    "why": "Éthiopien. Le site propose le « Yetsom Beyaynetou », assortiment végétarien (yetsom = plats de jeûne, traditionnellement sans produit animal) de plusieurs ragoûts servis sur injera. Recettes à vérifier (tomate, citron, composition de l'injera).",
+    "open_check": "Fiche Google Maps lue le 04/12/2026 : ouvert (ferme à 23:00), catégorie Restaurant éthiopien, 4,7/5 (878 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/Abyssinia+5+rue+Martin+Garat+Paris",
+      "https://www.abyssinia.fr/",
+      "https://www.yelp.com/search?cflt=vegetarian&find_loc=Av.+Gambetta,+75020+Paris"
+    ]
+  },
+  {
+    "name": "Restaurant Enat",
+    "address": "312 rue des Pyrénées, 75020 Paris",
+    "postcode": "75020",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/restaurant-enat-paris-432998",
+    "menu_hint": null,
+    "why": "Éthiopien avec plats vegan selon HappyCow (sert aussi de la viande). Carte non lue : plats vegan à confirmer.",
+    "open_check": "Résultats Google Maps lus le 04/12/2026 : ouvert (ferme à 23:00), catégorie Restaurant éthiopien, 4,9/5 (397 avis).",
+    "sources": [
+      "https://www.google.com/maps/search/restaurant+vegan+75020+Paris",
+      "https://www.118712.fr/annuaire/ville/paris-20e-arrondissement-75/restaurants-vegan",
+      "https://www.happycow.net/reviews/restaurant-enat-paris-432998"
+    ]
+  }
+]

@@ -1,0 +1,147 @@
+{
+  "id": "karamna-16e",
+  "name": "Karamna",
+  "type": "classique",
+  "cuisine": ["Libanaise"],
+  "address": "77 rue Boissière, 75116 Paris",
+  "postcode": "75116",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant libanais familial (mezze, grillades, plats du jour). Les plats végétariens reposent presque tous sur le houmous, le taboulé, la tomate ou l'aubergine.",
+  "tags": ["réservation", "livraison", "à emporter", "ouvert le lundi"],
+  "price_level": "€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 591, "url": "https://www.google.com/maps/search/Karamna+77+rue+Boissi%C3%A8re+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://karamna.fr",
+    "menu": "https://karamna.fr/wp-content/uploads/2026/06/Karamna-Paris-Menu-SUR-PLACE.pdf",
+    "google_maps": "https://www.google.com/maps/search/Karamna+77+rue+Boissi%C3%A8re+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/karamnaparis/",
+    "reservation": "https://karamna.fr/reservation/"
+  },
+  "hours": "Lun-ven 11h-15h et 18h30-22h, sam 12h-16h et 19h-23h, fermé le dimanche",
+  "menu": {
+    "source": "https://karamna.fr/wp-content/uploads/2026/06/Karamna-Paris-Menu-SUR-PLACE.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Mezze chaud",
+        "course": "entrée",
+        "items": [
+          { "name": "Batata Harra", "description": "Pommes de terre à l'ail, coriandre", "price": 7.5, "status": "check", "reason": "Batata harra souvent arrosée de citron" },
+          { "name": "Halloumi grillé", "description": "Fromage libanais grillé, tomates, concombres", "price": 9, "status": "no", "reason": "Fromage, tomates" },
+          { "name": "Petit Moussaka", "description": "Aubergines au four à la sauce tomate et pois chiches", "price": 9, "status": "no", "reason": "Aubergines, sauce tomate" },
+          { "name": "Mezze Poulet Citron", "description": "Ailes de poulet grillées, marinées à l'ail et au citron", "price": 9, "status": "no", "reason": "Poulet, citron" },
+          { "name": "Sojok", "description": "Saucisses épicées nappées de jus de citron", "price": 9, "status": "no", "reason": "Saucisses de bœuf" },
+          { "name": "Makanek", "description": "Saucisses à la cannelle", "price": 9, "status": "no", "reason": "Saucisses de bœuf" },
+          { "name": "Sawda Djeij", "description": "Foies de volaille flambés au citron", "price": 9, "status": "no", "reason": "Foies de volaille" },
+          { "name": "Hommos Lahmeh", "description": "Houmous, bœuf effiloché chawarma", "price": 10, "status": "no", "reason": "Bœuf, houmous (citron)" }
+        ]
+      },
+      {
+        "name": "Mezze dips",
+        "course": "entrée",
+        "items": [
+          { "name": "Hommos", "description": "Purée de pois chiches à la crème de sésame « tahina »", "price": 8, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Moutabal", "description": "Caviar d'aubergines à la crème de sésame", "price": 8, "status": "no", "reason": "Aubergines" },
+          { "name": "Mouhammara", "description": "Poivrons rouges rôtis, mélasse de grenade, noix et pistaches", "price": 8, "status": "no", "reason": "Poivrons, noix, pistaches" },
+          { "name": "Chanklich", "description": "Fromage de brebis, thym, tomates et oignons", "price": 8.5, "status": "no", "reason": "Fromage, tomates" }
+        ]
+      },
+      {
+        "name": "Finger mezze",
+        "course": "entrée",
+        "items": [
+          { "name": "Zaatar Manouché (2 pc)", "description": "Galettes au thym", "price": 4, "status": "ok", "reason": null },
+          { "name": "Sambousek Viande (4 pc)", "description": "Chaussons fourrés à la viande", "price": 8, "status": "no", "reason": "Viande" },
+          { "name": "Rikakat Fromage (4 pc)", "description": "Rouleaux feuilletés au fromage", "price": 8, "status": "no", "reason": "Fromage" },
+          { "name": "Falafel (4 pc)", "description": "Boulettes de pois chiches, crème de sésame, citron", "price": 8, "status": "adapt", "reason": "Sans la sauce sésame-citron" },
+          { "name": "Fatayer Épinards (4 pc)", "description": "Chaussons aux épinards, oignons et sumac", "price": 8, "status": "check", "reason": "Farce souvent au jus de citron (recette classique)" },
+          { "name": "Arayess Fromage", "description": "Pain libanais grillé au fromage", "price": 8, "status": "no", "reason": "Fromage" },
+          { "name": "Arayess Bœuf", "description": "Pain libanais grillé farci au bœuf haché, pignons", "price": 9, "status": "no", "reason": "Bœuf" },
+          { "name": "Kebbé (4 pc)", "description": "Boulettes au bœuf et boulghour", "price": 9, "status": "no", "reason": "Bœuf" }
+        ]
+      },
+      {
+        "name": "Salades",
+        "course": "entrée",
+        "items": [
+          { "name": "Salade Taboulé", "description": "Persil, boulghour, tomates, oignons", "price": 8, "status": "no", "reason": "Tomates ; citron dans la recette" },
+          { "name": "Salade du Moine", "description": "Caviar d'aubergines, persil, tomates, poivrons, oignons, huile d'olive", "price": 8, "status": "no", "reason": "Aubergines, tomates, poivrons" },
+          { "name": "Loubyé Bl Zeit", "description": "Haricots verts, tomates, huile d'olive", "price": 8, "status": "no", "reason": "Tomates (cuisinées avec les haricots)" },
+          { "name": "Salade Fattoush", "description": "Laitue, tomates, concombres, poivrons, menthe, persil, sumac, pain libanais soufflé", "price": 12, "status": "no", "reason": "Tomates, poivrons ; vinaigrette souvent au citron" },
+          { "name": "Grande Salade Falafel", "description": "Laitue, tomates, concombres, poivrons, persil, menthe, navet mariné, falafels, sauce sésame, mélasse de grenade, sumac, citron", "price": 14, "status": "no", "reason": "Tomates, poivrons, citron" },
+          { "name": "Grande Salade Chawarma", "description": "Laitue, tomates, concombres, radis, poivrons, bœuf ou poulet mariné", "price": 14, "status": "no", "reason": "Bœuf ou poulet, tomates, poivrons" }
+        ]
+      },
+      {
+        "name": "Plats du jour (avec salade fattoush)",
+        "course": "plat",
+        "items": [
+          { "name": "Lundi - Daoud Bacha", "description": "Boulettes de viande, sauce tomate, riz aux vermicelles", "price": 20, "status": "no", "reason": "Viande, sauce tomate" },
+          { "name": "Mardi - Kebbe Labbaniye", "description": "Croquettes de kebbé, sauce au yaourt citronné, riz aux vermicelles", "price": 20, "status": "no", "reason": "Viande, yaourt, citron" },
+          { "name": "Mercredi - Mouloukhiya", "description": "Feuilles de corète, poulet, riz aux vermicelles", "price": 20, "status": "no", "reason": "Poulet" },
+          { "name": "Jeudi - Sayadiyeh", "description": "Riz au poisson, oignons caramélisés, sauce tahini et citron", "price": 20, "status": "no", "reason": "Poisson, citron" },
+          { "name": "Vendredi - Riz 3a Djeij", "description": "Riz aux épices, poulet effiloché, amandes grillées, yaourt à l'ail", "price": 20, "status": "no", "reason": "Poulet, amandes, yaourt" },
+          { "name": "Samedi - L'envie Du Chef", "description": "Plat du chef non détaillé", "price": 20, "status": "check", "reason": "Non détaillé ; servi avec fattoush (tomate, poivron)" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Grand Moussaka", "description": "Aubergines au four à la sauce tomate et pois chiches, riz aux vermicelles", "price": 20, "status": "no", "reason": "Aubergines, sauce tomate" },
+          { "name": "L'Assiette de Milo", "description": "4 boulettes de falafel, taboulé, hommos et moutabal", "price": 20, "status": "no", "reason": "Taboulé, houmous, moutabal : seuls les falafels conviennent" },
+          { "name": "Poulet au Citron", "description": "Ailes de poulet marinées à l'ail et au citron, taboulé, hommos, moutabal", "price": 22, "status": "no", "reason": "Poulet, citron" },
+          { "name": "Assiette Sawda Djeij", "description": "Foie de volaille flambé au citron, taboulé, hommos, moutabal, crème à l'ail", "price": 22, "status": "no", "reason": "Foie de volaille" },
+          { "name": "Grillade Poulet « Chich Taouk »", "description": "2 brochettes de poulet, taboulé, hommos, moutabal, crème à l'ail", "price": 25, "status": "no", "reason": "Poulet" },
+          { "name": "Grillade Kafta", "description": "2 brochettes de bœuf, taboulé, hommos, moutabal, crème de sésame et citron", "price": 25, "status": "no", "reason": "Bœuf" },
+          { "name": "Viande Rôtie Façon Chawarma", "description": "Bœuf ou poulet effiloché, taboulé, hommos, moutabal", "price": 25, "status": "no", "reason": "Bœuf ou poulet" },
+          { "name": "Kastaleta", "description": "3 côtelettes d'agneau grillées, taboulé, frites fraîches", "price": 25, "status": "no", "reason": "Agneau" },
+          { "name": "La Grillade de Milo", "description": "Saucisses sojok ou makanek, taboulé, hommos, moutabal", "price": 25, "status": "no", "reason": "Saucisses de bœuf" },
+          { "name": "Milanaise de Milo", "description": "Escalope de veau panée, taboulé, frites fraîches", "price": 26, "status": "no", "reason": "Veau" },
+          { "name": "Les Grillades Karamna", "description": "Kastaleta, brochette de poulet et brochette de kafta, taboulé, hommos, moutabal", "price": 30, "status": "no", "reason": "Agneau, poulet, bœuf" }
+        ]
+      },
+      {
+        "name": "Combos (1 personne)",
+        "course": "formule",
+        "items": [
+          { "name": "Mezze Combo (5 pc)", "description": "Sambousek viande, rikakat fromage, kebbe, falafel, mini manouché zaatar", "price": 10, "status": "no", "reason": "Viande, fromage" },
+          { "name": "Sandwich Combo", "description": "1 sandwich au choix, servi avec taboulé, hommos et moutabal", "price": 18, "status": "no", "reason": "Taboulé, houmous, moutabal" },
+          { "name": "Tasting Combo", "description": "Hommos ou moutabal, taboulé, falafel, kebbe, sambousek viande, mouhammara, fatayer, makanek", "price": 19.5, "status": "no", "reason": "Viande, houmous, taboulé" },
+          { "name": "Veggy Combo", "description": "Hommos, taboulé, moutabal, falafel, mouhammara, fatayer épinard, rikakat fromage, loubye bl zeit", "price": 20, "status": "no", "reason": "Houmous, taboulé, aubergine, fromage" },
+          { "name": "Milo's Combo", "description": "Hommos ou moutabal, taboulé, sambousek viande, fatayer, brochette poulet ou kafta", "price": 25, "status": "no", "reason": "Viande" }
+        ]
+      },
+      {
+        "name": "Menus à partager (à partir de 2 personnes)",
+        "course": "formule",
+        "items": [
+          { "name": "Baladi Menu", "description": "Hommos, moutabal, taboulé, moussaka, sambousek viande, fatayer, falafel, sujok, makanek, mouhammara ; prix par personne", "price": 28, "status": "no", "reason": "Viande, houmous, taboulé" },
+          { "name": "Mashawi Menu", "description": "Comme le Baladi, plus 2 viandes au choix ; prix par personne", "price": 38, "status": "no", "reason": "Viande" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Baklawa (2 pcs)", "description": "Feuilletés aux noix, pistaches ou amandes", "price": 4.5, "status": "no", "reason": "Noix, pistaches ou amandes" },
+          { "name": "Mouhalabieh", "description": "Flan au lait, eau de fleur d'oranger, pistaches", "price": 5, "status": "no", "reason": "Lait, pistaches" },
+          { "name": "Maamoul (2 pc)", "description": "Sablés fourrés aux noix, pistaches ou dattes", "price": 5.5, "status": "no", "reason": "Pâte au beurre ou ghee (recette classique) ; noix, pistaches" },
+          { "name": "Ashta With Honey", "description": "Crème de lait, fleur d'oranger, miel, pistaches", "price": 5.5, "status": "no", "reason": "Lait, miel, pistaches" },
+          { "name": "Knefe", "description": "Gâteau chaud au fromage fondu, sirop", "price": 6, "status": "no", "reason": "Fromage" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal possible. En mezze : zaatar manouché (conforme), falafels sans la sauce sésame-citron, batata harra et fatayer aux épinards à vérifier (citron). Prix et desserts lus sur les PDF officiels de juin 2026.",
+  "researched": "2026-12-04"
+}

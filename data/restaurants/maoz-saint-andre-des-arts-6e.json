@@ -1,0 +1,179 @@
+{
+  "id": "maoz-saint-andre-des-arts-6e",
+  "name": "Maoz (Saint-André-des-Arts)",
+  "type": "vegetarien",
+  "cuisine": [
+    "Moyen-Orient",
+    "Street food"
+  ],
+  "address": "36 rue Saint-André-des-Arts, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de falafels Maoz avec quelques tabourets : pita ou barquette garnie au bar à salades en libre-service, couscous végan, harira. Un avis indique que la sauce orange tunisienne n'est pas vegan.",
+  "tags": [
+    "à emporter",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 636,
+      "url": "https://spinach.guide/venues/maoz-saint-andre-des-arts-2596/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://spinach.guide/venues/maoz-saint-andre-des-arts-2596/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Maoz%20Falafel+Paris&query_place_id=ChIJEebDVt5x5kcR8zmN1huAAHw",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours, 11h-23h (d'après Spinach)",
+  "menu": {
+    "source": "https://spinach.guide/venues/maoz-saint-andre-des-arts-2596/",
+    "source_kind": "autre",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Falafels",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Maoz Falafel",
+            "description": null,
+            "price": 8,
+            "status": "adapt",
+            "reason": "Garnir sans houmous, aubergine, tomate, poivron ni sauce au citron"
+          },
+          {
+            "name": "Maoz Falafel + Salade",
+            "description": null,
+            "price": 8,
+            "status": "adapt",
+            "reason": "Garnir sans houmous, aubergine, tomate, poivron ni sauce au citron"
+          },
+          {
+            "name": "Maoz Falafel Humus",
+            "description": null,
+            "price": 8.5,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Maoz Falafel Aubergine",
+            "description": null,
+            "price": 8.5,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Maoz Falafel Royal",
+            "description": "Falafel, houmous, aubergine (9,50 € sur une autre liste)",
+            "price": 9,
+            "status": "no",
+            "reason": "Houmous (citron) et aubergine"
+          },
+          {
+            "name": "Salade Barquette",
+            "description": null,
+            "price": null,
+            "status": "adapt",
+            "reason": "Composer sans houmous, aubergine, tomate, poivron ni sauce au citron"
+          }
+        ]
+      },
+      {
+        "name": "Formule",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Maoz Menu",
+            "description": null,
+            "price": 13.5,
+            "status": "adapt",
+            "reason": "Contenu non détaillé : falafel sans houmous, frites sans sauce"
+          }
+        ]
+      },
+      {
+        "name": "Plats chauds",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Couscous Végan",
+            "description": "Légumes, raisins, oignon, pois chiches",
+            "price": 9.5,
+            "status": "check",
+            "reason": "Bouillon et légumes non précisés : tomate fréquente"
+          }
+        ]
+      },
+      {
+        "name": "Soupe",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Soupe Végétarienne (Harira)",
+            "description": "Sur place ou à emporter (8,50 € sur une autre liste)",
+            "price": 5,
+            "status": "no",
+            "reason": "Harira : tomate dans la recette"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Frites",
+            "description": "Mayonnaise / ketchup",
+            "price": 3.5,
+            "status": "adapt",
+            "reason": "Sans mayonnaise ni ketchup"
+          },
+          {
+            "name": "Boulettes de Falafel",
+            "description": null,
+            "price": 4,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Baklava 1 pièce",
+            "description": "1 € sur une autre liste",
+            "price": 2.5,
+            "status": "no",
+            "reason": "Fruits à coque et souvent beurre, miel"
+          },
+          {
+            "name": "Baklava 2 pièces",
+            "description": null,
+            "price": 2,
+            "status": "no",
+            "reason": "Fruits à coque et souvent beurre, miel"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "3 plats principaux adaptables (Maoz Falafel, Maoz Falafel + Salade, barquette), à garnir soi-même, plus le menu. Éviter houmous, aubergine, tomate, poivron, la sauce orange (non vegan selon un avis) et les sauces au citron ; couscous à vérifier. Carte lue sur Spinach (prix en double).",
+  "researched": "2026-12-04"
+}

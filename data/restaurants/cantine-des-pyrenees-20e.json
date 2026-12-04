@@ -1,0 +1,31 @@
+{
+  "id": "cantine-des-pyrenees-20e",
+  "name": "Cantine des Pyrénées",
+  "type": "vegetarien",
+  "cuisine": ["Autre"],
+  "address": "77 rue de la Mare, 75020 Paris",
+  "postcode": "75020",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine associative et solidaire tenue par des bénévoles, à prix libre, qui cuisine des invendus de magasins bio en plats simples toujours végétariens. Déjeuner du lundi au vendredi.",
+  "tags": ["midi seulement", "ouvert le lundi"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.5, "scale": 5, "count": 31, "url": "https://www.google.com/maps/search/Cantine+des+Pyr%C3%A9n%C3%A9es+77+rue+de+la+Mare+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Cantine+des+Pyr%C3%A9n%C3%A9es+77+rue+de+la+Mare+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven, 12h-14h",
+  "menu": null,
+  "verdict": "Carte non publiée : menu du jour cuisiné à partir d'invendus, toujours végétarien, part vegan inconnue. Demander sur place le plat sans fromage, crème ni œuf, et vérifier tomate, agrumes et pesto (fruits à coque).",
+  "researched": "2026-12-04"
+}

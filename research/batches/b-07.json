@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Le Cuistot Tibétain",
+    "address": "59 rue des Entrepreneurs, 75015 Paris",
+    "postcode": "75015",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/le-cuistot-tibetain-paris-438361",
+    "menu_hint": null,
+    "why": "Tibétain avec plats vegan signalés sur la carte : soupe de lentilles corail, rouleau de légumes frit, salade de champignons noirs, salade de concombre, momos vapeur aux légumes, soupe de nouilles, sauté. Sauce soja possible dans les sautés.",
+    "open_check": "HappyCow : dernier avis du 18/12/2025. Note Google non vue, statut 2026 à confirmer.",
+    "sources": [
+      "https://www.happycow.net/reviews/le-cuistot-tibetain-paris-438361"
+    ],
+    "zone": "zone-d",
+    "id": "le-cuistot-tibetain-15e",
+    "done": false
+  },
+  {
+    "name": "Taj Mahal",
+    "address": "8 rue Humblot, 75015 Paris",
+    "postcode": "75015",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/taj-mahal-paris-408891",
+    "menu_hint": null,
+    "why": "Indien-pakistanais avec plats végétariens courants : pakoras de légumes, onion bhaji, soupe de lentilles, dal tarka, chana masala, thali végétarien. Beurre, ghee, tomate et moutarde à vérifier.",
+    "open_check": "HappyCow : avis du 12/08/2026. Site officiel tajmahalparis.fr inaccessible (certificat expiré). Note Google non vue.",
+    "sources": [
+      "https://www.happycow.net/reviews/taj-mahal-paris-408891"
+    ],
+    "zone": "zone-d",
+    "id": "taj-mahal-15e",
+    "done": false
+  },
+  {
+    "name": "Habesha",
+    "address": "19 rue Copreaux, 75015 Paris",
+    "postcode": "75015",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": null,
+    "menu_hint": null,
+    "why": "Éthiopien : assortiment végétarien sur injera (lentilles corail mijotées, épinards, betterave marinée, chou pointu). Vérifier l'absence de beurre épicé (niter kibbeh) et de tomate dans les ragoûts.",
+    "open_check": "Le Fooding : fiche mise à jour le 10/12/2025, sans mention de fermeture. Time Out (2018). Note Google non vue, statut 2026 non confirmé.",
+    "sources": [
+      "https://lefooding.com/restaurants/habesha",
+      "https://www.timeout.fr/paris/restaurants/habesha",
+      "https://www.lebonbon.fr/paris/les-tops-food-et-drink/restaurant-ethiopien-paris-cuisine-monde-afrique/"
+    ],
+    "zone": "zone-d",
+    "id": "habesha-15e",
+    "done": false
+  },
+  {
+    "name": "Adulis",
+    "address": "29 rue Véron, 75018 Paris",
+    "postcode": "75018",
+    "city": "Paris",
+    "type": "classique",
+    "chain": null,
+    "website": null,
+    "happycow": "https://www.happycow.net/reviews/adulis-paris-384002",
+    "menu_hint": null,
+    "why": "Érythréen et éthiopien : large choix de plats végétariens et vegan, plateau mixte vegan sur injera (18 € en février 2026), plateau de légumes apprécié en octobre 2026. Beurre épicé et tomate à vérifier.",
+    "open_check": "Google Maps (liste de résultats) : 4,8/5 (747 avis). HappyCow : avis du 04/10/2026.",
+    "sources": [
+      "https://www.happycow.net/reviews/adulis-paris-384002",
+      "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9tarien/@48.8925,2.3484,15z",
+      "https://mapstr.com/place/AfstNOJBTmg",
+      "https://www.lebonbon.fr/paris/les-tops-food-et-drink/restaurant-ethiopien-paris-cuisine-monde-afrique/"
+    ],
+    "zone": "zone-d",
+    "id": "adulis-18e",
+    "done": false
+  }
+]

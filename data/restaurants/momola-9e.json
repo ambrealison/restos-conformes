@@ -1,0 +1,91 @@
+{
+  "id": "momola-9e",
+  "name": "Momola",
+  "type": "classique",
+  "cuisine": ["Népalaise", "Asiatique"],
+  "address": "16 rue Henry Monnier, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cuisine de l'Himalaya (Tibet, Népal, Inde) faite maison, centrée sur les momos cuits vapeur. Une seule farce végétale (Heavenly Vegan) ; les plats marqués « V » sont végétariens, pas végétaliens.",
+  "tags": ["réservation", "à emporter", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 631, "url": "https://www.google.com/maps/search/Momola+16+rue+Henry+Monnier+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.momolafood.com",
+    "menu": "https://www.momolafood.com/s/web-momola_Menu-FR_juin-2025.pdf",
+    "google_maps": "https://www.google.com/maps/search/Momola+16+rue+Henry+Monnier+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/momola.food",
+    "reservation": "https://www.momolafood.com/resas"
+  },
+  "hours": "Lun-sam, 12h-14h30 et 19h-22h30",
+  "menu": {
+    "source": "https://www.momolafood.com/s/web-momola_Menu-FR_juin-2025.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées à partager",
+        "course": "entrée",
+        "items": [
+          { "name": "Tselpak", "description": "Tempura de légumes, sauce kathmandu (végétarien)", "price": 8, "status": "check", "reason": "Pâte à tempura (œuf ?) et sauce kathmandu non détaillée" },
+          { "name": "Chura balls", "description": "Boulettes croustillantes de fromage fondu", "price": 7, "status": "no", "reason": "Fromage" },
+          { "name": "Tibetan Rolls", "description": "Rouleaux crispy, champignons et vermicelles, sauce soja légèrement spicy (végétarien)", "price": 8, "status": "adapt", "reason": "Sans la sauce soja ; feuille et farce à vérifier (œuf, soja ?)" }
+        ]
+      },
+      {
+        "name": "Momos",
+        "course": "plat",
+        "items": [
+          { "name": "Beef classic", "description": "Bœuf, cébette ; 4 pcs 8 € / 6 pcs 10 € / 10 pcs 15 €", "price": 8, "status": "no", "reason": "Bœuf" },
+          { "name": "Veggie and cheese", "description": "Chou, brocoli, emmental ; 4 pcs 8 € / 6 pcs 10 € / 10 pcs 15 €", "price": 8, "status": "no", "reason": "Emmental" },
+          { "name": "Heavenly Vegan", "description": "Épinard, oignon rouge, shiitaké ; 4 pcs 8 € / 6 pcs 10 € / 10 pcs 15 € ; frits +1 €", "price": 8, "status": "check", "reason": "Sauce des momos (tomate ?) et assaisonnement de la farce (soja ?)" },
+          { "name": "Chicken Dumplings", "description": "Poulet de Galice, champignons de Paris, spring onion, huile de sésame", "price": 8, "status": "no", "reason": "Poulet" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Sharil Gobtseu", "description": "Boulettes de bœuf assaisonnées, sauce tomate aigre douce", "price": 14, "status": "no", "reason": "Bœuf, sauce tomate" },
+          { "name": "Shasek", "description": "Émincé de cœur de rumsteck braisé au wok, légumes verts bokchoy", "price": 15, "status": "no", "reason": "Bœuf" },
+          { "name": "Jasha Curry", "description": "Poulet fermier mijoté dans une sauce de curry doux", "price": 14, "status": "no", "reason": "Poulet" },
+          { "name": "Tselrile", "description": "Boulettes de légumes aux herbes, sauce gingembre à la crème de courgette (végétarien)", "price": 14, "status": "check", "reason": "Végétarien : liant des boulettes et crème de courgette (œuf, crème ?)" },
+          { "name": "Noodle Tugnoe", "description": "Nouilles fraîches à la farine de blé bio et légumes sautés au wok (végétarien)", "price": 14, "status": "check", "reason": "Sauce du wok souvent soja ; nouilles fraîches (œuf ?)" },
+          { "name": "Tenthuk", "description": "Soupe de ravioles fraîches aux épinards, bouillon, chèvre frais", "price": 14, "status": "no", "reason": "Chèvre frais" }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Bol de riz", "description": "Blanc au jasmin", "price": 2.5, "status": "ok", "reason": null },
+          { "name": "Fried rice", "description": "Riz sauté aux œufs et légumes", "price": 5, "status": "no", "reason": "Œufs" },
+          { "name": "Chou pointu", "description": "Choux verts parfumés assaisonnés et sautés au wok", "price": 6, "status": "check", "reason": "Assaisonnement au wok souvent à la sauce soja" },
+          { "name": "Salade chayotte pastèque", "description": "Chayotte croquante, pastèque et feta", "price": 8, "status": "adapt", "reason": "Sans feta ; assaisonnement à vérifier (citron ?)" },
+          { "name": "Tingmo", "description": "Pain brioché cuit à la vapeur", "price": 3, "status": "check", "reason": "« Brioché » : lait, beurre ou œuf possibles" },
+          { "name": "Dharamsala rôti", "description": "Pain maison cuit au four", "price": 3.5, "status": "check", "reason": "Pain maison : lait ou beurre possibles" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Cheesecake matcha", "description": "Au thé vert matcha, glace au pandan", "price": 8, "status": "no", "reason": "Cheesecake (fromage frais)" },
+          { "name": "Ganache Namelaka", "description": "Ganache chocolat au lait, coulis abricot, biscuit de farine d'orge", "price": 8, "status": "no", "reason": "Chocolat au lait" },
+          { "name": "Menda", "description": "Riz au lait, vanille et pignons de pin", "price": 6, "status": "no", "reason": "Riz au lait" },
+          { "name": "Glaces sésame noir et fraise au basilic", "description": "Glaces artisanales du Café Isaka, tsampa grillé", "price": 6, "status": "check", "reason": "Glaces artisanales : lait probable, à demander" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable sûr : momos Heavenly Vegan, Tselrile et Noodle Tugnoe sont à vérifier (soja, œuf, crème, sauce des momos). Passent sans doute : bol de riz et salade chayotte sans feta.",
+  "researched": "2026-12-04"
+}

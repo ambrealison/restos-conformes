@@ -1,0 +1,277 @@
+{
+  "id": "daimant-saint-honore-1er",
+  "name": "Daimant Saint-Honoré",
+  "type": "vegan",
+  "cuisine": [
+    "Française",
+    "Bistronomie"
+  ],
+  "address": "24 place du Marché Saint-Honoré, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant 100 % végétal de Daimant Collective, rôtisserie de légumes et cuisine française de sauces. La carte affiche les allergènes de chaque plat : soja et moutarde sont présents dans la plupart des plats.",
+  "tags": [
+    "réservation",
+    "terrasse",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 2253,
+      "url": "https://www.google.com/maps/search/Daimant+Saint-Honor%C3%A9+24+place+du+March%C3%A9+Saint-Honor%C3%A9+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "HappyCow",
+      "score": 5.0,
+      "scale": 5,
+      "count": 103,
+      "url": "https://www.happycow.net/reviews/daimant-saint-honore-paris-452617",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.daimant.co/daimant-saint-honore.html",
+    "menu": "https://www.daimant.co/carte/daimant-saint-honore.html",
+    "google_maps": "https://www.google.com/maps/search/Daimant+Saint-Honor%C3%A9+24+place+du+March%C3%A9+Saint-Honor%C3%A9+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/daimant-saint-honore-paris-452617",
+    "instagram": "https://www.instagram.com/daimant.co/",
+    "reservation": "https://www.daimant.co/reserver-daimant-saint-honore.html"
+  },
+  "hours": "Tous les jours, déjeuner et dîner, service continu l'après-midi",
+  "menu": {
+    "source": "https://www.daimant.co/carte/daimant-saint-honore.html",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Hors d'œuvre",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Caviar d'algues spécial réserve",
+            "description": "Crème crue, pommes gaufrette maison.",
+            "price": 16,
+            "status": "no",
+            "reason": "Soja (allergènes de la carte)"
+          },
+          {
+            "name": "Churros salés de potimarron",
+            "description": "Sel aux herbes, sauce cocktail.",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Sans sauce cocktail (ketchup : tomate)"
+          },
+          {
+            "name": "Les croquettes cochonnes (2 pièces)",
+            "description": "Farce maison aux champignons et à la pâte de soja fumée, délicate gelée, fine panure croustillante et sauce ravigote liée.",
+            "price": 7,
+            "status": "no",
+            "reason": "Pâte de soja fumée ; moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Tartare de carotte, jaune sans l'oeuf",
+            "description": "Texture mordante de carottes fumées, moutarde, câpres, cornichons, échalotes, tuile de pain, herbes.",
+            "price": 13,
+            "status": "no",
+            "reason": "Moutarde"
+          },
+          {
+            "name": "Soupe à l'oignon et son irrésistible dôme",
+            "description": "Consommé léger à l'oignon sous une coque de pâte feuilletée à casser.",
+            "price": 14,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Époustouflant de légumes",
+            "description": "Coussin de feuilletage croustillant, compotée d'oignons, chou rouge, épinard, condiment aux piquillos.",
+            "price": 12,
+            "status": "adapt",
+            "reason": "Sans condiment aux piquillos (poivron)"
+          },
+          {
+            "name": "Cappuccino de champignons",
+            "description": "Comme un nuage onctueux, craquant de duxelles de champignons.",
+            "price": 10,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Brochette laquée au feu, jus signature",
+            "description": "Brochette juteuse et charnue d'oreilles de chardon, de shiitakés et de pleurotes, écrasé de pomme de terre à l'olive, jus de carcasses de légumes.",
+            "price": 24,
+            "status": "no",
+            "reason": "Soja et moutarde (allergènes de la carte)"
+          },
+          {
+            "name": "Paccheri aux grillades de la veille",
+            "description": "Le plat du dimanche : les pâtes revenues dans le fond du plat, jus gras tomaté des grillades, effiloché de légumes, champignons laqués bacon, pecorino réinventé.",
+            "price": 20,
+            "status": "no",
+            "reason": "Jus tomaté ; soja"
+          },
+          {
+            "name": "Poireau grillé et millefeuille de pomme de terre",
+            "description": "Poireau laqué au barbecue, sauce enrobante citronnelle, fondant de pomme de terre.",
+            "price": 23,
+            "status": "check",
+            "reason": "Sauce citronnelle : citron vert possible ; laquage non détaillé"
+          },
+          {
+            "name": "Jardin vert de quinoa",
+            "description": "Quinoa aromatique façon risotto, velouté soyeux de poireau, persil, estragon et aneth, légumes verts croquants tout juste attendris.",
+            "price": 21,
+            "status": "no",
+            "reason": "Moutarde (allergènes de la carte)"
+          },
+          {
+            "name": "Tourte à l'ancienne, jus truffé",
+            "description": "Tourte individuelle dorée, cœur fondant de courge, pomme de terre et lentilles longuement mijotées, jus corsé à la truffe, rafraîchissante frisée en salade.",
+            "price": 25,
+            "status": "check",
+            "reason": "Jus corsé (tomate fréquente) et assaisonnement de la frisée à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Menu expérience",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu expérience",
+            "description": "Une sélection d'assiettes à partager, choisie pour vous et adaptée au nombre de convives. À commander par l'ensemble de la table.",
+            "price": 49,
+            "status": "check",
+            "reason": "Sélection du chef : annoncer toutes les exclusions"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Maxi cookie chaud et glace vanille (pour 2)",
+            "description": "Cookie aux pépites de chocolat tout juste sorti du four, fleur de sel, boule de glace vanille LaCrèma (Alix Grousset x Daimant Co, jusqu'au 23 décembre).",
+            "price": 18,
+            "status": "no",
+            "reason": "Soja et fruit à coque (allergènes de la carte)"
+          },
+          {
+            "name": "Snickers Daimant",
+            "description": "Lingot chocolat, crème légère à l'arachide, cacahuètes chouchous, caramel miso et fleur de sel.",
+            "price": 11,
+            "status": "no",
+            "reason": "Arachide ; soja (miso)"
+          },
+          {
+            "name": "La grande mousse au chocolat (pour 2)",
+            "description": "Très chocolatée et très gourmande en même temps, sponge cake.",
+            "price": 22,
+            "status": "no",
+            "reason": "Soja et fruit à coque (allergènes de la carte)"
+          },
+          {
+            "name": "Tarte au citron meringuée",
+            "description": "Pâte sablée renversante, crémeux citron, confit citron intense, nuage onctueux de meringue italienne, condiment à la Suze.",
+            "price": 12,
+            "status": "no",
+            "reason": "Citron ; soja"
+          }
+        ]
+      },
+      {
+        "name": "Menu déjeuner, entrées (lun-ven hors fériés ; plat 20 €, entrée-plat ou plat-dessert 25 €, entrée-plat-dessert 29 €)",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Velouté butternut, croûtons à l'ail, huile fumée, érable",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tartare de carotte, jaune sans l'œuf, tuile de pain",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde (recette de la carte)"
+          }
+        ]
+      },
+      {
+        "name": "Menu déjeuner, plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bun au tofu mariné-pané, coleslaw et sauce BBQ, servi avec salade et pommes de terre rôties",
+            "description": null,
+            "price": 20,
+            "status": "no",
+            "reason": "Tofu (soja) ; moutarde"
+          },
+          {
+            "name": "Spaghetti à la bolognaise longuement mijotée",
+            "description": null,
+            "price": 20,
+            "status": "no",
+            "reason": "Bolognaise : tomate ; soja"
+          },
+          {
+            "name": "Notre grande salade : suprêmes maison croustillants, patates douces et maïs rôtis, pickles de carotte, croûtons, pecorino réinventé",
+            "description": null,
+            "price": 20,
+            "status": "no",
+            "reason": "Maïs ; soja et moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Menu déjeuner, desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Salade de fruits du moment, vanille, crème diplomate, biscuit croustillant",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Fruits du moment et fruit à coque non précisés"
+          },
+          {
+            "name": "Mousse au chocolat, huile d'olive, fleur de sel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (allergènes de la carte)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal confirmé conforme. À la carte, le poireau grillé (sauce citronnelle) et la tourte à l'ancienne (jus corsé, frisée) sont à vérifier ; les plats du menu déjeuner sont tous exclus (soja, tomate, maïs, moutarde). Entrées possibles : soupe à l'oignon, cappuccino de champignons, velouté butternut (déjeuner), époustouflant sans piquillos, churros sans sauce cocktail.",
+  "researched": "2026-12-04"
+}

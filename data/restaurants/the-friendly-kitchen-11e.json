@@ -1,0 +1,82 @@
+{
+  "id": "the-friendly-kitchen-11e",
+  "name": "The Friendly Kitchen",
+  "type": "vegan",
+  "cuisine": ["Bistronomie"],
+  "address": "8 rue Popincourt, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bistrot 100 % végétal à la carte courte (carte d'automne 2026), avec un menu dégustation en 6 services. Cuisine travaillée où reviennent moutarde, noix, soja et citron.",
+  "tags": ["réservation"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 1948, "url": "https://www.google.com/maps/search/the+friendly+kitchen+8+rue+Popincourt+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.the-friendly-kitchen.com/",
+    "menu": "https://userdocs.zenchef.com/353377/WUc0UA98BieyKXRplGu0TqmbsVlmtesDIkLKzQMj.pdf",
+    "google_maps": "https://www.google.com/maps/search/the+friendly+kitchen+8+rue+Popincourt+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/the-friendly-kitchen-paris-186776",
+    "instagram": "https://www.instagram.com/thefriendlykitchen/",
+    "reservation": null
+  },
+  "hours": "Mar 19h-21h30, mer-sam 12h-13h45 et 19h-21h30, fermé dimanche et lundi",
+  "menu": {
+    "source": "https://userdocs.zenchef.com/353377/WUc0UA98BieyKXRplGu0TqmbsVlmtesDIkLKzQMj.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Poireaux mimosa revisités", "description": "Pois chiches façon gribiche à la ciboulette, sauce yaourt et moutarde, granola salé aux noisettes, pousses de moutarde", "price": 11.5, "status": "no", "reason": "Sauce moutarde, granola aux noisettes" },
+          { "name": "Betteraves confites à la mélasse de grenade", "description": "Tahini à l'ail noir, feta végétale, vinaigrette au sumac, épine-vinette, menthe et aneth", "price": 11, "status": "check", "reason": "Feta végétale non précisée ; vinaigrette au sumac (citron ?)" },
+          { "name": "Tempeh laqué & « chili oil » cacahuètes", "description": "Julienne de chou-rave et radis à la prune umeboshi, mousseline de chou-rave à la cacahuète, pickles de radis", "price": 12, "status": "no", "reason": "Tempeh (soja), cacahuètes" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Patate douce rôtie à la sauce « mole poblano »", "description": "Salsa de haricots azuki et tofu au chimichurri, crème de cajou façon nachos, chips de tortilla, pousses de coriandre", "price": 19.5, "status": "no", "reason": "Tofu (soja), chips de tortilla (maïs), mole (tomate ?)" },
+          { "name": "Petit épeautre crémeux, butternut & citron", "description": "Butternut rôtie, mayonnaise au citron confit, dukkah maison aux graines de nigelle, pétales de butternut au poivre de Sulawesi", "price": 19, "status": "no", "reason": "Citron au cœur du plat (titre, mayonnaise) ; dukkah (noisette ?)" },
+          { "name": "Polenta dorée & champignons au miso", "description": "Crème d'oignons confits au xérès, pesto de roquette, crumble de noix et levure maltée, pickles de graines de moutarde, cédrèle", "price": 19.5, "status": "no", "reason": "Polenta (maïs), miso (soja), noix, moutarde" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Tartelette au mélilot & figues", "description": "Crème diplomate au mélilot, poudre de feuilles de figuier, sablé sarrasin, figues fraîches laquées au balsamique blanc", "price": 11, "status": "check", "reason": "Crème diplomate : lait végétal non précisé (soja, avoine, amande ?)" },
+          { "name": "Comme un mille-feuilles", "description": "Mousse au chocolat au lait, crème anglaise aux cônes de sapin, tuiles sarrasin, gelée d'argousier, fèves de cacao", "price": 11, "status": "check", "reason": "Laits végétaux non précisés (soja, avoine, amande ?)" },
+          { "name": "Financier aux noix esprit cappuccino", "description": "Ganache montée au café, coulis groseille, gelée de café, noix de Grenoble caramélisées", "price": 10.5, "status": "no", "reason": "Noix ; financier souvent à l'amande" }
+        ]
+      },
+      {
+        "name": "À partager",
+        "course": "entrée",
+        "items": [
+          { "name": "Assiette de fromages", "description": "Trois spécialités végétales affinées, fruit de saison, confiture, noix", "price": 14, "status": "check", "reason": "Base des fromages non précisée (cajou ?) ; demander sans noix" },
+          { "name": "Crackers de graines maison", "description": null, "price": 3.5, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          { "name": "Menu découverte en 6 services", "description": "Amuse-bouche, deux entrées, un plat, un fromage, un dessert ; sur réservation ou à la demande", "price": 59, "status": "check", "reason": "Composé à partir de la carte : signaler les exclusions à la réservation" },
+          { "name": "Formule déjeuner plat & thé/café ou eau gazeuse", "description": "Mercredi au vendredi midi", "price": 21, "status": "no", "reason": "Les trois plats de la carte contiennent des exclus" },
+          { "name": "Formule déjeuner entrée/plat ou plat/dessert", "description": "Mercredi au vendredi midi", "price": 27, "status": "no", "reason": "Les trois plats de la carte contiennent des exclus" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal possible sur la carte d'automne 2026 (maïs, soja, noix, moutarde, citron). À vérifier : betteraves confites, desserts aux laits végétaux. Le menu en 6 services peut être demandé en prévenant à la réservation.",
+  "researched": "2026-12-04"
+}

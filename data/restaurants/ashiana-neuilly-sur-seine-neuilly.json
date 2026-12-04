@@ -1,0 +1,175 @@
+{
+  "id": "ashiana-neuilly-sur-seine-neuilly",
+  "name": "Ashiana Neuilly-sur-Seine",
+  "type": "classique",
+  "cuisine": ["Indienne"],
+  "address": "205 avenue Charles de Gaulle, 92200 Neuilly-sur-Seine",
+  "postcode": "92200",
+  "city": "Neuilly-sur-Seine",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant indien classique (tandoori, currys, biryanis, thalis). La carte n'indique aucun plat vegan ; Spinach le juge très vegan-friendly (aloo matar et curry de champignons vegan cités).",
+  "tags": ["réservation", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.4, "scale": 5, "count": 656, "url": "https://www.google.com/maps/search/Ashiana+205+avenue+Charles+de+Gaulle+Neuilly-sur-Seine", "checked": "2026-12-04" },
+    { "platform": "Spinach", "score": 4.2, "scale": 5, "count": null, "url": "https://spinach.guide/venues/ashiana-43479/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://restaurantashiana.com",
+    "menu": "https://restaurantashiana.com/menu/neuilly",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Ashiana+Neuilly-sur-seine&query_place_id=ChIJtzsP9mxl5kcRaHYFfYfFEUo",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/ashiana-neuilly-sur-seine-116680",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 12h-14h30 et 19h-22h30, fermé le dimanche ; réservation par téléphone (01 46 24 52 43)",
+  "menu": {
+    "source": "https://restaurantashiana.com/menu/neuilly",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées tandoori",
+        "course": "entrée",
+        "items": [
+          { "name": "Raita", "description": "Yaourt avec crudités", "price": 9, "status": "no", "reason": "Yaourt" },
+          { "name": "Samousa Légumes", "description": "Feuilleté farci de pommes de terre, petits pois, épices", "price": 9, "status": "check", "reason": "Pâte parfois au ghee ; sauce d'accompagnement ?" },
+          { "name": "Samousa Viande", "description": "Agneau haché, petits pois, épices", "price": 10, "status": "no", "reason": "Agneau" },
+          { "name": "Paneer Tikka", "description": "Fromage indien grillé, oignons, poivrons", "price": 16, "status": "no", "reason": "Paneer, poivrons" },
+          { "name": "Mushroom Tikka", "description": "Champignons marinés, grillés, peu épicés", "price": 14, "status": "no", "reason": "Marinade tikka : yaourt et citron (recette classique)" },
+          { "name": "Poulet Tikka", "description": "Blanc de poulet mariné, grillé", "price": 12, "status": "no", "reason": "Poulet" },
+          { "name": "Poulet Malai Tikka", "description": "Poulet mariné, fromage frais", "price": 16, "status": "no", "reason": "Poulet, fromage" },
+          { "name": "Poulet Tandoori", "description": "Cuisse de poulet marinée, grillée", "price": 11, "status": "no", "reason": "Poulet" },
+          { "name": "Agneau Sheekh Kabab", "description": "Saucisses d'agneau haché, coriandre, menthe", "price": 12, "status": "no", "reason": "Agneau" },
+          { "name": "Agneau Tikka", "description": "Agneau mariné, grillé", "price": 16, "status": "no", "reason": "Agneau" },
+          { "name": "Agneau Bara Kabab", "description": "Jarret d'agneau mariné", "price": 18, "status": "no", "reason": "Agneau" },
+          { "name": "Fish Tikka", "description": "Poisson mariné, grillé", "price": 16, "status": "no", "reason": "Poisson" },
+          { "name": "Crevettes Pakora", "description": "Beignets de crevettes", "price": 14, "status": "no", "reason": "Crevettes" },
+          { "name": "Gambas Tandoori", "description": "Gambas aux épices, cuites au tandoor", "price": 32, "status": "no", "reason": "Gambas" }
+        ]
+      },
+      {
+        "name": "Pains indiens",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Nan", "description": "Pain à pâte levée nature", "price": 4, "status": "check", "reason": "Nan souvent au yaourt ou au lait : demander la version vegan" },
+          { "name": "Cheese Nan", "description": "Fourré au fromage", "price": 6, "status": "no", "reason": "Fromage" },
+          { "name": "Garlic Nan", "description": "Pain à l'ail", "price": 7, "status": "check", "reason": "Nan souvent au yaourt ou au lait ; beurre ?" },
+          { "name": "Garlic Cheese Nan", "description": "Pain à l'ail avec fromage", "price": 8, "status": "no", "reason": "Fromage" },
+          { "name": "Butter Nan", "description": "Pain au beurre", "price": 5, "status": "no", "reason": "Beurre" },
+          { "name": "Roti", "description": "Pâte non levée, farine complète nature", "price": 4, "status": "check", "reason": "Parfois badigeonné de ghee : demander sans" },
+          { "name": "Paratha", "description": "Farine complète au beurre", "price": 6, "status": "no", "reason": "Beurre" },
+          { "name": "Stuff Nan", "description": "Fourré aux pommes de terre", "price": 7, "status": "check", "reason": "Pâte à nan souvent au yaourt ou au lait" },
+          { "name": "Peshwari Nan", "description": "Raisins, amandes", "price": 8, "status": "no", "reason": "Amandes" },
+          { "name": "Nan Crevettes", "description": "Fourré aux crevettes", "price": 8, "status": "no", "reason": "Crevettes" }
+        ]
+      },
+      {
+        "name": "Curries de poulet",
+        "course": "plat",
+        "items": [
+          { "name": "Poulet Korma", "description": "Sauce crème fraîche, amandes, raisins", "price": 18, "status": "no", "reason": "Poulet, crème, amandes" },
+          { "name": "Poulet Nizam", "description": "Sauce curry, lait de coco, amandes, raisins", "price": 18, "status": "no", "reason": "Poulet, amandes" },
+          { "name": "Poulet Tikka Masala", "description": "Tomates, poivrons, crème fraîche", "price": 18, "status": "no", "reason": "Poulet, tomates, poivrons" },
+          { "name": "Butter Chicken", "description": "Sauce au beurre, amandes, raisins", "price": 18, "status": "no", "reason": "Poulet, beurre" },
+          { "name": "Poulet Vindaloo", "description": "Pommes de terre, sauce épicée", "price": 18, "status": "no", "reason": "Poulet" },
+          { "name": "Poulet Sagwala", "description": "Épinards hachés, épices", "price": 18, "status": "no", "reason": "Poulet" },
+          { "name": "Balti Chicken", "description": "Sauce tomate, coriandre", "price": 18, "status": "no", "reason": "Poulet, tomate" },
+          { "name": "Chicken Punjabi", "description": "Sauce très pimentée", "price": 18, "status": "no", "reason": "Poulet" },
+          { "name": "Chicken Curry", "description": "Sauce curry traditionnelle", "price": 18, "status": "no", "reason": "Poulet" },
+          { "name": "Poulet Jalfrezzi", "description": "Poivrons, piment vert", "price": 20, "status": "no", "reason": "Poulet, poivrons" },
+          { "name": "Poulet Madras", "description": "Sauce épicée", "price": 18, "status": "no", "reason": "Poulet" }
+        ]
+      },
+      {
+        "name": "Curries d'agneau",
+        "course": "plat",
+        "items": [
+          { "name": "Agneau Korma", "description": "Sauce crème fraîche, amandes, raisins", "price": 19, "status": "no", "reason": "Agneau, crème" },
+          { "name": "Agneau Nizam", "description": "Lait de coco, amandes, raisins", "price": 19, "status": "no", "reason": "Agneau, amandes" },
+          { "name": "Agneau Masala", "description": "Tomates et poivrons", "price": 19, "status": "no", "reason": "Agneau, tomates" },
+          { "name": "Agneau Curry", "description": "Sauce traditionnelle", "price": 19, "status": "no", "reason": "Agneau" },
+          { "name": "Agneau Vindaloo", "description": "Pommes de terre, sauce épicée", "price": 19, "status": "no", "reason": "Agneau" },
+          { "name": "Agneau Sagwala", "description": "Épinards hachés", "price": 19, "status": "no", "reason": "Agneau" },
+          { "name": "Baigan Gosht", "description": "Agneau aux aubergines", "price": 19, "status": "no", "reason": "Agneau, aubergines" },
+          { "name": "Balti Gosht", "description": "Sauce tomate, coriandre", "price": 19, "status": "no", "reason": "Agneau, tomate" },
+          { "name": "Agneau Punjabi", "description": "Sauce très pimentée", "price": 19, "status": "no", "reason": "Agneau" },
+          { "name": "Agneau Madras", "description": "Sauce épicée", "price": 19, "status": "no", "reason": "Agneau" }
+        ]
+      },
+      {
+        "name": "Crevettes et poissons",
+        "course": "plat",
+        "items": [
+          { "name": "Crevettes Curry", "description": "Sauce moyennement épicée", "price": 19, "status": "no", "reason": "Crevettes" },
+          { "name": "Crevettes Nizam", "description": "Lait de coco, amandes, raisins", "price": 19, "status": "no", "reason": "Crevettes" },
+          { "name": "Crevettes Korma", "description": "Crème fraîche, amandes, raisins", "price": 19, "status": "no", "reason": "Crevettes" },
+          { "name": "Crevettes Vindaloo", "description": "Sauce épicée", "price": 19, "status": "no", "reason": "Crevettes" },
+          { "name": "Crevettes Punjabi", "description": "Sauce très pimentée", "price": 19, "status": "no", "reason": "Crevettes" },
+          { "name": "Curry de Gambas", "description": "Crème fraîche, tomates, amandes, raisins", "price": 36, "status": "no", "reason": "Gambas" },
+          { "name": "Crevettes Madras", "description": "Sauce épicée", "price": 19, "status": "no", "reason": "Crevettes" },
+          { "name": "Fish Butter Korma", "description": "Crème fraîche, amandes, raisins", "price": 19, "status": "no", "reason": "Poisson" }
+        ]
+      },
+      {
+        "name": "Légumes",
+        "course": "plat",
+        "items": [
+          { "name": "Matar Paneer", "description": "Petits pois et fromage indien", "price": 14, "status": "no", "reason": "Paneer (fromage)" },
+          { "name": "Palak Paneer", "description": "Épinards hachés et fromage indien", "price": 14, "status": "no", "reason": "Paneer (fromage)" },
+          { "name": "Shahi Paneer", "description": "Crème fraîche, sauce tomate, amandes, raisins", "price": 16, "status": "no", "reason": "Paneer, crème, tomate" },
+          { "name": "Paneer Tikka Masala", "description": "Fromage indien grillé, oignons, poivrons", "price": 18, "status": "no", "reason": "Paneer, poivrons" },
+          { "name": "Aubergines", "description": "Purée d'aubergines", "price": 14, "status": "no", "reason": "Aubergines" },
+          { "name": "Dall", "description": "Curry aux lentilles avec épices", "price": 14, "status": "check", "reason": "Dal souvent à la tomate et au ghee ; graines de moutarde ?" },
+          { "name": "Mix Vegetables", "description": "Curry de légumes mélangés", "price": 14, "status": "check", "reason": "Légumes non précisés (poivron ?) ; sauce tomate, crème ou ghee ?" },
+          { "name": "Alou Palak", "description": "Pommes de terre aux épinards", "price": 14, "status": "check", "reason": "Souvent cuisiné au ghee ou à la crème ; tomate possible" },
+          { "name": "Alou Matar", "description": "Pommes de terre aux petits pois", "price": 14, "status": "check", "reason": "Curry souvent à la tomate ; ghee possible" },
+          { "name": "Alou Curry", "description": "Curry de pommes de terre", "price": 14, "status": "check", "reason": "Sauce curry souvent à la tomate ; ghee possible" }
+        ]
+      },
+      {
+        "name": "Riz et biryani",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Riz Pullao Safran", "description": "Riz basmati au safran (nature)", "price": 6, "status": "check", "reason": "Pulao souvent cuit au ghee" },
+          { "name": "Riz Kashmiri", "description": "Noix de cajou, raisins, amandes", "price": 10, "status": "no", "reason": "Amandes" },
+          { "name": "Riz Matar Pullao", "description": "Riz basmati aux petits pois", "price": 10, "status": "check", "reason": "Pulao souvent cuit au ghee" },
+          { "name": "Poulet Biryani", "description": "Poulet, cajou, amandes, raisins", "price": 24, "status": "no", "reason": "Poulet, amandes" },
+          { "name": "Agneau Biryani", "description": "Agneau, cajou, amandes, raisins", "price": 24, "status": "no", "reason": "Agneau, amandes" },
+          { "name": "Crevettes Biryani", "description": "Crevettes, cajou, amandes, raisins", "price": 24, "status": "no", "reason": "Crevettes, amandes" },
+          { "name": "Vegetables Biryani", "description": "Légumes, noix de cajou, amandes, raisins secs, épices", "price": 24, "status": "no", "reason": "Amandes" }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          { "name": "Menu fixe", "description": "Entrée (onion bhaja, raita ou poulet tandoori), nan, plat (curry de poulet, agneau ou crevettes) avec riz, dessert", "price": 36, "status": "no", "reason": "Plats uniquement poulet, agneau ou crevettes" },
+          { "name": "Thali Poulet Tandoori", "description": "Formule du midi, riz, légumes, raita, nan, halwa", "price": 20, "status": "no", "reason": "Poulet" },
+          { "name": "Thali Végétarien", "description": "Formule du midi, riz basmati, légumes, raita, nan, halwa", "price": 20, "status": "check", "reason": "Contenu non détaillé ; raita et halwa à retirer, nan à vérifier" },
+          { "name": "Thali Poulet Tikka", "description": "Formule du midi", "price": 24, "status": "no", "reason": "Poulet" },
+          { "name": "Thali Poulet Curry", "description": "Formule du midi", "price": 26, "status": "no", "reason": "Poulet" },
+          { "name": "Thali Agneau Curry", "description": "Formule du midi", "price": 26, "status": "no", "reason": "Agneau" },
+          { "name": "Thali Crevettes / Poisson", "description": "Formule du midi", "price": 26, "status": "no", "reason": "Crevettes ou poisson" }
+        ]
+      },
+      {
+        "name": "Desserts indiens",
+        "course": "dessert",
+        "items": [
+          { "name": "Kulfi", "description": "Glace maison au lait, amande, pistache", "price": 12, "status": "no", "reason": "Lait, amande, pistache" },
+          { "name": "Gulab Jamman", "description": "Lait écrémé, farine de blé, sirop à la rose", "price": 12, "status": "no", "reason": "Lait" },
+          { "name": "Gajar Halwa", "description": "Carottes râpées cuites au beurre, amandes", "price": 12, "status": "no", "reason": "Beurre, amandes" },
+          { "name": "Suji Halwa", "description": "Gâteau de semoule tiède", "price": 9, "status": "no", "reason": "Halwa de semoule : ghee (recette classique)" },
+          { "name": "Nan Nutella", "description": null, "price": 12, "status": "no", "reason": "Nutella : noisette, lait" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable sur la carte. À vérifier : Dall, Mix Vegetables, Alou Palak, Alou Matar, Alou Curry et le thali végétarien (tomate, ghee, crème). Spinach cite un aloo matar et un curry de champignons vegan (ce dernier absent de la carte) : appeler avant.",
+  "researched": "2026-12-04"
+}

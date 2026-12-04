@@ -1,0 +1,344 @@
+{
+  "id": "chez-funda-voltaire-11e",
+  "name": "Chez Funda - Voltaire",
+  "type": "classique",
+  "cuisine": [
+    "Moyen-Orient"
+  ],
+  "address": "170 avenue Ledru-Rollin, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cuisine kurde et méditerranéenne faite maison, presque tout végétarien (un seul plat au bœuf) et plats végans signalés. La plupart des mezzés végans contiennent citron, tomate ou aubergine.",
+  "tags": [
+    "réservation",
+    "adapté aux groupes"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 764,
+      "url": "https://www.google.com/maps/search/Chez+Funda+Voltaire+170+avenue+Ledru-Rollin+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://chezfunda.fr/fr",
+    "menu": "https://chezfunda.fr/fr/services",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/chez-funda-paris-158224",
+    "instagram": "https://www.instagram.com/chezfunda/",
+    "reservation": "https://chezfunda.fr/fr/booking"
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://chezfunda.fr/fr/services",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Mezzes froids",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Houmous - Végan",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Taboulé - Végan",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Taboulé : tomate et citron"
+          },
+          {
+            "name": "Tzaziki",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Caviar d'aubergine - Végan",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Tarator",
+            "description": "Carottes et noix au yaourt",
+            "price": 9,
+            "status": "no",
+            "reason": "Yaourt, noix"
+          },
+          {
+            "name": "Pembe sultan",
+            "description": "Betteraves au yaourt",
+            "price": 9,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Épinards au yaourt",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Kabak",
+            "description": "Courgettes au yaourt",
+            "price": 9,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Baba Ganoush - Végan",
+            "description": "Purée d'aubergines, poivrons",
+            "price": 9,
+            "status": "no",
+            "reason": "Aubergine, poivron"
+          },
+          {
+            "name": "Moussaka - Végan à l'aubergine",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Aubergine"
+          }
+        ]
+      },
+      {
+        "name": "Spécialités chaudes",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Çorba",
+            "description": "Soupe de lentilles à la menthe",
+            "price": 8,
+            "status": "check",
+            "reason": "Non marquée végan ; souvent concentré de tomate ou poivron, citron"
+          },
+          {
+            "name": "Borek",
+            "description": "Feuilleté de feta cuit au four",
+            "price": 8,
+            "status": "no",
+            "reason": "Feta"
+          },
+          {
+            "name": "Sarma",
+            "description": "Feuilles de vigne farcies au riz",
+            "price": 10,
+            "status": "no",
+            "reason": "Farce habituelle au citron (et souvent tomate)"
+          },
+          {
+            "name": "Assortiment",
+            "description": "Falafel, boulette de lentilles, sigara böregi, beignet de courgettes, tzatziki",
+            "price": 10,
+            "status": "no",
+            "reason": "Sigara böregi (fromage), tzatziki, beignet aux œufs"
+          }
+        ]
+      },
+      {
+        "name": "Salades",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade de feta",
+            "description": "Taboulé et sigara böreg",
+            "price": 14,
+            "status": "no",
+            "reason": "Feta, sigara böreg"
+          },
+          {
+            "name": "Salade de falafels - Végan",
+            "description": "Houmous, taboulé",
+            "price": 15,
+            "status": "adapt",
+            "reason": "Sans houmous ni taboulé (citron, tomate) ; vinaigrette à vérifier"
+          },
+          {
+            "name": "Salade aux trois beignets",
+            "description": "Taboulé & tzaziki",
+            "price": 15,
+            "status": "no",
+            "reason": "Tzatziki ; beignets (œufs, fromage)"
+          },
+          {
+            "name": "Bowl",
+            "description": "Base de salade, quinoa + blé ou riz (au choix) + 2 mezzés (à choisir) + 2 entrées chaudes (à choisir)",
+            "price": 16,
+            "status": "adapt",
+            "reason": "Entrées chaudes : falafels ; mezzés froids tous exclus, demander sans"
+          }
+        ]
+      },
+      {
+        "name": "Assiettes à partager... ou pas !",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Assiette pour 1 personne",
+            "description": "4 mezzés froids + 3 entrées chaudes",
+            "price": 18,
+            "status": "no",
+            "reason": "Aucun mezzé froid conforme"
+          },
+          {
+            "name": "Assiette pour 2 personnes",
+            "description": "6 mezzés froids + 6 entrées chaudes",
+            "price": 34,
+            "status": "no",
+            "reason": "Aucun mezzé froid conforme"
+          },
+          {
+            "name": "Assiette pour 4 personnes",
+            "description": "10 mezzés froids + 12 entrées chaudes + 1 börek",
+            "price": 68,
+            "status": "no",
+            "reason": "Aucun mezzé froid conforme ; börek (feta)"
+          },
+          {
+            "name": "Assiette de çig kofte - Végan",
+            "description": "Boulgour cru et isot servi froid avec salade, tomate, cornichon, mélasse de grenade, et menthe",
+            "price": 17,
+            "status": "no",
+            "reason": "Tomate ; çig köfte au concentré de tomate et de poivron"
+          },
+          {
+            "name": "Assiette de falafels - Végan",
+            "description": "Falafels, houmous et taboulé servi avec blé ou riz au choix",
+            "price": 16,
+            "status": "adapt",
+            "reason": "Sans houmous ni taboulé ; prendre le riz (blé souvent à la tomate)"
+          },
+          {
+            "name": "Assiette de beignets",
+            "description": "Assortiment de beignets, tzaziki et taboulé servi avec blé ou riz au choix",
+            "price": 16,
+            "status": "no",
+            "reason": "Tzatziki ; beignets (œufs, fromage)"
+          },
+          {
+            "name": "Assiette gourmande - 6 personnes",
+            "description": "Prix par personne. 12 mezzés froids + 16 entrées chaudes + börek + çig köfte + assortiment de desserts",
+            "price": 25,
+            "status": "no",
+            "reason": "Mezzés, börek, çig köfte et desserts exclus"
+          }
+        ]
+      },
+      {
+        "name": "Plats traditionnels",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Imam Bayildi - Végan",
+            "description": "Aubergine farcie, blé ou riz",
+            "price": 16,
+            "status": "no",
+            "reason": "Aubergine, tomate"
+          },
+          {
+            "name": "Moussaka végétarienne",
+            "description": "Blé ou riz",
+            "price": 17,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Kumpir",
+            "description": "4 mezzes dans une pomme de terre cuite au four",
+            "price": 17,
+            "status": "no",
+            "reason": "Aucun mezzé conforme ; beurre et fromage habituels"
+          },
+          {
+            "name": "Moussaka au boeuf",
+            "description": "Blé ou riz",
+            "price": 18,
+            "status": "no",
+            "reason": "Bœuf, aubergine"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule du midi - Entrée + plat",
+            "description": "Lundi au vendredi",
+            "price": 18.5,
+            "status": "adapt",
+            "reason": "Entrée : 2 falafels ; plat : salade de falafels sans houmous ni taboulé"
+          },
+          {
+            "name": "Formule du midi - Plat + Dessert",
+            "description": "Lundi au vendredi",
+            "price": 18.5,
+            "status": "no",
+            "reason": "Aucun dessert conforme"
+          },
+          {
+            "name": "Formule du soir - Entrée + plat + Dessert",
+            "description": "Lundi au jeudi. 2 mezzés froids + 2 entrées chaudes + 1 plat + 1 dessert",
+            "price": 30,
+            "status": "no",
+            "reason": "Mezzés froids et desserts tous exclus"
+          }
+        ]
+      },
+      {
+        "name": "Douceurs",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Baklava - 2 pcs",
+            "description": "Pâte filo aux pistaches",
+            "price": 9,
+            "status": "no",
+            "reason": "Pistache"
+          },
+          {
+            "name": "Helva",
+            "description": "Pâte de sésame à la pistache",
+            "price": 8,
+            "status": "no",
+            "reason": "Pistache"
+          },
+          {
+            "name": "Loukoums - 6 pcs",
+            "description": "Rose, coco, noisette, pistache",
+            "price": 6,
+            "status": "no",
+            "reason": "Noisette, pistache ; amidon de maïs et citron habituels"
+          },
+          {
+            "name": "Yaourt au miel",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Yaourt, miel"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "3 plats principaux adaptables : salade de falafels et assiette de falafels sans houmous ni taboulé (prendre le riz), bowl avec falafels en entrée chaude. Demander l'assaisonnement de la salade (citron ?). Aucun mezzé froid ni dessert possible.",
+  "researched": "2026-12-04"
+}
