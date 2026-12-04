@@ -30,7 +30,7 @@ Règles de travail, sans exception :
 | Moutarde | vinaigrette, mayonnaise, sauces burger, graines de moutarde (cuisine indienne, sri-lankaise) |
 | Acide citrique / E330 | produits industriels (ne le signaler que s'il est écrit) |
 | Agrumes : citron, citron vert, orange, pamplemousse, mandarine, clémentine, pomelo, yuzu, bergamote | houmous, sauce tahini, tabboulé, falafel servi avec sauce citron, vinaigrettes, ponzu, cuisine thaï et vietnamienne (citron vert), ceviche, desserts et sorbets |
-| Banane, ananas, kiwi, prune, pruneau, mirabelle, reine-claude, quetsche, pêche, nectarine, cerise | bowls, smoothies, desserts, brunch |
+| Banane (banane plantain comprise : aloko, alloco), ananas, kiwi, prune, pruneau, mirabelle, reine-claude, quetsche, pêche, nectarine, cerise | bowls, smoothies, desserts, brunch, cuisine africaine et antillaise |
 | Avocat | guacamole, bowls, toasts |
 | Tomate | sauce tomate, concassée, ketchup, pizza rossa, ratatouille, gaspacho, shakshuka, chili, bolognaise, curry et dal souvent à la tomate, harissa parfois |
 | Aubergine | baba ganoush, caponata, moussaka, ratatouille |
@@ -38,6 +38,7 @@ Règles de travail, sans exception :
 | Asperge | |
 
 **Autorisés** (ne pas les signaler) : pois et protéines de pois, pois chiche, lentilles, haricots, fèves, lupin,
+haricot mungo et pousses de soja (ce sont des germes de mungo, pas du soja), noix de pécan,
 blé et gluten (seitan compris, mais sa marinade contient souvent du soja), noix de cajou (fromages de cajou OK),
 noix de coco, châtaigne, sésame et tahini (mais la sauce tahini contient souvent du citron), paprika, piments,
 abricot, pomme, poire, fraise, framboise, myrtille, raisin, mangue, melon, pastèque, et tous les légumes non cités.

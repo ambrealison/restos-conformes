@@ -2,17 +2,32 @@
   "id": "kapunka-vegan-2e",
   "name": "Kapunka Vegan",
   "type": "vegan",
-  "cuisine": ["Thaïlandaise"],
+  "cuisine": [
+    "Thaïlandaise"
+  ],
   "address": "4 rue de Damiette, 75002 Paris",
   "postcode": "75002",
   "city": "Paris",
   "lat": null,
   "lng": null,
   "summary": "Cantine thaïe 100 % vegan et sans gluten (currys, pad thaï, satay, pho). La carte repose sur le tofu, l'arachide, le citron vert et la tomate.",
-  "tags": ["réservation", "à emporter", "sans gluten possible", "ouvert le dimanche", "ouvert le lundi"],
+  "tags": [
+    "réservation",
+    "à emporter",
+    "sans gluten possible",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
   "price_level": "€€",
   "ratings": [
-    { "platform": "Google", "score": 4.6, "scale": 5, "count": 801, "url": "https://spinach.guide/venues/kapunka-vegan-2766/", "checked": "2026-12-04" }
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 801,
+      "url": "https://spinach.guide/venues/kapunka-vegan-2766/",
+      "checked": "2026-12-04"
+    }
   ],
   "links": {
     "website": "https://www.kapunka-vegan.fr",
@@ -35,39 +50,129 @@
         "name": "Entrées",
         "course": "entrée",
         "items": [
-          { "name": "soupe tom yam", "description": "bouillon thaï légèrement épicé à la citronnelle, galanga et feuille de citron, servi avec des courgettes, épis de maïs, champignons de pailles et de paris, tomates cerises et coriandre", "price": 8, "status": "no", "reason": "Feuille de citron (combava), épis de maïs, tomates cerises" },
-          { "name": "rouleaux de printemps vegan", "description": "3 rouleaux de printemps vegan (tofu, coriandre, basilic, avocat, salade, vermicelle de soja, pickles de carottes) sauce aigre douce maison", "price": 7, "status": "no", "reason": "Tofu (soja), avocat, vermicelle de soja" },
-          { "name": "salade de papaye verte", "description": "papaye verte, carottes, haricot vert sauce au citron vert, tamarin, ail et piments, cacahuètes pilées", "price": 8, "status": "no", "reason": "Sauce au citron vert, cacahuètes" },
-          { "name": "Tartare d'avocat à la thaïlandaise", "description": "Tartare avocat tomate cerise sauce tamarin ail piment doux, coriandre et citron vert", "price": 9, "status": "no", "reason": "Avocat, tomate cerise, citron vert" },
-          { "name": "Satay de Tofu", "description": "Deux brochettes de satay tofu avec notre sauce cacahuète maison", "price": 8, "status": "no", "reason": "Tofu (soja), sauce cacahuète" }
+          {
+            "name": "soupe tom yam",
+            "description": "bouillon thaï légèrement épicé à la citronnelle, galanga et feuille de citron, servi avec des courgettes, épis de maïs, champignons de pailles et de paris, tomates cerises et coriandre",
+            "price": 8,
+            "status": "no",
+            "reason": "Feuille de citron (combava), épis de maïs, tomates cerises"
+          },
+          {
+            "name": "rouleaux de printemps vegan",
+            "description": "3 rouleaux de printemps vegan (tofu, coriandre, basilic, avocat, salade, vermicelle de soja, pickles de carottes) sauce aigre douce maison",
+            "price": 7,
+            "status": "no",
+            "reason": "Tofu (soja), avocat, vermicelle de soja"
+          },
+          {
+            "name": "salade de papaye verte",
+            "description": "papaye verte, carottes, haricot vert sauce au citron vert, tamarin, ail et piments, cacahuètes pilées",
+            "price": 8,
+            "status": "no",
+            "reason": "Sauce au citron vert, cacahuètes"
+          },
+          {
+            "name": "Tartare d'avocat à la thaïlandaise",
+            "description": "Tartare avocat tomate cerise sauce tamarin ail piment doux, coriandre et citron vert",
+            "price": 9,
+            "status": "no",
+            "reason": "Avocat, tomate cerise, citron vert"
+          },
+          {
+            "name": "Satay de Tofu",
+            "description": "Deux brochettes de satay tofu avec notre sauce cacahuète maison",
+            "price": 8,
+            "status": "no",
+            "reason": "Tofu (soja), sauce cacahuète"
+          }
         ]
       },
       {
         "name": "Plats",
         "course": "plat",
         "items": [
-          { "name": "Mikati", "description": "curry jaune (peu épicé), nouilles de riz, lait de coco, pousses de soja, tofu, carottes, blettes, coriandre et cacahuètes", "price": 16, "status": "no", "reason": "Tofu, pousses de soja, cacahuètes" },
-          { "name": "Curry Vert + Riz", "description": "Curry vert, lait de coco, brocolis, choux, haricots mangetouts, courgettes, haricots verts, blettes, aubergines thaï, épinards, basilic thaï accompagné de son riz jasmin", "price": 16, "status": "no", "reason": "Aubergines thaï dans le curry ; fruits à coque déclarés (lesquels ?)" },
-          { "name": "Curry Rouge + Riz", "description": "Curry rouge légèrement épicé, lait de coco, bambou, carottes, navets, patates douces, potiron, patates, tofu et son riz jasmin", "price": 16, "status": "no", "reason": "Tofu (soja) ; fruits à coque déclarés" },
-          { "name": "Pad Thaï vegan", "description": "Nouilles de riz sautées avec du soja, du tofu, des carottes râpées, de la fleur d'ail, brocolis, ciboules, sauce tamarin et cacahuètes pilées. Servi avec du citron vert", "price": 16, "status": "no", "reason": "Tofu, soja, cacahuètes, citron vert" },
-          { "name": "Pho Thaï", "description": "Bouillon thaï, nouilles de riz, soja, carottes, blettes, tomates, coriandre et ail confit", "price": 15, "status": "no", "reason": "Soja, tomates ; arachide déclarée" }
+          {
+            "name": "Mikati",
+            "description": "curry jaune (peu épicé), nouilles de riz, lait de coco, pousses de soja, tofu, carottes, blettes, coriandre et cacahuètes",
+            "price": 16,
+            "status": "no",
+            "reason": "Tofu, cacahuètes"
+          },
+          {
+            "name": "Curry Vert + Riz",
+            "description": "Curry vert, lait de coco, brocolis, choux, haricots mangetouts, courgettes, haricots verts, blettes, aubergines thaï, épinards, basilic thaï accompagné de son riz jasmin",
+            "price": 16,
+            "status": "no",
+            "reason": "Aubergines thaï dans le curry ; fruits à coque déclarés (lesquels ?)"
+          },
+          {
+            "name": "Curry Rouge + Riz",
+            "description": "Curry rouge légèrement épicé, lait de coco, bambou, carottes, navets, patates douces, potiron, patates, tofu et son riz jasmin",
+            "price": 16,
+            "status": "no",
+            "reason": "Tofu (soja) ; fruits à coque déclarés"
+          },
+          {
+            "name": "Pad Thaï vegan",
+            "description": "Nouilles de riz sautées avec du soja, du tofu, des carottes râpées, de la fleur d'ail, brocolis, ciboules, sauce tamarin et cacahuètes pilées. Servi avec du citron vert",
+            "price": 16,
+            "status": "no",
+            "reason": "Tofu, soja, cacahuètes, citron vert"
+          },
+          {
+            "name": "Pho Thaï",
+            "description": "Bouillon thaï, nouilles de riz, soja, carottes, blettes, tomates, coriandre et ail confit",
+            "price": 15,
+            "status": "no",
+            "reason": "Soja, tomates ; arachide déclarée"
+          }
         ]
       },
       {
         "name": "Accompagnement",
         "course": "accompagnement",
         "items": [
-          { "name": "Bol de riz", "description": null, "price": 3.5, "status": "ok", "reason": null }
+          {
+            "name": "Bol de riz",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          }
         ]
       },
       {
         "name": "Desserts",
         "course": "dessert",
         "items": [
-          { "name": "Soupe de Perles de Tapioca, Banane & Coco", "description": "Petite soupe au lait de coco et tapioca avec des morceaux de banane fraîche et de la coco grillée", "price": 7, "status": "no", "reason": "Banane" },
-          { "name": "Mangue et riz gluant", "description": "Mangue fraîche servie avec du riz gluant et notre crème de coco onctueuse", "price": 8, "status": "ok", "reason": null },
-          { "name": "Crème Chocolat au Tofu Soyeux", "description": "Mousse au chocolat vegan : tofu et chocolat, brisure de chocolat", "price": 7, "status": "no", "reason": "Tofu soyeux (soja)" },
-          { "name": "moelleux coco vegan", "description": "Moelleux coco vegan et sans gluten, caramel maison et copeaux de coco râpée", "price": 8, "status": "no", "reason": "Soja et fruits à coque déclarés" }
+          {
+            "name": "Soupe de Perles de Tapioca, Banane & Coco",
+            "description": "Petite soupe au lait de coco et tapioca avec des morceaux de banane fraîche et de la coco grillée",
+            "price": 7,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Mangue et riz gluant",
+            "description": "Mangue fraîche servie avec du riz gluant et notre crème de coco onctueuse",
+            "price": 8,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Crème Chocolat au Tofu Soyeux",
+            "description": "Mousse au chocolat vegan : tofu et chocolat, brisure de chocolat",
+            "price": 7,
+            "status": "no",
+            "reason": "Tofu soyeux (soja)"
+          },
+          {
+            "name": "moelleux coco vegan",
+            "description": "Moelleux coco vegan et sans gluten, caramel maison et copeaux de coco râpée",
+            "price": 8,
+            "status": "no",
+            "reason": "Soja et fruits à coque déclarés"
+          }
         ]
       }
     ]

@@ -1,30 +1,162 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "diet": "Végétalien strict (aucun produit animal) + exclusions personnelles ci-dessous.",
   "notes": [
     "Les traces sont ignorées.",
     "Aucune exception liée à la préparation : un aliment exclu reste exclu, cru ou cuit."
   ],
   "excluded": [
-    { "group": "Produits animaux", "items": ["Viande, volaille, charcuterie", "Poisson, fruits de mer", "Lait animal et produits laitiers (beurre, crème, fromage, yaourt, ghee)", "Œufs", "Miel", "Gélatine, bouillon animal"] },
-    { "group": "Céréales et légumineuses", "items": ["Soja (tofu, tempeh, edamame, sauce soja, tamari, miso)", "Arachide", "Avoine", "Maïs"] },
-    { "group": "Fruits à coque", "items": ["Amande", "Noisette", "Pistache", "Noix (fruit du noyer)"] },
-    { "group": "Condiments et additifs", "items": ["Moutarde", "Acide citrique / E330"] },
-    { "group": "Fruits", "items": ["Banane", "Agrumes (citron, orange, pamplemousse, mandarine, clémentine, pomelo, yuzu, bergamote…)", "Ananas", "Kiwi", "Prune, pruneau, mirabelle, reine-claude, quetsche", "Pêche, nectarine", "Cerise", "Avocat"] },
-    { "group": "Légumes", "items": ["Tomate", "Aubergine", "Poivron (toutes couleurs, extraits compris)", "Asperge"] }
+    {
+      "group": "Produits animaux",
+      "items": [
+        "Viande, volaille, charcuterie",
+        "Poisson, fruits de mer",
+        "Lait animal et produits laitiers (beurre, crème, fromage, yaourt, ghee)",
+        "Œufs",
+        "Miel",
+        "Gélatine, bouillon animal"
+      ]
+    },
+    {
+      "group": "Céréales et légumineuses",
+      "items": [
+        "Soja (tofu, tempeh, edamame, sauce soja, tamari, miso)",
+        "Arachide",
+        "Avoine",
+        "Maïs"
+      ]
+    },
+    {
+      "group": "Fruits à coque",
+      "items": [
+        "Amande",
+        "Noisette",
+        "Pistache",
+        "Noix (fruit du noyer)"
+      ]
+    },
+    {
+      "group": "Condiments et additifs",
+      "items": [
+        "Moutarde",
+        "Acide citrique / E330"
+      ]
+    },
+    {
+      "group": "Fruits",
+      "items": [
+        "Banane (plantain compris)",
+        "Agrumes (citron, orange, pamplemousse, mandarine, clémentine, pomelo, yuzu, bergamote…)",
+        "Ananas",
+        "Kiwi",
+        "Prune, pruneau, mirabelle, reine-claude, quetsche",
+        "Pêche, nectarine",
+        "Cerise",
+        "Avocat"
+      ]
+    },
+    {
+      "group": "Légumes",
+      "items": [
+        "Tomate",
+        "Aubergine",
+        "Poivron (toutes couleurs, extraits compris)",
+        "Asperge"
+      ]
+    }
   ],
   "allowed": [
-    { "group": "Fruits", "items": ["Abricot", "Pomme", "Poire", "Fraise", "Framboise", "Myrtille", "Raisin", "Mangue", "Melon", "Pastèque"] },
-    { "group": "Légumes", "items": ["Ail", "Oignon", "Échalote", "Poireau", "Céleri", "Champignon", "Artichaut", "Carotte", "Courgette", "Concombre", "Courges", "Brocoli", "Chou-fleur", "Haricot vert", "Betterave", "Radis", "Pomme de terre", "Patate douce"] },
-    { "group": "Légumineuses", "items": ["Petits pois, pois cassés, pois mange-tout", "Farine, fibres et protéines de pois", "Pois chiche", "Lentille", "Haricot blanc, haricot rouge", "Fève", "Lupin"] },
-    { "group": "Fruits à coque et graines", "items": ["Noix de cajou", "Noix de coco", "Châtaigne / marron", "Sésame"] },
-    { "group": "Épices", "items": ["Paprika, paprika fumé", "Piment doux, piment fort, piment d'Espelette"] },
-    { "group": "Céréales", "items": ["Blé / gluten (seitan compris)"] }
+    {
+      "group": "Fruits",
+      "items": [
+        "Abricot",
+        "Pomme",
+        "Poire",
+        "Fraise",
+        "Framboise",
+        "Myrtille",
+        "Raisin",
+        "Mangue",
+        "Melon",
+        "Pastèque"
+      ]
+    },
+    {
+      "group": "Légumes",
+      "items": [
+        "Ail",
+        "Oignon",
+        "Échalote",
+        "Poireau",
+        "Céleri",
+        "Champignon",
+        "Artichaut",
+        "Carotte",
+        "Courgette",
+        "Concombre",
+        "Courges",
+        "Brocoli",
+        "Chou-fleur",
+        "Haricot vert",
+        "Betterave",
+        "Radis",
+        "Pomme de terre",
+        "Patate douce"
+      ]
+    },
+    {
+      "group": "Légumineuses",
+      "items": [
+        "Petits pois, pois cassés, pois mange-tout",
+        "Farine, fibres et protéines de pois",
+        "Pois chiche",
+        "Lentille",
+        "Haricot blanc, haricot rouge",
+        "Fève",
+        "Lupin",
+        "Haricot mungo et pousses de soja (germes de mungo)"
+      ]
+    },
+    {
+      "group": "Fruits à coque et graines",
+      "items": [
+        "Noix de cajou",
+        "Noix de pécan",
+        "Noix de coco",
+        "Châtaigne / marron",
+        "Sésame"
+      ]
+    },
+    {
+      "group": "Épices",
+      "items": [
+        "Paprika, paprika fumé",
+        "Piment doux, piment fort, piment d'Espelette"
+      ]
+    },
+    {
+      "group": "Céréales",
+      "items": [
+        "Blé / gluten (seitan compris)"
+      ]
+    }
   ],
   "statuses": {
-    "ok": { "label": "Conforme", "help": "Rien d'exclu sur la carte, et la recette habituelle n'en contient pas." },
-    "check": { "label": "À vérifier", "help": "Rien d'exclu affiché, mais un élément en cache souvent (vinaigrette, sauce, dessert, lait végétal)." },
-    "adapt": { "label": "Adaptable", "help": "Conforme en retirant un élément (garniture, topping, sauce à part)." },
-    "no": { "label": "Non conforme", "help": "Un aliment exclu fait partie du plat." }
+    "ok": {
+      "label": "Conforme",
+      "help": "Rien d'exclu sur la carte, et la recette habituelle n'en contient pas."
+    },
+    "check": {
+      "label": "À vérifier",
+      "help": "Rien d'exclu affiché, mais un élément en cache souvent (vinaigrette, sauce, dessert, lait végétal)."
+    },
+    "adapt": {
+      "label": "Adaptable",
+      "help": "Conforme en retirant un élément (garniture, topping, sauce à part)."
+    },
+    "no": {
+      "label": "Non conforme",
+      "help": "Un aliment exclu fait partie du plat."
+    }
   }
 }
