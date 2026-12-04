@@ -1,0 +1,32 @@
+{
+  "id": "le-baranoux-19e",
+  "name": "Le Baranoux",
+  "type": "vegan",
+  "cuisine": ["Autre"],
+  "address": "78 rue Compans, 75019 Paris",
+  "postcode": "75019",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar associatif écologique et solidaire, 100 % vegan et bio selon HappyCow : hot-dogs, sandwichs et tartinades, avec des événements chaque semaine. Plus bar que restaurant.",
+  "tags": ["terrasse"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 48, "url": "https://www.google.com/maps/search/Le+Baranoux+78+rue+Compans+75019+Paris", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 5, "scale": 5, "count": 3, "url": "https://www.happycow.net/reviews/le-baranoux-paris-453435", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://le-baranoux.fr",
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Le+Baranoux+78+rue+Compans+75019+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/le-baranoux-paris-453435",
+    "instagram": "https://www.instagram.com/lebaranoux/",
+    "reservation": null
+  },
+  "hours": "Mer-ven 18h-22h, parfois le week-end lors d'événements (site officiel)",
+  "menu": null,
+  "verdict": "Pas de carte en ligne : petite restauration de bar (hot-dogs, sandwichs, tartinades). Saucisse végétale (soja ?), sauces (moutarde, ketchup) et tartinades sont à vérifier sur place ; pas de vrai repas garanti.",
+  "researched": "2026-12-04"
+}

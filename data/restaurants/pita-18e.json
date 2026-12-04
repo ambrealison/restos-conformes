@@ -1,0 +1,80 @@
+{
+  "id": "pita-18e",
+  "name": "Pita",
+  "type": "vegetarien",
+  "cuisine": ["Israélienne", "Street food"],
+  "address": "6 rue des Trois Frères, 75018 Paris",
+  "postcode": "75018",
+  "city": "Paris",
+  "lat": 48.883894,
+  "lng": 2.341726,
+  "summary": "Petit comptoir végétarien près du Sacré-Cœur : pitas façon sabich, assiettes de mezzés et sides. Presque tout repose sur l'aubergine, la tomate, le houmous ou l'œuf.",
+  "tags": ["à emporter", "livraison", "réservation", "ouvert le dimanche"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.5, "scale": 5, "count": 663, "url": "https://www.google.com/maps/search/Pita+Paris+6+rue+des+Trois+Freres+75018+Paris", "checked": "2026-12-04" },
+    { "platform": "TheFork", "score": 8.8, "scale": 10, "count": 73, "url": "https://www.thefork.fr/restaurant/pita-paris-r446527", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 4.5, "scale": 5, "count": 54, "url": "https://www.happycow.net/reviews/pita-paris-147583", "checked": "2026-12-04" },
+    { "platform": "Uber Eats", "score": 4.8, "scale": 5, "count": 110, "url": "https://www.ubereats.com/fr/store/pita/0vrp05AkQmm36G9pTam1FA", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/pita/0vrp05AkQmm36G9pTam1FA",
+    "google_maps": "https://www.google.com/maps/search/Pita+Paris+6+rue+des+Trois+Freres+75018+Paris",
+    "thefork": "https://www.thefork.fr/restaurant/pita-paris-r446527",
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/pita-paris-147583",
+    "instagram": null,
+    "reservation": "https://www.thefork.fr/restaurant/pita-paris-r446527"
+  },
+  "hours": "Mar-dim 12h-22h30, fermé le lundi (HappyCow)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/pita/0vrp05AkQmm36G9pTam1FA",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Nos sabichs",
+        "course": "plat",
+        "items": [
+          { "name": "Smash Falafel", "description": "aubergines rôties au four, smash falafel, œufs, concombres, tomates, choux blanc et rouge marinés, houmous, sauce tahini, persil", "price": 10.9, "status": "no", "reason": "Aubergine, tomate, œufs, houmous (citron)" },
+          { "name": "Authentique", "description": "aubergines, œufs, concombres, tomates, choux mariné, houmous, sauce tahini, persil", "price": 8.9, "status": "no", "reason": "Aubergine, tomate, œufs, houmous (citron)" },
+          { "name": "Sweet", "description": "aubergines, patates douces rôties, œufs, concombres, tomates, choux mariné, houmous, sauce tahini, persil", "price": 10.9, "status": "no", "reason": "Aubergine, tomate, œufs, houmous (citron)" },
+          { "name": "Harif", "description": "aubergines, avocats, œufs, concombres, tomates, choux mariné, houmous, sauce pimentée verte, sauce tahini, persil", "price": 10.9, "status": "no", "reason": "Aubergine, avocat, tomate, œufs, houmous" }
+        ]
+      },
+      {
+        "name": "Nos assiettes",
+        "course": "plat",
+        "items": [
+          { "name": "Mezzé", "description": "carotte au cumin, salade aravi (concombre, tomate), lebaneh, houmous, aubergine rôtie et tahini, persil ; avec une pita", "price": 14.5, "status": "no", "reason": "Aubergine, tomate, lebaneh (yaourt), houmous" },
+          { "name": "Patate douce rôtie", "description": "patate douce rôtie sauce tahini, salade aravi, houmous et lebaneh ; avec une pita", "price": 14.5, "status": "adapt", "reason": "Sans tahini, aravi, houmous ni lebaneh (citron, tomate, yaourt)" },
+          { "name": "Sabich authentique", "description": "smash falafel, houmous, aubergine rôtie, patates douces rôties, choux mariné, salade aravi (concombre, tomates, citron), œufs, zaatar ; avec une pita", "price": 14.5, "status": "no", "reason": "Aubergine, œufs, houmous, tomate, citron" },
+          { "name": "Lebaneh", "description": "base yaourt grec, pulpe de tomates, huile d'olive, grenade, zaatar, sumac, cébette, persil ; avec une pita", "price": 12.5, "status": "no", "reason": "Yaourt, tomate" },
+          { "name": "Aubergine rôtie", "description": "aubergine rôtie sauce tahini, salade aravi, houmous et lebaneh ; avec une pita", "price": 14.5, "status": "no", "reason": "Aubergine" },
+          { "name": "Houmous deli", "description": "houmous, patates douces rôties, œufs, huile d'olive, zaatar, persil ; avec une pita", "price": 12.5, "status": "no", "reason": "Houmous (citron), œufs" }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Caviar d'aubergine", "description": "purée d'aubergine, huile d'olive, herbes, épices", "price": 5.9, "status": "no", "reason": "Aubergine" },
+          { "name": "Houmous", "description": "houmous, huile d'olive, persil, épices", "price": 5.9, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Carotte au cumin", "description": "rondelles de carottes assaisonnées au cumin", "price": 5.9, "status": "check", "reason": "Assaisonnement non précisé (citron fréquent)" },
+          { "name": "Salade de pomme de terre", "description": "pommes de terre en morceaux, assaisonnées, persil", "price": 5.9, "status": "check", "reason": "Assaisonnement non précisé (citron ou moutarde ?)" }
+        ]
+      },
+      {
+        "name": "Nos desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Yaourt Grec", "description": "miel, raisins, cranberries, amandes effilées torréfiées", "price": 4.9, "status": "no", "reason": "Yaourt, miel, amandes" }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat adaptable de justesse : l'assiette patate douce rôtie sans tahini, aravi, houmous ni lebaneh (reste patate douce et pita). Demander à remplacer par carottes au cumin ou pommes de terre et vérifier leur assaisonnement (citron ?). Prix Uber Eats, peut-être plus bas sur place.",
+  "researched": "2026-12-04"
+}

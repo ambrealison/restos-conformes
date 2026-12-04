@@ -1,0 +1,33 @@
+{
+  "id": "urban-greener-18e",
+  "name": "Urban Greener",
+  "type": "vegan",
+  "cuisine": ["Française", "Brunch"],
+  "address": "30 rue Muller, 75018 Paris",
+  "postcode": "75018",
+  "city": "Paris",
+  "lat": 48.886541,
+  "lng": 2.345489,
+  "summary": "Restaurant-bar 100 % vegan de Montmartre : carte courte de saison (3 entrées, 3 plats, 3 desserts) plus un plat du jour, brunch le week-end, produits bio ou locaux.",
+  "tags": ["réservation", "terrasse", "brunch", "à emporter", "ouvert le dimanche", "sans gluten possible"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 710, "url": "https://www.google.com/maps/search/Urban+Greener+30+rue+Muller+75018+Paris", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 4.5, "scale": 5, "count": 101, "url": "https://www.happycow.net/reviews/urban-greener-paris-198419", "checked": "2026-12-04" },
+    { "platform": "OpenTable", "score": 4.7, "scale": 5, "count": 24, "url": "https://www.opentable.com/r/urban-greener-paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Urban+Greener+30+rue+Muller+75018+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/urban-greener-paris-198419",
+    "instagram": "https://www.instagram.com/urbangreener.paris",
+    "reservation": "https://www.opentable.com/r/urban-greener-paris"
+  },
+  "hours": "Mar-ven 19h-21h30 ; sam 11h30-14h30 et 19h-21h30 ; dim 11h30-16h (OpenTable)",
+  "menu": null,
+  "verdict": "Carte de saison non publiée : la seule carte en ligne (OpenTable, printemps 2026, mise à jour le 28/04/2026) est périmée. Elle reposait beaucoup sur tofu, tempeh, ricotta d'amande et polenta : appeler avant, en citant soja, amande, maïs, agrumes et tomate.",
+  "researched": "2026-12-04"
+}

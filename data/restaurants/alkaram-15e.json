@@ -1,0 +1,145 @@
+{
+  "id": "alkaram-15e",
+  "name": "AlKaram",
+  "type": "classique",
+  "cuisine": ["Libanaise"],
+  "address": "15 rue Ferdinand Fabre, 75015 Paris",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Libanais traditionnel près de Convention : longue carte de mezzés froids et chauds, grillades et pâtisseries. Quelques mezzés sans produit animal évitent aussi citron, tomate et aubergine.",
+  "tags": ["à emporter"],
+  "price_level": "€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 1130, "url": "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9tarien/@48.8412,2.2930,15z", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 4, "scale": 5, "count": 2, "url": "https://www.happycow.net/reviews/alkaram-paris-347777", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.restaurant-alkaram.fr",
+    "menu": "https://www.restaurant-alkaram.fr/menu-sur-place/",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d785995-Reviews-AlKaram-Paris_Ile_de_France.html",
+    "happycow": "https://www.happycow.net/reviews/alkaram-paris-347777",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Mar-sam 12h-14h30 et 19h-23h (site officiel)",
+  "menu": {
+    "source": "https://www.restaurant-alkaram.fr/menu-sur-place/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Mezzés froids",
+        "course": "entrée",
+        "items": [
+          { "name": "Hommos", "description": "purée de pois chiches, huile de sésame, citron", "price": 8, "status": "no", "reason": "Citron" },
+          { "name": "Hommos Beyrouti", "description": "hommos au citron, persil, crème de fèves", "price": 9, "status": "no", "reason": "Citron" },
+          { "name": "Moutabal", "description": "purée d'aubergines, huile de sésame, citron", "price": 8, "status": "no", "reason": "Aubergine, citron" },
+          { "name": "Taboulé", "description": "persil, tomate, menthe, huile d'olive, citron", "price": 8, "status": "no", "reason": "Tomate, citron" },
+          { "name": "Fattouche", "description": "salade verte, concombre, tomate, menthe, radis, pain grillé, huile d'olive, citron", "price": 9.5, "status": "no", "reason": "Tomate, citron" },
+          { "name": "Salade Orientale", "description": "salade verte, tomate, concombre, radis, huile d'olive, citron", "price": 8, "status": "adapt", "reason": "Sans tomate, assaisonnée à l'huile d'olive seule (sans citron)" },
+          { "name": "Salade de Moine", "description": "aubergine fumée, oignon, tomate, persil, huile d'olive, citron", "price": 10, "status": "no", "reason": "Aubergine, tomate, citron" },
+          { "name": "Moussakka", "description": "aubergine, oignon, pois chiches, sauce tomate", "price": 9.5, "status": "no", "reason": "Aubergine, sauce tomate" },
+          { "name": "Feuilles de vignes", "description": "farcies au riz, tomate, persil", "price": 8.5, "status": "no", "reason": "Tomate dans la farce" },
+          { "name": "Chankliche", "description": "fromage libanais, tomate, oignon, thym, huile d'olive", "price": 8, "status": "no", "reason": "Fromage" },
+          { "name": "Labné", "description": "fromage frais égoutté salé, avec ou sans ail", "price": 8, "status": "no", "reason": "Fromage frais (lait)" },
+          { "name": "Laban Concombre", "description": "yaourt frais, concombre, menthe séchée", "price": 8, "status": "no", "reason": "Yaourt" },
+          { "name": "Moujaddara", "description": "purée de lentilles au riz", "price": 9, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Mezzés chauds",
+        "course": "entrée",
+        "items": [
+          { "name": "Kebbé Boulette", "description": "boulettes de viande hachée, boulgour, pignons (4 pièces)", "price": 8.4, "status": "no", "reason": "Viande" },
+          { "name": "Samboussek Viande", "description": "rissoles à la viande, pignons (4 pièces)", "price": 8.4, "status": "no", "reason": "Viande" },
+          { "name": "Samboussek Fromage", "description": "rissoles au fromage (4 pièces)", "price": 8.4, "status": "no", "reason": "Fromage" },
+          { "name": "Rikakat Fromage", "description": "feuilletés au fromage (4 pièces)", "price": 8.4, "status": "no", "reason": "Fromage" },
+          { "name": "Fatayer", "description": "rissoles aux épinards (4 pièces)", "price": 8.4, "status": "no", "reason": "Farce aux épinards : citron dans la recette classique" },
+          { "name": "Safiha", "description": "mini pizzas à la viande hachée (4 pièces)", "price": 8.4, "status": "no", "reason": "Viande" },
+          { "name": "Manakiche", "description": "mini pizzas au thym (4 pièces)", "price": 8.4, "status": "check", "reason": "Pâte parfois au lait, à confirmer" },
+          { "name": "Falafel", "description": "boulettes de fèves et pois chiches, coriandre (4 pièces)", "price": 8.4, "status": "adapt", "reason": "Sauce tahini (citron) à part ou sans" },
+          { "name": "Hommos Viande", "description": "purée de pois chiches, agneau, pignons", "price": 10.5, "status": "no", "reason": "Agneau, citron" },
+          { "name": "Hommos Pignons", "description": "purée de pois chiches, pignons", "price": 9.5, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Hommos Balila", "description": "pois chiches entiers, ail, huile d'olive, citron, cumin", "price": 10, "status": "no", "reason": "Citron" },
+          { "name": "Kellage Fromage", "description": "pain grillé au fromage libanais, tomate", "price": 12, "status": "no", "reason": "Fromage" },
+          { "name": "Halloum grillé", "description": "halloumi grillé", "price": 12, "status": "no", "reason": "Fromage" },
+          { "name": "Arayess Viande", "description": "pain libanais grillé à la viande hachée, persil, oignon", "price": 12, "status": "no", "reason": "Viande" },
+          { "name": "Mini sandwich au poulet à la crème d'ail", "description": "4 pièces", "price": 10, "status": "no", "reason": "Poulet" },
+          { "name": "Makanek", "description": "saucisses libanaises citronnées", "price": 9.5, "status": "no", "reason": "Viande" },
+          { "name": "Soujouk", "description": "saucisses libanaises épicées, tomate", "price": 9.5, "status": "no", "reason": "Viande" },
+          { "name": "Jawaneh", "description": "ailes de poulet marinées ail, coriandre, citron", "price": 9.5, "status": "no", "reason": "Poulet" },
+          { "name": "Foie de volailles", "description": "flambé au citron", "price": 9.5, "status": "no", "reason": "Volaille" },
+          { "name": "Foul", "description": "salade de fèves, citron, ail, huile d'olive", "price": 10, "status": "no", "reason": "Citron" }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Batata Harra", "description": "pommes de terre sautées légèrement épicées, coriandre", "price": 6, "status": "check", "reason": "Citron ou poivron parfois ajoutés" },
+          { "name": "Blé concassé, Riz", "description": "boulgour ou riz", "price": 6, "status": "ok", "reason": null },
+          { "name": "Frites Maison", "description": null, "price": 6, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Viandes crues",
+        "course": "plat",
+        "items": [
+          { "name": "Kebbé Nayé", "description": "agneau cru pilé, boulgour", "price": 15, "status": "no", "reason": "Agneau" },
+          { "name": "Habra Nayé", "description": "agneau cru pilé", "price": 15, "status": "no", "reason": "Agneau" },
+          { "name": "Kafta Nayé", "description": "agneau cru, oignon, persil", "price": 15, "status": "no", "reason": "Agneau" },
+          { "name": "Bastorma", "description": "fines tranches de bœuf fumé épicé", "price": 15, "status": "no", "reason": "Bœuf" }
+        ]
+      },
+      {
+        "name": "Grillades",
+        "course": "plat",
+        "items": [
+          { "name": "Côtelettes d'agneau", "description": "3 pièces, accompagnement au choix", "price": 28, "status": "no", "reason": "Agneau" },
+          { "name": "Chawarma", "description": "bœuf mariné émincé et grillé", "price": 25, "status": "no", "reason": "Bœuf" },
+          { "name": "Brochettes d'Agneau", "description": "accompagnement au choix", "price": 28, "status": "no", "reason": "Agneau" },
+          { "name": "Chiche Taouk", "description": "brochettes de poulet mariné", "price": 23.5, "status": "no", "reason": "Poulet" },
+          { "name": "Kafta", "description": "brochettes de bœuf haché, persil, oignon", "price": 23.5, "status": "no", "reason": "Bœuf" },
+          { "name": "Brochettes Mixtes", "description": "agneau, poulet et kafta", "price": 31, "status": "no", "reason": "Viandes" },
+          { "name": "Kebbé au Four", "description": "boulgour et bœuf haché farci, yaourt au concombre", "price": 23.5, "status": "no", "reason": "Bœuf, yaourt" }
+        ]
+      },
+      {
+        "name": "Nos formules",
+        "course": "formule",
+        "items": [
+          { "name": "Assiette Gourmande", "description": "sélection de mezzés froids et chauds du chef (option végétarienne)", "price": 23.5, "status": "check", "reason": "Sélection du chef : demander moujaddara, falafels, batata harra" },
+          { "name": "Menu Alkaram", "description": "hommos, moutabbal, taboulé, fatayer, rikakat fromage, kebbé boulette, brochettes kafta et chiche taouk, salade orientale (option végétarienne)", "price": 36, "status": "no", "reason": "Houmous, moutabal, taboulé, fromage ; option végé non détaillée" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Assortiment de pâtisseries", "description": "sélection du chef (5 pièces)", "price": 10, "status": "no", "reason": "Pâtisseries aux fruits à coque (amande, pistache)" },
+          { "name": "Baklawa", "description": "amande, pistache ou pignons (4 pièces)", "price": 8, "status": "no", "reason": "Amande, pistache" },
+          { "name": "Bourma", "description": "pâte filo aux pistaches caramélisées et miel", "price": 4, "status": "no", "reason": "Pistache, miel" },
+          { "name": "Maamoul", "description": "sablés à la pistache ou à la datte (2 pièces)", "price": 10, "status": "no", "reason": "Pâte au beurre (recette classique) ; pistache" },
+          { "name": "Katayef", "description": "petites crêpes aux noix ou à la crème, sirop au miel, fleur d'oranger (2 pièces)", "price": 6, "status": "no", "reason": "Noix ou crème, miel" },
+          { "name": "Nammoura", "description": "gâteau de semoule, sirop au miel, fleur d'oranger (4 pièces)", "price": 8, "status": "no", "reason": "Sirop au miel" },
+          { "name": "Sfouf", "description": "gâteau libanais au sésame et à l'anis (4 pièces)", "price": 6, "status": "check", "reason": "Lait fréquent dans la pâte, demander" },
+          { "name": "Mouhalabieh", "description": "flan libanais au lait, fleur d'oranger, pistaches, sirop au miel", "price": 8, "status": "no", "reason": "Lait, pistache, miel" },
+          { "name": "Halawa", "description": "pâte de sésame sucrée aux pistaches (4 pièces)", "price": 8, "status": "no", "reason": "Pistache" },
+          { "name": "Loukoum à la rose", "description": "4 pièces", "price": 6, "status": "no", "reason": "Amidon de maïs et citron dans la recette classique" },
+          { "name": "Achta Bi Assal", "description": "crème, bananes, pistaches, sirop au miel", "price": 8, "status": "no", "reason": "Crème, banane, pistache, miel" },
+          { "name": "Halawa au fromage", "description": "roulé au fromage garni de crème, parfum rose (selon disponibilité)", "price": 10, "status": "no", "reason": "Fromage, crème" },
+          { "name": "Ossmalieh", "description": "pâte filo garnie de crème, sirop au miel (selon disponibilité)", "price": 10, "status": "no", "reason": "Crème, miel" },
+          { "name": "Carabige", "description": "sablés aux pistaches, crème de racine de sésame (selon disponibilité)", "price": 10, "status": "no", "reason": "Pistache" },
+          { "name": "Glace Libanaise Maison", "description": "achta, rose ou sésame (selon disponibilité)", "price": 8.5, "status": "no", "reason": "Glace au lait (recette libanaise)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal hors mezzés. Repas de mezzés possible : moujaddara (conforme), falafels sans sauce tahini, salade orientale sans tomate ni citron, plus riz, boulgour ou frites ; batata harra à vérifier (citron). Demander l'assiette gourmande composée de ces mezzés.",
+  "researched": "2026-12-04"
+}

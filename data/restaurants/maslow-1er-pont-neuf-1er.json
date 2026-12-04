@@ -1,0 +1,350 @@
+{
+  "id": "maslow-1er-pont-neuf-1er",
+  "name": "Maslow 1er (Pont Neuf)",
+  "type": "vegetarien",
+  "cuisine": [
+    "Fusion"
+  ],
+  "address": "14 quai de la Mégisserie, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": 48.8581146,
+  "lng": 2.3443439,
+  "summary": "Petites assiettes végétariennes à partager (3 par personne conseillées), environ la moitié signalée vegan sur la carte, avec formule déjeuner en semaine et brunch le dimanche. Face à la Seine.",
+  "tags": [
+    "réservation",
+    "brunch",
+    "ouvert le dimanche",
+    "ouvert le lundi",
+    "adapté aux groupes"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 21975,
+      "url": "https://www.google.com/maps/place/Maslow/@48.8581146,2.3443439,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66f22d9bf25f5:0x832e3b6d7e559261!8m2!3d48.8581146!4d2.3443439!16s%2Fg%2F11kj100w6d",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "HappyCow",
+      "score": 4.0,
+      "scale": 5,
+      "count": 90,
+      "url": "https://www.happycow.net/reviews/maslow-paris-352973",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://maslow-restaurants.com/etablissement/maslow-1er/",
+    "menu": "https://maslow-restaurants.com/wp-content/uploads/2025/04/NEW-MENU-FOOD-WEEK-MASLOW-49.pdf",
+    "google_maps": "https://www.google.com/maps/place/Maslow/@48.8581146,2.3443439,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66f22d9bf25f5:0x832e3b6d7e559261!8m2!3d48.8581146!4d2.3443439!16s%2Fg%2F11kj100w6d",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/maslow-paris-352973",
+    "instagram": "https://www.instagram.com/maslow_restaurants/",
+    "reservation": "https://www.sevenrooms.com/explore/maslow/reservations/create/search?lang=fr&venues=maslow%2Cmaslowtemple%2Cfellowparis"
+  },
+  "hours": "Lun-sam, 12h-23h ; dim, 11h15-23h ; dernière commande 22h30 (site officiel)",
+  "menu": {
+    "source": "https://maslow-restaurants.com/wp-content/uploads/2025/04/NEW-MENU-FOOD-WEEK-MASLOW-49.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Assiettes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "FRENCH QUESADILLAS",
+            "description": "Galette de sarrasin, Comté, compotée d’oignons aigre-douce, pickles de piment vert · 3 / pièce (sans gluten)",
+            "price": 3,
+            "status": "no",
+            "reason": "Comté (fromage)"
+          },
+          {
+            "name": "CASS’CROUTE",
+            "description": "Feuilleté, légumes d’hiver à la crème de vin blanc, fourme d’Ambert, ciboulette et cerfeuil",
+            "price": 11,
+            "status": "no",
+            "reason": "Fourme d'Ambert, crème"
+          },
+          {
+            "name": "FRIED CAULIFLOWER WING",
+            "description": "Choux-fleurs frits à la coréenne, sauce aigre douce piquante, coriandre, citron (vegan)",
+            "price": 10,
+            "status": "adapt",
+            "reason": "Sans citron ; sauce coréenne souvent au gochujang (soja)"
+          },
+          {
+            "name": "SOCCA PICKLES",
+            "description": "Galette de pois chiche, pickles de betterave et oignon rouge, green sauce menthe et persil (vegan, sans gluten)",
+            "price": 9,
+            "status": "check",
+            "reason": "Green sauce menthe-persil : citron possible"
+          },
+          {
+            "name": "CARPACCIO DE CHOU RAVE",
+            "description": "Chou rave, huile noire, pralin de cajou, menthe (vegan, sans gluten)",
+            "price": 9,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (citron possible)"
+          },
+          {
+            "name": "POMME DAUPHINE",
+            "description": "Pomme de terre, sauce barbecue, vegan-naise à l’ail, cébette",
+            "price": 7,
+            "status": "no",
+            "reason": "Pâte à choux (œufs) ; sauce barbecue (tomate)"
+          },
+          {
+            "name": "GNOCCHI CACIO E ZAATAR",
+            "description": "Gnocchi, crème zaatar, tomme du Béarn",
+            "price": 12,
+            "status": "no",
+            "reason": "Tomme du Béarn (fromage)"
+          },
+          {
+            "name": "PORTOBELLO KATSU",
+            "description": "Champignon pané, sauce Shibuya (vegan)",
+            "price": 11,
+            "status": "check",
+            "reason": "Sauce Shibuya non détaillée (soja probable)"
+          },
+          {
+            "name": "POIREAU TOM KHA KAÏ",
+            "description": "Poireau, lait de coco gingembre et baie d’andaliman, huile de curry vert, coriandre (vegan, sans gluten)",
+            "price": 9,
+            "status": "check",
+            "reason": "Tom kha et curry vert : citron vert ou combava fréquents"
+          },
+          {
+            "name": "CÉLERI TONNATO",
+            "description": "Fines tranches de céleri rôti au sel fumé, crème cajou & nori, câpres (vegan)",
+            "price": 8,
+            "status": "check",
+            "reason": "Crème façon tonnato : citron ou moutarde possibles"
+          },
+          {
+            "name": "LABNEH PUTTANESCA",
+            "description": "Yaourt de brebis, olive de Kalamata, câpre, oignon, persil",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Yaourt de brebis"
+          },
+          {
+            "name": "OEUF MAYO TAMAGO",
+            "description": "Oeuf dur mariné au tamari et au gingembre, green mayo, pickles",
+            "price": 5,
+            "status": "no",
+            "reason": "Œuf, tamari (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Maslow Dej’ (midi en semaine)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "DONBURI",
+            "description": "Portobello katsu, poireau grillé, riz, pickles d’oignons, sauce shibuya, sésame, menthe (vegan)",
+            "price": 16,
+            "status": "check",
+            "reason": "Sauce shibuya non détaillée (soja probable)"
+          },
+          {
+            "name": "BIG GNOCCHI CACIO E ZAATAR",
+            "description": "Gnocchi, crème zaatar, tomme du Béarn",
+            "price": 16,
+            "status": "no",
+            "reason": "Tomme du Béarn (fromage)"
+          }
+        ]
+      },
+      {
+        "name": "Formule Maslow Dej’",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Maslow Dej’ (plat + chou à la crème + café)",
+            "description": "Plats et formule uniquement disponible jusqu’à 14h30 en semaine (hors jours fériés)",
+            "price": 19,
+            "status": "adapt",
+            "reason": "Chou à la crème non vegan : prendre le plat seul (Donburi, sauce à vérifier)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "TARTE CITRON MERINGUÉE",
+            "description": "Tarte amande, crémeux citron, confit de citron vert, meringue italienne à la verveine",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Citron, amande, meringue"
+          },
+          {
+            "name": "ROCHER PRALINÉ CACAHUÈTE",
+            "description": "Financier cacahuète, coulant praliné cacahuète, caramel beurre salé, chocolat au lait",
+            "price": 9,
+            "status": "no",
+            "reason": "Arachide, beurre, chocolat au lait"
+          },
+          {
+            "name": "STICK CHOCOLAT GRAND CRU",
+            "description": "Biscuit chocolat noir 65%, noisette, crémeux choco-coco (vegan)",
+            "price": 9,
+            "status": "no",
+            "reason": "Noisette"
+          },
+          {
+            "name": "BUCKET DE CHOUX",
+            "description": "Choux crème vanille, cœur caramel beurre salé",
+            "price": 8,
+            "status": "no",
+            "reason": "Choux, crème vanille, caramel beurre salé"
+          },
+          {
+            "name": "RIZ AU LAIT",
+            "description": "Riz au lait coco, pistache, verjus, nougatine de graines de courge (vegan, sans gluten)",
+            "price": 8,
+            "status": "adapt",
+            "reason": "Sans pistache"
+          }
+        ]
+      },
+      {
+        "name": "Brunch du dimanche (PDF brunch, prix à la formule)",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Brunch Sunday 1 (3 assiettes sucrées ou salées + 1 boisson chaude)",
+            "description": null,
+            "price": 29,
+            "status": "check",
+            "reason": "Choisir 3 assiettes compatibles ; lait des boissons chaudes à préciser"
+          },
+          {
+            "name": "Brunch Sunday 2 (3 assiettes + 1 boisson chaude + spritz ou Royal Bergamote)",
+            "description": null,
+            "price": 35,
+            "status": "check",
+            "reason": "Royal Bergamote : bergamote et citron ; lait des boissons à préciser"
+          },
+          {
+            "name": "PAIN PERDU TATIN",
+            "description": "Brioche, pomme caramélisée, crème montée",
+            "price": null,
+            "status": "no",
+            "reason": "Brioche, crème montée"
+          },
+          {
+            "name": "BUCKET DE CHOUX",
+            "description": "Choux crème vanille, cœur caramel beurre salé",
+            "price": null,
+            "status": "no",
+            "reason": "Choux, crème vanille, caramel beurre salé"
+          },
+          {
+            "name": "STICK CHOCOLAT GRAND CRU",
+            "description": "Biscuit chocolat noir 65%, noisette, crémeux choco-coco (vegan)",
+            "price": null,
+            "status": "no",
+            "reason": "Noisette"
+          },
+          {
+            "name": "RIZ AU LAIT",
+            "description": "Riz au lait coco, pistache, verjus, nougatine de graines de courge (vegan, sans gluten)",
+            "price": null,
+            "status": "adapt",
+            "reason": "Sans pistache"
+          },
+          {
+            "name": "ROCHER PRALINÉ CACAHUÈTE",
+            "description": "Financier cacahuète, coulant praliné cacahuète, caramel beurre salé, chocolat au lait",
+            "price": null,
+            "status": "no",
+            "reason": "Arachide, beurre, chocolat au lait"
+          },
+          {
+            "name": "EGG BUN ROLL",
+            "description": "Roll feuilleté, oeuf sur le plat, jaune coulant, sabayon beurre banc, champignon frit",
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, beurre"
+          },
+          {
+            "name": "BBQ HASHBROWN",
+            "description": "Pomme de terre râpée croustillante au morbier, dip de haricot rouge et sauce barbecue, tomme du Béarn fondue",
+            "price": null,
+            "status": "no",
+            "reason": "Morbier, tomme, sauce barbecue"
+          },
+          {
+            "name": "FRIED CAULIFLOWER WING",
+            "description": "Choux-fleurs frits à la coréenne, sauce aigre douce piquante, coriandre, citron (vegan)",
+            "price": null,
+            "status": "adapt",
+            "reason": "Sans citron ; sauce coréenne souvent au gochujang (soja)"
+          },
+          {
+            "name": "CÉLERI TONNATO",
+            "description": "Fines tranches de céleri rôti au sel fumé, crème cajou & nori, câpres (vegan)",
+            "price": null,
+            "status": "check",
+            "reason": "Crème façon tonnato : citron ou moutarde possibles"
+          },
+          {
+            "name": "PAN CON TOMATE",
+            "description": "Pain toasté, tomate râpée à l'ail, nduja de tomate spicy, vinaigrette d'eau de tomate (vegan)",
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "CARPACCIO DE CHOU RAVE",
+            "description": "Chou rave, huile noire, pralin de cajou, menthe (vegan, sans gluten)",
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (citron possible)"
+          },
+          {
+            "name": "KTIPITI EGGS",
+            "description": "Oeuf mimosa, crème poivron-fêta, pickle d’échalote",
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, feta, poivron"
+          },
+          {
+            "name": "GNOCCHI CACIO E ZAATAR",
+            "description": "Gnocchi, crème zaatar, tomme du Béarn",
+            "price": null,
+            "status": "no",
+            "reason": "Tomme du Béarn (fromage)"
+          },
+          {
+            "name": "SOCCA ARTICHAUT",
+            "description": "Galette de pois chiche, artichaut, vegannaise aux herbes, huile à l'olive noire, ciboulette, cerfeuil (vegan, sans gluten)",
+            "price": null,
+            "status": "adapt",
+            "reason": "Sans vegannaise (moutarde, citron ou soja fréquents)"
+          },
+          {
+            "name": "PORTOBELLO KATSU",
+            "description": "Champignon pané, sauce Shibuya (vegan)",
+            "price": null,
+            "status": "check",
+            "reason": "Sauce Shibuya non détaillée (soja probable)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat sûr sans demande. 1 assiette adaptable (chou-fleur frit sans citron, sauce coréenne souvent au soja) et 6 plats vegan à vérifier : socca pickles, carpaccio de chou rave, céleri tonnato, poireau tom kha, portobello katsu et donburi du midi (sauce Shibuya probablement au soja). Riz au lait coco sans pistache en dessert ; au brunch, socca artichaut sans vegannaise.",
+  "researched": "2026-12-04"
+}

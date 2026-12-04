@@ -1,0 +1,75 @@
+{
+  "id": "curb-street-food-18e",
+  "name": "Curb Street Food",
+  "type": "vegetarien",
+  "cuisine": ["Street food"],
+  "address": "36 rue de Clignancourt, 75018 Paris",
+  "postcode": "75018",
+  "city": "Paris",
+  "lat": 48.886612,
+  "lng": 2.34777,
+  "summary": "Sandwicherie végétarienne ouverte en 2024 : buns et bowls maison (falafels à l'avoine, œufs brouillés, fromages) et sides, surtout à emporter.",
+  "tags": ["à emporter", "livraison"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 228, "url": "https://www.google.com/maps/search/Curb+Street+Food+36+rue+de+Clignancourt+75018+Paris", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 4.5, "scale": 5, "count": 15, "url": "https://www.happycow.net/reviews/curb-street-food-paris-415231", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/paris/18eme-montmartre/curb-street-food-36-rue-de-clignancourt",
+    "google_maps": "https://www.google.com/maps/search/Curb+Street+Food+36+rue+de+Clignancourt+75018+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/curb-street-food-paris-415231",
+    "instagram": "https://www.instagram.com/curbstreetfoodparis",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/paris/18eme-montmartre/curb-street-food-36-rue-de-clignancourt",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Sandwichs",
+        "course": "plat",
+        "items": [
+          { "name": "Falafel Flip", "description": "pain bun, steak de falafel à l'avoine, coleslaw, feta, pickles de concombre, crispy mayo", "price": 13, "status": "no", "reason": "Falafel à l'avoine, feta" },
+          { "name": "Eggcellent", "description": "pain bun, œufs brouillés au cheddar, pickles de poivron et d'oignon rouge, iceberg, mayo sriracha cacahuète", "price": 13, "status": "no", "reason": "Œufs, cheddar, poivron, cacahuète" },
+          { "name": "Mozz'art", "description": "pain bun, mozzarella smashée, tomates séchées, pickles de carotte, oignons frits, mesclun, pesto de noisettes", "price": 13, "status": "no", "reason": "Mozzarella, tomates séchées, noisettes" }
+        ]
+      },
+      {
+        "name": "Bowls",
+        "course": "plat",
+        "items": [
+          { "name": "Chou Marreur", "description": "base de riz aux haricots, falafels à l'avoine, coleslaw, pickles de concombre, oignons frits, crispy mayo", "price": 13, "status": "no", "reason": "Falafels à l'avoine (protéine du bowl)" },
+          { "name": "Eggstrème", "description": "base de riz aux haricots, œufs brouillés au cheddar, pickles de poivron et d'oignon rouge, iceberg, mayo sriracha cacahuète", "price": 13, "status": "no", "reason": "Œufs, cheddar, poivron, cacahuète" },
+          { "name": "Feta Compli", "description": "base de riz aux haricots, mesclun, tomates séchées, pickles de carotte, feta, noisettes torréfiées, vinaigrette balsamique", "price": 13, "status": "no", "reason": "Feta, tomates séchées, noisettes" }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Houmous pour tous", "description": "houmous de pois chiche et d'ail confit, pointe de chili crisp, pain toasté", "price": 6, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Pomme de terre grenailles au cheddar", "description": "grenailles écrasées, oignons frits, cheddar, sauce 360° Flip", "price": 7, "status": "adapt", "reason": "Sans cheddar ; sauce 360° Flip à part (recette inconnue)" },
+          { "name": "Grilled cheese", "description": "pain toasté au cheddar et oignons frits, sauce piquante", "price": 7, "status": "no", "reason": "Cheddar" },
+          { "name": "Salade de Lentilles", "description": "vinaigrette au sésame et vinaigre noir", "price": 5, "status": "check", "reason": "Vinaigrette au sésame : sauce soja possible" },
+          { "name": "Coleslaw", "description": "chou rouge, mayo végane maison", "price": 5, "status": "check", "reason": "Mayo végane : moutarde, citron ou soja fréquents" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Chocomousse", "description": "ni mousse, ni crème", "price": 5, "status": "check", "reason": "Recette non précisée" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal possible : les falafels sont à l'avoine et les autres bases ont œuf, fromage, tomate ou noisette. En dépannage : grenailles sans cheddar et salade de lentilles (vinaigrette à vérifier). Prix Deliveroo ; horaires contradictoires selon les sources.",
+  "researched": "2026-12-04"
+}

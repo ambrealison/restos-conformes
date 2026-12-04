@@ -1,0 +1,136 @@
+{
+  "id": "station-krishna-13e",
+  "name": "Station Krishna",
+  "type": "classique",
+  "cuisine": ["Indienne"],
+  "address": "16 rue du Père Guérin, 75013 Paris",
+  "postcode": "75013",
+  "city": "Paris",
+  "lat": 48.830309,
+  "lng": 2.353762,
+  "summary": "Indien du Sud (Kerala) de la Butte-aux-Cailles, avec une rubrique végétarienne et vegan. Les curries vegan contiennent presque tous moutarde, poivron, aubergine ou soja.",
+  "tags": ["réservation", "à emporter", "livraison", "terrasse", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 3116, "url": "https://www.google.com/maps/search/Station+Krishna+Restaurant+Traiteur+Indien+Paris", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 4, "scale": 5, "count": 24, "url": "https://www.happycow.net/reviews/station-krishna-paris-57052", "checked": "2026-12-04" },
+    { "platform": "Uber Eats", "score": 4.4, "scale": 5, "count": 55, "url": "https://www.ubereats.com/fr/store/station-krishna-l-paris-13/w1_9msHxUdCW2jUJ1W2XQw", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://stationkrishna.fr",
+    "menu": "https://v2cdn0.centralappstatic.com/file/e61ad2000401452686b3c72b18a805de.pdf",
+    "google_maps": "https://www.google.com/maps/search/Station+Krishna+Restaurant+Traiteur+Indien+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/station-krishna-paris-57052",
+    "instagram": "https://www.instagram.com/stationkrishna",
+    "reservation": "https://stationkrishna.fr/fr/reservations"
+  },
+  "hours": "Lun-jeu et dim 11h45-14h30 et 18h45-22h30 ; ven-sam 11h45-14h30 et 18h45-23h (site officiel)",
+  "menu": {
+    "source": "https://v2cdn0.centralappstatic.com/file/e61ad2000401452686b3c72b18a805de.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Nos entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Poulet Tikka", "description": "morceaux de blanc", "price": 8, "status": "no", "reason": "Poulet" },
+          { "name": "Saumon Tikka", "description": "morceaux de filet", "price": 9, "status": "no", "reason": "Saumon" },
+          { "name": "Badjis", "description": "beignets à la farine de pois chiches et curcuma, poulet désossé", "price": 7, "status": "no", "reason": "Poulet (œuf déclaré sur Uber Eats)" },
+          { "name": "Samosas", "description": "chaussons de pâte de blé fourrés aux légumes et épices, 2 pièces", "price": 7, "status": "no", "reason": "Moutarde (allergène déclaré sur Uber Eats)" },
+          { "name": "Salade tikka", "description": "crudités et poulet à l'indienne", "price": 7.5, "status": "no", "reason": "Poulet" },
+          { "name": "Rasam", "description": "bouillon à base d'ail, tomate, tamarin et coriandre", "price": 7, "status": "no", "reason": "Tomate" },
+          { "name": "Raita", "description": "yaourt, crudités, épices", "price": 7, "status": "no", "reason": "Yaourt" },
+          { "name": "Vadai", "description": "beignets de lentilles blanches et riz frits, 3 pièces (poireaux selon Uber Eats)", "price": 7, "status": "ok", "reason": null },
+          { "name": "Rolls", "description": "rouleaux farcis de poulet et pommes de terre, chapelure, 2 pièces", "price": 7.5, "status": "no", "reason": "Poulet" },
+          { "name": "Dahi Puri", "description": "coquilles fourrées de légumes et plusieurs petites sauces", "price": null, "status": "no", "reason": "Dahi (yaourt)" },
+          { "name": "Cutlets", "description": "boulettes panées au thon et pommes de terre", "price": 7.5, "status": "no", "reason": "Thon" }
+        ]
+      },
+      {
+        "name": "Nos entrées à partager",
+        "course": "entrée",
+        "items": [
+          { "name": "Assortiment classique", "description": "grillades poulet et saumon, samosa, dhal, naan ; 2 personnes 18 €, 4 personnes 32 €", "price": 18, "status": "no", "reason": "Poulet, saumon, naan" },
+          { "name": "Assortiment végétarien/vegan", "description": "samosas légumes, vadai, raita, naan ; 2 personnes 16 €, 4 personnes 30 €", "price": 16, "status": "no", "reason": "Samosa (moutarde), raïta (yaourt), naan (lait, œuf)" },
+          { "name": "Assortiment Sud-Indien", "description": "rolls au poulet, cutlet de thon, vadai, idlis et rasam ; 2 personnes 18 €, 4 personnes 32 €", "price": 18, "status": "no", "reason": "Poulet, thon, rasam (tomate)" }
+        ]
+      },
+      {
+        "name": "Nos parfums du Sud",
+        "course": "plat",
+        "items": [
+          { "name": "Malabar", "description": "feuilles de curry et épices ; poulet 18 €, agneau 20 €", "price": 18, "status": "no", "reason": "Poulet ou agneau" },
+          { "name": "Poulet Varuval", "description": "poulet poêlé avec poivron, pomme de terre et oignons", "price": 19, "status": "no", "reason": "Poulet, poivron" },
+          { "name": "Keral'ail", "description": "poulet frit puis revenu dans une sauce à l'ail, purée de tomate et brocoli", "price": 19.5, "status": "no", "reason": "Poulet, tomate" },
+          { "name": "Molee", "description": "coco, graines de moutarde, piment ; saumon ou crevettes", "price": 18, "status": "no", "reason": "Poisson ou crevettes, moutarde" },
+          { "name": "Pouli colombo", "description": "mijoté au tamarin, aubergine, piment ; poulet 18 €, poisson ou crevettes 19 €", "price": 18, "status": "no", "reason": "Poulet, poisson ou crevettes ; aubergine" }
+        ]
+      },
+      {
+        "name": "Nos douceurs du Nord",
+        "course": "plat",
+        "items": [
+          { "name": "Tikka Masala", "description": "viande grillée au tandoor, sauce masala à la purée de tomates, poivrons, coriandre ; poulet 18 €, agneau 19 €, saumon 19 €", "price": 18, "status": "no", "reason": "Viande ou saumon, tomate, poivron" },
+          { "name": "Butter Poulet", "description": "poulet grillé, sauce au beurre, tomates et poudre d'amandes", "price": 19, "status": "no", "reason": "Poulet, beurre, tomate, amande" },
+          { "name": "Biryani", "description": "riz sauté avec viande, raisins blonds, noix de cajou, épices, raïta ; poulet 18 €, poulet tikka 18,5 €, agneau 19 €", "price": 18, "status": "no", "reason": "Viande, raïta" },
+          { "name": "Agneau punjabi", "description": "agneau cuit dans un caviar d'aubergines et de tomates", "price": 19, "status": "no", "reason": "Agneau, aubergine, tomate" },
+          { "name": "Korma", "description": "poudre d'amandes, lait de coco, raisins secs, amandes, noix de cajou ; poulet 18 €, agneau 20 €", "price": 18, "status": "no", "reason": "Poulet ou agneau, amande" }
+        ]
+      },
+      {
+        "name": "Amis végétariens & vegans",
+        "course": "plat",
+        "items": [
+          { "name": "Assiette 1 curry", "description": "un curry au choix dans la liste végétarienne/vegan", "price": 14, "status": "check", "reason": "Seul curry candidat : korma vegan (fruits à coque à vérifier)" },
+          { "name": "Assiette 2 curry", "description": "deux curries au choix dans la liste végétarienne/vegan", "price": 20, "status": "no", "reason": "Pas deux curries compatibles (seul le korma vegan est candidat)" },
+          { "name": "Dhal masala", "description": "lentilles jaunes et poivrons, sauce épaisse épicée", "price": null, "status": "no", "reason": "Poivron ; moutarde (allergène déclaré)" },
+          { "name": "Dhal palak", "description": "lentilles jaunes et épinards", "price": null, "status": "no", "reason": "Moutarde (allergène déclaré sur Uber Eats)" },
+          { "name": "Palak paneer", "description": "curry d'épinards et fromage indien", "price": null, "status": "no", "reason": "Paneer (fromage)" },
+          { "name": "Baigan bartha", "description": "caviar d'aubergines", "price": null, "status": "no", "reason": "Aubergine" },
+          { "name": "Katerika colombo", "description": "aubergines frites puis recuites dans une sauce au lait de coco et épices", "price": null, "status": "no", "reason": "Aubergine, moutarde" },
+          { "name": "Soya kadala colombo", "description": "pois chiches, boulettes de soja, pommes de terre, feuilles de curry", "price": null, "status": "no", "reason": "Boulettes de soja" },
+          { "name": "Korma végétarien (vegan)", "description": "légumes, sauce au lait de coco ; listé sur Uber Eats (10 €), absent du PDF", "price": null, "status": "check", "reason": "Fruits à coque déclarés : amande ou cajou ? Demander" },
+          { "name": "Biryani végétarien", "description": "riz au safran et épices sauté aux légumes variés, raisins blonds, noix de cajou ; avec raïta", "price": 14.5, "status": "adapt", "reason": "Sans raïta ; lait déclaré, vérifier ghee ou beurre" }
+        ]
+      },
+      {
+        "name": "Nos accompagnements",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Riz basmati", "description": "riz basmati parfumé aux épices", "price": 4, "status": "ok", "reason": null },
+          { "name": "Idli", "description": "galettes de riz et lentilles blanches cuites à la vapeur", "price": 4.5, "status": "ok", "reason": null },
+          { "name": "Allo masala", "description": "pommes de terre sautées aux épices", "price": 6.5, "status": "ok", "reason": null },
+          { "name": "Légumes masala", "description": "farandole de légumes sautée aux épices", "price": 6.5, "status": "check", "reason": "Légumes non précisés (poivron, tomate ?)" }
+        ]
+      },
+      {
+        "name": "Nos pains",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Roti", "description": "galette de farine complète", "price": 3, "status": "ok", "reason": null },
+          { "name": "Naan nature", "description": "galette de farine blanche", "price": 3, "status": "no", "reason": "Lait et œuf (allergènes déclarés)" },
+          { "name": "Naan fromage", "description": "galette de farine blanche au fromage", "price": 4, "status": "no", "reason": "Fromage" },
+          { "name": "Naan ail", "description": "galette de farine blanche à l'ail", "price": 4, "status": "no", "reason": "Lait et œuf (allergènes déclarés)" },
+          { "name": "Naan ail et fromage", "description": "galette de farine blanche à l'ail et au fromage", "price": 4, "status": "no", "reason": "Fromage" }
+        ]
+      },
+      {
+        "name": "Nos gourmandises sucrées",
+        "course": "dessert",
+        "items": [
+          { "name": "Crème coco", "description": "noix de coco, amandes, semoule, nappage caramel", "price": 7, "status": "no", "reason": "Amandes" },
+          { "name": "Kulfi", "description": "glace indienne à la pistache", "price": 8, "status": "no", "reason": "Pistache, lait" },
+          { "name": "Halwa", "description": "gâteau de semoule, crème anglaise", "price": 7.5, "status": "no", "reason": "Crème anglaise" },
+          { "name": "Choco naan", "description": "naan sucré au chocolat", "price": 9, "status": "no", "reason": "Lait, œuf, fruits à coque" },
+          { "name": "Gulab jamun", "description": "beignets infusés à la rose et à la cardamome, boule de glace vanille", "price": 9, "status": "no", "reason": "Glace vanille (lait)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable (biryani végétarien sans raïta, vérifier ghee ou beurre) et 1 à vérifier (korma vegan : amande ou cajou ?). Les autres curries vegan ont moutarde, poivron, aubergine ou soja. Côtés sûrs : vadai, idli, riz, roti, allo masala. PDF daté de décembre 2025.",
+  "researched": "2026-12-04"
+}

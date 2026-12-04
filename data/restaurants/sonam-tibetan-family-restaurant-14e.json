@@ -1,0 +1,32 @@
+{
+  "id": "sonam-tibetan-family-restaurant-14e",
+  "name": "Sonam (Tibetan Family Restaurant)",
+  "type": "classique",
+  "cuisine": ["Asiatique"],
+  "address": "61 rue de la Tombe Issoire, 75014 Paris",
+  "postcode": "75014",
+  "city": "Paris",
+  "lat": 48.8292516,
+  "lng": 2.3337,
+  "summary": "Restaurant familial tibétain : momos, thukpa et nouilles coupées main. Les options vegan ne sont pas signalées sur la carte, mais le service aide à choisir.",
+  "tags": ["à emporter", "livraison", "ouvert le dimanche"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 442, "url": "https://www.google.com/maps/place/Sonam/@48.8292516,2.3337,17z/data=!3m1!4b1!4m6!3m5!1s0x47e6719cf940dac7:0xb28fb7dd97006ca5!8m2!3d48.8292516!4d2.3337!16s%2Fg%2F11w8k9pshb", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 4, "scale": 5, "count": 5, "url": "https://www.happycow.net/reviews/sonam-tibetan-family-restaurant-paris-462780", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/place/Sonam/@48.8292516,2.3337,17z/data=!3m1!4b1!4m6!3m5!1s0x47e6719cf940dac7:0xb28fb7dd97006ca5!8m2!3d48.8292516!4d2.3337!16s%2Fg%2F11w8k9pshb",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/sonam-tibetan-family-restaurant-paris-462780",
+    "instagram": "https://www.instagram.com/sonam_restaurant_14",
+    "reservation": null
+  },
+  "hours": "Mar-dim, midi et soir ; fermé le lundi (HappyCow, Google)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne (la fiche Uber Eats est fermée depuis 2024).Candidats cités par HappyCow : thukpa aux légumes, nouilles sautées aux légumes, pois chiches épicés ; demander sans sauce soja ni tomate et écarter l'edamame.",
+  "researched": "2026-12-04"
+}

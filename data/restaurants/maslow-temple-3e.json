@@ -1,0 +1,405 @@
+{
+  "id": "maslow-temple-3e",
+  "name": "Maslow Temple",
+  "type": "vegetarien",
+  "cuisine": [
+    "Fusion"
+  ],
+  "address": "32 rue de Picardie, 75003 Paris",
+  "postcode": "75003",
+  "city": "Paris",
+  "lat": 48.8643593,
+  "lng": 2.3636094,
+  "summary": "Petites assiettes végétariennes à partager (3 par personne conseillées), environ la moitié signalée vegan sur la carte, avec formule déjeuner en semaine et brunch le dimanche. Face au Carreau du Temple, plat du jour différent chaque midi de semaine.",
+  "tags": [
+    "réservation",
+    "brunch",
+    "ouvert le dimanche",
+    "ouvert le lundi",
+    "adapté aux groupes"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 9996,
+      "url": "https://www.google.com/maps/place/Maslow+Temple/@48.8643593,2.3636094,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66f0e1300955d:0x96a73ad981e1667!8m2!3d48.8643593!4d2.3636094!16s%2Fg%2F11x85w57_w",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "HappyCow",
+      "score": 4.5,
+      "scale": 5,
+      "count": 12,
+      "url": "https://www.happycow.net/reviews/maslow-temple-paris-457419",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://maslow-restaurants.com/etablissement/maslow-temple/",
+    "menu": "https://maslow-restaurants.com/wp-content/uploads/2025/04/TEMPLE_WEEK_FR.pdf",
+    "google_maps": "https://www.google.com/maps/place/Maslow+Temple/@48.8643593,2.3636094,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66f0e1300955d:0x96a73ad981e1667!8m2!3d48.8643593!4d2.3636094!16s%2Fg%2F11x85w57_w",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/maslow-temple-paris-457419",
+    "instagram": "https://www.instagram.com/maslow_restaurants/",
+    "reservation": "https://www.sevenrooms.com/explore/maslowtemple/reservations/create/search/?venues=maslowtemple%2Cmaslow%2Cfellowparis"
+  },
+  "hours": "Lun-sam, 12h-23h ; dim, 11h15-23h ; dernière commande 22h30 (site officiel)",
+  "menu": {
+    "source": "https://maslow-restaurants.com/wp-content/uploads/2025/04/TEMPLE_WEEK_FR.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Assiettes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "THE RAVIOLE",
+            "description": "Pâte fraîche, compotée d’oignon, bisque · 3,50 la pièce",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Pâte fraîche (œufs), bisque ; non vegan"
+          },
+          {
+            "name": "KÖFTE",
+            "description": "Croquette croustillante de lentilles vertes, menthe fraîche, green sauce au persil et olives (vegan)",
+            "price": 7,
+            "status": "check",
+            "reason": "Green sauce persil-olives : citron possible"
+          },
+          {
+            "name": "FRIED CHEESE SWEET CHILI",
+            "description": "Fromage de brebis pané, sweet chili à l'ail",
+            "price": 8,
+            "status": "no",
+            "reason": "Fromage de brebis"
+          },
+          {
+            "name": "TEMPURA DE PLEUROTE",
+            "description": "Pleurote frite, mayo citronnée (vegan)",
+            "price": 9.5,
+            "status": "adapt",
+            "reason": "Sans mayo citronnée ; pâte à tempura parfois à la fécule de maïs"
+          },
+          {
+            "name": "CARPACCIO DE BETTERAVE",
+            "description": "Carpaccio de betterave, vinaigrette sésame, pickle de betterave, cébette, gomasio (vegan, sans gluten)",
+            "price": 7,
+            "status": "check",
+            "reason": "Vinaigrette sésame : sauce soja ou citron possibles"
+          },
+          {
+            "name": "OKONOMIYAKI",
+            "description": "Omelette japonaise au chou vert frisé, smoky soy sauce, sauce gingembre & pickle d’oignon rouge",
+            "price": 9,
+            "status": "no",
+            "reason": "Omelette (œufs), sauce soja"
+          },
+          {
+            "name": "SALADE CHOUSAR",
+            "description": "Chou blanc émincé, sauce césar vegan, tomme de brebis, croûton de pain (veganisable)",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Sans tomme de brebis ; sauce césar souvent citron et moutarde"
+          },
+          {
+            "name": "FREGOLA À LA CRÈME DE COMTÉ, OEUF COULANT",
+            "description": "Petite pâte sarde, jaune d’œuf, crème de comté, beurre de sauge",
+            "price": 9,
+            "status": "no",
+            "reason": "Œuf, comté, beurre"
+          },
+          {
+            "name": "POIREAU SATÉ",
+            "description": "Poireau brulé, sauce saté coco et citron vert, cacahuètes torréfiées, coriandre (vegan, sans gluten)",
+            "price": 9,
+            "status": "no",
+            "reason": "Sauce saté (arachide), citron vert"
+          },
+          {
+            "name": "PITHIVIERS, JUS RÉDUIT",
+            "description": "Tourte feuilletée, farce aux shitake et champignon de Paris, jus de légumes réduit",
+            "price": 13,
+            "status": "no",
+            "reason": "Non signalé vegan (pâte feuilletée)"
+          },
+          {
+            "name": "PATATE DOUCE MOQUECA",
+            "description": "Patate douce rôtie au thym, sauce moqueca coco et piquillos, pâte de citron, huile de coriandre (vegan, sans gluten)",
+            "price": 9,
+            "status": "no",
+            "reason": "Sauce aux piquillos (poivron), pâte de citron"
+          },
+          {
+            "name": "BUTTERNUT FOURME D'AMBERT",
+            "description": "Butternut rôti à l'huile d'olive, mousse de fourme d'Ambert, croûtons",
+            "price": 9,
+            "status": "no",
+            "reason": "Fourme d'Ambert (fromage)"
+          }
+        ]
+      },
+      {
+        "name": "Maslow Dej’ (midi en semaine)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "KARAAGE DE PLEUROTE",
+            "description": "Tempura de pleurote, mayo citronnée, shirashi de betterave, sauce shibuya, riz (vegan)",
+            "price": 16,
+            "status": "adapt",
+            "reason": "Sans mayo citronnée ; sauce shibuya à vérifier (soja probable)"
+          },
+          {
+            "name": "BIG SALAD CHOUSAR",
+            "description": "Chou blanc émincé, œufs parfaits, sauce césar vegan, tomme de brebis, croûtons de pain (veganisable)",
+            "price": 16,
+            "status": "adapt",
+            "reason": "Sans œufs ni tomme ; sauce césar souvent citron et moutarde"
+          },
+          {
+            "name": "PLAT DU JOUR",
+            "description": "Consultez notre semainier",
+            "price": 16,
+            "status": "check",
+            "reason": "Selon le jour (voir le semainier ci-dessous)"
+          }
+        ]
+      },
+      {
+        "name": "Plats du jour (weekly special, PDF du 02/11/2026)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "MONDAY : GRILLED CHEESE & THE NOT BORING SALAD",
+            "description": "Brioche toastée, tomme fumée & comté, compotée d’oignons, salade de chou rouge, carotte & pomme",
+            "price": 16,
+            "status": "no",
+            "reason": "Brioche, tomme et comté"
+          },
+          {
+            "name": "TUESDAY : GNOCCHIS TRUFFE",
+            "description": "Gnocchis de pomme de terre, champignons poêlés au tamari, crème de champignons à la truffe, tomme du Béarn",
+            "price": 16,
+            "status": "no",
+            "reason": "Tomme du Béarn, tamari (soja)"
+          },
+          {
+            "name": "WEDNESDAY : PORTOBELLO EN PERSILLADE, SAUCE POIVRE & RIZ",
+            "description": "Portobello rôti en persillade, sauce poivre vert & cognac, riz de Camargue",
+            "price": 16,
+            "status": "check",
+            "reason": "Non étiqueté ; sauce poivre souvent à la crème ou au beurre"
+          },
+          {
+            "name": "THURSDAY : SAUSAGE ROLL & POMMES PAILLE",
+            "description": "Feuilleté croustillant, nduja de tomates séchées spicy, pommes paille, sauce creamy, laitue, vinaigrette échalote",
+            "price": 16,
+            "status": "no",
+            "reason": "Nduja de tomates séchées"
+          },
+          {
+            "name": "FRIDAY : TACOS & RIZ ÉPICES MACHA",
+            "description": "Tacos de sarrasin, haricots rouges & morbier, mayo chipotle, riz aux épices macha",
+            "price": 16,
+            "status": "no",
+            "reason": "Morbier (fromage), mayo chipotle"
+          }
+        ]
+      },
+      {
+        "name": "Formule Maslow Dej’",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Maslow Dej’ (plat + chou ou sorbet + café)",
+            "description": "Uniquement disponible jusqu’à 14h30 en semaine (hors jours fériés)",
+            "price": 19,
+            "status": "adapt",
+            "reason": "Chou non vegan, sorbet non précisé ; plat : karaage sans mayo"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "PARIS - BEYROUTH",
+            "description": "Choux, crème sésame, craquelin sésame, pralin, fleur d’oranger",
+            "price": 9,
+            "status": "no",
+            "reason": "Pâte à choux (œufs, beurre) ; non vegan"
+          },
+          {
+            "name": "CRÈME MONT WHITE",
+            "description": "Crème caramel à la fleur de sel, noix de coco râpée, langue de chat (vegan sur la carte semaine)",
+            "price": 8,
+            "status": "check",
+            "reason": "Lait végétal et liant non précisés (soja, avoine, maïzena ?)"
+          },
+          {
+            "name": "CHOCO ZAATAR",
+            "description": "Tarte cacao, pralin de courge et zaatar, crémeux choco (vegan)",
+            "price": 10,
+            "status": "check",
+            "reason": "Pâte et crémeux : poudre d'amande ou lait végétal non précisés"
+          },
+          {
+            "name": "UNE FEUILLE",
+            "description": "Pâte filo caramélisée, crème vanille fumée, caramel citron noir, oxalis",
+            "price": 9,
+            "status": "no",
+            "reason": "Citron noir ; non signalé vegan"
+          },
+          {
+            "name": "CITRON GIVRÉ",
+            "description": "Sorbet citron, coco torréfiée, estragon (vegan, sans gluten)",
+            "price": 7,
+            "status": "no",
+            "reason": "Sorbet citron"
+          }
+        ]
+      },
+      {
+        "name": "Brunch (PDF brunch, prix à la formule)",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "BRUNCH 1 (3 assiettes sucrées ou salées + boisson chaude)",
+            "description": null,
+            "price": 29,
+            "status": "check",
+            "reason": "Boissons au lait d'avoine par défaut : demander café ou thé sans lait"
+          },
+          {
+            "name": "BRUNCH 2 (3 assiettes + 1 boisson chaude + spritz ou Saint-Germain spritz)",
+            "description": null,
+            "price": 35,
+            "status": "check",
+            "reason": "Boissons au lait d'avoine par défaut : demander café ou thé sans lait"
+          },
+          {
+            "name": "CRÊPE MILLE-TROUS",
+            "description": "Crêpes mille-trous, crème de coco, sirop de pandan, graine de courge torréfiée (vegan)",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "PARIS - BEYROUTH",
+            "description": "Choux, crème sésame, craquelin sésame, pralin, fleur d’oranger",
+            "price": null,
+            "status": "no",
+            "reason": "Pâte à choux (œufs, beurre) ; non vegan"
+          },
+          {
+            "name": "CRÈME MONT WHITE",
+            "description": "Crème caramel à la fleur de sel, noix de coco râpée, langue de chat (vegan sur la carte semaine)",
+            "price": null,
+            "status": "check",
+            "reason": "Lait végétal et liant non précisés (soja, avoine, maïzena ?)"
+          },
+          {
+            "name": "CHOCO ZAATAR",
+            "description": "Tarte cacao, pralin de courge et zaatar, crémeux choco (vegan)",
+            "price": null,
+            "status": "check",
+            "reason": "Pâte et crémeux : poudre d'amande ou lait végétal non précisés"
+          },
+          {
+            "name": "CITRON GIVRÉ",
+            "description": "Sorbet citron, coco torréfiée, estragon (vegan, sans gluten)",
+            "price": null,
+            "status": "no",
+            "reason": "Sorbet citron"
+          },
+          {
+            "name": "SPICY EGG SANDO",
+            "description": "Pain brioché japonais, oeuf mimosa, pousse d’épinard, pickle, mayo vegan chipotle, ciboulette",
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, pain brioché"
+          },
+          {
+            "name": "ŒUF À LA COQUE & CAVIAR D'ALGUE",
+            "description": "Oeuf à la coque, mouillette briochée beurrée, crème battue, caviar d'algue",
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, beurre, crème"
+          },
+          {
+            "name": "PATATE DOUCE MOQUECA",
+            "description": "Patate douce rôtie au thym, sauce moqueca coco et piquillos, pâte de citron, huile de coriandre (vegan)",
+            "price": null,
+            "status": "no",
+            "reason": "Sauce aux piquillos (poivron), pâte de citron"
+          },
+          {
+            "name": "POTATOES CHURROS DELUXE",
+            "description": "Churros de pomme de terre, sauce Kreamy deluxe, tomme du Béarn",
+            "price": null,
+            "status": "no",
+            "reason": "Tomme du Béarn (fromage)"
+          },
+          {
+            "name": "OKONOMIYAKI",
+            "description": "Omelette japonaise au chou frisé, smoky soy sauce, sauce gingembre, pickle d’oignon rouge",
+            "price": null,
+            "status": "no",
+            "reason": "Omelette (œufs), sauce soja"
+          },
+          {
+            "name": "POIREAU SATÉ",
+            "description": "Poireau brulé, sauce saté coco et citron vert, cacahuètes torréfiées, coriandre (vegan)",
+            "price": null,
+            "status": "no",
+            "reason": "Sauce saté (arachide), citron vert"
+          },
+          {
+            "name": "CARPACCIO DE BETTERAVE",
+            "description": "Carpaccio de betterave, vinaigrette sésame, pickle de betterave, cébette, gomasio (vegan)",
+            "price": null,
+            "status": "check",
+            "reason": "Vinaigrette sésame : sauce soja ou citron possibles"
+          },
+          {
+            "name": "SALADE CHOUSAR",
+            "description": "Chou blanc émincé, sauce césar vegan, tomme de brebis, croûton de pain (veganisable)",
+            "price": null,
+            "status": "adapt",
+            "reason": "Sans tomme de brebis ; sauce césar souvent citron et moutarde"
+          },
+          {
+            "name": "FREGOLA À LA CRÈME DE COMTÉ, OEUF COULANT",
+            "description": "Petite pâte sarde, jaune d’œuf, crème de comté, beurre de sauge",
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, comté, beurre"
+          },
+          {
+            "name": "FRESH CHEESE AND TOMATO",
+            "description": "Fromage frais de brebis, confiture de tomate, chipotle",
+            "price": null,
+            "status": "no",
+            "reason": "Fromage de brebis, confiture de tomate"
+          },
+          {
+            "name": "KÖFTE",
+            "description": "Lentilles vertes, menthe fraîche, chapelure panko, green sauce persil et olives (vegan)",
+            "price": null,
+            "status": "check",
+            "reason": "Green sauce persil-olives : citron possible"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat sûr sans demande. 4 plats adaptables : tempura de pleurote et karaage du midi sans mayo citronnée (sauce shibuya à vérifier), salade Chousar et Big Salad Chousar sans tomme ni œufs (sauce césar souvent citron et moutarde). 2 assiettes vegan à vérifier : köfte et carpaccio de betterave. Crêpe mille-trous conforme au brunch ; boissons chaudes au lait d'avoine par défaut.",
+  "researched": "2026-12-04"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "magic-potions-18e",
+  "name": "Magic Potions",
+  "type": "vegetarien",
+  "cuisine": ["Cantine healthy"],
+  "address": "2 bis rue Androuet, 75018 Paris",
+  "postcode": "75018",
+  "city": "Paris",
+  "lat": 48.885615,
+  "lng": 2.338633,
+  "summary": "Café et bar à jus bio et végétarien du concept store Alley : soupes et currys de saison, dahl, jus pressés et lattes au lait végétal. Les pâtisseries ne sont pas toujours vegan.",
+  "tags": ["terrasse", "à emporter", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 4.2, "scale": 5, "count": 179, "url": "https://www.google.com/maps/search/Magic+Potions+rue+Androuet+Paris", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 4, "scale": 5, "count": 13, "url": "https://www.happycow.net/reviews/magic-potions-paris-418015", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://alley.paris/",
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Magic+Potions+rue+Androuet+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/magic-potions-paris-418015",
+    "instagram": "https://www.instagram.com/alley_magic_potions/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 10h-18h, sam-dim 10h-20h (HappyCow)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne (ni site, ni plateforme de livraison). Le dahl au riz et les soupes de saison sont les candidats : demander la composition du jour (citron, tomate, lait végétal) avant de commander.",
+  "researched": "2026-12-04"
+}

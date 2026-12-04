@@ -1,0 +1,693 @@
+{
+  "id": "nagerkovil-arya-bhavan-notre-dame-5e",
+  "name": "Nagerkovil Arya Bhavan (Notre-Dame)",
+  "type": "vegetarien",
+  "cuisine": [
+    "Indienne"
+  ],
+  "address": "25 rue Galande, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": 48.851057,
+  "lng": 2.3476999,
+  "summary": "Restaurant indien du Sud 100 % végétarien (dosas, idlis, thalis, currys), plats vegan sur demande ; les avis jugent l'étiquetage vegan peu fiable. Fiche Google au nom de Samko Arya Bhavan Notre Dame.",
+  "tags": [
+    "ouvert le dimanche"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.1,
+      "scale": 5,
+      "count": 166,
+      "url": "https://www.google.com/maps/place/Samko+Arya+Bhavan+Notre+Dame,+Paris+-+South+Indian+Pure+Vegetarian+Restaurant/@48.851057,2.3476999,17z/data=!3m1!4b1!4m6!3m5!1s0x47e671141eafecdf:0x9ffff800822f62a4!8m2!3d48.851057!4d2.3476999!16s%2Fg%2F11w8205670",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://skaryabhavan.com/",
+    "menu": "https://www.ubereats.com/fr/store/arya-bhavan-louvre/2aSh7UaxVfm-AejlFwT5vQ",
+    "google_maps": "https://www.google.com/maps/place/Samko+Arya+Bhavan+Notre+Dame,+Paris+-+South+Indian+Pure+Vegetarian+Restaurant/@48.851057,2.3476999,17z/data=!3m1!4b1!4m6!3m5!1s0x47e671141eafecdf:0x9ffff800822f62a4!8m2!3d48.851057!4d2.3476999!16s%2Fg%2F11w8205670",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/nagerkovil-arya-bhavan-paris-454629",
+    "instagram": "https://instagram.com/arya.bhavan.fr",
+    "reservation": null
+  },
+  "hours": "Mar-dim, 12h-22h ; fermé le lundi (Spinach)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/arya-bhavan-louvre/2aSh7UaxVfm-AejlFwT5vQ",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées / Starters",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Medhu vada",
+            "description": "2 crispy lentil doughnut served with chutney sambar.",
+            "price": 7.5,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutney (tomate, moutarde fréquents)"
+          },
+          {
+            "name": "Curd vada",
+            "description": "Lentil doughnut immersed in yoghurt and garnished with carrots, coriander, chilli powder and crispy sprinkles, 2 nos.",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Rasa vada",
+            "description": "Deep fried lentil doughnuts immersed in mild spicy south indian soup, 2 nos.",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Rasam : tomate (recette classique)"
+          },
+          {
+            "name": "Sambar vada",
+            "description": "Deep fried lentil doughnut immersed in a delicious lentil sambar and garnished with onions and coriander.",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Sambar : tomate et graines de moutarde fréquentes"
+          },
+          {
+            "name": "Veg Rolls",
+            "description": "Rouleaux végétariens garnis de légumes, servis en entrée.",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Farce et pâte non détaillées"
+          },
+          {
+            "name": "Gobi 65",
+            "description": "Beignets de chou-fleur mariné aux épices",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Gobi 65 : fécule de maïs dans la pâte (recette classique)"
+          },
+          {
+            "name": "Paneer 65",
+            "description": "Beignets de panneer (fromage frais indien) mariné aux épices",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Samosa",
+            "description": "Chausson triangulaire croustillant farci de légumes aux épices.",
+            "price": 5,
+            "status": "check",
+            "reason": "Pâte parfois au ghee ; farce parfois au citron"
+          }
+        ]
+      },
+      {
+        "name": "Dosas",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Plain dosa",
+            "description": "Crêpe fine et croustillante de riz et de lentilles, servie avec du sambar et 3 variétés de chutney.",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutneys (tomate, moutarde) ; demander sans ghee"
+          },
+          {
+            "name": "Masala dosa",
+            "description": "Crêpe de riz farcie d'un masala de pommes de terre, servie avec du sambar et 3 variétés de chutney.",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Masala de pommes de terre : graines de moutarde (recette classique)"
+          },
+          {
+            "name": "Cheese dosa",
+            "description": "Crêpe fine de riz et de lentilles garnie de fromage cheddar râpé, servie avec 3 chutney.",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Cheddar"
+          },
+          {
+            "name": "Cheese masala dosa",
+            "description": "Crêpe fine de riz et de lentilles garnie de fromage cheddar râpé, de pommes de terre, oignons et d'épices. Servi avec 3 chutney.",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Cheddar"
+          },
+          {
+            "name": "Ghee roast",
+            "description": "Crêpe fine et longue de riz et de lentilles arrosée de ghee, servie avec du sambar..",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Ghee"
+          },
+          {
+            "name": "Ghee roast masala",
+            "description": "Crêpe fine et longue de riz et de lentilles arrosée de ghee, farcie de pommes de terre épicées.",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Ghee"
+          },
+          {
+            "name": "Paper roast",
+            "description": "Crêpe de riz et de lentilles très fine et croustillante, servie avec du sambar et 3 types de chutney.",
+            "price": 11.5,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutneys (tomate, moutarde) ; demander sans ghee"
+          },
+          {
+            "name": "Paper roast masala",
+            "description": "Crêpe de riz et de lentilles très fine et croustillante, farcie de pommes de terre épicées, servie avec du sambar.",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Masala de pommes de terre : graines de moutarde (recette classique)"
+          },
+          {
+            "name": "Onion dosa",
+            "description": "Crêpe fine et croustillante de riz et de lentilles parsemée d'oignons, servie avec du sambar et chutney.",
+            "price": 11,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutneys (tomate, moutarde) ; demander sans ghee"
+          },
+          {
+            "name": "Onion masala dosa",
+            "description": "Crêpe fine et croustillante de riz et de lentilles garnie d'oignons et de masala de pommes de terre.",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Masala de pommes de terre : graines de moutarde (recette classique)"
+          },
+          {
+            "name": "Rava dosa",
+            "description": "Crêpe fine et croustillante à la semoule et au riz, légèrement épicée et garnie.",
+            "price": 11,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutneys (tomate, moutarde) ; demander sans ghee"
+          },
+          {
+            "name": "Onion rava dosa",
+            "description": "Crêpe fine de semoule et de riz parsemée d'oignons, servie avec accompagnements.",
+            "price": 11.5,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutneys (tomate, moutarde) ; demander sans ghee"
+          },
+          {
+            "name": "Chappathi",
+            "description": "Pain fin à base de farine de blé complet, servi avec une purée de pommes de terre et du curry (2 pièces).",
+            "price": 7.5,
+            "status": "adapt",
+            "reason": "Sans masala de pommes de terre ni curry ; chapati parfois au ghee"
+          },
+          {
+            "name": "Poori",
+            "description": "Pain de blé complet frit et gonflé, servi avec un masala de pommes de terre et du curry (2 pièces).",
+            "price": 8.5,
+            "status": "adapt",
+            "reason": "Sans masala de pommes de terre ni curry ; huile de friture à vérifier"
+          },
+          {
+            "name": "Parotta",
+            "description": "Pain feuilleté et moelleux du Sud de l'Inde, servi avec un masala de pommes de terre et du curry (2 pièces).",
+            "price": 7.5,
+            "status": "adapt",
+            "reason": "Sans masala ni curry ; pâte souvent au ghee ou au lait"
+          },
+          {
+            "name": "Idly",
+            "description": "Galettes de riz et de lentilles cuites à la vapeur (2 pièces), servies avec une variété de chutneys et du sambar.",
+            "price": 8.5,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutneys (tomate, moutarde fréquents)"
+          },
+          {
+            "name": "Mini ghee sambar idly",
+            "description": "14 mini idlies plongées dans une délicieuse sauce aux lentilles du Sud de l'Inde (sambar) et garnies de ghee.",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Ghee, sambar"
+          },
+          {
+            "name": "Idly vada sambar",
+            "description": "Galette de riz cuite à la vapeur et beignet de lentilles en forme de donut, servis avec du sambar.",
+            "price": 7.5,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutney (tomate, moutarde fréquents)"
+          },
+          {
+            "name": "Rava masala dosa",
+            "description": "Crêpe fine et croustillante de semoule et de riz farcie d'un masala de pommes de terre.",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Masala de pommes de terre : graines de moutarde (recette classique)"
+          },
+          {
+            "name": "Onion rava masala dosa",
+            "description": "Crêpe de semoule et de riz garnie d'une crème de pommes de terre écrasées et parsemée d'oignons.",
+            "price": 13,
+            "status": "no",
+            "reason": "Masala de pommes de terre : graines de moutarde (recette classique)"
+          },
+          {
+            "name": "Dry fruit rava masala dosa",
+            "description": "Thin crepe from semolina and rice, garnished with dry nuts and raisins and filled with mashed potatoes and onions.",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Masala (moutarde) ; fruits secs non précisés (amande ?)"
+          },
+          {
+            "name": "Milagaipodi dosa",
+            "description": "Crêpe de riz et de lentilles enrobée d'un mélange d'épices sèches moulues (poudre de piment).",
+            "price": 10.5,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutneys (tomate, moutarde) ; demander sans ghee"
+          },
+          {
+            "name": "Milagaipodi masala dosa",
+            "description": "Crêpe de riz et de lentilles garnie de pommes de terre, d'oignons et d'un mélange d'épices moulues.",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Masala de pommes de terre : graines de moutarde (recette classique)"
+          },
+          {
+            "name": "Kara dosa",
+            "description": "Crêpe de riz épicée farcie d'épices, d'oignons et de pommes de terre, servie avec du sambar.",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Chutney kara (tomate fréquente), masala de pommes de terre"
+          },
+          {
+            "name": "Ghee rava dosa",
+            "description": "Crêpe fine et croustillante de semoule et de riz, parsemée de ghee et légèrement épicée.",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Ghee"
+          },
+          {
+            "name": "Ghee onion rava dosa",
+            "description": "Thin and crispy crepe from semolina and rice sprinkled with ghee and mildly spiced, garnished and stuffed with onions.",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Ghee"
+          },
+          {
+            "name": "Ghee rava masala dosa",
+            "description": "Crêpe fine et croustillante de semoule et de riz parsemée de ghee et d'oignons, légèrement épicée.",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Ghee"
+          },
+          {
+            "name": "Ghee onion rava masala dosa",
+            "description": "Crêpe fine et croustillante de semoule et de riz parfumée au ghee et farcie de masala.",
+            "price": 13,
+            "status": "no",
+            "reason": "Ghee"
+          },
+          {
+            "name": "Paneer dosa",
+            "description": "Fine crêpe de riz et de lentilles croustillante, fourrée de paneer (fromage indien).",
+            "price": 14,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          }
+        ]
+      },
+      {
+        "name": "Plats de riz",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Mini meals",
+            "description": "Assortiment comprenant du riz au sambar, du riz au yaourt (curd rice), un riz spécial, un poriyal (légumes sautés), un appalam et des pickles.",
+            "price": 14,
+            "status": "no",
+            "reason": "Riz au yaourt (curd rice), sambar"
+          },
+          {
+            "name": "Bisibelabath",
+            "description": "Riz traditionnel cuit avec des lentilles et un mélange de légumes épicés.",
+            "price": 9,
+            "status": "no",
+            "reason": "Bisi bele bath : tamarin, tomate, ghee et moutarde fréquents"
+          },
+          {
+            "name": "Paneer biryani",
+            "description": "Riz basmati parfumé cuit avec des dés de paneer frais et des épices indiennes.",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Plain basmathi rice",
+            "description": "Riz basmati nature cuit à la vapeur.",
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Vegetable pulao",
+            "description": "Riz basmati léger et parfumé cuit avec des légumes et des épices douces indiennes.",
+            "price": 14,
+            "status": "check",
+            "reason": "Riz souvent cuit au ghee : demander à l'huile ; légumes non précisés"
+          },
+          {
+            "name": "Paneer pulao",
+            "description": "Riz basmati léger sauté avec du fromage paneer frais et des épices douces.",
+            "price": 16,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Mushroom pulao",
+            "description": "Riz basmati léger sauté avec des champignons frais et des épices douces.",
+            "price": 13.5,
+            "status": "check",
+            "reason": "Riz souvent cuit au ghee : demander à l'huile"
+          },
+          {
+            "name": "Jeera pulao",
+            "description": "Riz basmati léger sauté au beurre avec des graines de cumin frites et des épices douces.",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Vegetable biryani",
+            "description": "Riz basmati cuit à l'étouffée avec un mélange de légumes et d'épices indiennes traditionnelles.",
+            "price": 14,
+            "status": "check",
+            "reason": "Biryani : yaourt, tomate ou ghee fréquents"
+          },
+          {
+            "name": "Mushroom biryani",
+            "description": "Riz basmati cuit avec des champignons frais du jardin et des épices indiennes.",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Biryani : yaourt, tomate ou ghee fréquents"
+          },
+          {
+            "name": "North indian thali",
+            "description": "Assortiment complet : chappathi doux, salade de dhal, veg pulao, 3 types de plats du nord de l'Inde, raïtha, Papad et pickles.",
+            "price": 17,
+            "status": "no",
+            "reason": "Raïta (yaourt), plats en sauce"
+          },
+          {
+            "name": "Special rice of the day",
+            "description": "Riz du jour au choix : riz à la tomate, riz au citron, riz au tamarin, riz à la noix de coco ou riz aux légumes.",
+            "price": 7,
+            "status": "check",
+            "reason": "Selon le jour : riz tomate ou citron exclus, coco ou tamarin à vérifier"
+          },
+          {
+            "name": "Saravanaa special meals",
+            "description": "Repas complet spécial comprenant poori doux, chappathi, riz d'accompagnement, sambar, rasam, kuzhambu spécial...",
+            "price": 16,
+            "status": "no",
+            "reason": "Curd, raïta, sambar"
+          },
+          {
+            "name": "Peas pulao",
+            "description": "Riz basmati léger sauté avec des petits pois verts et des épices indiennes douces.",
+            "price": 13,
+            "status": "check",
+            "reason": "Riz souvent cuit au ghee : demander à l'huile"
+          },
+          {
+            "name": "Cashew pulao",
+            "description": "Riz basmati léger sauté avec des noix de cajou frites dorées.",
+            "price": 14,
+            "status": "check",
+            "reason": "Riz souvent cuit au ghee : demander à l'huile"
+          }
+        ]
+      },
+      {
+        "name": "Spécialités indo-chinoises",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Vegetable fried rice",
+            "description": "Riz sauté léger mélangé avec des légumes émincés.",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Riz ou nouilles indo-chinois : sauce soja (recette classique)"
+          },
+          {
+            "name": "Paneer fried rice",
+            "description": "Riz sauté léger avec des oignons, du poivron et des dés de paneer.",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Paneer, poivron"
+          },
+          {
+            "name": "Mushroom fried rice",
+            "description": "Riz sauté léger avec des oignons, des poivrons et des champignons.",
+            "price": 14,
+            "status": "no",
+            "reason": "Poivron ; sauce soja probable"
+          },
+          {
+            "name": "Szechwan fried rice",
+            "description": "Riz sauté avec des légumes émincés et une sauce piquante de Sichuan.",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Sauce Szechwan : soja et tomate fréquents"
+          },
+          {
+            "name": "Vegetable noodles",
+            "description": "Nouilles sautées à la vapeur avec des légumes émincés.",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Riz ou nouilles indo-chinois : sauce soja (recette classique)"
+          },
+          {
+            "name": "Mushroom noodles",
+            "description": "Nouilles sautées à la vapeur avec des oignons, du poivron et des champignons.",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poivron ; sauce soja probable"
+          },
+          {
+            "name": "Hakka noodles",
+            "description": "Nouilles mélangées à des dés de paneer, saveurs indo-chinoises.",
+            "price": 13,
+            "status": "no",
+            "reason": "Paneer ; sauce au poivron rouge"
+          },
+          {
+            "name": "Paneer Noodles",
+            "description": "Nouilles mélangées à des dés de paneer, saveurs indo-chinoises.",
+            "price": 15,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          }
+        ]
+      },
+      {
+        "name": "Curries",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Vegetable khorma",
+            "description": "Légumes mijotés et hachés cuits dans une pâte d'oignons et d'épices indiennes.",
+            "price": 16.5,
+            "status": "check",
+            "reason": "Korma : crème, yaourt ou amande fréquents"
+          },
+          {
+            "name": "Dal butter fry",
+            "description": "Lentilles jaunes (green gram dal) cuites avec des oignons et des tomates sautés au beurre.",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Beurre, tomates"
+          },
+          {
+            "name": "Paneer butter masala",
+            "description": "Fromage paneer cuit dans une sauce riche et onctueuse au beurre.",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Paneer, beurre"
+          },
+          {
+            "name": "Channa masala",
+            "description": "Pois chiches cuits dans une pâte d'oignons avec des épices du nord de l'Inde.",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Chana masala : tomate (recette classique)"
+          },
+          {
+            "name": "Gobi masala",
+            "description": "Chou-fleur cuit à la vapeur avec une pâte d'oignons et des épices du nord de l'Inde.",
+            "price": 16.5,
+            "status": "check",
+            "reason": "Curry nord-indien : tomate, crème ou ghee fréquents"
+          },
+          {
+            "name": "Aloo gobi",
+            "description": "Chou-fleur et pommes de terre cuits à la vapeur dans une sauce aux oignons et épices.",
+            "price": 16.5,
+            "status": "check",
+            "reason": "Curry nord-indien : tomate, crème ou ghee fréquents"
+          },
+          {
+            "name": "Palak paneer",
+            "description": "Fromage paneer cuit dans une purée d'épinards assaisonnée d'herbes indiennes.",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Paneer khorma",
+            "description": "Dés de fromage paneer frits mélangés avec des épices indiennes et une sauce aux oignons.",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Vegetable curry",
+            "description": "Légumes mijotés mélangés avec une pâte de noix de cajou, cuits avec des oignons.",
+            "price": 16.5,
+            "status": "check",
+            "reason": "Tomate ou crème possibles (pâte de cajou autorisée)"
+          },
+          {
+            "name": "Mutter paneer",
+            "description": "Petits pois et fromage paneer cuits dans une sauce aux oignons et épices du nord de l'Inde.",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Paneer jal frieze",
+            "description": "Juliennes of onions, capsicum, tomatoes and green chillies tossed with cottage cheese.",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Paneer, poivron, tomates"
+          },
+          {
+            "name": "Gobi Manchurian",
+            "description": "Beignets de chou-fleur sautés aux petits légumes et nappés de sauce asiatique épicée.",
+            "price": 15,
+            "status": "no",
+            "reason": "Sauce manchurian : soja et maïzena (recette classique)"
+          },
+          {
+            "name": "Baingan masala",
+            "description": "Morceaux d'aubergine sautés avec des légumes et des herbes indiennes.",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Paneer manchurian",
+            "description": "Beignets de fromage paneer sautés avec des légumes croquants et une sauce parfumée.",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Chilly paneer",
+            "description": "Dés de paneer frits sautés avec des oignons, des piments verts et une sauce piquante au piment.",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Kadai paneer",
+            "description": "Cottage cheese, onions, tomatoes and capsicum cooked with indian spices and chilly flakes.",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Paneer, tomates, poivron"
+          },
+          {
+            "name": "Vegetable butter masala",
+            "description": "Légumes cuits à la vapeur dans une sauce riche et onctueuse au beurre.",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Sauce au beurre"
+          },
+          {
+            "name": "Aloo fry",
+            "description": "Pommes de terre frites et sautées avec des oignons, des tomates et un mélange d'épices indiennes.",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Aloo pepper fry",
+            "description": "Pommes de terre sautées avec des oignons et du poivre noir concassé.",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Graines de moutarde et ghee fréquents dans le tempérage"
+          },
+          {
+            "name": "Plain palak",
+            "description": "Purée d'épinards cuite dans une sauce aux oignons et épices indiennes.",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Épinards souvent finis à la crème ou au beurre"
+          }
+        ]
+      },
+      {
+        "name": "Naan au tandoor",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Plain naan",
+            "description": "Pain naan nature cuit au four tandoor en argile, moelleux et légèrement doré.",
+            "price": 6,
+            "status": "no",
+            "reason": "Naan : yaourt ou lait dans la pâte (recette classique)"
+          },
+          {
+            "name": "Butter naan",
+            "description": "Pain naan moelleux cuit au tandoor, badigeonné de beurre.",
+            "price": 6,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Cheese Naan",
+            "description": "Pain naan fourré au fromage, cuit au four tandoor.",
+            "price": 6,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Garlic Naan",
+            "description": "Pain naan à l’ail, cuit au tandoor.",
+            "price": 6,
+            "status": "no",
+            "reason": "Naan : yaourt ou lait dans la pâte (recette classique)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Gulab jamun",
+            "description": "Boulettes à base de khoa (lait concentré), frites et servies dans un sirop de sucre chaud.",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Khoa (lait)"
+          },
+          {
+            "name": "Rava kesari",
+            "description": "Semoule de blé rôtie et sucrée avec du sucre, mélangée avec des raisins secs, des noix et parfumée au safran.",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Ghee ; fruits à coque non précisés"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat sûr sans demande. 11 plats adaptables : dosas nature (plain, paper roast, onion, rava, onion rava, milagaipodi), idly, idly vada, chappathi, poori, parotta, en demandant sans ghee et sans sambar, chutneys ni masala de pommes de terre (tomate, graines de moutarde). Currys, naans et riz indo-chinois contiennent presque tous un exclu (laitage, tomate, soja, poivron). Carte lue sur l'Uber Eats de l'adresse du Louvre (même enseigne) : prix et plats à confirmer ici.",
+  "researched": "2026-12-04"
+}

@@ -1,0 +1,279 @@
+{
+  "id": "green-farmer-s-nation-11e",
+  "name": "Green Farmer's Nation",
+  "type": "vegan",
+  "cuisine": [
+    "Burgers",
+    "Street food"
+  ],
+  "address": "257 rue du Faubourg Saint-Antoine, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Fast-food 100 % végétal : burgers (steaks Beyond Meat, simili-poulet et poisson, fromages végétaux), bowls, salades et plats chauds. Troisième adresse parisienne, entre Faidherbe-Chaligny et Nation, ouverte fin octobre 2026.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 5.0,
+      "scale": 5,
+      "count": 23,
+      "url": "https://www.google.com/maps/search/Green+Farmer's+Nation+257+rue+du+Faubourg+Saint-Antoine",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://greenfarmers-vegan.com/restaurant-vegan-nation-bastille-faubourg-saint-antoine/",
+    "menu": "https://www.thefork.fr/restaurant/green-farmer-s-r756545/menu",
+    "google_maps": "https://www.google.com/maps/search/Green+Farmer's+Nation+257+rue+du+Faubourg+Saint-Antoine",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/greenfarmers_vegan/",
+    "reservation": null
+  },
+  "hours": "Tous les jours dès 11h (23h selon le site officiel, minuit selon Google)",
+  "menu": {
+    "source": "https://www.thefork.fr/restaurant/green-farmer-s-r756545/menu",
+    "source_kind": "TheFork",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Burgers",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Green hook",
+            "description": "Pain buns, galette céréales «green hook», emmental, laitue, Tomates, oignons rouges, pickles et veganaise",
+            "price": 12.9,
+            "status": "adapt",
+            "reason": "Sans tomates ni veganaise ; galette céréales et emmental vegan à vérifier"
+          },
+          {
+            "name": "Green smash",
+            "description": "Pain buns, double steak beyond meat smashé, cheddar Végétal, oignons rouges, laitue, tomates, sauce rose",
+            "price": 12.9,
+            "status": "adapt",
+            "reason": "Sans tomates ni sauce rose ; steak Beyond (citron ?) et cheddar à vérifier"
+          },
+          {
+            "name": "Green bacon",
+            "description": "Pain buns, steak “beyond meat”, bacon, cheddar, laitue, Oignons rouges, pickles, sauce bbq",
+            "price": 13.9,
+            "status": "adapt",
+            "reason": "Sans sauce BBQ (tomate) ; bacon (soja fréquent), steak, cheddar à vérifier"
+          },
+          {
+            "name": "Green smash bacon",
+            "description": "Pain buns, steak “beyond meat”, double bacon, cheddar, Laitue, oignons rouges, pickles, sauce bbq",
+            "price": 13.9,
+            "status": "adapt",
+            "reason": "Sans sauce BBQ (tomate) ; bacon (soja fréquent), steak, cheddar à vérifier"
+          },
+          {
+            "name": "Green fish",
+            "description": "Pain buns, filet de “poisson” vegan, cheddar, pickles, oignons Rouges, laitue et sauce tartare vegan",
+            "price": 13.9,
+            "status": "adapt",
+            "reason": "Sans sauce tartare (moutarde, citron) ; « poisson » vegan à vérifier (soja ?)"
+          },
+          {
+            "name": "Smash truffe",
+            "description": "Pain buns, double steak beyond meat smashé, cheddar végétal, Oignons confits, laitue, sauce truffe",
+            "price": 14.9,
+            "status": "adapt",
+            "reason": "Sans sauce truffe (véganaise) ; steak Beyond (citron ?) et cheddar à vérifier"
+          },
+          {
+            "name": "Green chicken",
+            "description": "Pain buns, “poulet pané” vegan, emmental, avocat, oignons Rouges , tomates, laitue et sauce rose épicée green farmer",
+            "price": 13.9,
+            "status": "adapt",
+            "reason": "Sans avocat, tomates ni sauce rose ; « poulet » et emmental vegan à vérifier"
+          },
+          {
+            "name": "Triple smash",
+            "description": "Pain buns, galette céréales «green hook», emmental, laitue, Tomates, oignons rouges, pickles et veganaise",
+            "price": 15.9,
+            "status": "adapt",
+            "reason": "Sans tomates ni veganaise ; description TheFork à confirmer sur place"
+          },
+          {
+            "name": "Triple smash bacon",
+            "description": "Pain buns, 3 steak beyond meat smashed , cheddar végétal, Oignons rouges, laitue, tomates et sauce relevée green farmer",
+            "price": 16.9,
+            "status": "adapt",
+            "reason": "Sans tomates ni sauce relevée ; steak Beyond (citron ?) et cheddar à vérifier"
+          },
+          {
+            "name": "Green smash cheese",
+            "description": "Pain buns, steak «beyond meat» smashé, cheddar végétal, Oignons rouges, pickles, tomates, ketchup, moutarde",
+            "price": 9.9,
+            "status": "adapt",
+            "reason": "Sans tomates, ketchup ni moutarde ; steak et cheddar à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Plats chauds",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Hot dog + frites",
+            "description": "Pain moelleux, saucisse végan XL, oignons frits, sauce ketchup/moutarde, frites fraîches maison (site officiel ; la fiche TheFork reprend par erreur le Green hook)",
+            "price": 10.9,
+            "status": "adapt",
+            "reason": "Sans ketchup ni moutarde ; saucisse vegan à vérifier (soja ?)"
+          },
+          {
+            "name": "Chili sin carne",
+            "description": "Découvrez le chili dans cette version végane accompagné de son trio de riz et son égrené façon steak haché et guacamole maison",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Chili : tomate ; guacamole (avocat)"
+          },
+          {
+            "name": "Green curry",
+            "description": "Aiguillette de «poulet» , curry vert , pois gourmand, brocolis, courgettes, trio de riz, Lait de coco, menthe fraîche et citron vert",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Curry vert : combava et citron vert ; « poulet » souvent soja"
+          },
+          {
+            "name": "Soupe de légumes",
+            "description": "Carottes, choux, poireaux, pomme de terre, céleri",
+            "price": 5.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fish’n chips",
+            "description": "Filet de “poisson pané l’anglaise” vegan et sa sauce tartare Maison vegan accompagnée de frites fraîches maison.",
+            "price": 12.9,
+            "status": "adapt",
+            "reason": "Sans sauce tartare (moutarde, citron) ; « poisson » pané à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Salades et bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade grecque",
+            "description": "Salade iceberg, concombres, tomates, poivrons, oignons rouges, féta vegan, olives grecques, origan, huile d’olive",
+            "price": 10.9,
+            "status": "adapt",
+            "reason": "Sans tomates ni poivrons ; féta vegan à vérifier"
+          },
+          {
+            "name": "Salade césar",
+            "description": "Poulet croustillant, salade romaine, tomates cerises, copeaux de parmesan, croûtons et sa sauce farmers",
+            "price": 10.9,
+            "status": "adapt",
+            "reason": "Sans tomates cerises ; sauce, « poulet » et parmesan végétal à vérifier"
+          },
+          {
+            "name": "Falafel bowl",
+            "description": "Falafel , quinoa , ananas , edamame, grenades, radis, avocat, carottes, choux rouge, oignons frits, graines de sésame",
+            "price": 12.9,
+            "status": "adapt",
+            "reason": "Sans ananas, edamame (soja) ni avocat"
+          },
+          {
+            "name": "Bowl tofu",
+            "description": "Dés de tofu croustillant, riz vinaigré, ananas, edamame, grenades, radis, avocat, carottes, choux rouge, oignons frits, graines de sésame",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Tofu et edamame (soja), ananas, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Vegan nuggets",
+            "description": "6 nuggets de «poulet» vegan «les nouveaux fermiers» avec Leurs sauce rose green farmer’s",
+            "price": 5.9,
+            "status": "adapt",
+            "reason": "Sans sauce rose ; nuggets industriels à vérifier (soja ?)"
+          },
+          {
+            "name": "Frites fraîches",
+            "description": "Cornet de frites fraiches",
+            "price": 3.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Frites de patate douce",
+            "description": null,
+            "price": 4.9,
+            "status": "check",
+            "reason": "Souvent enrobées (fécule de maïs possible)"
+          },
+          {
+            "name": "Coleslaw",
+            "description": "Carottes rapées, choux blancs, raisin et sa sauce coleslaw",
+            "price": 3.9,
+            "status": "check",
+            "reason": "Sauce coleslaw : moutarde ou citron fréquents"
+          },
+          {
+            "name": "Oignon rings",
+            "description": "Anneaux d’oignons frits et sa sauce rose green farmer’s",
+            "price": 4.9,
+            "status": "adapt",
+            "reason": "Sans sauce rose ; panure parfois à la farine de maïs"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Salade de fruits",
+            "description": "Fruits frais de saison",
+            "price": 4.9,
+            "status": "check",
+            "reason": "Fruits non précisés (agrumes, banane, ananas, kiwi fréquents)"
+          },
+          {
+            "name": "Mousse au chocolat",
+            "description": "Chocolat noir, lait de noisette, yumgo blanc, huile de coco,granola maison",
+            "price": 5,
+            "status": "no",
+            "reason": "Lait de noisette, granola (avoine)"
+          },
+          {
+            "name": "Panna cotta",
+            "description": "Crème vanille accompagné de son coulis de fruit rouge et noisette caramélisées",
+            "price": 5,
+            "status": "adapt",
+            "reason": "Sans noisettes caramélisées ; crème végétale non précisée (soja ?)"
+          },
+          {
+            "name": "Cookie vegan au chocolat",
+            "description": "Un délicieux Cookie vegan et gourmand préparé par notre chef avec ses pépites de chocolat noir",
+            "price": 3.9,
+            "status": "check",
+            "reason": "Recette non détaillée (margarine, lécithine de soja ?)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "15 plats adaptables et une soupe de légumes conforme, mais rien de sûr sans vérification : retirer tomates, avocat et sauces (rose, BBQ, tartare, véganaise : moutarde, citron ou tomate fréquents), puis demander la composition des steaks Beyond Meat (jus de citron possible), fromages et simili-viandes. Le Falafel bowl sans ananas, edamame ni avocat est l'option la plus directe. Carte lue sur la fiche TheFork du 9e (site officiel : carte identique à celle des autres adresses parisiennes), prix à confirmer.",
+  "researched": "2026-12-04"
+}

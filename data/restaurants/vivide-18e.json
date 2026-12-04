@@ -1,0 +1,46 @@
+{
+  "id": "vivide-18e",
+  "name": "Vivide",
+  "type": "vegan",
+  "cuisine": ["Gastronomique"],
+  "address": "3 rue Dancourt, 75018 Paris",
+  "postcode": "75018",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Table gastronomique 100 % végétale : un menu unique en 7 temps, au dîner seulement, qui change chaque jour selon les légumes livrés par des maraîchers d'Île-de-France.",
+  "tags": ["réservation", "gastronomique"],
+  "price_level": "€€€€",
+  "ratings": [
+    { "platform": "Google", "score": 5.0, "scale": 5, "count": 171, "url": "https://www.google.com/maps/search/Vivide+3+rue+Dancourt+75018+Paris", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 5, "scale": 5, "count": 13, "url": "https://www.happycow.net/reviews/vivide-paris-486277", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://vivide-paris.com",
+    "menu": "https://vivide-paris.com",
+    "google_maps": "https://www.google.com/maps/search/Vivide+3+rue+Dancourt+75018+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/vivide-paris-486277",
+    "instagram": "https://www.instagram.com/vivide_paris/",
+    "reservation": "https://bookings.zenchef.com/results?rid=378721&pid=1001"
+  },
+  "hours": "Mar-sam, dîner seulement (19h-23h selon HappyCow)",
+  "menu": {
+    "source": "https://vivide-paris.com",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Menu dégustation",
+        "course": "formule",
+        "items": [
+          { "name": "Menu en 7 temps", "description": "menu unique du jour, légumes de producteurs d'Île-de-France ; accords 5 verres : vins 50 €, 50/50 40 €, sans alcool 30 €", "price": 85, "status": "check", "reason": "Plats du jour non détaillés : donner les exclusions à la réservation" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Menu unique sans choix, composé chaque jour : possible seulement si la cuisine adapte. Signaler toutes les exclusions (soja, agrumes, fruits à coque, tomate, etc.) dès la réservation et les faire confirmer.",
+  "researched": "2026-12-04"
+}

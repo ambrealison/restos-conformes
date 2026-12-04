@@ -1,0 +1,360 @@
+{
+  "id": "furahaa-2e",
+  "name": "Furahaa",
+  "type": "vegan",
+  "cuisine": [
+    "Burgers",
+    "Street food"
+  ],
+  "address": "78 rue Réaumur, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": 48.8665335,
+  "lng": 2.3517586,
+  "summary": "Fast-food 100 % vegan, surtout à emporter : burgers, burritos, nuggets et frites à petits prix, équipe en partie sourde (langue des signes).",
+  "tags": [
+    "à emporter",
+    "sans gluten possible",
+    "bon rapport qualité-prix"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 1821,
+      "url": "https://www.google.com/maps/place/Furahaa+%7C+Vegan/@48.8665335,2.3517586,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66e6a5513ffff:0xf90d0d09b0b74857!8m2!3d48.8665335!4d2.3517586!16s%2Fg%2F11f5jn52x0",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.furahaa.com",
+    "menu": "https://furahaa.zelty-order.fr/restaurants/7679",
+    "google_maps": "https://www.google.com/maps/place/Furahaa+%7C+Vegan/@48.8665335,2.3517586,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66e6a5513ffff:0xf90d0d09b0b74857!8m2!3d48.8665335!4d2.3517586!16s%2Fg%2F11f5jn52x0",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/furahaa-vegan-chalet-paris-193569",
+    "instagram": "https://www.instagram.com/furahaa/",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://furahaa.zelty-order.fr/restaurants/7679",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Solo",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Furahaa Burger",
+            "description": "Bun, fissh pané végétal, fromage végétal x 1 et sauce n’mayo végétal.",
+            "price": 8.9,
+            "status": "adapt",
+            "reason": "Sans sauce n'mayo (moutarde, citron fréquents) ; fissh pané à vérifier"
+          },
+          {
+            "name": "Big Furahaa",
+            "description": "Bun, steak végétal x 2, fromage végétal x 2, cornichons, salade, oignons et sauce Américaine végétal fait maison.",
+            "price": 8.9,
+            "status": "adapt",
+            "reason": "Sans sauce américaine (moutarde, tomate ?) ; steak et fromage à vérifier"
+          },
+          {
+            "name": "Double N'Cheeseburger",
+            "description": "Bun, steak végétal x 2, fromage végétal x 2, cornichons, oignons, sauce ketchup et sauce moutarde douce.",
+            "price": 8.9,
+            "status": "adapt",
+            "reason": "Sans ketchup ni moutarde ; steak et fromage à vérifier"
+          },
+          {
+            "name": "Fu'Chick'n Burger",
+            "description": "Bun, chick'n pané végétal, x1 fromage végétal, salade, oignon et sauce sweet BBQ fait maison.",
+            "price": 8.9,
+            "status": "adapt",
+            "reason": "Sans sauce BBQ (tomate) ; chick'n pané et fromage à vérifier (soja ?)"
+          },
+          {
+            "name": "Crazy Burrito",
+            "description": "Tortilla de blé, façon merguez végétal, steak végétal, chick’n végétal, frites, fromage végétal et sauce BBQ.",
+            "price": 10.9,
+            "status": "adapt",
+            "reason": "Sans sauce BBQ (tomate) ; merguez végétale (poivron, soja ?) à vérifier"
+          },
+          {
+            "name": "Fu'Chick'n Burrito",
+            "description": "Tortilla de blé, carré de pané végétal façon \"chick'n\", oignons, tomates, salade et sauce Américaine végétal fait maison.",
+            "price": 8.9,
+            "status": "adapt",
+            "reason": "Sans tomates ni sauce américaine ; chick'n à vérifier (soja ?)"
+          },
+          {
+            "name": "Small Hamburger",
+            "description": "Bun, steak végétal x1, ketchup",
+            "price": 4.5,
+            "status": "adapt",
+            "reason": "Sans ketchup ; steak végétal à vérifier"
+          },
+          {
+            "name": "Small Grillard N’Cheese",
+            "description": "Bun façon “ jambon “ végétal, fromage végétal",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Simili jambon et fromage végétal non précisés (soja ?)"
+          },
+          {
+            "name": "Small N'Nuggets x4",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Nuggets végétaux non précisés (soja ?)"
+          }
+        ]
+      },
+      {
+        "name": "Menu (burger, accompagnement et boisson)",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu Big Furahaa",
+            "description": "Bun, steak végétal x 2, fromage végétal x 2, cornichons, salade, oignons et sauce Américaine végétal fait maison.",
+            "price": 8.9,
+            "status": "adapt",
+            "reason": "Sans sauce américaine (moutarde, tomate ?) ; steak et fromage à vérifier"
+          },
+          {
+            "name": "Menu Furahaa Burger",
+            "description": "Bun, steak végétal x 1, fromage végétal x 1, oignons, tomates, salade, cornichon et sauce américaine végétal fait maison.",
+            "price": 8.9,
+            "status": "adapt",
+            "reason": "Sans tomates ni sauce américaine ; steak et fromage à vérifier"
+          },
+          {
+            "name": "Menu Double N'Cheeseburger",
+            "description": "Bun, steak végétal x 2, fromage végétal x 2, cornichons, oignons, sauce ketchup et sauce moutarde douce.",
+            "price": 8.9,
+            "status": "adapt",
+            "reason": "Sans ketchup ni moutarde ; steak et fromage à vérifier"
+          },
+          {
+            "name": "Menu Fu'Chick'n Burger",
+            "description": "Bun, chick'n pané végétal, x1 fromage végétal, salade, oignon et sauce sweet bbq fait maison.",
+            "price": 8.9,
+            "status": "adapt",
+            "reason": "Sans sauce BBQ (tomate) ; chick'n pané et fromage à vérifier (soja ?)"
+          },
+          {
+            "name": "Menu Fu'Chick'n Burrito",
+            "description": "Tortilla de blé, carré de pané végétal façon \"chick'n\", oignons, tomates, salade et sauce Américaine végétal fait maison. (indisponible sur la carte en ligne le 04/12/2026)",
+            "price": 8.9,
+            "status": "adapt",
+            "reason": "Sans tomates ni sauce américaine ; chick'n à vérifier (soja ?)"
+          },
+          {
+            "name": "Menu Small Hamburger",
+            "description": "Bun, steak végétal x1, ketchup",
+            "price": 6.9,
+            "status": "adapt",
+            "reason": "Sans ketchup ; steak végétal à vérifier"
+          },
+          {
+            "name": "Menu Small Grillard N’Cheese",
+            "description": "Bun façon “ jambon “ végétal, fromage végétal",
+            "price": 6.9,
+            "status": "check",
+            "reason": "Simili jambon et fromage végétal non précisés (soja ?)"
+          },
+          {
+            "name": "Menu Small N'Nuggets x4",
+            "description": null,
+            "price": 6.9,
+            "status": "check",
+            "reason": "Nuggets végétaux non précisés (soja ?)"
+          }
+        ]
+      },
+      {
+        "name": "Gluten Free",
+        "course": "plat",
+        "items": [
+          {
+            "name": "GF Menu Furahaa Buger",
+            "description": "Bun gluten free, steak végétal x 1, fromage végétal x 1, oignons, tomates, salade, cornichon et sauce américaine végétal fait maison.",
+            "price": 11.4,
+            "status": "adapt",
+            "reason": "Sans tomates ni sauce américaine ; pain sans gluten (maïs ?), steak à vérifier"
+          },
+          {
+            "name": "GF Menu Big Furahaa",
+            "description": "Bun gluten free, steak végétal x 2, fromage végétal x 2, cornichons, salade, oignons et sauce Américaine végétal fait maison.",
+            "price": 11.4,
+            "status": "adapt",
+            "reason": "Sans sauce américaine ; pain sans gluten (maïs ?), steak et fromage à vérifier"
+          },
+          {
+            "name": "GF Menu Double N'Cheeseburger",
+            "description": "Bun gluten free, steak végétal x 2, fromage végétal x 2, cornichons, oignons, sauce ketchup et sauce moutarde douce.",
+            "price": 11.4,
+            "status": "adapt",
+            "reason": "Sans ketchup ni moutarde ; pain sans gluten (maïs ?), steak à vérifier"
+          },
+          {
+            "name": "GF Menu Fu'Chick'n Burrito",
+            "description": "Tortilla gluten free, carré de pané végétal façon \"chick'n\", oignons, tomates, salade et sauce Américaine végétal fait maison. (indisponible sur la carte en ligne le 04/12/2026)",
+            "price": 11.4,
+            "status": "adapt",
+            "reason": "Tortilla sans gluten souvent au maïs ; sans tomates ni sauce"
+          },
+          {
+            "name": "GF Menu Small Hamburger",
+            "description": "Bun gluten free, steak végétal x1, ketchup",
+            "price": 9.4,
+            "status": "adapt",
+            "reason": "Sans ketchup ; pain sans gluten (maïs ?), steak à vérifier"
+          },
+          {
+            "name": "GF Small Hamburger",
+            "description": "Bun gluten free, steak végétal x1, ketchup, cornichon",
+            "price": 7,
+            "status": "adapt",
+            "reason": "Sans ketchup ; pain sans gluten (maïs ?), steak à vérifier"
+          },
+          {
+            "name": "GF Furahaa Burger",
+            "description": "Bun gluten free, steak végétal x 1, fromage végétal x 1, oignons, tomates, salade, cornichon et sauce américaine végétal fait maison",
+            "price": 11.4,
+            "status": "adapt",
+            "reason": "Sans tomates ni sauce américaine ; pain sans gluten (maïs ?), steak à vérifier"
+          },
+          {
+            "name": "GF Big Furahaa",
+            "description": "Bun gluten free, steak végétal x 2, fromage végétal x 2, cornichons, salade, oignons et sauce Américaine végétal fait maison.",
+            "price": 11.4,
+            "status": "adapt",
+            "reason": "Sans sauce américaine ; pain sans gluten (maïs ?), steak et fromage à vérifier"
+          },
+          {
+            "name": "GF Double N'Cheeseburger",
+            "description": "Bun gluten free, steak végétal x 2, fromage végétal x 2, cornichons, salade, oignons et sauce Américaine végétal fait maison.",
+            "price": 11.4,
+            "status": "adapt",
+            "reason": "Sans sauce américaine ; pain sans gluten (maïs ?), steak et fromage à vérifier"
+          },
+          {
+            "name": "GF Fu'Chick'n Burrito",
+            "description": "Tortilla gluten free, carré de pané végétal façon \"chick'n\", oignons, tomates, salade et sauce Américaine végétal fait maison. (indisponible sur la carte en ligne le 04/12/2026)",
+            "price": 11.4,
+            "status": "adapt",
+            "reason": "Tortilla sans gluten souvent au maïs ; sans tomates ni sauce"
+          }
+        ]
+      },
+      {
+        "name": "Breakfast",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Fu’Muffin",
+            "description": "Bun, steak végétal x1, Façon \"oeuf\" végétal, fromage végétal, x2 bacon végétal.",
+            "price": 9.9,
+            "status": "check",
+            "reason": "Œuf et bacon végétaux non précisés (soja fréquent)"
+          },
+          {
+            "name": "Breakfast Burrito",
+            "description": "Bacon, N'Cheese, N'Egg, Fries; sauce saisa",
+            "price": 10.9,
+            "status": "adapt",
+            "reason": "Sans salsa (tomate) ; bacon et œuf végétaux à vérifier (soja ?)"
+          }
+        ]
+      },
+      {
+        "name": "Side",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Fries",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fries N'Cheese",
+            "description": "Indisponible sur la carte en ligne le 04/12/2026",
+            "price": 3.9,
+            "status": "check",
+            "reason": "Sauce fromage végétal non précisée"
+          },
+          {
+            "name": "Sweet potatoes",
+            "description": "Indisponible sur la carte en ligne le 04/12/2026",
+            "price": 4.9,
+            "status": "check",
+            "reason": "Frites de patate douce souvent enrobées (fécule de maïs possible)"
+          },
+          {
+            "name": "Grilled Corn (Maïs)",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Nuggets x6 + 1 BBQ",
+            "description": "Nuggets Végétal",
+            "price": 5.9,
+            "status": "adapt",
+            "reason": "Sans sauce BBQ (tomate) ; nuggets végétaux à vérifier"
+          },
+          {
+            "name": "Loaded fries",
+            "description": "Bacon, N’Cheese, Sauces, Jalapeno (indisponible sur la carte en ligne le 04/12/2026)",
+            "price": 6.9,
+            "status": "check",
+            "reason": "Bacon, fromage et sauces végétaux non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Dessert",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Cookie",
+            "description": "Indisponible sur la carte en ligne le 04/12/2026",
+            "price": 3,
+            "status": "check",
+            "reason": "Recette non détaillée"
+          },
+          {
+            "name": "Donut",
+            "description": "Vegan (indisponible sur la carte en ligne le 04/12/2026)",
+            "price": 4,
+            "status": "check",
+            "reason": "Recette non détaillée"
+          }
+        ]
+      },
+      {
+        "name": "Candy",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Divers 200g",
+            "description": "Indisponible sur la carte en ligne le 04/12/2026",
+            "price": 3.9,
+            "status": "check",
+            "reason": "Bonbons non détaillés"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "17 plats adaptables (7 burgers et burritos Solo et leurs versions sans gluten), aucun sûr sans vérification : retirer tomates, ketchup, moutarde et sauces (américaine, BBQ, n'mayo), puis demander la composition des steaks, fromages, chick'n, bacon et œuf végétaux (industriels, soja fréquent). Version sans gluten : pain ou tortilla souvent au maïs. Google indiquait le restaurant ouvert le 04/12/2026, mais la commande en ligne était indisponible.",
+  "researched": "2026-12-04"
+}

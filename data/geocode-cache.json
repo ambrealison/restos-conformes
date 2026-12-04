@@ -574,5 +574,59 @@
   "lng": 2.356218,
   "score": 0.9808172727272727,
   "label": "24 Rue du Faubourg Saint-Martin 75010 Paris"
+ },
+ "15 rue ferdinand fabre, 75015 paris": {
+  "lat": 48.838456,
+  "lng": 2.297091,
+  "score": 0.9746545454545453,
+  "label": "15 Rue Ferdinand Fabre 75015 Paris"
+ },
+ "257 rue du faubourg saint-antoine, 75011 paris": {
+  "lat": 48.849891,
+  "lng": 2.386798,
+  "score": 0.9809954545454543,
+  "label": "257 Rue du Faubourg Saint-Antoine 75011 Paris"
+ },
+ "54 rue du faubourg du temple, 75011 paris": {
+  "lat": 48.869706,
+  "lng": 2.370514,
+  "score": 0.9765090909090909,
+  "label": "54 Rue du Faubourg du Temple 75011 Paris"
+ },
+ "49 boulevard de clichy, 75009 paris": {
+  "lat": 48.883177,
+  "lng": 2.333921,
+  "score": 0.9711981818181818,
+  "label": "49 Boulevard de Clichy 75009 Paris"
+ },
+ "6 rue androuet, 75018 paris": {
+  "lat": 48.885763,
+  "lng": 2.338587,
+  "score": 0.9691663636363634,
+  "label": "6 Rue Androuet 75018 Paris"
+ },
+ "50 rue catherine de la rochefoucauld, 75009 paris": {
+  "lat": 48.879942,
+  "lng": 2.335221,
+  "score": 0.9728699999999999,
+  "label": "50 Rue Catherine de la Rochefoucauld 75009 Paris"
+ },
+ "78 rue compans, 75019 paris": {
+  "lat": 48.87932,
+  "lng": 2.392106,
+  "score": 0.9796699999999999,
+  "label": "78 Rue Compans 75019 Paris"
+ },
+ "4 rue danville, 75014 paris": {
+  "lat": 48.834405,
+  "lng": 2.327602,
+  "score": 0.9704445454545453,
+  "label": "4 Rue Danville 75014 Paris"
+ },
+ "3 rue dancourt, 75018 paris": {
+  "lat": 48.882875,
+  "lng": 2.341762,
+  "score": 0.9700781818181817,
+  "label": "3 Rue Dancourt 75018 Paris"
  }
 }

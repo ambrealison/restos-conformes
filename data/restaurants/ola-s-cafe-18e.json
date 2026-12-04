@@ -1,0 +1,32 @@
+{
+  "id": "ola-s-cafe-18e",
+  "name": "Ola's Café",
+  "type": "vegetarien",
+  "cuisine": ["Cantine healthy"],
+  "address": "14 rue Marcadet, 75018 Paris",
+  "postcode": "75018",
+  "city": "Paris",
+  "lat": 48.890473,
+  "lng": 2.353728,
+  "summary": "Coffee shop et bibliothèque de la rue Marcadet : menu du jour végétarien (bowl, sandwichs, salades) qui change chaque jour avec une option vegan, plus pâtisseries. Ferme à 16h.",
+  "tags": ["midi seulement", "terrasse", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 5.0, "scale": 5, "count": 379, "url": "https://www.google.com/maps/search/Ola's+Cafe+14+rue+Marcadet+75018+Paris", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 4.5, "scale": 5, "count": 7, "url": "https://www.happycow.net/reviews/olas-cafe-paris-216422", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://olascoffee.shop/olas-cafe",
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Ola's+Cafe+14+rue+Marcadet+75018+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/olas-cafe-paris-216422",
+    "instagram": "https://www.instagram.com/olascafe",
+    "reservation": null
+  },
+  "hours": "Lun-ven 8h-16h, sam-dim 9h-16h (site officiel)",
+  "menu": null,
+  "verdict": "Carte non publiée : menu du jour avec un plat chaud vegan servi après 12h, non étiqueté (le demander). Choix vegan réduit selon HappyCow ; dans les douceurs, vérifier avoine et banane (flapjack, banana bread).",
+  "researched": "2026-12-04"
+}

@@ -1,0 +1,75 @@
+{
+  "id": "slow-14e",
+  "name": "Slow",
+  "type": "classique",
+  "cuisine": ["Bistronomie", "Fusion"],
+  "address": "4 rue Danville, 75014 Paris",
+  "postcode": "75014",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bistrot franco-asiatique de saison : la carte de décembre 2026 est vegan sauf un plat de poisson. Beaucoup de recettes utilisent tofu, tamari, lait d'avoine ou fruits à coque.",
+  "tags": ["réservation", "à emporter", "sans gluten possible"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 870, "url": "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien/@48.8292,2.3265,15z", "checked": "2026-12-04" },
+    { "platform": "HappyCow", "score": 4, "scale": 5, "count": 13, "url": "https://www.happycow.net/reviews/slow-paris-419347", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://slowfamily.fr",
+    "menu": "https://slowfamily.fr/menus-carte/",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/slow-paris-419347",
+    "instagram": "https://www.instagram.com/slow_restaurant/",
+    "reservation": null
+  },
+  "hours": "Mar-ven 12h-15h, mar-sam 19h-23h, sam-dim 12h-15h30 (HappyCow, fiche de 2024)",
+  "menu": {
+    "source": "https://slowfamily.fr/menus-carte/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Velouté de poireaux", "description": "poireaux, pomme de terre, huile infusée au poivre de Sichuan, oignons frits, ciboulette (vegan)", "price": 8.5, "status": "ok", "reason": null },
+          { "name": "Tataki de kakis", "description": "kakis snackés, ricotta de tofu, sauce gochujang à l'agave, éclats de noisettes (vegan)", "price": 9, "status": "no", "reason": "Ricotta de tofu (soja), noisettes" },
+          { "name": "Karaage d'enoki", "description": "enoki frits, appareil au lait d'avoine et épices, sauce safranée, échalotes (vegan)", "price": 11, "status": "no", "reason": "Pâte au lait d'avoine" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Steak de pois chiche et quinoa", "description": "tofu fumé rôti, oignons caramélisés à l'agave, sauce « tigre qui pleure » au tamari, épinards, chips de patate douce, ricotta de tofu, kakis rôtis (vegan)", "price": 16.5, "status": "no", "reason": "Tofu fumé, ricotta de tofu, tamari (soja)" },
+          { "name": "Chou farci et sa sauce gravy", "description": "duxelle de champignons, lentilles beluga, écrasé de pomme de terre, pleurotes grillées, sauce gravy vegan au vin rouge, émietté de châtaigne (vegan ; allergène : céleri)", "price": 17, "status": "check", "reason": "Carte anglaise : crumble noisette au lieu de châtaigne, confirmer" },
+          { "name": "Saucisse purée revisitée", "description": "saucisse d'haricots blancs, protéine de pois, tomates confites, sauce au poivre de Sichuan, purée de patate douce au gingembre, épinards, chips de patate douce (vegan)", "price": 17, "status": "adapt", "reason": "Sans tomates confites, si garniture et pas dans la saucisse" },
+          { "name": "Blanquette végétale", "description": "carottes, shiitakés, poireaux, filet végétal fumé, sauce crémeuse au vin blanc, choux de Bruxelles frits, riz vénéré aux tomates confites (vegan ; allergène : soja)", "price": 18, "status": "no", "reason": "Filet végétal fumé (soja), riz aux tomates confites" },
+          { "name": "Merlu façon meunière", "description": "merlu, purée de patate douce au gingembre, épinards, choux de Bruxelles, vierge d'herbes, câpres, pickles d'oignon rouge", "price": 19, "status": "no", "reason": "Poisson" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Riz au lait noisettes", "description": "riz au lait d'amande, crème de noisettes, noisettes caramélisées, pommes poêlées à l'agave, cannelle (vegan)", "price": 11, "status": "no", "reason": "Lait d'amande, noisettes" },
+          { "name": "Pain d'épices gourmand", "description": "pain d'épices, crème diplomate vanille vegan, poire nashi pochée au jus de pomme (vegan ; allergène : arachides)", "price": 11, "status": "no", "reason": "Arachide (allergène déclaré)" },
+          { "name": "Tarte citron destructurée", "description": "crème de citron yuzu vegan, biscuit sans gluten, meringue à l'aquafaba, gingembre confit (vegan)", "price": 11, "status": "no", "reason": "Citron, yuzu" }
+        ]
+      },
+      {
+        "name": "Menu dégustation du Réveillon (31 décembre au soir)",
+        "course": "formule",
+        "items": [
+          { "name": "Menu Dégustation du Réveillon", "description": "5 temps vegan, adaptable sans gluten : amuse-bouches, carpaccio de betteraves, chou farci, tournedos de tofu fumé façon Rossini, dessert châtaigne poire yuzu", "price": 70, "status": "no", "reason": "Tofu, polenta, pickles de moutarde, orange et yuzu dans plusieurs temps" }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable (saucisse-purée sans tomates confites, vérifier qu'elles ne sont pas dans la saucisse) et 1 à vérifier (chou farci : châtaigne ou noisette selon la langue de la carte). Velouté de poireaux conforme en entrée ; aucun dessert possible.",
+  "researched": "2026-12-04"
+}

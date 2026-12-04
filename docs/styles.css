@@ -375,8 +375,8 @@ a { color: inherit; }
 .dot--none { background: var(--pin-none); }
 
 /* Pin : carré arrondi tourné de 45°, la pointe en bas au centre de .pin-host */
+/* Pas de « position » ici : MapLibre place chaque marqueur en absolu (.maplibregl-marker). */
 .pin-host {
-  position: relative;
   width: 30px; height: 37px;
   cursor: pointer;
 }
