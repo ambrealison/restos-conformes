@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>La Carte · restos conformes</title>
+  <meta name="description" content="Restaurants de Paris et Neuilly où manger végétalien sans soja, tomate, agrumes, moutarde ni fruits à coque : cartes annotées plat par plat, notes des plateformes et avis de JT et ER.">
+  <meta name="theme-color" content="#F4EEE3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#14120F" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.css">
+  <link rel="stylesheet" href="styles.css?v=mx9bydvl">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="La Carte, accueil">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5c-6.1 0-11 4.7-11 10.7 0 7.6 9.3 15.4 10.1 16.1.5.4 1.2.4 1.7 0 .8-.7 10.2-8.5 10.2-16.1 0-6-4.9-10.7-11-10.7Z" fill="currentColor"/><path d="M19.8 8.4c-3.9.2-6.9 2.6-7.4 6.6-.1.8.9 1.1 1.3.5 1.3-2 3-3.3 5.2-4-1.7 1.3-3.2 3-4.1 5 3.7.1 6.2-2.6 6-7.6 0-.3-.3-.5-1-.5Z" fill="var(--paper)"/></svg>
+      <span class="brand-text"><span class="brand-name">La Carte</span><span class="brand-sub">Paris · Neuilly</span></span>
+    </a>
+    <label class="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      <input id="q" type="search" placeholder="Un resto, une cuisine, un plat…" autocomplete="off" aria-label="Rechercher">
+    </label>
+    <nav class="top-actions">
+      <button class="ghost" id="rulesBtn" type="button">Règles</button>
+      <button class="user-pill" id="userBtn" type="button">Se connecter</button>
+    </nav>
+  </header>
+
+  <main class="layout" id="layout">
+    <aside class="panel" id="panel">
+      <div class="panel-head">
+        <div class="seg" id="typeSeg" role="group" aria-label="Type de restaurant">
+          <button type="button" data-type="" class="is-on">Tous</button>
+          <button type="button" data-type="vegan">Vegan</button>
+          <button type="button" data-type="vegetarien">Végé</button>
+          <button type="button" data-type="classique">Classique</button>
+        </div>
+        <button type="button" class="filters-toggle" id="filtersToggle" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16" cy="7" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="17" r="2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          Filtres <span class="badge-count" id="filtersCount" hidden></span>
+        </button>
+      </div>
+
+      <section class="filters" id="filters" hidden>
+        <div class="f-group">
+          <h3>Conformité</h3>
+          <div class="f-row">
+            <label class="stepper">Au moins
+              <button type="button" data-step="-1" aria-label="Moins">−</button>
+              <output id="minOk">1</output>
+              <button type="button" data-step="1" aria-label="Plus">+</button>
+              plat(s) principal(aux)
+            </label>
+          </div>
+          <label class="switch"><input type="checkbox" id="strict"><span></span>Compter seulement les plats « Conforme » (sans adaptation)</label>
+          <label class="switch"><input type="checkbox" id="showAll"><span></span>Afficher aussi les restos sans plat principal possible</label>
+        </div>
+        <div class="f-group"><h3>Nos avis</h3><div class="chips" id="mineChips"></div></div>
+        <div class="f-group"><h3>Cuisine</h3><div class="chips" id="cuisineChips"></div></div>
+        <div class="f-group"><h3>Quartier</h3><div class="chips" id="arrChips"></div></div>
+        <div class="f-group"><h3>Prix</h3><div class="chips" id="priceChips"></div></div>
+        <div class="f-group"><h3>Infos pratiques</h3><div class="chips" id="tagChips"></div></div>
+        <div class="f-foot">
+          <label class="switch"><input type="checkbox" id="inView"><span></span>Seulement la zone visible sur la carte</label>
+          <button type="button" class="link" id="resetFilters">Tout réinitialiser</button>
+        </div>
+      </section>
+
+      <div class="results-bar">
+        <p id="count" aria-live="polite"></p>
+        <label class="sort">Trier
+          <select id="sort">
+            <option value="score">Plats possibles</option>
+            <option value="rating">Note des plateformes</option>
+            <option value="ours">Nos notes</option>
+            <option value="price">Prix moyen d'un plat</option>
+            <option value="name">Nom</option>
+          </select>
+        </label>
+      </div>
+      <ol class="results" id="results"></ol>
+
+      <article class="detail" id="detail" hidden aria-live="polite"></article>
+    </aside>
+
+    <section class="map-wrap" aria-label="Carte">
+      <div id="map"></div>
+      <div class="legend" aria-hidden="true">
+        <span><i class="dot dot--high"></i>3 plats ou plus</span>
+        <span><i class="dot dot--mid"></i>1 ou 2</span>
+        <span><i class="dot dot--none"></i>aucun</span>
+      </div>
+    </section>
+  </main>
+
+  <nav class="mobile-switch" id="mobileSwitch" aria-label="Affichage">
+    <button type="button" data-view="list" class="is-on">Liste</button>
+    <button type="button" data-view="map">Carte</button>
+  </nav>
+
+  <dialog id="loginDialog" class="sheet">
+    <form method="dialog" id="loginForm">
+      <h2>Qui note ?</h2>
+      <p class="muted" id="loginHelp">Les notes et indications sont visibles par tous ; seuls JT et ER peuvent en écrire.</p>
+      <div class="seg seg--big" id="authorSeg" role="radiogroup" aria-label="Personne">
+        <button type="button" data-author="JT">JT</button>
+        <button type="button" data-author="ER">ER</button>
+      </div>
+      <label class="field" id="codeField">Code personnel
+        <input type="password" id="codeInput" autocomplete="current-password" placeholder="Votre code">
+      </label>
+      <p class="error" id="loginError" hidden></p>
+      <div class="actions">
+        <button type="button" class="ghost" value="cancel" id="loginCancel">Annuler</button>
+        <button type="submit" class="primary" id="loginSubmit">Se connecter</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="reviewDialog" class="sheet">
+    <form method="dialog" id="reviewForm">
+      <h2 id="reviewTitle">Votre avis</h2>
+      <p class="muted" id="reviewSub"></p>
+      <div class="stars-input" id="starsInput" role="radiogroup" aria-label="Note sur 5"></div>
+      <div class="chips chips--status" id="statusInput"></div>
+      <label class="field">Indications
+        <textarea id="noteInput" rows="5" maxlength="2000" placeholder="Ex. : demander le dressing sans citron, le serveur connaît bien les allergies. Le dahl est parfait."></textarea>
+      </label>
+      <p class="error" id="reviewError" hidden></p>
+      <div class="actions">
+        <button type="button" class="ghost danger" id="reviewDelete">Effacer mon avis</button>
+        <span class="spacer"></span>
+        <button type="button" class="ghost" id="reviewCancel">Annuler</button>
+        <button type="submit" class="primary" id="reviewSave">Enregistrer</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="rulesDialog" class="sheet sheet--wide">
+    <div class="rules" id="rulesBody"></div>
+    <div class="actions"><button type="button" class="primary" id="rulesClose">Fermer</button></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.js"></script>
+  <script src="config.js?v=mx9bydvl"></script>
+  <script type="module" src="app.js?v=mx9bydvl"></script>
+</body>
+</html>
