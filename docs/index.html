@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.css">
-  <link rel="stylesheet" href="styles.css?v=mx9ewijp">
+  <link rel="stylesheet" href="styles.css?v=mx9fapt7">
 </head>
 <body>
   <header class="topbar">
@@ -75,6 +75,7 @@
         </div>
       </section>
 
+      <div class="zone-chip" id="zoneChip" hidden></div>
       <div class="results-bar">
         <p id="count" aria-live="polite"></p>
         <label class="sort">Trier
@@ -99,6 +100,17 @@
         <span><i class="dot dot--mid"></i>1 ou 2</span>
         <span><i class="dot dot--none"></i>aucun</span>
       </div>
+      <div class="map-tools" id="mapTools" role="group" aria-label="Choisir une zone">
+        <button type="button" data-tool="draw" aria-label="Dessiner une zone">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 19.5c-2.6-1-4-3.2-4-5.8C3.5 8.2 8 4 13.2 4 17.6 4 20.5 6.6 20.5 10c0 4.3-4.6 7-9.3 7-1.9 0-3 .9-3 2.1 0 .8.6 1.4 1.5 1.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="2.6 2.4"/></svg>
+          <span>Dessiner une zone</span>
+        </button>
+        <button type="button" data-tool="point" aria-label="Autour d'un point">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="2.6 2.4"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/></svg>
+          <span>Autour d'un point</span>
+        </button>
+      </div>
+      <div class="zone-bar" id="zoneBar" hidden></div>
     </section>
   </main>
 
@@ -153,7 +165,7 @@
   <div class="toast" id="toast" role="status" hidden></div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.js"></script>
-  <script src="config.js?v=mx9ewijp"></script>
-  <script type="module" src="app.js?v=mx9ewijp"></script>
+  <script src="config.js?v=mx9fapt7"></script>
+  <script type="module" src="app.js?v=mx9fapt7"></script>
 </body>
 </html>

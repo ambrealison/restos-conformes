@@ -370,6 +370,69 @@ a { color: inherit; }
 }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
 .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+
+/* ---------- Zone : outils, barre d'état, puce dans la liste ---------- */
+.map-tools {
+  position: absolute; right: 16px; top: 16px; z-index: 400;
+  display: flex; gap: 6px;
+}
+.map-tools button {
+  display: inline-flex; align-items: center; gap: 7px;
+  height: 38px; padding: 0 14px 0 11px;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: color-mix(in srgb, var(--card) 94%, transparent);
+  backdrop-filter: blur(8px);
+  box-shadow: var(--shadow);
+  font-size: 13.5px; font-weight: 600; color: var(--ink);
+}
+.map-tools button svg { width: 19px; height: 19px; color: var(--accent-2); }
+.map-tools button:hover { border-color: var(--ink-3); }
+.map-tools button.is-on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.map-tools button.is-on svg { color: var(--paper); }
+
+.zone-bar {
+  position: absolute; left: 50%; top: 66px; z-index: 450;
+  transform: translateX(-50%);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px;
+  max-width: calc(100% - 32px);
+  padding: 8px 8px 8px 16px;
+  background: var(--ink); color: var(--paper);
+  border-radius: 18px;
+  box-shadow: var(--shadow-l);
+  font-size: 13.5px;
+  animation: toast-in .18s ease-out;
+}
+.zone-bar b { font: 600 17px/1 var(--serif); }
+.zone-bar .zb-text { padding-right: 4px; }
+.zone-bar button {
+  border: 1px solid color-mix(in srgb, var(--paper) 30%, transparent);
+  background: none; color: var(--paper);
+  border-radius: 999px; padding: 5px 11px; font-size: 12.5px; font-weight: 600;
+}
+.zone-bar button:hover { border-color: var(--paper); }
+.zone-bar button.is-on { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.zone-bar button.zb-main { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.zone-bar .zb-sep { width: 1px; height: 20px; background: color-mix(in srgb, var(--paper) 25%, transparent); }
+.zone-bar small { opacity: .65; font-weight: 500; margin-left: 3px; }
+
+.map-wrap.is-drawing #map, .map-wrap.is-drawing .maplibregl-canvas { cursor: crosshair; }
+.map-wrap.is-picking .maplibregl-canvas { cursor: copy; }
+.map-wrap.is-drawing .pin-host, .map-wrap.is-picking .pin-host { pointer-events: none; }
+.map-wrap.is-drawing .maplibregl-canvas-container { touch-action: none; }
+
+.zone-chip {
+  display: flex; align-items: center; gap: 8px;
+  margin: 0 16px 8px;
+  padding: 8px 8px 8px 12px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent-2) 12%, var(--card));
+  border: 1px solid color-mix(in srgb, var(--accent-2) 30%, transparent);
+  font-size: 13px; color: var(--ink-2);
+}
+.zone-chip svg { width: 17px; height: 17px; color: var(--accent-2); flex-shrink: 0; }
+.zone-chip span { flex: 1; }
+.zone-chip button { border: 0; background: none; padding: 4px 8px; border-radius: 8px; font-size: 12.5px; font-weight: 600; color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; }
+.zone-chip button:hover { color: var(--ink); }
 .dot--high { background: var(--pin-high); }
 .dot--mid { background: var(--pin-mid); }
 .dot--none { background: var(--pin-none); }
@@ -721,7 +784,14 @@ dialog h2 { margin: 0 0 6px; font: 600 26px/1.15 var(--serif); letter-spacing: -
   .d-stats { gap: 6px; }
   .menu-card { padding: 6px 14px 14px; }
   .ours { grid-template-columns: 1fr; }
-  .legend { left: 12px; right: auto; top: 12px; font-size: 11px; gap: 10px; }
+  .legend { left: 12px; right: auto; top: 12px; font-size: 11px; gap: 10px; padding: 7px 12px; }
+  .map-tools { right: 12px; top: 12px; }
+  .map-tools button { width: 38px; padding: 0; justify-content: center; }
+  .map-tools button span { display: none; }
+  .zone-bar { top: 58px; width: calc(100% - 24px); gap: 6px; font-size: 13px; padding: 8px 8px 8px 12px; border-radius: 16px; }
+  .zone-bar .zb-text { flex-basis: 100%; text-align: center; padding: 0 0 2px; }
+  .zone-bar small, .zone-bar .zb-sep { display: none; }
+  .zone-bar button { padding: 6px 11px; }
   .mobile-switch {
     display: flex;
     position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 1500;

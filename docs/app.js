@@ -220,6 +220,7 @@ function matches(r) {
     const words = norm(f.q).split(/\s+/).filter(Boolean);
     if (!words.every((w) => r._search.includes(w))) return false;
   }
+  if (!inZone(r)) return false;
   if (f.inView && map && r.lat != null) {
     if (!map.getBounds().contains([r.lng, r.lat])) return false;
   }
@@ -264,6 +265,7 @@ function render() {
   const badge = $("#filtersCount");
   badge.hidden = !n;
   badge.textContent = n;
+  renderZoneUI();
 }
 
 function ratingBadge(r) {
@@ -598,6 +600,9 @@ function initMap() {
   map.touchZoomRotate.disableRotation();
   map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
   darkQuery.addEventListener("change", () => map.setStyle(styleUrl()));
+  // Calques de la zone : à (re)créer à chaque chargement de style (thème clair ou sombre).
+  map.on("style.load", ensureZoneLayers);
+  bindZone();
   map.on("moveend", () => {
     if (state.f.inView) {
       visible = sorted(state.all.filter(matches));
@@ -660,6 +665,287 @@ function fitAll() {
 function hoverPin(id, on) {
   const entry = markers.get(id);
   if (entry) entry.el.classList.toggle("is-hover", on);
+}
+
+// ---------- zone : lasso dessiné à la main, ou cercle autour d'un point ----------
+const RADII = [
+  [500, "500 m", "~6 min à pied"],
+  [1000, "1 km", "~12 min"],
+  [2000, "2 km", "~25 min"],
+];
+const zone = {
+  mode: null, // "draw" | "point" | null
+  shape: null, // { type: "polygon", ring: [[lng, lat]…] } | { type: "circle", center: [lng, lat], radius }
+  radius: 1000,
+};
+// Marge haute plus grande : la barre de la zone recouvre le haut de la carte.
+const ZONE_PAD = { top: 130, bottom: 50, left: 50, right: 50 };
+const EMPTY_FC = { type: "FeatureCollection", features: [] };
+const ICON_ZONE =
+  '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-dasharray="2.6 2.4"/><circle cx="12" cy="12" r="2.4" fill="currentColor"/></svg>';
+
+function distM(a, b) {
+  const R = 6371000;
+  const k = Math.PI / 180;
+  const dLat = (b[1] - a[1]) * k;
+  const dLng = (b[0] - a[0]) * k;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[1] * k) * Math.cos(b[1] * k) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+
+function pointInRing([x, y], ring) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i];
+    const [xj, yj] = ring[j];
+    if (yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+
+function circleRing([lng, lat], radius, n = 72) {
+  const dLat = radius / 111320;
+  const dLng = radius / (111320 * Math.cos((lat * Math.PI) / 180));
+  const ring = [];
+  for (let i = 0; i <= n; i++) {
+    const t = (2 * Math.PI * i) / n;
+    ring.push([lng + dLng * Math.cos(t), lat + dLat * Math.sin(t)]);
+  }
+  return ring;
+}
+
+function zoneRing() {
+  const s = zone.shape;
+  if (!s) return null;
+  return s.type === "circle" ? circleRing(s.center, s.radius) : [...s.ring, s.ring[0]];
+}
+
+function inZone(r) {
+  const s = zone.shape;
+  if (!s) return true;
+  if (r.lat == null) return false;
+  if (s.type === "circle") return distM(s.center, [r.lng, r.lat]) <= s.radius;
+  return pointInRing([r.lng, r.lat], s.ring);
+}
+
+function cssVar(name) {
+  return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || "#2D6A55";
+}
+
+function ensureZoneLayers() {
+  if (!map || map.getSource("zone")) return;
+  const accent = cssVar("--accent-2");
+  map.addSource("zone", { type: "geojson", data: EMPTY_FC });
+  map.addSource("draft", { type: "geojson", data: EMPTY_FC });
+  map.addLayer({ id: "zone-fill", type: "fill", source: "zone", paint: { "fill-color": accent, "fill-opacity": 0.1 } });
+  map.addLayer({
+    id: "zone-line",
+    type: "line",
+    source: "zone",
+    paint: { "line-color": accent, "line-width": 2.2, "line-dasharray": [2, 1.4] },
+  });
+  map.addLayer({
+    id: "draft-line",
+    type: "line",
+    source: "draft",
+    layout: { "line-cap": "round", "line-join": "round" },
+    paint: { "line-color": cssVar("--pin-sel"), "line-width": 3 },
+  });
+  paintZone();
+}
+
+function paintZone() {
+  if (!map || !map.getSource("zone")) return;
+  const ring = zoneRing();
+  map.getSource("zone").setData(
+    ring ? { type: "Feature", geometry: { type: "Polygon", coordinates: [ring] }, properties: {} } : EMPTY_FC
+  );
+}
+
+function setDraft(points) {
+  if (!map || !map.getSource("draft")) return;
+  map.getSource("draft").setData(
+    points.length > 1 ? { type: "Feature", geometry: { type: "LineString", coordinates: points }, properties: {} } : EMPTY_FC
+  );
+}
+
+function setMapInteractions(on) {
+  for (const h of ["dragPan", "boxZoom", "doubleClickZoom", "touchZoomRotate"]) {
+    if (on) map[h].enable();
+    else map[h].disable();
+  }
+  if (on) map.touchZoomRotate.disableRotation();
+}
+
+function setZoneMode(mode) {
+  if (!map) return;
+  zone.mode = mode;
+  const wrap = $(".map-wrap");
+  wrap.classList.toggle("is-drawing", mode === "draw");
+  wrap.classList.toggle("is-picking", mode === "point");
+  setMapInteractions(mode !== "draw");
+  if (mode !== "draw") setDraft([]);
+  $$("#mapTools button").forEach((b) => b.classList.toggle("is-on", b.dataset.tool === mode));
+  renderZoneUI();
+}
+
+function setZoneShape(shape, { fit = true } = {}) {
+  zone.shape = shape;
+  if (shape?.type === "circle") zone.radius = shape.radius;
+  store.set("lacarte.zone", shape);
+  paintZone();
+  setZoneMode(null);
+  render();
+  if (shape && fit && map) {
+    const ring = zoneRing();
+    const b = new maplibregl.LngLatBounds();
+    for (const p of ring) b.extend(p);
+    map.fitBounds(b, { padding: ZONE_PAD, maxZoom: 16, duration: 600 });
+  }
+}
+
+function zoneCount() {
+  return visible.length;
+}
+
+function renderZoneUI() {
+  const bar = $("#zoneBar");
+  const chip = $("#zoneChip");
+  const radiusChips = (cur) =>
+    RADII.map(
+      ([m, label, walk]) =>
+        `<button type="button" data-radius="${m}" class="${cur === m ? "is-on" : ""}" title="${walk}">${label}<small>${walk}</small></button>`
+    ).join("");
+  const isMobile = window.matchMedia("(max-width: 900px)").matches;
+
+  if (zone.mode === "draw") {
+    bar.innerHTML = `<span class="zb-text">Tracez le contour de la zone sans relâcher</span><button type="button" data-zone="cancel">Annuler</button>`;
+  } else if (zone.mode === "point") {
+    bar.innerHTML = `<span class="zb-text">Touchez la carte pour placer le centre</span>${radiusChips(zone.radius)}<span class="zb-sep"></span><button type="button" data-zone="locate">Ma position</button><button type="button" data-zone="cancel">Annuler</button>`;
+  } else if (zone.shape) {
+    const n = zoneCount();
+    bar.innerHTML = `<span class="zb-text"><b>${n}</b> resto${n > 1 ? "s" : ""} dans la zone</span>${
+      zone.shape.type === "circle" ? radiusChips(zone.shape.radius) + '<span class="zb-sep"></span>' : ""
+    }${isMobile ? `<button type="button" class="zb-main" data-zone="list">Voir la liste</button>` : ""}<button type="button" data-zone="clear">Effacer</button>`;
+  }
+  bar.hidden = !zone.mode && !zone.shape;
+
+  if (zone.shape) {
+    const what =
+      zone.shape.type === "circle"
+        ? `Dans un rayon de ${zone.shape.radius >= 1000 ? `${zone.shape.radius / 1000} km` : `${zone.shape.radius} m`}`
+        : "Dans la zone dessinée";
+    chip.innerHTML = `${ICON_ZONE}<span>${what} sur la carte</span><button type="button" data-zone="show">Voir</button><button type="button" data-zone="clear">Effacer</button>`;
+  }
+  chip.hidden = !zone.shape;
+}
+
+function bindZone() {
+  if (!map) return;
+  const box = map.getCanvasContainer();
+  let drawing = false;
+  let pts = [];
+  let last = null;
+
+  const local = (e) => {
+    const r = box.getBoundingClientRect();
+    return [e.clientX - r.left, e.clientY - r.top];
+  };
+
+  box.addEventListener("pointerdown", (e) => {
+    if (zone.mode !== "draw" || e.button > 0) return;
+    e.preventDefault();
+    e.stopPropagation();
+    last = local(e);
+    const ll = map.unproject(last);
+    pts = [[ll.lng, ll.lat]];
+    drawing = true;
+    try {
+      box.setPointerCapture(e.pointerId);
+    } catch {
+      /* capture impossible : le tracé marche quand même tant que le pointeur reste sur la carte */
+    }
+  });
+  box.addEventListener("pointermove", (e) => {
+    if (!drawing) return;
+    e.preventDefault();
+    const p = local(e);
+    if (Math.hypot(p[0] - last[0], p[1] - last[1]) < 4) return;
+    last = p;
+    const ll = map.unproject(p);
+    pts.push([ll.lng, ll.lat]);
+    setDraft(pts);
+  });
+  const finish = (e) => {
+    if (!drawing) return;
+    drawing = false;
+    try {
+      box.releasePointerCapture(e.pointerId);
+    } catch {
+      /* rien à relâcher */
+    }
+    if (pts.length < 6) {
+      setDraft([]);
+      toast("Zone trop petite : tracez un contour plus grand");
+      return;
+    }
+    setZoneShape({ type: "polygon", ring: pts });
+  };
+  box.addEventListener("pointerup", finish);
+  box.addEventListener("pointercancel", finish);
+
+  map.on("click", (e) => {
+    if (zone.mode !== "point") return;
+    setZoneShape({ type: "circle", center: [e.lngLat.lng, e.lngLat.lat], radius: zone.radius });
+  });
+
+  $("#mapTools").addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    setZoneMode(zone.mode === b.dataset.tool ? null : b.dataset.tool);
+  });
+
+  const onZoneAction = (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    if (b.dataset.radius) {
+      const m = Number(b.dataset.radius);
+      zone.radius = m;
+      if (zone.shape?.type === "circle" && !zone.mode) setZoneShape({ ...zone.shape, radius: m });
+      else renderZoneUI();
+      return;
+    }
+    const a = b.dataset.zone;
+    if (a === "cancel") setZoneMode(null);
+    else if (a === "clear") setZoneShape(null);
+    else if (a === "list") setView("list");
+    else if (a === "show") {
+      setView("map");
+      setTimeout(() => {
+        const b2 = new maplibregl.LngLatBounds();
+        for (const p of zoneRing()) b2.extend(p);
+        map.fitBounds(b2, { padding: ZONE_PAD, maxZoom: 16, duration: 600 });
+      }, 60);
+    } else if (a === "locate") {
+      if (!navigator.geolocation) return toast("Position indisponible sur cet appareil");
+      toast("Recherche de votre position…");
+      navigator.geolocation.getCurrentPosition(
+        (pos) => setZoneShape({ type: "circle", center: [pos.coords.longitude, pos.coords.latitude], radius: zone.radius }),
+        () => toast("Position refusée ou introuvable"),
+        { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 }
+      );
+    }
+  };
+  $("#zoneBar").addEventListener("click", onZoneAction);
+  $("#zoneChip").addEventListener("click", onZoneAction);
+}
+
+function restoreZone() {
+  const s = store.get("lacarte.zone", null);
+  const okPt = (p) => Array.isArray(p) && p.length === 2 && p.every((x) => typeof x === "number" && isFinite(x));
+  if (s?.type === "circle" && okPt(s.center) && s.radius > 0) zone.shape = s;
+  else if (s?.type === "polygon" && Array.isArray(s.ring) && s.ring.length >= 3 && s.ring.every(okPt)) zone.shape = s;
+  if (zone.shape?.type === "circle") zone.radius = zone.shape.radius;
 }
 
 // ---------- selection ----------
@@ -904,6 +1190,9 @@ function bind() {
     Object.assign(state.f, { q: "", type: "", mine: "", minGoogle: null, minOk: 1, strict: false, showAll: false, inView: false });
     for (const k of ["cuisines", "arrs", "prices", "tags"]) state.f[k].clear();
     $("#q").value = "";
+    zone.shape = null;
+    store.del("lacarte.zone");
+    paintZone();
     renderFilters();
     render();
   };
@@ -1012,7 +1301,9 @@ function bind() {
   });
   window.addEventListener("hashchange", syncHash);
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && state.selected && !document.querySelector("dialog[open]")) select(null);
+    if (e.key !== "Escape" || document.querySelector("dialog[open]")) return;
+    if (zone.mode) setZoneMode(null);
+    else if (state.selected) select(null);
   });
 }
 
@@ -1061,9 +1352,15 @@ async function boot() {
     $(".results-bar").before(b);
   }
 
+  restoreZone();
+  paintZone(); // le style a pu se charger avant : on redessine la zone retrouvée
   renderFilters();
   render();
-  fitAll();
+  if (zone.shape) {
+    const b = new maplibregl.LngLatBounds();
+    for (const p of zoneRing()) b.extend(p);
+    map?.fitBounds(b, { padding: ZONE_PAD, maxZoom: 16, duration: 0 });
+  } else fitAll();
   syncHash();
 }
 
