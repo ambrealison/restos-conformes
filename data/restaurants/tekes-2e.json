@@ -1,0 +1,142 @@
+{
+  "id": "tekes-2e",
+  "name": "Tekés",
+  "type": "vegetarien",
+  "cuisine": ["Israélienne", "Moyen-Orient"],
+  "address": "4 bis rue Saint-Sauveur, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant végétarien d'Assaf Granit : légumes cuits à la braise et au feu de bois, assiettes à partager, brunch buffet le dimanche. Cuisine non vegan, très riche en laitages, beurre et œufs.",
+  "tags": ["réservation", "brunch", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.6, "scale": 5, "count": 1473, "url": "https://www.google.com/maps/search/Tek%C3%A9s+4+bis+rue+Saint-Sauveur+75002+Paris", "checked": "2026-12-04" },
+    { "platform": "Gault&Millau", "score": 12, "scale": 20, "count": null, "url": "https://fr.gaultmillau.com/fr/restaurants/tekes", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.tekesrestaurant.com",
+    "menu": "https://www.tekesrestaurant.com/menu-fr",
+    "google_maps": "https://www.google.com/maps/search/Tek%C3%A9s+4+bis+rue+Saint-Sauveur+75002+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/tekes_paris",
+    "reservation": "https://www.tekesrestaurant.com/reservations"
+  },
+  "hours": "Tous les jours 12h-14h30 ; dîner 19h-22h30 (lun-jeu) ou 18h30-22h30 (ven-dim) ; brunch le dimanche 12h-15h",
+  "menu": {
+    "source": "https://www.tekesrestaurant.com/menu-fr",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-11-09",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Dîner (novembre 2026) : Céréales & Ba'ktana",
+        "course": "entrée",
+        "items": [
+          { "name": "Kubaneh", "description": "brioche yéménite, beurre de sauge, sauces", "price": 12, "status": "no", "reason": "Brioche (beurre), beurre de sauge" },
+          { "name": "Laffa", "description": "pain kurde, sauces", "price": 10, "status": "check", "reason": "Sauces non précisées (au déjeuner : salsa tomate, crème, tahini, zhug)" },
+          { "name": "Plate of the Brave", "description": null, "price": 6, "status": "check", "reason": "Contenu non précisé sur la carte" }
+        ]
+      },
+      {
+        "name": "Dîner : Cru & Froid",
+        "course": "entrée",
+        "items": [
+          { "name": "Bish Bash Bouche", "description": "fenouil, vinaigrette harissa, labneh citron", "price": 17, "status": "no", "reason": "Labneh, citron" },
+          { "name": "Salade de Ouf", "description": "salade d'œuf, riz sushi, ponzu", "price": 19, "status": "no", "reason": "Œuf, ponzu (agrumes, soja)" },
+          { "name": "Barbara 2.0", "description": "betterave, labneh chèvre, cumin, shiso", "price": 22, "status": "no", "reason": "Labneh de chèvre" }
+        ]
+      },
+      {
+        "name": "Dîner : Sable & Bois",
+        "course": "plat",
+        "items": [
+          { "name": "Pleurotte au poivre", "description": "pleurote grise, sauce poivre de cèpes, crème d'ail", "price": 24, "status": "no", "reason": "Sauce au poivre et crème d'ail (crème habituelle)" },
+          { "name": "Seazar", "description": "choux de Bruxelles, crumble de pain au levain, œuf mollet", "price": 21, "status": "no", "reason": "Œuf mollet" },
+          { "name": "Salade d'automne", "description": "légume du moment, crème de noix de cajou, praliné pécan", "price": 19, "status": "check", "reason": "Cuisson du légume (beurre ?) et praliné à vérifier" }
+        ]
+      },
+      {
+        "name": "Dîner : Flammes",
+        "course": "plat",
+        "items": [
+          { "name": "Ribs de maïs", "description": "harissa, miel, sauce bleu d'Auvergne", "price": 22, "status": "no", "reason": "Maïs, miel, bleu d'Auvergne" },
+          { "name": "Gnocchi potimarron", "description": "potimarron, beurre blanc, noisette, sauge", "price": 26, "status": "no", "reason": "Beurre blanc, noisette" },
+          { "name": "Spätzle maïs", "description": "mousse de maïs et miso, blettes, poudre d'algues nori", "price": 25, "status": "no", "reason": "Maïs, miso (soja)" }
+        ]
+      },
+      {
+        "name": "Dîner : Motek (desserts)",
+        "course": "dessert",
+        "items": [
+          { "name": "Benimousse", "description": null, "price": 14, "status": "check", "reason": "Composition non précisée (mousse : souvent œuf ou crème)" },
+          { "name": "Sutlaç", "description": null, "price": 13, "status": "no", "reason": "Sütlaç : riz au lait (lait)" },
+          { "name": "Pump It", "description": null, "price": 14, "status": "check", "reason": "Composition non précisée" },
+          { "name": "Crumble aux pommes", "description": null, "price": 12, "status": "no", "reason": "Crumble : beurre habituel" }
+        ]
+      },
+      {
+        "name": "Déjeuner (novembre 2026) : Teke'xpress",
+        "course": "formule",
+        "items": [
+          { "name": "Teke'xpress", "description": "tirshi, houmous, kitchri, sutlaç", "price": 24, "status": "no", "reason": "Houmous (citron), sutlaç (lait)" }
+        ]
+      },
+      {
+        "name": "Déjeuner : Céréales & Ba'ktana",
+        "course": "entrée",
+        "items": [
+          { "name": "Laffa", "description": "tahini, zhug, salsa tomate, crème", "price": 9, "status": "adapt", "reason": "Sans salsa tomate ni crème ; tahini et zhug souvent au citron" }
+        ]
+      },
+      {
+        "name": "Déjeuner : formules",
+        "course": "formule",
+        "items": [
+          { "name": "Entrée . Plat / Plat . Dessert", "description": null, "price": 32, "status": "no", "reason": "Aucune entrée ni plat conforme" },
+          { "name": "Entrée . Plat . Dessert", "description": null, "price": 37, "status": "no", "reason": "Aucune entrée ni plat conforme" }
+        ]
+      },
+      {
+        "name": "Déjeuner : entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Bish Bash", "description": "fenouil, vinaigrette harissa, labneh citron", "price": 14, "status": "no", "reason": "Labneh, citron" },
+          { "name": "Kefta de courges", "description": "tzatziki, sauce tomate", "price": 14, "status": "no", "reason": "Tzatziki (yaourt), sauce tomate" },
+          { "name": "Shawarma Pitriot", "description": "pleurote, hummus, tatbile", "price": 14, "status": "no", "reason": "Houmous et tatbilé : citron" }
+        ]
+      },
+      {
+        "name": "Déjeuner : plats",
+        "course": "plat",
+        "items": [
+          { "name": "Malfouf", "description": "chou vert, riz noir, tomate", "price": 21, "status": "no", "reason": "Tomate" },
+          { "name": "Hakosem", "description": "falafel, œuf, thigourt (yaourt, sésame, menthe)", "price": 21, "status": "no", "reason": "Œuf, yaourt" }
+        ]
+      },
+      {
+        "name": "Déjeuner : desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Benimousse", "description": null, "price": 11, "status": "check", "reason": "Composition non précisée (mousse : souvent œuf ou crème)" },
+          { "name": "Malabi", "description": null, "price": 11, "status": "no", "reason": "Malabi : crème de lait" }
+        ]
+      },
+      {
+        "name": "Brunch du dimanche (carte d'avril 2026)",
+        "course": "brunch",
+        "items": [
+          { "name": "Menu brunch", "description": "buffet végétarien salé et sucré, boissons chaudes et un plat au choix", "price": 62, "status": "check", "reason": "Buffet non détaillé ; les 3 plats ont œuf, tomate ou poivron" },
+          { "name": "Shakshuka Aduma", "description": "confit de poivron et tomate, œufs ou aubergines grillées, harissa", "price": null, "status": "no", "reason": "Poivron, tomate" },
+          { "name": "Œufs turcs", "description": "yaourt, œuf confit, beurre paprika", "price": null, "status": "no", "reason": "Œuf, yaourt, beurre" },
+          { "name": "Sabzi Benedicte", "description": "œuf poché, kubaneh, hollandaise", "price": null, "status": "no", "reason": "Œuf, brioche, hollandaise" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable : presque tout contient labneh, beurre, œuf, fromage, maïs ou tomate. Seule la salade d'automne du dîner (légume, crème de cajou, praliné pécan) est à vérifier ; le laffa du midi se prend sans salsa tomate ni crème.",
+  "researched": "2026-12-04"
+}

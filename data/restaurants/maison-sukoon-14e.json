@@ -1,0 +1,240 @@
+{
+  "id": "maison-sukoon-14e",
+  "name": "Maison Sūkoon",
+  "type": "vegan",
+  "cuisine": [
+    "Indienne",
+    "Française"
+  ],
+  "address": "142 avenue du Maine, 75014 Paris",
+  "postcode": "75014",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Café-restaurant et traiteur 100 % végétal et bio : cuisine du Pendjab (curries, dhaal, samossa) et plats français revisités (tourte, blanquette, hachis parmentier), pâtisseries maison, brunch le dimanche. En décembre 2026, menu de fêtes vegan à emporter sur réservation.",
+  "tags": [
+    "réservation",
+    "brunch",
+    "ouvert le dimanche",
+    "à emporter",
+    "sans gluten possible"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 847,
+      "url": "https://www.google.com/maps/search/Maison+Sukoon+142+avenue+du+Maine+75014+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Spinach",
+      "score": 4.8,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/maison-sukoon-vegan-2910/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.maisonsukoon.com",
+    "menu": "https://www.maisonsukoon.com/_files/ugd/353e85_7a754b627f6645fea2ec6fcbc4f9f8f4.pdf",
+    "google_maps": "https://www.google.com/maps/search/Maison+Sukoon+142+avenue+du+Maine+75014+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/maison-sukoon-paris-204582",
+    "instagram": "https://www.instagram.com/maisonsukoon/",
+    "reservation": "https://bookings.zenchef.com/results?rid=363766"
+  },
+  "hours": "Mar-sam : déjeuner 11h-14h30, chaï time 14h30-18h30, dîner 19h-22h30 ; dim 10h-17h (brunch sur réservation) ; fermé le lundi",
+  "menu": {
+    "source": "https://www.maisonsukoon.com/_files/ugd/353e85_7a754b627f6645fea2ec6fcbc4f9f8f4.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrée",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Arancino végétal à la truffe (no-glu)",
+            "description": "Sur lit de crème végétale à la truffe, copeaux de truffe fraîche",
+            "price": 8.5,
+            "status": "no",
+            "reason": "Contient du soja selon la carte relevée par Spinach"
+          },
+          {
+            "name": "Tartare avocat & mangue (no-glu)",
+            "description": "Entrée signature",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Pakoras (no-glu)",
+            "description": "3 beignets de légumes du Punjab, salade verte et tahini maison",
+            "price": 6,
+            "status": "check",
+            "reason": "Tahini maison souvent au citron ; assaisonnement de la salade à vérifier"
+          },
+          {
+            "name": "Feuilleté épinards & tomates séchées",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Tomates séchées"
+          },
+          {
+            "name": "Méli-mélo de salades de saison (no-glu)",
+            "description": "Kale et grenade ; pois chiches grillés au garam masala et patate douce ; salade verte. En entrée ou en plat",
+            "price": 7,
+            "status": "check",
+            "reason": "Assaisonnements non précisés (citron, moutarde ?)"
+          }
+        ]
+      },
+      {
+        "name": "Plat",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Malai Kofta (no-glu)",
+            "description": "Curry onctueux de noix de cajou, boulettes de légumes de saison, riz basmati",
+            "price": 21,
+            "status": "check",
+            "reason": "Sauce malai kofta souvent à la tomate ; boulettes à vérifier"
+          },
+          {
+            "name": "Sabji du moment (no-glu)",
+            "description": "Curry de légumes de saison aux épices du Punjab, riz basmati",
+            "price": 15,
+            "status": "check",
+            "reason": "Curry souvent à la tomate ; graines de moutarde possibles"
+          },
+          {
+            "name": "Méli-mélo de salades protéiné (no-glu)",
+            "description": "Grand bowl de salades du moment",
+            "price": 14,
+            "status": "check",
+            "reason": "Salades du moment non détaillées ; assaisonnements à vérifier"
+          },
+          {
+            "name": "Dhaal (no-glu)",
+            "description": "Pois blancs cassés, crémeux, riz basmati",
+            "price": 14,
+            "status": "check",
+            "reason": "Dal souvent à la tomate ; graines de moutarde possibles"
+          },
+          {
+            "name": "La fameuse tourte (notre spécialité !)",
+            "description": "Pâte feuilletée garnie de sept légumes de saison",
+            "price": 16,
+            "status": "check",
+            "reason": "Boulettes de soja dans la farce selon des avis (Spinach), à vérifier"
+          },
+          {
+            "name": "Samossa & curry de pois-chiche (no-glu)",
+            "description": "Curry de pois chiches sur un samossa croustillant farci aux pommes de terre",
+            "price": 23,
+            "status": "check",
+            "reason": "Curry de pois chiches souvent à la tomate"
+          },
+          {
+            "name": "Blanquette végétale (no-glu)",
+            "description": "Servie avec un riz basmati",
+            "price": 14,
+            "status": "check",
+            "reason": "Citron dans la blanquette classique ; crème et protéine à vérifier"
+          },
+          {
+            "name": "Hachis parmentier (no-glu)",
+            "description": "Purée gratinée sur viande hachée végane, lentilles et carottes",
+            "price": 15,
+            "status": "check",
+            "reason": "« Viande » hachée végane souvent au soja, à demander"
+          },
+          {
+            "name": "Poulet tikka massala (no-glu)",
+            "description": "Émincés végétaux marinés aux épices douces, sauce à la crème de soja",
+            "price": 23,
+            "status": "no",
+            "reason": "Crème de soja"
+          }
+        ]
+      },
+      {
+        "name": "Dessert",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Cheesecake maison (spécialité !)",
+            "description": "Cream-cheese végétal maison ; matcha, ou chocolat et fruit du moment",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Cream-cheese végétal non précisé (cajou ou soja ?)"
+          },
+          {
+            "name": "Entremet (no-glu)",
+            "description": "Vanille et pécan, chocolat poire ; saveurs qui changent",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Mousse et crème végétales non précisées (soja, amande ?)"
+          },
+          {
+            "name": "Cookie",
+            "description": "Pépites de chocolat ou pistache",
+            "price": 4,
+            "status": "check",
+            "reason": "Prendre pépites de chocolat (pas pistache) ; lait végétal à vérifier"
+          },
+          {
+            "name": "Mousse au chocolat bio (no-glu)",
+            "description": null,
+            "price": 7,
+            "status": "check",
+            "reason": "Mousse vegan souvent à l'aquafaba ou au tofu soyeux (soja)"
+          },
+          {
+            "name": "Sarina's Special",
+            "description": "Génoise vanille, insert croustillant au praliné maison, mousse végétale",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Praliné (noisette ou amande)"
+          },
+          {
+            "name": "Le Workout Cake (no-glu)",
+            "description": "Entremet sans gluten et sans sucre, coco et noix de cajou",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Biscuit sans gluten non détaillé (amande ?)"
+          },
+          {
+            "name": "Éclat d'orient au chocolat",
+            "description": "Cheesecake au chocolat, crème de pistache, vermicelles orientales, pâte filo",
+            "price": 9,
+            "status": "no",
+            "reason": "Crème de pistache"
+          }
+        ]
+      },
+      {
+        "name": "Brunch du dimanche",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Brunch 100 % végétal",
+            "description": "Bol granola et fruits ; muffin « œuf » végétal, pommes de terre sautées, salade de kale ; mini entremet chocolat, verrines cheesecake matcha et crème citron ; boissons (menu PDF en anglais)",
+            "price": 28,
+            "status": "check",
+            "reason": "Granola et verrine crème citron exclus ; muffin « œuf » souvent au tofu"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme sûr : crème de soja, « viande » végane et sauces de curry à vérifier. À demander : sabji du moment, dhaal ou samossa et curry de pois chiches sans tomate ni graines de moutarde, et la composition de la tourte (boulettes de soja selon des avis). Carte PDF du site datée d'avril 2025 ; le menu de fêtes de décembre (à emporter) n'est pas détaillé en ligne.",
+  "researched": "2026-12-04"
+}

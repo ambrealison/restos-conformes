@@ -1,0 +1,85 @@
+{
+  "id": "crazy-for-momo-17e",
+  "name": "Crazy For MoMo",
+  "type": "classique",
+  "cuisine": ["Népalaise"],
+  "address": "27 rue Brochant, 75017 Paris",
+  "postcode": "75017",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant népalais de momos (raviolis) faits maison, en version traditionnelle ou fusion, chacun au choix légumes, poulet ou bœuf. La plupart des sauces sont lactées, tomatées ou au soja.",
+  "tags": ["réservation", "à emporter", "livraison"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 351, "url": "https://www.google.com/maps/search/Crazy+for+MoMo+27+rue+Brochant+Paris", "checked": "2026-12-04" },
+    { "platform": "Deliveroo", "score": 3.8, "scale": 5, "count": 36, "url": "https://deliveroo.fr/fr/menu/paris/cardinet/crazy-for-momo-paris-17/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/paris/cardinet/crazy-for-momo-paris-17/",
+    "google_maps": "https://www.google.com/maps/search/Crazy+for+MoMo+27+rue+Brochant+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/crazy-for-momo-paris-anvers-paris-522310",
+    "instagram": "https://www.instagram.com/crazyformomo_paris/",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/paris/cardinet/crazy-for-momo-paris-17/",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Mo:Mo traditionnel (8 pièces, légumes, poulet ou bœuf)",
+        "course": "plat",
+        "items": [
+          { "name": "A La Vapeur / Steam", "description": "Veg ou poulet ou bœuf", "price": 14.9, "status": "adapt", "reason": "Version légumes, sans achar (souvent tomate) ; farce à vérifier (soja ?)" },
+          { "name": "Kothey / Stir Fried", "description": "Veg ou poulet ou bœuf", "price": 17.9, "status": "adapt", "reason": "Version légumes, sans achar (souvent tomate) ; farce à vérifier (soja ?)" },
+          { "name": "Crazy spicy Momo", "description": "Très épicé, épices des montagnes du Népal ; poulet/bœuf ou veg", "price": 19.9, "status": "check", "reason": "Sauce épicée non détaillée (souvent tomate)" },
+          { "name": "Sizzling C Hot", "description": "Veg ou poulet ou bœuf", "price": 18.9, "status": "check", "reason": "Chili momo : sauce souvent au poivron, à la tomate et au soja" },
+          { "name": "Soup / Jhol", "description": "Veg ou poulet ou bœuf", "price": 18.9, "status": "no", "reason": "Jhol : bouillon à base de tomate et sésame (recette classique)" }
+        ]
+      },
+      {
+        "name": "Mo:Mo fusion (8 pièces)",
+        "course": "plat",
+        "items": [
+          { "name": "Hakka Mo:Mo", "description": "Veg ou poulet ou bœuf", "price": 18.9, "status": "no", "reason": "Sauce hakka : soja et poivron en général" },
+          { "name": "Butter Chicken Mo:Mo", "description": "Veg ou poulet ou bœuf", "price": 18.9, "status": "no", "reason": "Sauce butter chicken : beurre, crème, tomate" },
+          { "name": "Tandoori Mo:Mo", "description": "Veg ou poulet ou bœuf", "price": 18.9, "status": "no", "reason": "Marinade tandoori au yaourt" },
+          { "name": "Tom Yam Mo:Mo", "description": "Veg ou poulet ou bœuf", "price": 18.9, "status": "no", "reason": "Tom yam : citron vert, combava, souvent tomate" }
+        ]
+      },
+      {
+        "name": "East meets West Mo:Mo fusion (8 pièces)",
+        "course": "plat",
+        "items": [
+          { "name": "Pest Basilic Mo:Mo", "description": "Veg ou poulet ou bœuf", "price": 18.9, "status": "no", "reason": "Pesto : fromage, souvent fruits à coque" },
+          { "name": "Tango-Mango Mo:Mo", "description": "Veg ou poulet ou bœuf", "price": 18.9, "status": "check", "reason": "Sauce non détaillée (mangue, souvent tomate ou crème ?)" },
+          { "name": "Alfredo Mo:Mo", "description": "Veg ou poulet ou bœuf", "price": 18.9, "status": "no", "reason": "Sauce alfredo : crème, parmesan" }
+        ]
+      },
+      {
+        "name": "Spaghettis népalais",
+        "course": "plat",
+        "items": [
+          { "name": "Spaghettis népalais", "description": "Pâtes sautées à la népalaise", "price": 18.9, "status": "check", "reason": "Chow mein souvent à la sauce soja, parfois à l'œuf" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Cham Cham Pona", "description": "Douceur au lait caillé (chhena), servie avec crème de tiramisu", "price": 5.9, "status": "no", "reason": "Lait, mascarpone" },
+          { "name": "Gâteau Au Lait (Khuwa Bites)", "description": "Fait de lait épaissi par chauffage", "price": 5.9, "status": "no", "reason": "Lait" },
+          { "name": "Glace (Ice-Cream)", "description": "Mangue-safran & pistache-safran", "price": 5.9, "status": "no", "reason": "Glace au lait, pistache" }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats principaux adaptables : momos aux légumes à la vapeur ou sautés (kothey), sans la sauce achar souvent à la tomate ; demander si la farce contient tofu, paneer ou sauce soja. Prix lus sur Deliveroo (retrait).",
+  "researched": "2026-12-04"
+}

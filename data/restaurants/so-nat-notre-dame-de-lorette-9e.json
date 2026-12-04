@@ -1,0 +1,92 @@
+{
+  "id": "so-nat-notre-dame-de-lorette-9e",
+  "name": "SO NAT - Notre Dame de Lorette",
+  "type": "vegan",
+  "cuisine": ["Cantine healthy"],
+  "address": "5 rue Bourdaloue, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine végétale et bio du midi : buddha bowls composés ou à composer, entrées et desserts du moment. Le bowl « Imagine » se compose élément par élément, ce qui permet d'éviter tous les exclus.",
+  "tags": ["midi seulement", "à emporter", "ouvert le lundi"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 624, "url": "https://www.google.com/maps/search/SO+NAT+5+rue+Bourdaloue+75009+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.sonatparis.com",
+    "menu": "https://sonat.byclickeat.fr/store/ordering?sid=abcde88d-a90f-4c59-8461-3f6485512cf6",
+    "google_maps": "https://www.google.com/maps/search/SO+NAT+5+rue+Bourdaloue+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/sonatparis/",
+    "reservation": null
+  },
+  "hours": "Click & collect lun-ven 11h30-14h (Google indique aussi une ouverture le samedi à 11h30)",
+  "menu": {
+    "source": "https://sonat.byclickeat.fr/store/ordering?sid=abcde88d-a90f-4c59-8461-3f6485512cf6",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées à partager ou pas",
+        "course": "entrée",
+        "items": [
+          { "name": "Barquette de banane plantain et sauce PIM (sauce pimentée)", "description": null, "price": 6, "status": "no", "reason": "Banane plantain" },
+          { "name": "MOFO SAKAï (beignets de cresson malgaches) et sauce verte aux herbes et citron confit", "description": null, "price": 6, "status": "adapt", "reason": "Sans sauce verte (citron confit)" },
+          { "name": "Ribs de maïs, coco, citron et sauce vierge aux herbes", "description": null, "price": 6, "status": "no", "reason": "Maïs, citron" }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          { "name": "Menu Grand Bowl + Entrée", "description": "1 grand bowl au choix + 1 entrée", "price": 15, "status": "adapt", "reason": "Bowl Imagine composé sans exclus + mofo sakay sans sauce verte" },
+          { "name": "Menu Grand Bowl + Dessert", "description": "1 grand bowl au choix + 1 dessert", "price": 15, "status": "check", "reason": "Desserts tous à vérifier (fruits à coque, fleur d'oranger, lait végétal)" },
+          { "name": "Menu Grand Bowl + Jus du moment", "description": "grand bowl + jus du moment", "price": 16, "status": "check", "reason": "Jus du moment : agrumes ou banane possibles" },
+          { "name": "Menu Petit Bowl + Entrée", "description": "1 petit bowl au choix + 1 entrée", "price": 13, "status": "adapt", "reason": "Bowl Imagine composé sans exclus + mofo sakay sans sauce verte" },
+          { "name": "Menu Petit Bowl + Dessert", "description": "1 petit bowl au choix + 1 dessert", "price": 13, "status": "check", "reason": "Desserts tous à vérifier (fruits à coque, fleur d'oranger, lait végétal)" },
+          { "name": "Menu Petit Bowl + Jus du moment", "description": "1 petit bowl au choix + 1 jus", "price": 14, "status": "check", "reason": "Jus du moment : agrumes ou banane possibles" }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Pita", "description": "pain pita, seitan mariné, légumes, sauce tahini, pickles et herbes fraîches", "price": 5, "status": "adapt", "reason": "Sans sauce tahini (citron) ; marinade du seitan à vérifier (soja ?)" },
+          { "name": "Soupe du moment (chaude ou froide selon les saisons)", "description": null, "price": 4, "status": "check", "reason": "Recette du jour à demander" }
+        ]
+      },
+      {
+        "name": "Buddha bowls",
+        "course": "plat",
+        "items": [
+          { "name": "Grand Imagine", "description": "1 céréale + 1 légumineuse + 3 légumes et/ou fruits + 1 sauce + 1 garniture, à composer", "price": 12, "status": "adapt", "reason": "Riz jasmin, haricots noirs, épinards ou butternut ou patate douce, sans sauce" },
+          { "name": "Petit Imagine", "description": "1 céréale + 1 légumineuse + 3 légumes et/ou fruits + 1 sauce + 1 garniture, à composer", "price": 10, "status": "adapt", "reason": "Riz jasmin, haricots noirs, épinards ou butternut ou patate douce, sans sauce" },
+          { "name": "Petit « Champi la vie »", "description": "polenta crémeuse, azuki kumquat et sésame, épinards, salade de fenouil physalis et ponzu, tempura de pleurotes, roquette, sauce châtaigne noix et miso, pickles, sésame", "price": 10, "status": "no", "reason": "Polenta (maïs), kumquat, ponzu, sauce aux noix et au miso" },
+          { "name": "Grand « Champi la vie »", "description": "polenta crémeuse, azuki kumquat et sésame, épinards, salade de fenouil physalis et ponzu, tempura de pleurotes, roquette, sauce châtaigne noix et miso, pickles, sésame", "price": 12, "status": "no", "reason": "Polenta (maïs), kumquat, ponzu, sauce aux noix et au miso" },
+          { "name": "Petit « Chakra Chakira »", "description": "petit épeautre aux noisettes, dahl de lentilles miso amandes, salade de shiitakés concombre cacahuètes, butternut rôti, accras de poireaux au zeste de citron, mayo moutarde, kasha, cerfeuil", "price": 10, "status": "no", "reason": "Noisettes, miso, amandes, cacahuètes, citron, moutarde" },
+          { "name": "Grand « Chakra Chakira »", "description": "petit épeautre aux noisettes, dahl de lentilles miso amandes, salade de shiitakés concombre cacahuètes, butternut rôti, accras de poireaux au zeste de citron, mayo moutarde, kasha, cerfeuil", "price": 12, "status": "no", "reason": "Noisettes, miso, amandes, cacahuètes, citron, moutarde" },
+          { "name": "Petit « Jar Jar Beans »", "description": "riz jasmin au persil frit, haricots noirs façon frijoles refritos, salade d'herbes et de maïs, patates douces à la noix de coco, beignets de banane plantain, sauce verte au citron confit, cacahuètes grillées", "price": 10, "status": "no", "reason": "Maïs, banane plantain, citron confit, cacahuètes (prendre l'Imagine)" },
+          { "name": "Grand « Jar Jar Beans »", "description": "riz jasmin au persil frit, haricots noirs façon frijoles refritos, salade d'herbes et de maïs, patates douces à la noix de coco, beignets de banane plantain, sauce verte au citron confit, cacahuètes grillées", "price": 12, "status": "no", "reason": "Maïs, banane plantain, citron confit, cacahuètes (prendre l'Imagine)" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Cake du moment", "description": null, "price": 4, "status": "check", "reason": "Recette du moment à demander (fruits à coque, agrumes ?)" },
+          { "name": "Cake figue et fleur d'oranger", "description": "en rupture de stock le 04/12/2026", "price": 5, "status": "check", "reason": "Fleur d'oranger à valider ; poudre d'amande fréquente dans les cakes" },
+          { "name": "Cookie du moment", "description": null, "price": 4, "status": "check", "reason": "Recette du moment (fruits à coque, avoine ?)" },
+          { "name": "Yaourt granola et fruits", "description": "yaourt de soja à la fleur d'oranger, granola maison et fruits de saison", "price": 4, "status": "no", "reason": "Yaourt de soja ; granola (avoine probable)" },
+          { "name": "Pudding de chia aux fruits", "description": null, "price": 4, "status": "check", "reason": "Lait végétal et fruits non précisés" }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable, le bowl « Imagine » (petit ou grand) à composer : riz jasmin, haricots noirs, épinards, butternut ou patate douce, roquette, sans sauce (tahini au citron, mayo moutarde, sauces au citron ou au miso), garniture sésame, kasha ou coriandre. Les bowls déjà composés contiennent tous un exclu.",
+  "researched": "2026-12-04"
+}

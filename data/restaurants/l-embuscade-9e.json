@@ -1,0 +1,76 @@
+{
+  "id": "l-embuscade-9e",
+  "name": "L'Embuscade",
+  "type": "vegan",
+  "cuisine": ["Africaine", "Burgers"],
+  "address": "47 rue Catherine de la Rochefoucauld, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant et bar afro-caribéen 100 % vegan à Pigalle : bowls, burgers et accompagnements. Arachide, banane plantain (aloko), tomate et maïs reviennent dans beaucoup de plats.",
+  "tags": ["livraison", "à emporter"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 809, "url": "https://www.google.com/maps/search/L'Embuscade+47+rue+Catherine+de+la+Rochefoucauld+75009+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://lembuscade-restaurant-paris.eatbu.com/?lang=fr",
+    "menu": "https://deliveroo.fr/fr/menu/paris/9eme-opera/lembuscade-cafe-47-rue-catherine-de-la-rochefoucauld",
+    "google_maps": "https://www.google.com/maps/search/L'Embuscade+47+rue+Catherine+de+la+Rochefoucauld+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/lembuscade-paris-203203",
+    "instagram": "https://www.instagram.com/lembuscadepigalle/",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/paris/9eme-opera/lembuscade-cafe-47-rue-catherine-de-la-rochefoucauld",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées & sides",
+        "course": "entrée",
+        "items": [
+          { "name": "Acras de tofu et maïs, sauce « Embuscade »", "description": null, "price": 5, "status": "no", "reason": "Tofu (soja), maïs" },
+          { "name": "Petite salade de haricot niébé, menthe et plantain", "description": null, "price": 5, "status": "adapt", "reason": "Sans plantain (banane) ; assaisonnement à vérifier (citron ?)" },
+          { "name": "Bhaji de chou-fleur et oignon rouge, sauce BBQ épicée", "description": null, "price": 5, "status": "adapt", "reason": "Sauce BBQ à part (tomate probable)" }
+        ]
+      },
+      {
+        "name": "Bowls",
+        "course": "plat",
+        "items": [
+          { "name": "Libre, Attiéké", "description": "couscous de manioc, sauce yassa aux oignons et carottes, haricots niébé, coleslaw rouge et acras", "price": 10, "status": "no", "reason": "Sauce yassa (citron, moutarde) ; acras au tofu et maïs" },
+          { "name": "Chérie, riz cassé au curcuma", "description": "portobello grillé laqué, sauce arachide, salade de carottes marinées et aloko", "price": 10, "status": "no", "reason": "Sauce arachide, aloko (banane plantain)" },
+          { "name": "Chilli Avocado", "description": "haricots rouges mijotés au gingembre et tomate, riz cassé, pickles de concombre, aloko et avocat", "price": 10, "status": "no", "reason": "Tomate dans le mijoté, avocat, aloko" },
+          { "name": "Protein Pop Salad", "description": "patate douce, lentilles vertes, haricots rouges, tofu ferme, céleri, chou rouge, micropousses, graines de tournesol grillées, vinaigrette à l'arachide", "price": 10, "status": "adapt", "reason": "Sans tofu (soja) ni vinaigrette à l'arachide" }
+        ]
+      },
+      {
+        "name": "Burgers",
+        "course": "plat",
+        "items": [
+          { "name": "Sosoté", "description": "bun grillé, pleurote mariné, pané et frit, coleslaw, laitue, tomates, pickles d'oignon rouge, mayo spicy", "price": 10, "status": "adapt", "reason": "Sans tomate ; mayo, coleslaw et marinade à vérifier (moutarde, soja)" },
+          { "name": "Malembe Smash", "description": "bun grillé, steak végétal smashed, sauce arachide, tomate, laitue, oignons rouges, aloko", "price": 10, "status": "no", "reason": "Sauce arachide, tomate, aloko (banane plantain)" },
+          { "name": "Tumba Smash", "description": "bun grillé, steak végétal smashed, tomate, laitue, cornichons, oignons caramélisés, moutarde de Dijon, bacon végétal, sauce BBQ jerk maison", "price": 10, "status": "no", "reason": "Moutarde de Dijon, tomate, sauce BBQ ; steak et bacon (soja ?)" }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Paprika potatoes", "description": null, "price": 4, "status": "ok", "reason": null },
+          { "name": "Aloko", "description": null, "price": 4, "status": "no", "reason": "Banane plantain" },
+          { "name": "Salade mixte", "description": null, "price": 4, "status": "check", "reason": "Vinaigrette souvent moutarde ou citron" },
+          { "name": "Coleslaw", "description": null, "price": 4, "status": "check", "reason": "Sauce du coleslaw : mayo végétale (moutarde, citron ?)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats principaux adaptables : Protein Pop Salad sans tofu ni vinaigrette à l'arachide, burger Sosoté sans tomate (mayo et marinade à vérifier). Paprika potatoes conformes. Carte lue sur Deliveroo (« L'embuscade Café », même adresse) ; la carte sur place peut différer.",
+  "researched": "2026-12-04"
+}

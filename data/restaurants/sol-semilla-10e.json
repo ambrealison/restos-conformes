@@ -1,0 +1,223 @@
+{
+  "id": "sol-semilla-10e",
+  "name": "Sol Semilla",
+  "type": "vegan",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "23 rue des Vinaigriers, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine 100 % végétale, bio et sans gluten autour des superaliments, avec boutique. L'assiette, l'entrée et le dessert changent chaque semaine.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "brunch",
+    "sans gluten possible",
+    "réservation"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 954,
+      "url": "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://restaurant.sol-semilla.fr",
+    "menu": "https://restaurant.sol-semilla.fr/_files/ugd/a6708a_d1d6db4829d74718b6b3aacedc9c8a54.pdf",
+    "google_maps": "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Carte midi et carte soir (19h-21h30) ; brunch (jours à vérifier)",
+  "menu": {
+    "source": "https://restaurant.sol-semilla.fr/_files/ugd/a6708a_d1d6db4829d74718b6b3aacedc9c8a54.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Bouillon aux superaliments",
+            "description": "au choix : Énergie (spiruline, gingembre), Vitalité (maca, curcuma), Digestion (caroube, cumin) ; 5,50 € le soir",
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Entrée du jour",
+            "description": "descriptif au tableau ; cette semaine sur Deliveroo : soupe butternut, lait de coco, guarana ; 7 € le soir",
+            "price": 5,
+            "status": "check",
+            "reason": "Change chaque semaine ; celle de cette semaine semble conforme"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "L'assiette du jour",
+            "description": "ingrédients frais de saison, crèmes végétales et superaliments ; cette semaine (Deliveroo) : curry de pois chiches (carotte, patates douces, navet), quinoa, butternut rôti, dip haricots blancs, salade de choux, açaï, tahini, salade verte ; 20 € le soir",
+            "price": 16,
+            "status": "check",
+            "reason": "Sauce tahini (citron ?) et curry (tomate ?) à vérifier ; change chaque semaine"
+          },
+          {
+            "name": "L'assiette crue",
+            "description": "ingrédients crus de saison, crèmes végétales et superaliments ; cette semaine (Deliveroo) : duo de choux, patates douces au lait de coco, poivrons à la provençale ; 18 € le soir",
+            "price": 15,
+            "status": "adapt",
+            "reason": "Sans poivrons (cette semaine) ; assaisonnement à vérifier"
+          },
+          {
+            "name": "Le Superbowl",
+            "description": "céréale, légumineuse, salade, crème veggie et superaliments (midi)",
+            "price": 12.5,
+            "status": "check",
+            "reason": "Crème veggie non précisée (soja, amande ?)"
+          },
+          {
+            "name": "La soupe complète",
+            "description": "grand bouillon aux superaliments au choix avec les préparations de l'assiette du jour ; 16 € le soir",
+            "price": 14,
+            "status": "check",
+            "reason": "Reprend l'assiette du jour : composition à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule Entrée / Assiette ou Assiette / Dessert du jour",
+            "description": "25 € le soir ; boisson froide +3 € le midi",
+            "price": 19,
+            "status": "check",
+            "reason": "Selon l'assiette et le dessert de la semaine"
+          },
+          {
+            "name": "Formule Entrée / Assiette / Dessert du jour",
+            "description": "30 € le soir",
+            "price": 24,
+            "status": "check",
+            "reason": "Selon l'assiette et le dessert de la semaine"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Douceur de fruits Banana açaï",
+            "description": "bananes, açaï, nopal, citron, huile de colza ; 10 € le soir",
+            "price": 8,
+            "status": "no",
+            "reason": "Banane, citron"
+          },
+          {
+            "name": "Douceur de fruits Mangue urucum",
+            "description": "mangue, urucum, nopal, citron, huile d'olive ; 10 € le soir",
+            "price": 8,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Douceur de fruits Ananas lucuma",
+            "description": "ananas, lucuma, racine de guimauve, curcuma, citron, huile de chanvre ; 10 € le soir",
+            "price": 8,
+            "status": "no",
+            "reason": "Ananas, citron"
+          },
+          {
+            "name": "Brownie cacao maca",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Recette non détaillée (fruits à coque, lait végétal ?)"
+          },
+          {
+            "name": "Cake moelleux cacao sarrasin",
+            "description": "sarrasin, muscovado, cacao, vanille, margarine, lait de soja (Deliveroo)",
+            "price": 4.9,
+            "status": "no",
+            "reason": "Lait de soja"
+          },
+          {
+            "name": "Energy ball",
+            "description": "pâte de datte, cacao cru, sésame, cajou, coco OU pâte de datte, beurre de cacahuètes, chanvre ; 4,50 € les deux",
+            "price": 2.5,
+            "status": "check",
+            "reason": "Version cacahuète à éviter ; Deliveroo indique noisettes et amandes"
+          },
+          {
+            "name": "Café gourmand",
+            "description": "espresso ou allongé, 1 energy ball et 2 douceurs de fruits exotiques ; 11 € le soir",
+            "price": 9,
+            "status": "no",
+            "reason": "Douceurs de fruits au citron"
+          },
+          {
+            "name": "Dessert du jour",
+            "description": "voir tableau ; cette semaine (Deliveroo) : pudding de chia matcha, coco ; 6,50 € le soir",
+            "price": 5.5,
+            "status": "check",
+            "reason": "Change chaque semaine ; celui de cette semaine semble conforme"
+          }
+        ]
+      },
+      {
+        "name": "Brunch",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Pudding bowl",
+            "description": "yaourt de soja, pudding de chia au cacao, pomme cannelle, fèves de cacao, sirop d'agave",
+            "price": null,
+            "status": "no",
+            "reason": "Yaourt de soja"
+          },
+          {
+            "name": "Patate douce & tofu",
+            "description": "tofu brouillé épicé, toasts de patate douce, sauce tahini, chanvre",
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja) ; sauce tahini"
+          },
+          {
+            "name": "Granola bowl",
+            "description": "yaourt de soja et açaï, granola maison, muesli caroube, coco râpée, sirop d'agave",
+            "price": null,
+            "status": "no",
+            "reason": "Yaourt de soja ; granola et muesli (avoine probable)"
+          },
+          {
+            "name": "Formule brunch",
+            "description": "boisson chaude, Green Boost (jus de pomme, spiruline, acérola), 1 création, 1 side ; 28 € avec jus aux superaliments",
+            "price": 25,
+            "status": "no",
+            "reason": "Les trois créations contiennent du soja"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable (assiette crue sans poivrons cette semaine) et 3 à vérifier (assiette du jour, Superbowl, soupe complète). Demander la composition du jour et les crèmes végétales. Le brunch contient du soja.",
+  "researched": "2026-12-04"
+}

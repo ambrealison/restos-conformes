@@ -1,0 +1,98 @@
+{
+  "id": "godjo-5e",
+  "name": "Godjo",
+  "type": "classique",
+  "cuisine": ["Éthiopienne"],
+  "address": "8 rue de l'École Polytechnique, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": 48.847605,
+  "lng": 2.347921,
+  "summary": "Éthiopien du Quartier latin : plats servis sur injera, à partager au messob, dont une rubrique de plats végétariens (lentilles, pois cassés, épinards, pois chiches). La rubrique végétarienne contient aussi un plat de poisson et le beurre n'est pas précisé.",
+  "tags": ["à emporter", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.4, "scale": 5, "count": 1067, "url": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Godjo+Paris&query_place_id=ChIJ7f46auZx5kcRbK4GnIqWG-o", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.godjo.paris",
+    "menu": "https://www.eat-list.fr/paris-5-75005/restaurant-ethiopien-77/godjo-2047",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Restaurant%20Godjo+Paris&query_place_id=ChIJ7f46auZx5kcRbK4GnIqWG-o",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/godjo-paris-22092",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Mar-dim 12h-16h et 18h-23h, lun 18h-23h (Sortiraparis, horaires approximatifs)",
+  "menu": {
+    "source": "https://www.eat-list.fr/paris-5-75005/restaurant-ethiopien-77/godjo-2047",
+    "source_kind": "autre",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Ye Mesir Azifa", "description": "mousse de lentilles", "price": 8.5, "status": "no", "reason": "Azifa : citron et moutarde dans la recette classique" },
+          { "name": "Ye Avocato Selata", "description": "salade d'avocats", "price": 7, "status": "no", "reason": "Avocat" },
+          { "name": "Keyet Selata", "description": "salade, tomate, piments à la demande", "price": 6, "status": "adapt", "reason": "Sans tomate ; assaisonnement à vérifier (citron ?)" },
+          { "name": "Ye Sende Kentche", "description": "préparation de blé concassé", "price": 8, "status": "check", "reason": "Kinche souvent cuit au beurre épicé (niter kibbeh)" },
+          { "name": "Ye Ater Azifa", "description": "mousse de pois chiches", "price": 8.5, "status": "check", "reason": "Azifa : citron et moutarde fréquents" }
+        ]
+      },
+      {
+        "name": "Beyaynetou, formules découvertes",
+        "course": "formule",
+        "items": [
+          { "name": "Ye Feseg", "description": "composition 4 plats traditionnels", "price": 17, "status": "no", "reason": "Plats de viande" },
+          { "name": "Ye Tsom", "description": "composition végétarienne variée", "price": 15, "status": "adapt", "reason": "Sans le plat de poisson ; beurre, tomate, citron à vérifier" },
+          { "name": "Messa", "description": "formule midi, assortiment 2 plats", "price": 13, "status": "check", "reason": "Choisir 2 plats végétariens ; beurre et tomate à vérifier" }
+        ]
+      },
+      {
+        "name": "Spécialités",
+        "course": "plat",
+        "items": [
+          { "name": "Ketfo", "description": "tartare éthiopien avec garnitures", "price": 15, "status": "no", "reason": "Bœuf cru" },
+          { "name": "Doro Wot Aletcha", "description": "poulet aux épices avec garniture (doux)", "price": 15, "status": "no", "reason": "Poulet" },
+          { "name": "Doro Wot Key Wot", "description": "poulet aux épices avec garniture (épicé)", "price": 15, "status": "no", "reason": "Poulet" },
+          { "name": "Menchet Abish", "description": "préparation de viande hachée", "price": 14, "status": "no", "reason": "Viande" },
+          { "name": "Ye Tekel Gomen Wot", "description": "choux avec ragoût de bœuf", "price": 14, "status": "no", "reason": "Bœuf" },
+          { "name": "Ye Bere Sega Wot Aletcha", "description": "ragoût de bœuf (doux)", "price": 14, "status": "no", "reason": "Bœuf" },
+          { "name": "Ye Bere Sega Wot Key Wot", "description": "ragoût de bœuf (épicé)", "price": 14.5, "status": "no", "reason": "Bœuf" },
+          { "name": "Ye Beg Alicha", "description": "préparation de gigot", "price": 15, "status": "no", "reason": "Agneau" },
+          { "name": "Ye Beg Tebs", "description": "préparation de gigot aux oignons", "price": 16, "status": "no", "reason": "Agneau" },
+          { "name": "Lega Tebs", "description": null, "price": 16, "status": "no", "reason": "Tebs : viande sautée" }
+        ]
+      },
+      {
+        "name": "Nos plats végétariens",
+        "course": "plat",
+        "items": [
+          { "name": "Ye Messer Aletcha", "description": "préparation de lentilles (doux)", "price": 12, "status": "check", "reason": "Beurre épicé (niter kibbeh) possible" },
+          { "name": "Ye Messer Key Wot", "description": "préparation de lentilles (épicée)", "price": 12, "status": "check", "reason": "Beurre épicé possible ; tomate fréquente" },
+          { "name": "Ye Ater Kek Wot", "description": "préparation de pois cassés", "price": 12, "status": "check", "reason": "Beurre épicé (niter kibbeh) possible" },
+          { "name": "Ye Gomen Wot", "description": "préparation d'épinards aux épices", "price": 12.5, "status": "check", "reason": "Beurre épicé (niter kibbeh) possible" },
+          { "name": "Ye Fasolia Wot", "description": "préparation de haricots et carottes", "price": 12.5, "status": "check", "reason": "Tomate fréquente ; beurre possible" },
+          { "name": "Ye Assa Wot", "description": "préparation de poissons", "price": 15, "status": "no", "reason": "Poisson" },
+          { "name": "Shero", "description": "préparation à base de pois chiches", "price": 13.5, "status": "check", "reason": "Tomate et beurre épicé fréquents" },
+          { "name": "Ye Kesser Wot", "description": "préparation de betteraves et pommes de terre", "price": 14, "status": "check", "reason": "Beurre épicé possible" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Mangue Ananas Papaye... frais découpés", "description": null, "price": 7, "status": "adapt", "reason": "Sans ananas ; autres fruits à préciser" },
+          { "name": "Salade de fruits maison", "description": null, "price": 7, "status": "check", "reason": "Fruits non précisés (agrumes, banane ?)" },
+          { "name": "Glaces et sorbets", "description": null, "price": 6, "status": "check", "reason": "Glaces au lait ; sorbets sans agrumes à choisir" },
+          { "name": "Gâteau aux épices traditionnelles", "description": null, "price": 7, "status": "no", "reason": "Œufs et beurre dans la recette classique" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal confirmé : 7 plats végétariens à vérifier (beurre épicé niter kibbeh, tomate) et l'assortiment Ye Tsom adaptable sans le plat de poisson, classé à tort parmi les végétariens. Demander une cuisson à l'huile. Carte lue sur des photos d'eat-list.fr de date inconnue (site officiel hors service) : prix à confirmer.",
+  "researched": "2026-12-04"
+}

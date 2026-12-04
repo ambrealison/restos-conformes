@@ -1,0 +1,155 @@
+{
+  "id": "maora-restaurant-vegan-batignolles-17e",
+  "name": "Maora Restaurant Vegan - Batignolles",
+  "type": "vegan",
+  "cuisine": [
+    "Asiatique",
+    "Fusion"
+  ],
+  "address": "61 rue des Dames, 75017 Paris",
+  "postcode": "75017",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Fusion asiatique 100 % végétale aux Batignolles, carte courte avec produits français (poireaux de l'Oise, oignons de Roscoff).",
+  "tags": [
+    "réservation",
+    "ouvert le dimanche",
+    "ouvert le lundi",
+    "sans gluten possible"
+  ],
+  "price_level": "€€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 867,
+      "url": "https://www.google.com/maps/search/restaurant+vegan+75017+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.maorarestaurant.com",
+    "menu": "https://www.maorarestaurant.com/menu-soir",
+    "google_maps": "https://www.google.com/maps/search/restaurant+vegan+75017+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/maora-restaurant-paris-451537",
+    "instagram": "https://www.instagram.com/maorarestaurant/",
+    "reservation": "https://bookings.zenchef.com/results?rid=374486&pid=1001"
+  },
+  "hours": "Tous les jours, 12h-14h et 19h-22h30 (site officiel)",
+  "menu": {
+    "source": "https://www.maorarestaurant.com/menu-soir",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Hercule Poirot",
+            "description": "poireaux de l'Oise, noix de cajou torréfiées, baies rouges, vinaigrette soyeuse au yuzu",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Sans vinaigrette au yuzu (agrume)"
+          },
+          {
+            "name": "Spicy Caulikiss",
+            "description": "beignets de chou-fleur, mayonnaise épicée",
+            "price": 7,
+            "status": "adapt",
+            "reason": "Sans la mayonnaise épicée (moutarde, soja fréquents)"
+          },
+          {
+            "name": "Duo de spring rolls",
+            "description": "mizuna, pousses d'épinards, pommes, amarante noire ; betteraves, pleurotes en tempura, poivrons rouges ; sauce au sésame",
+            "price": 13,
+            "status": "no",
+            "reason": "Poivrons rouges dans un des rolls"
+          },
+          {
+            "name": "Tata Yoyo",
+            "description": "tataki de patates douces orange et sakura rôties, croûte de sésame, sauce aux 7 épices japonaises",
+            "price": 11,
+            "status": "no",
+            "reason": "Mélange 7 épices : écorce d'orange dans la recette classique"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Tigre qui rit",
+            "description": "champignon lion's mane mariné et poêlé, riz thaï, amarante noire, poivrons rouges, ail, échalotes, sauce tigre",
+            "price": 24,
+            "status": "no",
+            "reason": "Poivrons rouges ; sauce tigre souvent au citron vert"
+          },
+          {
+            "name": "Haïku ramen",
+            "description": "nouilles de ramen poêlées, asperges du Vaucluse au sésame, crème végétale au yuzu, mizuna",
+            "price": 19,
+            "status": "no",
+            "reason": "Asperges, yuzu"
+          },
+          {
+            "name": "Ma(l)gret-lui",
+            "description": "céleri-rave rôti et laqué au soja façon magret, purée de patate douce, zestes de combava, sauce sirop d'érable et gochujang",
+            "price": 23,
+            "status": "no",
+            "reason": "Soja, combava (agrume)"
+          },
+          {
+            "name": "Soleil noir",
+            "description": "curry japonais de lentilles corail à la coco, amarante noire, riz basmati, pommes reine des reinettes, oignons de Roscoff, carottes des sables, sésame",
+            "price": 18,
+            "status": "check",
+            "reason": "Curry japonais : roux souvent à la sauce soja ou à la tomate"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mont-Fuji",
+            "description": "glace végétale à la vanille, crème de châtaignes, éclats de cajou et pistaches",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Sans éclats de pistache ; glace végétale non précisée (soja ?)"
+          },
+          {
+            "name": "Pavlova",
+            "description": "meringue végétale, coulis et fruits de saison",
+            "price": 12,
+            "status": "check",
+            "reason": "Fruits et coulis non précisés"
+          },
+          {
+            "name": "Pain-perdu",
+            "description": "pain perdu au caramel salé, glace végétale à la vanille",
+            "price": 11,
+            "status": "check",
+            "reason": "Pain, lait et glace végétaux non précisés (soja, avoine ?)"
+          },
+          {
+            "name": "Café coquin",
+            "description": "3 mignardises et café ou déca ; thé ou infusion +2 €",
+            "price": 9,
+            "status": "check",
+            "reason": "Mignardises non précisées"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal sûr : seul le Soleil noir (curry de lentilles corail) est à vérifier (roux du curry). Entrées adaptables : Hercule Poirot sans vinaigrette au yuzu, chou-fleur sans mayonnaise ; Mont-Fuji sans pistaches. Carte du soir lue sur le site (en images).",
+  "researched": "2026-12-04"
+}

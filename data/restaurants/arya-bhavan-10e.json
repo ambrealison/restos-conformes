@@ -1,0 +1,944 @@
+{
+  "id": "arya-bhavan-10e",
+  "name": "Arya Bhavan",
+  "type": "vegetarien",
+  "cuisine": [
+    "Indienne"
+  ],
+  "address": "170 rue du Faubourg Saint-Denis, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Grand végétarien d'Inde du Sud à l'ancienne adresse de Saravanaa Bhavan : dosas, uthappams, idlis, thalis et currys. Beaucoup de paneer, de ghee et de tomate.",
+  "tags": [
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.1,
+      "scale": 5,
+      "count": 7594,
+      "url": "https://www.google.com/maps/search/restaurant+indien+v%C3%A9g%C3%A9tarien+Gare+du+Nord+La+Chapelle+Paris+10",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Deliveroo",
+      "score": 4.6,
+      "scale": 5,
+      "count": 401,
+      "url": "https://deliveroo.fr/fr/menu/Paris/paris-10eme-gare-de-lest/saravanaa-bhavan",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/Paris/paris-10eme-gare-de-lest/saravanaa-bhavan",
+    "google_maps": "https://www.google.com/maps/search/restaurant+indien+v%C3%A9g%C3%A9tarien+Gare+du+Nord+La+Chapelle+Paris+10",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://happycow.net/reviews/arya-bhavan-paris-25071",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours, 10h-23h (Spinach)",
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/Paris/paris-10eme-gare-de-lest/saravanaa-bhavan",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Mises en bouche",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Idly",
+            "description": "farine de riz et lentilles à la vapeur, chutneys, sambar, poudre de piment",
+            "price": 7.5,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutney (tomate, moutarde) ; sans ghee"
+          },
+          {
+            "name": "Idly vada sambar",
+            "description": "idly et beignet de lentilles servis dans une sauce aux lentilles",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Servi dans le sambar (tomate, graines de moutarde en général)"
+          },
+          {
+            "name": "Medhu vada",
+            "description": "beignet de lentilles croustillant, sambar et chutney",
+            "price": 7,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutney (tomate, moutarde fréquentes)"
+          },
+          {
+            "name": "14 Pcs mini ghee idlies",
+            "description": "mini idly dans du sambar, garnis de ghee",
+            "price": 9,
+            "status": "no",
+            "reason": "Ghee"
+          },
+          {
+            "name": "Sambar vada",
+            "description": "beignet de lentilles dans du sambar aux oignons et coriandre",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Sambar : tomate et graines de moutarde en général"
+          },
+          {
+            "name": "Curd vada",
+            "description": "beignet de lentilles dans du yaourt, carottes, coriandre",
+            "price": 7,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Rasa vada",
+            "description": "beignet de lentilles dans une soupe épicée d'Inde du Sud",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Rasam : tomate dans la recette"
+          }
+        ]
+      },
+      {
+        "name": "Nos dosa",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Masala dosa",
+            "description": "crêpe riz et lentilles, pommes de terre et oignons, légèrement épicée",
+            "price": 10.5,
+            "status": "check",
+            "reason": "Farce masala souvent aux graines de moutarde ; demander sans ghee"
+          },
+          {
+            "name": "Onion rava dosa",
+            "description": "crêpe légèrement épicée, oignons",
+            "price": 11.5,
+            "status": "check",
+            "reason": "Pâte rava ici aux graines de moutarde (cf. versions ghee)"
+          },
+          {
+            "name": "Milagaipodi Masala Dosa",
+            "description": "piments secs, lentilles et sésame moulus, pommes de terre et oignons épicés",
+            "price": 11,
+            "status": "check",
+            "reason": "Farce masala souvent aux graines de moutarde ; demander sans ghee"
+          },
+          {
+            "name": "Paneer dosa",
+            "description": "garnie de tofu aux épices",
+            "price": 13,
+            "status": "no",
+            "reason": "Tofu (soja) ou paneer selon la carte"
+          },
+          {
+            "name": "Plain dosa",
+            "description": "crêpe fine riz et lentilles",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Demander sans ghee ; sambar et chutney à part"
+          },
+          {
+            "name": "Ghee Roast masala",
+            "description": "au beurre clarifié, pommes de terre et oignons",
+            "price": 12,
+            "status": "no",
+            "reason": "Ghee"
+          },
+          {
+            "name": "Onion uthappam",
+            "description": "crêpe épaisse aux oignons",
+            "price": 10,
+            "status": "adapt",
+            "reason": "Demander sans ghee ; sambar et chutney à part"
+          },
+          {
+            "name": "Milagaipodi Dosa",
+            "description": "piments secs, lentilles et sésame moulus",
+            "price": 10,
+            "status": "adapt",
+            "reason": "Podi souvent mélangé au ghee : demander à l'huile"
+          },
+          {
+            "name": "Cheese Dosa",
+            "description": "au cheddar",
+            "price": 11,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Ghee Roast",
+            "description": "au beurre clarifié",
+            "price": 11,
+            "status": "no",
+            "reason": "Ghee"
+          },
+          {
+            "name": "Ghee Rava Masala dosa",
+            "description": "semoule et riz, feuilles de curry, graines de moutarde, beurre clarifié, pommes de terre",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Graines de moutarde, ghee"
+          },
+          {
+            "name": "Vegetable Uthappam",
+            "description": "garnie de légumes épicés",
+            "price": 11,
+            "status": "check",
+            "reason": "Légumes non précisés (tomate, poivron ?)"
+          },
+          {
+            "name": "Paper Roast masala dosa",
+            "description": "croustillante, pommes de terre et oignons épicés",
+            "price": 12.5,
+            "status": "check",
+            "reason": "Farce masala souvent aux graines de moutarde ; demander sans ghee"
+          },
+          {
+            "name": "Onion rava masala dosa",
+            "description": "pommes de terre et oignons",
+            "price": 13.5,
+            "status": "check",
+            "reason": "Pâte rava ici aux graines de moutarde (cf. versions ghee)"
+          },
+          {
+            "name": "Tomato & onion uthappam",
+            "description": null,
+            "price": 11,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Paper roast",
+            "description": "galette fine et croustillante",
+            "price": 11,
+            "status": "adapt",
+            "reason": "Demander sans ghee ; sambar et chutney à part"
+          },
+          {
+            "name": "Ghee Onion Rava Masala Dosa",
+            "description": "graines de moutarde, oignons, beurre clarifié, pommes de terre",
+            "price": 14,
+            "status": "no",
+            "reason": "Graines de moutarde, ghee"
+          },
+          {
+            "name": "Rava masala dosa",
+            "description": "pommes de terre et oignons",
+            "price": 12.5,
+            "status": "check",
+            "reason": "Pâte rava ici aux graines de moutarde (cf. versions ghee)"
+          },
+          {
+            "name": "Onion & chilli uthappam",
+            "description": "oignons et piments verts",
+            "price": 11,
+            "status": "adapt",
+            "reason": "Demander sans ghee ; sambar et chutney à part"
+          },
+          {
+            "name": "Rava dosa",
+            "description": null,
+            "price": 11,
+            "status": "check",
+            "reason": "Pâte rava ici aux graines de moutarde (cf. versions ghee)"
+          },
+          {
+            "name": "Plain uthappam",
+            "description": "crêpe épaisse riz et lentilles",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Demander sans ghee ; sambar et chutney à part"
+          },
+          {
+            "name": "Onion dosa",
+            "description": "crêpe fine croustillante aux oignons",
+            "price": 11,
+            "status": "adapt",
+            "reason": "Demander sans ghee ; sambar et chutney à part"
+          },
+          {
+            "name": "Kara dosa",
+            "description": "légèrement épicée, oignons et pommes de terre",
+            "price": 11.5,
+            "status": "check",
+            "reason": "Farce masala souvent aux graines de moutarde ; demander sans ghee"
+          },
+          {
+            "name": "Tomato onion chilli uthappam",
+            "description": null,
+            "price": 11,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Cheese Masala Dosa",
+            "description": "au cheddar, pommes de terre",
+            "price": 13,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Onion Masala Dosa",
+            "description": "oignons, pommes de terre et oignons épicés",
+            "price": 12.5,
+            "status": "check",
+            "reason": "Farce masala souvent aux graines de moutarde ; demander sans ghee"
+          },
+          {
+            "name": "Ghee Rava Dosa",
+            "description": "graines de moutarde, beurre clarifié",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Graines de moutarde, ghee"
+          },
+          {
+            "name": "Ghee Onion Rava Dosa",
+            "description": "graines de moutarde, oignons, beurre clarifié",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Graines de moutarde, ghee"
+          },
+          {
+            "name": "Dry Fruit Rava Dosa",
+            "description": "graines de moutarde, noix et raisins secs",
+            "price": 13,
+            "status": "no",
+            "reason": "Graines de moutarde, noix"
+          },
+          {
+            "name": "Dry Fruit Rava Masala Dosa",
+            "description": "graines de moutarde, noix, raisins secs, pommes de terre",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Graines de moutarde, noix"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Chilli paneer",
+            "description": "tofu frit, oignons, sauce aux piments verts",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Tofu (soja) ou paneer"
+          },
+          {
+            "name": "Gobi - 65",
+            "description": "chou-fleur frit, épices, yaourt",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Chilli mushroom",
+            "description": "champignons frits, sauce aux piments rouges et herbes",
+            "price": 13.5,
+            "status": "check",
+            "reason": "Sauce chilli souvent à la sauce soja et au ketchup"
+          }
+        ]
+      },
+      {
+        "name": "Nos pains",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Parotta",
+            "description": "servi avec deux sauces de curry",
+            "price": 9.5,
+            "status": "check",
+            "reason": "Parotta souvent au ghee ; sauces non précisées"
+          },
+          {
+            "name": "Poori",
+            "description": "farine de blé entier, frit, deux sauces de curry",
+            "price": 8.5,
+            "status": "check",
+            "reason": "Sauces de curry non précisées"
+          },
+          {
+            "name": "Channa batura",
+            "description": "pain frit, pois chiches épicés",
+            "price": 11,
+            "status": "check",
+            "reason": "Bhatura souvent au yaourt ; chole souvent à la tomate"
+          },
+          {
+            "name": "Chappathi",
+            "description": "deux sauces de curry",
+            "price": 8,
+            "status": "check",
+            "reason": "Sauces de curry non précisées"
+          },
+          {
+            "name": "CHEESE NAAN",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Plain naan",
+            "description": "farine de maïs, cuit au tandoor (selon la carte)",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Maïs selon la carte ; naan souvent au lait ou yaourt"
+          },
+          {
+            "name": "Butter naan",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Naan of the day",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Même pâte que le naan nature (maïs selon la carte)"
+          }
+        ]
+      },
+      {
+        "name": "Arya Bhavan's SPL",
+        "course": "plat",
+        "items": [
+          {
+            "name": "South Indian meals",
+            "description": "sucrerie, poori, riz, sambar, rasam, kuzhambu, deux currys de légumes, yaourt aux herbes, yaourt, appalam, pickle",
+            "price": 19,
+            "status": "no",
+            "reason": "Yaourts, sambar, rasam (tomate) : peu d'éléments conformes"
+          },
+          {
+            "name": "North Indian thali",
+            "description": "sucrerie, chappathi, salade, riz épicé, 3 accompagnements du Nord",
+            "price": 19,
+            "status": "check",
+            "reason": "Sucrerie (lait) et plats du Nord (crème, tomate) à vérifier"
+          },
+          {
+            "name": "Business meal",
+            "description": "sucrerie, riz au sambar, riz au yaourt, riz du jour, légumes, appalam, pickle",
+            "price": 16,
+            "status": "no",
+            "reason": "Riz au yaourt, sambar"
+          }
+        ]
+      },
+      {
+        "name": "Nos riz",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bisibelabath",
+            "description": "riz, lentilles et légumes, appalam",
+            "price": 8,
+            "status": "check",
+            "reason": "Souvent au ghee, à la tomate et aux graines de moutarde"
+          },
+          {
+            "name": "Bagalabath",
+            "description": "riz au yaourt, cajou, raisins, graines de moutarde",
+            "price": 8,
+            "status": "no",
+            "reason": "Yaourt, graines de moutarde"
+          },
+          {
+            "name": "Rice of the day",
+            "description": "choix du chef",
+            "price": 8,
+            "status": "check",
+            "reason": "Change chaque jour"
+          }
+        ]
+      },
+      {
+        "name": "Nos plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Palak paneer",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Baingan masala",
+            "description": "aubergines sautées",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Paneer makhani",
+            "description": "tofu, sauce au beurre épicée",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Tofu, beurre"
+          },
+          {
+            "name": "Vegetable butter masala",
+            "description": "sauce au beurre épicée",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Channa masala",
+            "description": "pois chiches, sauce aux oignons et épices du Nord",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Chana masala souvent à la tomate"
+          },
+          {
+            "name": "Aloo fry",
+            "description": "pommes de terre, oignons, tomates",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Dal butter fry",
+            "description": "lentilles vertes, tomates, oignons, beurre",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Beurre, tomate"
+          },
+          {
+            "name": "Aloo gobi fry",
+            "description": "chou-fleur et pommes de terre, sauce aux oignons",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Sauce souvent à la tomate ; ghee possible"
+          },
+          {
+            "name": "Paneer jal frieze",
+            "description": "oignons, poivrons, tomates, piments verts, tofu",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poivrons, tomates, tofu"
+          },
+          {
+            "name": "Palak mutter",
+            "description": "petits pois, épinards, oignons, tomates, ail",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Paneer khorma",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Malai kofta",
+            "description": "pommes de terre et fromage, sauce aux noix de cajou",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Dal makhani",
+            "description": "haricots rouges et lentilles noires, sauce curry spéciale",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Beurre et crème dans la recette classique"
+          },
+          {
+            "name": "Aloo mutter",
+            "description": "petits pois et pommes de terre, sauce aux oignons",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Sauce souvent à la tomate ; ghee possible"
+          },
+          {
+            "name": "Vegetable kola puri",
+            "description": "légumes, fromage blanc, champignons, épinards, poivrons, sauce au beurre",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Fromage blanc, poivrons, beurre"
+          },
+          {
+            "name": "Vegetable do piyaza",
+            "description": "légumes, oignons, poivrons, tomates",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poivrons, tomates"
+          },
+          {
+            "name": "Mixed végétable curry",
+            "description": "sauce aux oignons",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Sauce souvent à la tomate ; ghee possible"
+          },
+          {
+            "name": "Aloo gobi",
+            "description": "chou-fleur et pommes de terre, sauce aux oignons",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Sauce souvent à la tomate ; ghee possible"
+          },
+          {
+            "name": "Aloo pepper fry",
+            "description": null,
+            "price": 14.5,
+            "status": "check",
+            "reason": "Recette non précisée"
+          },
+          {
+            "name": "Gobi mutter",
+            "description": "chou-fleur et petits pois, sauce jaune",
+            "price": 13,
+            "status": "check",
+            "reason": "Sauce non détaillée (ghee, crème ?)"
+          },
+          {
+            "name": "Mutter paneer",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Green peas masala",
+            "description": "sauce aux oignons et épices",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Masala souvent à la tomate ; ghee possible"
+          },
+          {
+            "name": "Gobi masala",
+            "description": "sauce aux oignons et épices du Nord",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Masala souvent à la tomate ; ghee possible"
+          },
+          {
+            "name": "Aloo palak",
+            "description": "épinards, pommes de terre, oignons, tomates, ail",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Plain palak",
+            "description": "épinards, sauce aux oignons",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Épinards souvent à la crème ou au ghee"
+          },
+          {
+            "name": "Paneer gobi fry",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Paneer harapiaza",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Paneer jalfrize",
+            "description": "paneer, oignons, tomates, poivrons",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Fromage, tomate, poivrons"
+          },
+          {
+            "name": "Kadai paneer",
+            "description": "paneer, oignons, tomates, poivrons",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Fromage, tomate, poivrons"
+          },
+          {
+            "name": "Kadai paneer punjabi",
+            "description": "paneer, tomates, poivrons, sauce crémeuse",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Fromage, tomate, poivrons"
+          },
+          {
+            "name": "Vegetable khorma",
+            "description": "sauce aux oignons et épices du Nord",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Korma souvent à la crème, au yaourt ou aux amandes"
+          },
+          {
+            "name": "Gobi mushroom fry",
+            "description": "chou-fleur, champignons, oignons",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Sauce non détaillée (tomate, ghee ?)"
+          },
+          {
+            "name": "Gobi butter masala",
+            "description": "sauce crémeuse au beurre",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Gobi mutter",
+            "description": "sauce aux oignons et épices du Nord",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Sauce non détaillée (tomate, ghee ?)"
+          },
+          {
+            "name": "Navarathan khorma",
+            "description": "légumes, sauce aux oignons et épices, fruits frais",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Korma : crème, fruits à coque et ananas fréquents"
+          },
+          {
+            "name": "Baingan bartha",
+            "description": "aubergine rôtie",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Aubergine"
+          }
+        ]
+      },
+      {
+        "name": "Wok indo-chinois",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Kaima Idly",
+            "description": "mini idly frits et sautés, raita",
+            "price": 10,
+            "status": "check",
+            "reason": "Raita (yaourt) à laisser ; épices du sauté à vérifier"
+          },
+          {
+            "name": "Chilli cauliflower",
+            "description": "chou-fleur frit, sauce aux piments rouges",
+            "price": 13.5,
+            "status": "check",
+            "reason": "Sauce chilli souvent à la sauce soja et au ketchup"
+          },
+          {
+            "name": "Vegetable manchurian",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Sauce manchurian à base de sauce soja et maïzena"
+          },
+          {
+            "name": "Paneer manchurian",
+            "description": "tofu frit, sauce manchurian",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Tofu, sauce manchurian (soja)"
+          },
+          {
+            "name": "Cauliflower manchurian",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Sauce manchurian à base de sauce soja et maïzena"
+          },
+          {
+            "name": "Mushroom manchurian",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Sauce manchurian à base de sauce soja et maïzena"
+          }
+        ]
+      },
+      {
+        "name": "Riz et nouilles",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Vegetable noodles",
+            "description": "nouilles sautées aux légumes",
+            "price": 13,
+            "status": "check",
+            "reason": "Nouilles indo-chinoises souvent à la sauce soja"
+          },
+          {
+            "name": "Paneer fried rice",
+            "description": "oignons, poivrons, tofu",
+            "price": 13,
+            "status": "no",
+            "reason": "Poivrons, tofu"
+          },
+          {
+            "name": "Vegetable fried rice",
+            "description": null,
+            "price": 12.5,
+            "status": "check",
+            "reason": "Riz sauté souvent à la sauce soja"
+          },
+          {
+            "name": "Mushroom fried rice",
+            "description": "oignons, poivrons, champignons",
+            "price": 13,
+            "status": "no",
+            "reason": "Poivrons"
+          },
+          {
+            "name": "Vegetable biriyani",
+            "description": null,
+            "price": 13,
+            "status": "check",
+            "reason": "Biryani souvent au ghee, au yaourt ou à la tomate"
+          },
+          {
+            "name": "Vegetable pulao",
+            "description": null,
+            "price": 13,
+            "status": "check",
+            "reason": "Pulao souvent au ghee"
+          },
+          {
+            "name": "Paneer biriyani",
+            "description": "dés de tofu",
+            "price": 14,
+            "status": "no",
+            "reason": "Tofu (soja) ou paneer"
+          },
+          {
+            "name": "Paneer pulao",
+            "description": "tofu",
+            "price": 14,
+            "status": "no",
+            "reason": "Tofu (soja) ou paneer"
+          },
+          {
+            "name": "Mushroom biriyani",
+            "description": null,
+            "price": 14,
+            "status": "check",
+            "reason": "Biryani souvent au ghee, au yaourt ou à la tomate"
+          },
+          {
+            "name": "Peas pulao",
+            "description": null,
+            "price": 13,
+            "status": "check",
+            "reason": "Pulao souvent au ghee"
+          },
+          {
+            "name": "Jeera pulao",
+            "description": "cumin frit au beurre",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Cashew pulao",
+            "description": "noix de cajou frites",
+            "price": 14,
+            "status": "check",
+            "reason": "Pulao souvent au ghee"
+          },
+          {
+            "name": "Mushroom pulao",
+            "description": null,
+            "price": 12,
+            "status": "check",
+            "reason": "Pulao souvent au ghee"
+          }
+        ]
+      },
+      {
+        "name": "Extras",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Plain rice - Riz blanc",
+            "description": null,
+            "price": 5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Parotta (1 Pc)",
+            "description": null,
+            "price": 4,
+            "status": "check",
+            "reason": "Parotta souvent au ghee"
+          },
+          {
+            "name": "Poori (1 Pc)",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chappathi (1 Pc)",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Appalam",
+            "description": null,
+            "price": 3,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Rasam",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Rasam : tomate dans la recette"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Gulab jamun",
+            "description": "boules de khoa frites au sirop",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Lait (khoa)"
+          },
+          {
+            "name": "Rava kesari",
+            "description": "semoule sucrée, raisins secs, noix, ghee",
+            "price": 8.5,
+            "status": "no",
+            "reason": "Ghee, noix"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "7 dosas et uthappams adaptables (plain, onion, paper roast, podi, uthappams nature, oignon, oignon-piment) en demandant sans ghee, sambar et chutney à part. Les rava dosas sont aux graines de moutarde. Presque tous les currys ont tomate, crème, beurre ou paneer.",
+  "researched": "2026-12-04"
+}

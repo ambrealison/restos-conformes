@@ -1,0 +1,52 @@
+{
+  "id": "vege-brancion-15e",
+  "name": "Vege Brancion",
+  "type": "vegetarien",
+  "cuisine": [
+    "Moyen-Orient"
+  ],
+  "address": "68 rue Brancion, 75015 Paris",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit restaurant végétarien turc et méditerranéen (mezzés, tchi köfte, falafel, soupe de lentilles) aux plats vegan signalés selon Spinach ; même style de carte que Végé rue du Théâtre, sans lien confirmé.",
+  "tags": [
+    "ouvert le lundi",
+    "à emporter",
+    "terrasse"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 283,
+      "url": "https://www.google.com/maps/search/Vege+Brancion+68+rue+Brancion+75015+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Spinach",
+      "score": 4.5,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/vege-brancion-3026/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Vege+Brancion+68+rue+Brancion+75015+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/vege-brancion-paris-276840",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam, 11h30-23h ; fermé le dimanche (selon Spinach)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne (seulement en photo). Seul le burger végé (16 €, miel, feta, noix, avocat, pommes de terre ; version vegan possible) est relevé par Spinach : non conforme. Les avis citent soupe de lentilles, falafel houmous, aubergine farcie, tchi köfte et assortiment d'entrées : sur place, demander des mezzés et salades sans citron, tomate, aubergine, poivron ni noix.",
+  "researched": "2026-12-04"
+}

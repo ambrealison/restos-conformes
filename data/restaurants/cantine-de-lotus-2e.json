@@ -1,0 +1,106 @@
+{
+  "id": "cantine-de-lotus-2e",
+  "name": "Cantine de Lotus",
+  "type": "vegetarien",
+  "cuisine": ["Chinoise", "Asiatique"],
+  "address": "7 rue de la Michodière, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": 48.869527,
+  "lng": 2.334566,
+  "summary": "Cantine asiatique végétarienne à base de simili-viandes (protéine de soja, tofu, blé, konjac) : brochettes lok-lok, pad thaï et plats en sauce servis avec riz. Plats vegan signalés par une feuille verte.",
+  "tags": ["à emporter", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 1671, "url": "https://www.google.com/maps/search/?api=1&query=Cantine%20de%20lotus+Paris&query_place_id=ChIJ-RLO93hv5kcRO1AuMrgQ_no", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://cantinedelotus.com/",
+    "menu": "https://cantinedelotus.com/index.php/our-menu/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Cantine%20de%20lotus+Paris&query_place_id=ChIJ-RLO93hv5kcRO1AuMrgQ_no",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/cantinedelotus/",
+    "reservation": null
+  },
+  "hours": "Lun-sam 12h-15h et 18h30-22h (21h30 selon la page d'accueil), fermé le dimanche",
+  "menu": {
+    "source": "https://cantinedelotus.com/index.php/our-menu/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrée",
+        "course": "entrée",
+        "items": [
+          { "name": "Nems aux légumes (Fait maison)", "description": "3 pièces : feuille de blé, carotte, champignon parfumé, vermicelle, chou, huile de sésame", "price": 6, "status": "check", "reason": "Sauce nuoc cham (citron vert) à éviter ; assaisonnement à vérifier" },
+          { "name": "Boule Taro aux légumes", "description": "3 pièces : taro, carotte, champignon, farine de blé, huile de sésame, oignon, ail ; sauce mayo spicy vegan", "price": 6.5, "status": "adapt", "reason": "Sans la mayo spicy vegan (souvent soja ou moutarde)" },
+          { "name": "Bao-poulet frit végétal", "description": "1 pièce : farine de blé, concombre, protéine de soja, blé, huile de sésame", "price": 6.8, "status": "no", "reason": "Protéine de soja" }
+        ]
+      },
+      {
+        "name": "Lok-Lok végétal (à partir de 2 brochettes, sauce barbecue vegan aux cacahuètes)",
+        "course": "entrée",
+        "items": [
+          { "name": "Courgette", "description": null, "price": 1.7, "status": "adapt", "reason": "Sans sauce barbecue (cacahuètes)" },
+          { "name": "Champignon blanc", "description": null, "price": 1.7, "status": "adapt", "reason": "Sans sauce barbecue (cacahuètes)" },
+          { "name": "Aubergine", "description": null, "price": 1.8, "status": "no", "reason": "Aubergine" },
+          { "name": "Tofu parfumé", "description": null, "price": 2, "status": "no", "reason": "Tofu (soja)" },
+          { "name": "Brocoli", "description": null, "price": 2, "status": "adapt", "reason": "Sans sauce barbecue (cacahuètes)" },
+          { "name": "Tteokbokki", "description": null, "price": 2, "status": "adapt", "reason": "Sans sauce barbecue (cacahuètes)" },
+          { "name": "Boulette poisson végétal", "description": null, "price": 2.8, "status": "no", "reason": "Simili-viande à base de soja" },
+          { "name": "Boulette bœuf végétal", "description": null, "price": 2.8, "status": "no", "reason": "Simili-viande à base de soja" },
+          { "name": "Boulette poulet végétal", "description": null, "price": 2.8, "status": "no", "reason": "Simili-viande à base de soja" }
+        ]
+      },
+      {
+        "name": "Soupe",
+        "course": "entrée",
+        "items": [
+          { "name": "Soupe miso vegan", "description": "algue, tofu, miso", "price": 2.8, "status": "no", "reason": "Miso et tofu (soja)" }
+        ]
+      },
+      {
+        "name": "Pad Thaï",
+        "course": "plat",
+        "items": [
+          { "name": "Pad Thaï aux légumes", "description": "nouille de riz, pousse de soja, pois gourmand, oignon, carotte, œuf, cacahuète (existe en version vegan)", "price": 13.5, "status": "no", "reason": "Œuf, cacahuète ; sauce pad thaï souvent soja et citron vert" },
+          { "name": "Pad Thaï au poulet végétal", "description": "nouille de riz, pousse de soja, pois gourmand, oignon, carotte, œuf, poulet végétal, cacahuète", "price": 14.5, "status": "no", "reason": "Poulet végétal (soja, tofu), œuf, cacahuète" }
+        ]
+      },
+      {
+        "name": "Plats (accompagnements selon les jours)",
+        "course": "plat",
+        "items": [
+          { "name": "Aubergine façon sichuan", "description": "aubergine, piment", "price": 13.5, "status": "no", "reason": "Aubergine" },
+          { "name": "Wok de tofu grillé aux légumes", "description": "tofu grillé, oignon, carotte, poivron vert, piment", "price": 13.5, "status": "no", "reason": "Tofu, poivron vert" },
+          { "name": "'mapo' tofu", "description": "tofu, piment, sauce porc vegan haché", "price": 14, "status": "no", "reason": "Tofu, porc vegan (soja)" },
+          { "name": "Poulet végétal façon mariné au Sud", "description": "poulet végétal, carotte, concombre", "price": 14.5, "status": "no", "reason": "Simili-viande à base de soja" },
+          { "name": "Poulet végétal à l'impérial", "description": "poulet végétal, concombre, carotte, piment, cacahuète", "price": 14, "status": "no", "reason": "Simili-viande à base de soja, cacahuète" },
+          { "name": "Poulet végétal frit", "description": "poulet végétal (contient du lait et œuf)", "price": 14.5, "status": "no", "reason": "Lait, œuf, simili au soja" },
+          { "name": "Poulet végétal aux trois saveurs", "description": "poulet végétal, carotte, basilic, champignon, huile de sésame", "price": 14.5, "status": "no", "reason": "Simili-viande à base de soja" },
+          { "name": "Poulet végétal à la citronnelle", "description": "poulet végétal (contient du lait), oignon, citronnelle, jus de citron frais", "price": 14.5, "status": "no", "reason": "Lait, jus de citron" },
+          { "name": "Saté vegan bowl", "description": "porc vegan, oignon, carotte, champignon, brocoli, haricot plat ; contient de la cacahuète", "price": 14.5, "status": "no", "reason": "Porc vegan (soja), cacahuète" },
+          { "name": "Karaage porc végétal frit", "description": "porc végétal (contient du lait et œuf)", "price": 14, "status": "no", "reason": "Lait, œuf, simili au soja" },
+          { "name": "Canard laqué vegan façon pekin", "description": "canard vegan, blanc de poireau, concombre", "price": 14.5, "status": "no", "reason": "Simili-viande à base de soja" }
+        ]
+      },
+      {
+        "name": "Suppléments",
+        "course": "accompagnement",
+        "items": [
+          { "name": "1 accompagnement", "description": null, "price": 1.5, "status": "check", "reason": "Accompagnement du jour, à demander" },
+          { "name": "1 bol de riz", "description": null, "price": 3, "status": "ok", "reason": null },
+          { "name": "Sauce aigre-douce vegan", "description": null, "price": 1, "status": "check", "reason": "Souvent au ketchup ou à l'ananas" },
+          { "name": "Sauce barbecue vegan fait maison", "description": "contient des cacahuètes", "price": 1, "status": "no", "reason": "Cacahuètes" },
+          { "name": "Sauce mayo spicy vegan fait maison", "description": null, "price": 1, "status": "check", "reason": "Mayo vegan souvent au soja ou à la moutarde" },
+          { "name": "Sauce nems nuoc cham vegan fait maison", "description": null, "price": 1, "status": "no", "reason": "Nuoc cham : citron vert, souvent sauce soja" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal possible : tous reposent sur simili-viande au soja, tofu, aubergine ou cacahuète. Seulement des petites choses : brochettes lok-lok courgette, champignon, brocoli ou tteokbokki sans sauce barbecue, boules de taro sans mayo, bol de riz.",
+  "researched": "2026-12-04"
+}

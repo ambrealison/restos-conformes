@@ -1,0 +1,161 @@
+{
+  "id": "la-table-verte-17e",
+  "name": "La Table Verte",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy",
+    "Française"
+  ],
+  "address": "6 rue Saussier-Leroy, 75017 Paris",
+  "postcode": "75017",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine du midi qui se présente comme végétarienne, plats maison surtout bio ; la carte affiche pourtant une tortilla au thon.",
+  "tags": [
+    "midi seulement",
+    "à emporter"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 426,
+      "url": "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9tarien+75017+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.latable-verte.com/",
+    "menu": "https://www.latable-verte.com/notre-carte-selon-les-saisons",
+    "google_maps": "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9tarien+75017+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/la-table-verte-paris-40808",
+    "instagram": "https://www.instagram.com/la_table_verte/",
+    "reservation": null
+  },
+  "hours": "Midi seulement, menu servi 11h30-15h30 (site officiel) ; fermé le dimanche (lesrestos, 2022)",
+  "menu": {
+    "source": "https://www.latable-verte.com/notre-carte-selon-les-saisons",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Courgette farcie végétarienne",
+            "description": "farce au soja, céréales ; sans gluten",
+            "price": 16,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Moussaka",
+            "description": "pomme de terre, aubergine, tomate, soja, salades composées",
+            "price": 16,
+            "status": "no",
+            "reason": "Aubergine, tomate, soja"
+          },
+          {
+            "name": "Gratin de pomme de terre et patate douce",
+            "description": "salades composées ; sans gluten",
+            "price": 16,
+            "status": "no",
+            "reason": "Gratin : crème ou fromage dans la recette classique"
+          },
+          {
+            "name": "Blanquette de légumes",
+            "description": "crème de soja, riz basmati",
+            "price": 16,
+            "status": "no",
+            "reason": "Crème de soja"
+          },
+          {
+            "name": "Quenelles à la provençale",
+            "description": "céréale du moment",
+            "price": 16,
+            "status": "no",
+            "reason": "Quenelles : œuf et lait en général ; sauce à la tomate"
+          },
+          {
+            "name": "Couscous aux légumes",
+            "description": null,
+            "price": 16,
+            "status": "check",
+            "reason": "Bouillon de couscous souvent à la tomate"
+          },
+          {
+            "name": "Burger végétarien",
+            "description": "pain brioché, steak de soja",
+            "price": 18,
+            "status": "no",
+            "reason": "Steak de soja, pain brioché"
+          },
+          {
+            "name": "Tortilla mexicaine aux légumes et au thon",
+            "description": null,
+            "price": 16,
+            "status": "no",
+            "reason": "Thon"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Tarte poire amandine",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Amande"
+          },
+          {
+            "name": "Carrot cake",
+            "description": "aux noix",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Noix"
+          },
+          {
+            "name": "Tarte aux fruits de saison",
+            "description": "pomme, poire, framboise, fraise ou myrtille selon la saison",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Pâte et crème souvent au beurre ou aux œufs"
+          },
+          {
+            "name": "Flan à la noix de coco",
+            "description": "caramel ; sans gluten",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Flan : œufs en général"
+          },
+          {
+            "name": "Gâteau vegan pomme raisin",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Lait végétal ou poudre d'amande possibles"
+          },
+          {
+            "name": "Gâteau au chocolat sans gluten",
+            "description": "brownie",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Œufs et beurre dans la recette classique"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme : soja, aubergine, tomate, crème ou thon dans presque tout. Couscous aux légumes à vérifier (bouillon souvent à la tomate). Type corrigé en classique (tortilla au thon à la carte).",
+  "researched": "2026-12-04"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "jah-jah-by-le-tricycle-10e",
+  "name": "Jah Jah By Le Tricycle",
+  "type": "vegan",
+  "cuisine": ["Africaine", "Burgers"],
+  "address": "11 rue des Petites Écuries, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Café végétalien d'influence afro-caribéenne (cuisine Ital) des fondateurs du stand de hot-dogs vegan Le Tricycle : bowls, burgers et hot-dogs selon Google et les avis.",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 2119, "url": "https://www.google.com/maps/search/restaurant+v%C3%A9g%C3%A9talien+75010+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d12516701-Reviews-or90-Jah_Jah_By_Le_Tricycle-Paris_Ile_de_France.html",
+    "happycow": null,
+    "instagram": "https://www.instagram.com/jahjahparis/",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : la page « menu » du site jahjahparis.com (lien donné par Google) redirige vers un site sans rapport, et aucune plateforme de livraison n'a été trouvée. D'après des avis anciens : bowls chauds et froids qui changent souvent, hot-dogs et burgers vegan, carrot cake. Tout est à demander sur place.",
+  "researched": "2026-12-04"
+}

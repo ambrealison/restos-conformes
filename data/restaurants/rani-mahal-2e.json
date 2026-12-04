@@ -1,0 +1,119 @@
+{
+  "id": "rani-mahal-2e",
+  "name": "Rani Mahal",
+  "type": "classique",
+  "cuisine": ["Indienne"],
+  "address": "9 rue Saint-Augustin, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": 48.868833,
+  "lng": 2.337332,
+  "summary": "Indien du Nord à petits prix près de l'Opéra : thalis et formules midi, currys de légumes, biryanis et grillades au tandoor. Aucun plat n'est marqué vegan ; beaucoup de plats au fromage, au beurre ou au yaourt.",
+  "tags": ["réservation", "à emporter", "livraison", "ouvert le lundi"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.5, "scale": 5, "count": 786, "url": "https://www.google.com/maps/search/?api=1&query=Rani%20Mahal+Paris&query_place_id=ChIJz97EADtu5kcRLI4_mv52swk", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "http://www.ranimahalrestaurant.fr",
+    "menu": "http://www.ranimahalrestaurant.fr/menus-carte/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Rani%20Mahal+Paris&query_place_id=ChIJz97EADtu5kcRLI4_mv52swk",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/rani_mahal75002/",
+    "reservation": null
+  },
+  "hours": "Lun-sam 12h-14h30 et 18h30-23h ; fermé le dimanche",
+  "menu": {
+    "source": "http://www.ranimahalrestaurant.fr/menus-carte/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          { "name": "Formule Midi 13€ Thali (lundi au vendredi)", "description": "Poulet Tikka ou Caviar d'aubergine ou Mix veg ; un nan et riz basmati (nan fromage +1 €) ; raita et épinards", "price": 13, "status": "adapt", "reason": "Mix veg sans raita ni nan ; curry et épinards : tomate, ghee à vérifier" },
+          { "name": "Formule Midi 14.50€ Thali (lundi au vendredi)", "description": "raita et épinards ; Butter Chicken ou Poulet Korma ou Veg Korma ; un nan et riz basmati", "price": 14.5, "status": "no", "reason": "Veg Korma au beurre ; raita" },
+          { "name": "Formules Midi Rani (lundi au samedi)", "description": "entrée au choix avec nan (Poulet Tandoori, Beignets de légumes, Beignets d'oignon, Raita) ; plat au choix avec riz (Poulet curry, Crevettes curry, Légumes curry, Epinard curry, Agneau Keema Matar) ; dessert Sorbet ou Halwa", "price": 17, "status": "adapt", "reason": "Beignets, légumes curry, sorbet, sans nan ; curry : tomate, ghee ?" },
+          { "name": "Formules du Soir Jaipur", "description": "entrée (Poulet Tandoori, Poisson Tikka, Agneau Seekh Kabab, Samosa) ; plat (Poulet Korma, Agneau Kofta, Fish Tikka Masala, Crevettes Madras) ; dessert", "price": 25, "status": "no", "reason": "Aucun plat végétal" },
+          { "name": "Formules du Soir", "description": "entrée (Agneau Tikka, Baingan Bartha, Poulet Tikka, Crevettes Pakora) ; plat (Agneau Korma, Gambas Masala, Poulet Tikka Masala, Lazeez Saumon, Vegetable Korma) ; dessert", "price": 28, "status": "no", "reason": "Seul plat végétal : Vegetable Korma au beurre" }
+        ]
+      },
+      {
+        "name": "Les Plats Grillés",
+        "course": "plat",
+        "items": [
+          { "name": "Saumon Tawa", "description": "saumon macéré aux épices et grillé au tandoor", "price": 15, "status": "no", "reason": "Saumon" },
+          { "name": "Poisson Bhuna", "description": "poisson préparé aux épices et grillé au tandoor", "price": 14.5, "status": "no", "reason": "Poisson" },
+          { "name": "Agneau Bhuna", "description": "jarret d'agneau mariné et préparé à la broche", "price": 14.5, "status": "no", "reason": "Agneau" },
+          { "name": "Poulet Tawa", "description": "poulet désossé préparé à la façon « île de Bombay »", "price": 14, "status": "no", "reason": "Poulet" },
+          { "name": "Rani Shaslik", "description": "panaché de poulet, poisson, agneau, agneau haché", "price": 15.5, "status": "no", "reason": "Viande, poisson" }
+        ]
+      },
+      {
+        "name": "Les Biryanis",
+        "course": "plat",
+        "items": [
+          { "name": "Biryani Légumes", "description": "panaché de légumes mijoté au riz dans une sauce spéciale", "price": 11.5, "status": "check", "reason": "Sauce non détaillée : ghee, yaourt, tomate fréquents" },
+          { "name": "Biryani Poulet", "description": "poulet désossé mijoté au riz dans une sauce spéciale", "price": 13.5, "status": "no", "reason": "Poulet" },
+          { "name": "Biryani Agneau", "description": "agneau désossé, mijoté au riz dans une sauce spéciale", "price": 14.5, "status": "no", "reason": "Agneau" },
+          { "name": "Biryani Crevettes", "description": "crevettes décortiquées mijotées au riz dans une sauce spéciale", "price": 15, "status": "no", "reason": "Crevettes" }
+        ]
+      },
+      {
+        "name": "Riz Basmati",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Pullao Safran", "description": "riz basmati au cumin et au safran", "price": 3.5, "status": "check", "reason": "Pulao souvent cuit au ghee" },
+          { "name": "Matar Pullao", "description": "riz basmati aux petits pois", "price": 4.5, "status": "check", "reason": "Pulao souvent cuit au ghee" },
+          { "name": "Kashmiri Pullao", "description": "riz basmati cuit à l'étuvée, safran, raisin, cajou et fruits", "price": 5, "status": "check", "reason": "Fruits non précisés (ananas, cerise ?) ; ghee fréquent" }
+        ]
+      },
+      {
+        "name": "Thali",
+        "course": "plat",
+        "items": [
+          { "name": "Thali Végétarien", "description": "plateau composé d'épinards, lentilles jaunes, panaché de légumes, raïta, riz et nan", "price": 18.5, "status": "adapt", "reason": "Sans raïta ni nan ; épinards, dal, légumes : crème, ghee, tomate ?" }
+        ]
+      },
+      {
+        "name": "Légumes",
+        "course": "plat",
+        "items": [
+          { "name": "Alloo Gobi", "description": "pommes de terre, choux-fleur aux épices", "price": 8, "status": "check", "reason": "Souvent tomate et ghee" },
+          { "name": "Palak Paneer", "description": "curry d'épinards cuit au fromage", "price": 8.5, "status": "no", "reason": "Fromage (paneer)" },
+          { "name": "Matar Paneer", "description": "curry de petits pois au fromage", "price": 8.5, "status": "no", "reason": "Fromage (paneer)" },
+          { "name": "Shahi Paneer", "description": "curry de fromage, crème beurre et épices avec des noix de cajou", "price": 9.5, "status": "no", "reason": "Fromage, crème, beurre" },
+          { "name": "Paneer Masala", "description": "préparé dans une sauce masala avec fromage indien épicé", "price": 10, "status": "no", "reason": "Fromage (paneer)" },
+          { "name": "Paneer Kadhi", "description": "poivrons, tomates, oignons aux fromages indien épicé", "price": 11, "status": "no", "reason": "Fromage, poivrons, tomates" },
+          { "name": "Vegetable Korma", "description": "légumes préparés à la noix de cajou, raisins secs, beurre et épices", "price": 9, "status": "no", "reason": "Beurre" },
+          { "name": "Rajmah Masala", "description": "haricot rouge sauce masala indienne", "price": 8.5, "status": "no", "reason": "Rajma : sauce masala à la tomate" },
+          { "name": "Bombay Alloo", "description": "pommes de terre grillées aux épices", "price": 6.5, "status": "check", "reason": "Souvent tomate ou graines de moutarde" },
+          { "name": "Alloo Palak", "description": "curry d'épinards cuit avec pommes de terre", "price": 8, "status": "check", "reason": "Épinards souvent à la crème ou au ghee" },
+          { "name": "Baingan Bhurta", "description": "caviar d'aubergines et ses épices", "price": 8.5, "status": "no", "reason": "Aubergine" },
+          { "name": "Mixte Vegetables", "description": "maraîchère de légumes aux herbes", "price": 8, "status": "check", "reason": "Curry : tomate et ghee fréquents" },
+          { "name": "Channa", "description": "curry aux pois chiches et ses herbes", "price": 8, "status": "check", "reason": "Curry souvent à la tomate ; ghee possible" },
+          { "name": "Dal Makhani", "description": "petites lentilles jaunes et leurs épices", "price": 8, "status": "no", "reason": "Dal makhani : beurre et crème dans la recette" },
+          { "name": "Raita", "description": "salade de concombres au yaourt", "price": 4.5, "status": "no", "reason": "Yaourt" }
+        ]
+      },
+      {
+        "name": "Les Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Kulfi", "description": "glace à la cardamome, pistaches et amandes", "price": 5.5, "status": "no", "reason": "Lait, pistaches, amandes" },
+          { "name": "Glace à la mangue", "description": "glace à la vanille nappée d'un coulis de mangue", "price": 5.5, "status": "no", "reason": "Glace au lait" },
+          { "name": "Rani Halwa", "description": "pâtisserie de semoule avec coco et amandes", "price": 4.5, "status": "no", "reason": "Amandes" },
+          { "name": "Sorbet", "description": "au choix mangue, passion, citron, vanille, chocolat, coco", "price": 4.5, "status": "check", "reason": "Choisir mangue, passion ou coco ; jus de citron fréquent" },
+          { "name": "Gulab Jamun", "description": "boulettes de lait au sirop de rose", "price": 5, "status": "no", "reason": "Lait" },
+          { "name": "Salade de fruits", "description": null, "price": 5.5, "status": "check", "reason": "Fruits non précisés (agrumes, ananas, banane ?)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal sûr : thali végétarien et formules midi adaptables (sans raïta ni nan), et une demi-douzaine de currys de légumes à vérifier (tomate, ghee, crème, graines de moutarde). Demander quels currys sont cuits à l'huile et sans tomate. Carte en ligne incomplète : entrées, pains et rubriques agneau, poulet et poissons non affichées.",
+  "researched": "2026-12-04"
+}

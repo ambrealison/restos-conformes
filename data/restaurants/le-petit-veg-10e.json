@@ -1,0 +1,332 @@
+{
+  "id": "le-petit-veg-10e",
+  "name": "Le Petit Veg",
+  "type": "vegan",
+  "cuisine": [
+    "Indienne"
+  ],
+  "address": "23 rue Cail, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit restaurant indien 100 % vegan près de la gare du Nord : thalis, dosai, barotha et currys. Listé sur Deliveroo sous le nom « Le Petit Veg by Dishny ».",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "sans gluten possible",
+    "ouvert le dimanche"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 589,
+      "url": "https://www.google.com/maps/search/Le+Petit+Veg+23+rue+Cail+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Deliveroo",
+      "score": 4.6,
+      "scale": 5,
+      "count": 241,
+      "url": "https://deliveroo.fr/fr/menu/Paris/paris-10eme-gare-de-lest/le-petit-veg",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/Paris/paris-10eme-gare-de-lest/le-petit-veg",
+    "google_maps": "https://www.google.com/maps/search/Le+Petit+Veg+23+rue+Cail+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/le-petit-veg-paris-277797",
+    "instagram": "https://www.instagram.com/lepetit.veg/",
+    "reservation": null
+  },
+  "hours": "Mar-ven et dim 11h30-22h, sam 11h30-23h, fermé lundi (Spinach)",
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/Paris/paris-10eme-gare-de-lest/le-petit-veg",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Potato Badji",
+            "description": "beignet de pomme de terre à base de farine de pois chiche, 3 pièces",
+            "price": 5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Rolls Vegan",
+            "description": "2 beignets en rouleau, farce curry pomme de terre et soja",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sambar Vadai",
+            "description": "3 beignets de farine de pois chiche et sambar (« ratatouille indienne »)",
+            "price": 6,
+            "status": "no",
+            "reason": "Sambar : tomate et graines de moutarde en général"
+          },
+          {
+            "name": "Samossa Vegan",
+            "description": null,
+            "price": 3.5,
+            "status": "check",
+            "reason": "Farce non précisée"
+          },
+          {
+            "name": "Idly set",
+            "description": "3 idly servis avec sambar, chutney et 1 vada",
+            "price": 10,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutney (tomate, graines de moutarde fréquentes)"
+          },
+          {
+            "name": "Baingan Badji",
+            "description": "beignet d'aubergine à la farine de pois chiche, 3 pièces",
+            "price": 5,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Vadai",
+            "description": "beignet de farine de pois chiche, oignon, feuille de curry, 4 pièces",
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon Badji",
+            "description": "beignet d'oignon à la farine de pois chiche, 3 pièces",
+            "price": 5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Bonda",
+            "description": "boulette de purée de pomme de terre et farine de pois chiche, 2 pièces",
+            "price": 5,
+            "status": "check",
+            "reason": "Farce souvent tempérée aux graines de moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Pains",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Barotha Set",
+            "description": "2 barotha servis avec 4 sauces de légumes",
+            "price": 11,
+            "status": "check",
+            "reason": "Sauces du jour : tomate et graines de moutarde fréquentes"
+          },
+          {
+            "name": "Chapathi Set",
+            "description": "2 chapathi servis avec 4 sauces de légumes",
+            "price": 13,
+            "status": "check",
+            "reason": "Sauces du jour : tomate et graines de moutarde fréquentes"
+          }
+        ]
+      },
+      {
+        "name": "Pains à l'unité",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Chapathi",
+            "description": "galette de farine de blé complet",
+            "price": 2.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Barotha",
+            "description": "galette de pâte feuilletée",
+            "price": 2.5,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Mushroom chili",
+            "description": "sauté de champignons épicé, oignon, poivron",
+            "price": 19,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Kothu barotha",
+            "description": "sauté de galette feuilletée, oignon, légumes et épices, piquant",
+            "price": 13,
+            "status": "check",
+            "reason": "Souvent préparé avec tomate et sauce curry"
+          },
+          {
+            "name": "Vegan Briyanis",
+            "description": "riz aux épices, tomate, coriandre, servi avec un curry d'aubergine",
+            "price": 13,
+            "status": "no",
+            "reason": "Tomate ; curry d'aubergine"
+          },
+          {
+            "name": "Dal",
+            "description": "dal servi avec riz nature",
+            "price": 11,
+            "status": "check",
+            "reason": "Dal souvent à la tomate, tempérage aux graines de moutarde"
+          },
+          {
+            "name": "Vegan Kourouma",
+            "description": "sauce maison au lait de coco, riz basmati",
+            "price": 13,
+            "status": "check",
+            "reason": "Sauce maison non détaillée (tomate, moutarde ?)"
+          },
+          {
+            "name": "Vegan Vindaloo",
+            "description": "mélange de légumes en sauce piquante, riz basmati",
+            "price": 14,
+            "status": "check",
+            "reason": "Sauce vindaloo souvent à la tomate"
+          },
+          {
+            "name": "Mushroom Briyanis",
+            "description": "riz aux épices et champignons, servi avec un curry d'aubergine",
+            "price": 15,
+            "status": "check",
+            "reason": "Curry d'aubergine à retirer ; base souvent à la tomate"
+          },
+          {
+            "name": "Vegan Fried rice",
+            "description": "riz sauté aux légumes servi avec kourouma",
+            "price": 13,
+            "status": "check",
+            "reason": "Riz sauté souvent à la sauce soja ; kourouma à vérifier"
+          },
+          {
+            "name": "Mushroom fried rice",
+            "description": "riz sauté, légumes et champignons",
+            "price": 15,
+            "status": "check",
+            "reason": "Riz sauté souvent à la sauce soja"
+          }
+        ]
+      },
+      {
+        "name": "Dosai",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Vegan Dosai",
+            "description": "crêpe riz et lentille, pomme de terre marinée aux épices, papadam et 4 sauces de légumes du jour",
+            "price": 15,
+            "status": "check",
+            "reason": "Farce et sauces souvent aux graines de moutarde ou à la tomate"
+          },
+          {
+            "name": "Massala dosai",
+            "description": "crêpe riz et lentille, farce de pomme de terre au curry, chutney maison et sambar",
+            "price": 10,
+            "status": "check",
+            "reason": "Farce souvent aux graines de moutarde ; sambar et chutney à part"
+          },
+          {
+            "name": "Oignon Dosai",
+            "description": "oignon mariné dans une crêpe riz et lentille, chutney maison et sambar",
+            "price": 9.5,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutney ; marinade de l'oignon à vérifier"
+          },
+          {
+            "name": "Allo Mushroom Dosai",
+            "description": "crêpe indienne pomme de terre et champignon",
+            "price": 15,
+            "status": "check",
+            "reason": "Farce souvent tempérée aux graines de moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Thali",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Thali vegan",
+            "description": "riz basmati, papadam, vadai, sambar, dal et 3 sauces de légumes du jour",
+            "price": 14,
+            "status": "check",
+            "reason": "Sambar (tomate) à laisser ; dal et sauces du jour à vérifier"
+          },
+          {
+            "name": "Thali Coco",
+            "description": "riz coco, papadam, vadai, sambar, dal et 3 sauces de légumes du jour",
+            "price": 16,
+            "status": "check",
+            "reason": "Sambar (tomate) à laisser ; dal et sauces du jour à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Coconut alwa",
+            "description": "gâteau de semoule et coco",
+            "price": 5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tapioca payasam",
+            "description": "billes de tapioca, raisins secs, noix de cajou, cardamome, lait de coco",
+            "price": 5.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade de fruit",
+            "description": "découpe de fruits frais",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Fruits non précisés (banane, ananas, agrumes ?)"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule Plat + Boisson",
+            "description": null,
+            "price": 14,
+            "status": "check",
+            "reason": "Selon le plat choisi"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable (oignon dosai sans sambar ni chutney) ; dosai, thalis et currys à vérifier, car tomate et graines de moutarde sont courantes en cuisine d'Inde du Sud. Entrées sûres : vadai, potato et oignon badji. Prix Deliveroo.",
+  "researched": "2026-12-04"
+}

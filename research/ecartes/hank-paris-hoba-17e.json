@@ -1,0 +1,124 @@
+{
+  "id": "hank-paris-hoba-17e",
+  "name": "Hank Paris Hoba",
+  "type": "vegan",
+  "cuisine": ["Burgers"],
+  "address": "44 rue Bernard Buffet, 75017 Paris",
+  "postcode": "75017",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Adresse de la chaîne de burgers 100 % vegan Hank, dans le parc Clichy-Batignolles. Tous les burgers ont tomate, fromage végétal et sauces maison (soja, moutarde) ; carte lue sur la fiche Deliveroo de Hank Archives.",
+  "tags": ["ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 3.0, "scale": 5, "count": 1, "url": "https://www.google.com/maps/search/Hank+44+rue+Bernard+Buffet+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://hankrestaurant.com",
+    "menu": "https://deliveroo.fr/fr/menu/paris/3eme-temple/hank-burger-paris-archives/",
+    "google_maps": "https://www.google.com/maps/search/Hank+44+rue+Bernard+Buffet+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/hankrestaurant/",
+    "reservation": null
+  },
+  "hours": "Lun 17h-23h ; mar-jeu 12h-14h30 et 19h-22h ; ven-sam 12h-14h30 et 19h-22h30 ; dim 12h-16h (site hankrestaurant.com)",
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/paris/3eme-temple/hank-burger-paris-archives/",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Burgers",
+        "course": "plat",
+        "items": [
+          { "name": "Rockeuse", "description": "Sauce crémeuse aux figues, roquette fraîche, veggie steak, fromage végétal fondant, salade, oignons rouges, cornichons et tomates", "price": 13, "status": "adapt", "reason": "Sans tomate ni sauce (soja, moutarde) ; steak et fromage végétal à vérifier" },
+          { "name": "Ronald", "description": "Pain burger, sauce aneth oignons frais et pickles, galette végane ou steak végétal, fromage végétal fondant, salade, oignons rouges, cornichons et tomates", "price": 13, "status": "adapt", "reason": "Sans tomate ni sauce ; galette, steak et fromage végétal à vérifier (soja ?)" },
+          { "name": "Sergent Pepper", "description": "Pain burger, sauce au poivre et pickles d'oignons rouges, galette végane ou steak végétal, fromage végétal fondant, salade, oignons rouges, cornichons et tomates", "price": 13, "status": "adapt", "reason": "Sans tomate ni sauce ; galette, steak et fromage végétal à vérifier (soja ?)" },
+          { "name": "Good Karma", "description": null, "price": 16, "status": "check", "reason": "Composition non affichée ; burgers servis avec tomate et sauce maison" },
+          { "name": "Montagnard", "description": null, "price": 16, "status": "check", "reason": "Composition non affichée ; burgers servis avec tomate et sauce maison" },
+          { "name": "Champêtre", "description": null, "price": 16, "status": "check", "reason": "Composition non affichée ; burgers servis avec tomate et sauce maison" },
+          { "name": "La Vie™️ Bacon Burger", "description": null, "price": 16, "status": "check", "reason": "Composition non affichée (bacon végétal, sauce maison)" },
+          { "name": "Double Smack", "description": null, "price": 16, "status": "check", "reason": "Composition non affichée ; burgers servis avec tomate et sauce maison" },
+          { "name": "Hank' Wrap", "description": null, "price": 16, "status": "check", "reason": "Composition non affichée" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Chilli Cheese Potatoes", "description": "Potatoes, fromage fondant, 1/2 steak végétal émietté, sauce samouraï & BBQ, piments jalapeños et oignons frits", "price": 12, "status": "adapt", "reason": "Sans sauces samouraï et BBQ ; steak et fromage végétal à vérifier" },
+          { "name": "Karbonara", "description": null, "price": 10, "status": "check", "reason": "Composition non affichée" },
+          { "name": "Hankiflette", "description": null, "price": 12, "status": "check", "reason": "Composition non affichée (fromage et lardons végétaux)" }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          { "name": "Menu Burger et Wrap", "description": "1 burger ou 1 plat + 1 side + 1 boisson", "price": 17.5, "status": "adapt", "reason": "Burger adapté (voir burgers) + potatoes ou frites de patate douce" },
+          { "name": "Menu Plat", "description": "1 burger ou 1 plat + 1 side + 1 boisson", "price": 15.9, "status": "adapt", "reason": "Plat adapté (voir plats) + potatoes ou frites de patate douce" },
+          { "name": "Menu Nuggets", "description": null, "price": 14, "status": "check", "reason": "Composition des nuggets non affichée" },
+          { "name": "Menu Croq'", "description": "1 croq' + 1 side + 1 boisson soft", "price": 9.9, "status": "check", "reason": "Composition des croq' non affichée" },
+          { "name": "Menu Futé", "description": null, "price": 9.9, "status": "check", "reason": "Composition non affichée" },
+          { "name": "Menu Hankid", "description": null, "price": 10, "status": "check", "reason": "Composition non affichée" }
+        ]
+      },
+      {
+        "name": "Snacking",
+        "course": "plat",
+        "items": [
+          { "name": "Nuggets x4", "description": null, "price": 5, "status": "check", "reason": "Composition non affichée (protéine de soja ou de blé ?)" },
+          { "name": "Nuggets x6", "description": null, "price": 7, "status": "check", "reason": "Composition non affichée (protéine de soja ou de blé ?)" },
+          { "name": "Nuggets x9", "description": null, "price": 10, "status": "check", "reason": "Composition non affichée (protéine de soja ou de blé ?)" },
+          { "name": "Croq'Hank", "description": null, "price": 3.9, "status": "check", "reason": "Composition non affichée (jambon et fromage végétaux, sauce)" },
+          { "name": "Hankid", "description": null, "price": 5, "status": "check", "reason": "Composition non affichée" }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Potatoes Wedges", "description": "Potatoes chaudes et craquantes (présence de gluten)", "price": 4, "status": "ok", "reason": null },
+          { "name": "Frite de Patate douce", "description": null, "price": 4.9, "status": "ok", "reason": null },
+          { "name": "Coleslaw", "description": null, "price": 4, "status": "check", "reason": "Sauce non précisée (souvent mayonnaise : soja, moutarde)" },
+          { "name": "Petite Salade d'hiver", "description": "Mélange de salade, dés de figue, noix concassées et vinaigrette", "price": 3.9, "status": "adapt", "reason": "Sans noix ; vinaigrette souvent à la moutarde" }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Pot de sauce Véganaise", "description": null, "price": 0.5, "status": "no", "reason": "Mayonnaise végétale : soja, moutarde" },
+          { "name": "Pot de sauce Barbecue", "description": null, "price": 0.5, "status": "check", "reason": "Sauce barbecue souvent à la tomate et à la moutarde" },
+          { "name": "Pot de sauce Samouraï", "description": null, "price": 0.5, "status": "no", "reason": "Base mayonnaise (soja, moutarde)" },
+          { "name": "Pot de sauce Ketchup", "description": null, "price": 0.5, "status": "no", "reason": "Tomate" },
+          { "name": "Pot de sauce Cheese Fondant", "description": null, "price": 1.5, "status": "check", "reason": "Fromage végétal : base non précisée" },
+          { "name": "Pot de sauce Coco Curry Mangue", "description": null, "price": 0.5, "status": "check", "reason": "Recette non détaillée" },
+          { "name": "Pot de sauce Champiganaise", "description": null, "price": 0.5, "status": "check", "reason": "Base souvent mayonnaise végétale (soja, moutarde)" },
+          { "name": "Pot de sauce Houmous", "description": null, "price": 0.5, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Pot de sauce au poivre", "description": null, "price": 0.5, "status": "check", "reason": "Base non précisée (souvent crème de soja)" },
+          { "name": "Pot de sauce aux câpres", "description": null, "price": 0.5, "status": "check", "reason": "Base souvent mayonnaise végétale (soja, moutarde)" },
+          { "name": "Pot de sauce aux figues", "description": null, "price": 0.5, "status": "check", "reason": "Sauce crémeuse : base non précisée (soja, moutarde ?)" },
+          { "name": "Pot de sauce Yellow Moutard", "description": null, "price": 0.5, "status": "no", "reason": "Moutarde" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Cookie", "description": "Cookie maison 100 % vegan aux pépites de chocolat noir", "price": 3.5, "status": "ok", "reason": null },
+          { "name": "Carrot Cake", "description": null, "price": 3.5, "status": "check", "reason": "Recette non affichée (souvent noix)" },
+          { "name": "Glace Gran Cookie", "description": null, "price": 3, "status": "check", "reason": "Composition non affichée" },
+          { "name": "Glace Magnum Amande", "description": null, "price": 4.5, "status": "no", "reason": "Amande" },
+          { "name": "Muffin Amande", "description": null, "price": 3, "status": "no", "reason": "Amande" }
+        ]
+      }
+    ]
+  },
+  "verdict": "3 burgers adaptables (Rockeuse, Ronald, Sergent Pepper) et les Chilli Cheese Potatoes, sans tomate ni sauce, à condition que steak et fromage végétaux soient sans soja : à demander. Carte lue sur Deliveroo pour Hank Archives (prix de livraison) ; fiche Google de Hoba avec un seul avis (2024), ouverture à confirmer.",
+  "researched": "2026-12-04"
+}

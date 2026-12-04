@@ -364,5 +364,215 @@
   "lng": 2.366511,
   "score": 0.9812427272727272,
   "label": "138 Rue Amelot 75011 Paris"
+ },
+ "70 rue saint-maur, 75011 paris": {
+  "lat": 48.863691,
+  "lng": 2.378878,
+  "score": 0.9817963636363636,
+  "label": "70 Rue Saint-Maur 75011 Paris"
+ },
+ "136 boulevard vincent auriol, 75013 paris": {
+  "lat": 48.832823,
+  "lng": 2.361025,
+  "score": 0.98317,
+  "label": "136 Boulevard Vincent Auriol 75013 Paris"
+ },
+ "170 rue du faubourg saint-denis, 75010 paris": {
+  "lat": 48.879834,
+  "lng": 2.35749,
+  "score": 0.9804454545454544,
+  "label": "170 Rue du Faubourg Saint-Denis 75010 Paris"
+ },
+ "48 rue catherine de la rochefoucauld, 75009 paris": {
+  "lat": 48.879855,
+  "lng": 2.335169,
+  "score": 0.9728699999999999,
+  "label": "48 Rue Catherine de la Rochefoucauld 75009 Paris"
+ },
+ "14 rue caillaux, 75013 paris": {
+  "lat": 48.822594,
+  "lng": 2.360637,
+  "score": 0.9760127272727273,
+  "label": "14 Rue Caillaux 75013 Paris"
+ },
+ "15 rue lucien sampaix, 75010 paris": {
+  "lat": 48.872023,
+  "lng": 2.360614,
+  "score": 0.9738445454545454,
+  "label": "15 Rue Lucien Sampaix 75010 Paris"
+ },
+ "23 avenue claude vellefaux, 75010 paris": {
+  "lat": 48.875821,
+  "lng": 2.370143,
+  "score": 0.9743154545454544,
+  "label": "23 Avenue Claude Vellefaux 75010 Paris"
+ },
+ "19 rue du père guérin, 75013 paris": {
+  "lat": 48.830173,
+  "lng": 2.353781,
+  "score": 0.9741136363636363,
+  "label": "19 Rue du Père Guérin 75013 Paris"
+ },
+ "27 rue brochant, 75017 paris": {
+  "lat": 48.889347,
+  "lng": 2.31833,
+  "score": 0.9760436363636362,
+  "label": "27 Rue Brochant 75017 Paris"
+ },
+ "21 rue le peletier, 75009 paris": {
+  "lat": 48.872945,
+  "lng": 2.33851,
+  "score": 0.9707754545454544,
+  "label": "21 Rue Le Peletier 75009 Paris"
+ },
+ "133 rue du faubourg saint-antoine, 75011 paris": {
+  "lat": 48.851005,
+  "lng": 2.377744,
+  "score": 0.9809954545454543,
+  "label": "133 Rue du Faubourg Saint-Antoine 75011 Paris"
+ },
+ "202 rue du faubourg saint-martin, 75010 paris": {
+  "lat": 48.879376,
+  "lng": 2.363278,
+  "score": 0.9808172727272727,
+  "label": "202 Rue du Faubourg Saint-Martin 75010 Paris"
+ },
+ "11 rue des petites écuries, 75010 paris": {
+  "lat": 48.87319,
+  "lng": 2.353048,
+  "score": 0.9745336363636363,
+  "label": "11 Rue des Petites Écuries 75010 Paris"
+ },
+ "18 rue de fleurus, 75006 paris": {
+  "lat": 48.847148,
+  "lng": 2.330403,
+  "score": 0.9695090909090908,
+  "label": "18 Rue de Fleurus 75006 Paris"
+ },
+ "24 rue cail, 75010 paris": {
+  "lat": 48.882869,
+  "lng": 2.359602,
+  "score": 0.9704390909090908,
+  "label": "24 Rue Cail 75010 Paris"
+ },
+ "47 rue catherine de la rochefoucauld, 75009 paris": {
+  "lat": 48.880068,
+  "lng": 2.335123,
+  "score": 0.9728699999999999,
+  "label": "47 Rue Catherine de la Rochefoucauld 75009 Paris"
+ },
+ "72 rue du moulin des prés, 75013 paris": {
+  "lat": 48.825541,
+  "lng": 2.353762,
+  "score": 0.97988,
+  "label": "72 Rue du Moulin des Prés 75013 Paris"
+ },
+ "1 place alice guy, 75014 paris": {
+  "lat": 48.826755,
+  "lng": 2.313399,
+  "score": 0.9672936363636362,
+  "label": "1 Place Alice Guy 75014 Paris"
+ },
+ "6 rue saussier-leroy, 75017 paris": {
+  "lat": 48.879355,
+  "lng": 2.296675,
+  "score": 0.9735236363636363,
+  "label": "6 Rue Saussier-Leroy 75017 Paris"
+ },
+ "40 boulevard auguste blanqui, 75013 paris": {
+  "lat": 48.83023,
+  "lng": 2.350714,
+  "score": 0.9820572727272726,
+  "label": "40 Boulevard Auguste Blanqui 75013 Paris"
+ },
+ "23 rue cail, 75010 paris": {
+  "lat": 48.882749,
+  "lng": 2.359531,
+  "score": 0.9704390909090908,
+  "label": "23 Rue Cail 75010 Paris"
+ },
+ "43 rue hallé, 75014 paris": {
+  "lat": 48.830481,
+  "lng": 2.331302,
+  "score": 0.977871818181818,
+  "label": "43 Rue Hallé 75014 Paris"
+ },
+ "142 avenue du maine, 75014 paris": {
+  "lat": 48.834634,
+  "lng": 2.323839,
+  "score": 0.9812127272727272,
+  "label": "142 Avenue du Maine 75014 Paris"
+ },
+ "154 avenue charles de gaulle, 92200 neuilly-sur-seine": {
+  "lat": 48.884362,
+  "lng": 2.262813,
+  "score": 0.9782672727272725,
+  "label": "154 Avenue Charles de Gaulle 92200 Neuilly-sur-Seine"
+ },
+ "61 rue des dames, 75017 paris": {
+  "lat": 48.883749,
+  "lng": 2.321325,
+  "score": 0.9805972727272726,
+  "label": "61 Rue des Dames 75017 Paris"
+ },
+ "22 rue des vinaigriers, 75010 paris": {
+  "lat": 48.873202,
+  "lng": 2.363196,
+  "score": 0.9741636363636362,
+  "label": "22 Rue des Vinaigriers 75010 Paris"
+ },
+ "122 rue du théâtre, 75015 paris": {
+  "lat": 48.84601,
+  "lng": 2.295458,
+  "score": 0.9829545454545454,
+  "label": "122 Rue du Théâtre 75015 Paris"
+ },
+ "41 rue des bourdonnais, 75001 paris": {
+  "lat": 48.860566,
+  "lng": 2.345519,
+  "score": 0.9643754545454545,
+  "label": "41 Rue des Bourdonnais 75001 Paris"
+ },
+ "3 rue louise weiss, 75013 paris": {
+  "lat": 48.832966,
+  "lng": 2.370737,
+  "score": 0.9770045454545454,
+  "label": "3 Rue Louise Weiss 75013 Paris"
+ },
+ "5 rue bourdaloue, 75009 paris": {
+  "lat": 48.876414,
+  "lng": 2.338545,
+  "score": 0.9638827272727272,
+  "label": "5 Rue Bourdaloue 75009 Paris"
+ },
+ "99 rue jouffroy d'abbans, 75017 paris": {
+  "lat": 48.881941,
+  "lng": 2.301611,
+  "score": 0.9804527272727271,
+  "label": "99 Rue Jouffroy d'Abbans 75017 Paris"
+ },
+ "23 rue des vinaigriers, 75010 paris": {
+  "lat": 48.873096,
+  "lng": 2.363136,
+  "score": 0.9741636363636362,
+  "label": "23 Rue des Vinaigriers 75010 Paris"
+ },
+ "4 bis rue saint-sauveur, 75002 paris": {
+  "lat": 48.865907,
+  "lng": 2.349636,
+  "score": 0.7318313368983956,
+  "label": "4B Rue Saint-Sauveur 75002 Paris"
+ },
+ "68 rue brancion, 75015 paris": {
+  "lat": 48.832387,
+  "lng": 2.303065,
+  "score": 0.9822281818181818,
+  "label": "68 Rue Brancion 75015 Paris"
+ },
+ "24 rue du faubourg saint-martin, 75010 paris": {
+  "lat": 48.869916,
+  "lng": 2.356218,
+  "score": 0.9808172727272727,
+  "label": "24 Rue du Faubourg Saint-Martin 75010 Paris"
  }
 }

@@ -1,0 +1,554 @@
+{
+  "id": "apna-punjab-13e",
+  "name": "Apna Punjab",
+  "type": "vegetarien",
+  "cuisine": [
+    "Indienne"
+  ],
+  "address": "136 boulevard Vincent Auriol, 75013 Paris",
+  "postcode": "75013",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Indien du Pendjab 100 % végétarien et sans œuf : snacks, curries du jour en trois tailles, thalis, burgers, naans et confiseries au poids. Beaucoup de paneer, de yaourt, de ghee et de tomate.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 162,
+      "url": "https://www.google.com/maps/search/Apna+Punjab+136+boulevard+Vincent+Auriol+75013+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Spinach",
+      "score": 2.9,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/apna-punjab-3395/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://linktr.ee/apnapunjab",
+    "menu": "https://ugc.production.linktr.ee/edabe5c7-1e51-4cc3-bf91-2d15d7764324_restaurant-menu--AP---6-Pages---PARIS.pdf",
+    "google_maps": "https://www.google.com/maps/search/Apna+Punjab+136+boulevard+Vincent+Auriol+75013+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/apna-punjab-paris-408145",
+    "instagram": "https://instagram.com/apnapunjabrestaurant",
+    "reservation": null
+  },
+  "hours": "Mar-dim, 12h-14h30 et 18h-22h ; fermé le lundi (selon Spinach)",
+  "menu": {
+    "source": "https://ugc.production.linktr.ee/edabe5c7-1e51-4cc3-bf91-2d15d7764324_restaurant-menu--AP---6-Pages---PARIS.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Snacks",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Pakora 6 pièces",
+            "description": "Beignets aux légumes ou fromage : aloo-palak (pomme de terre, épinards), gobhi (chou-fleur) ou paneer",
+            "price": 5,
+            "status": "adapt",
+            "reason": "Choisir aloo-palak ou gobhi, pas paneer ; chutneys à vérifier"
+          },
+          {
+            "name": "Bread Pakora 2 pièces",
+            "description": "Beignets à base de pain aux légumes",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Pain souvent au lait ; chutneys à vérifier"
+          },
+          {
+            "name": "Samosas",
+            "description": "Légumes et pois chiches ; 3,50 € l'unité, 5 € les deux",
+            "price": 3.5,
+            "status": "check",
+            "reason": "Pâte parfois au ghee ; chutneys à vérifier"
+          },
+          {
+            "name": "Sholey Bhathure",
+            "description": "2 bhatures (pain frit au levain), curry de pois chiches, yaourt",
+            "price": 7,
+            "status": "no",
+            "reason": "Yaourt ; sholey en sauce tomate"
+          },
+          {
+            "name": "Gol Gappey 6 pièces",
+            "description": "Boules creuses croustillantes : pommes de terre, pois chiches, oignons, épices, eau au tamarin ou à la menthe",
+            "price": 5,
+            "status": "check",
+            "reason": "Eau aromatisée souvent au citron, à demander"
+          },
+          {
+            "name": "Dahi Bhalley",
+            "description": "Beignets de lentilles trempés dans du yaourt, chutneys",
+            "price": 5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Aloo Tikki",
+            "description": "Galette de pomme de terre maison, yaourt, chutneys ; 5 € avec pois chiches",
+            "price": 3.5,
+            "status": "adapt",
+            "reason": "Sans yaourt ; chutneys à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Burgers et wraps végétariens",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Veggie Burger",
+            "description": "Galette de légumes, laitue, oignons rouges, fromage, sauces ; 10 € en menu",
+            "price": 8,
+            "status": "adapt",
+            "reason": "Sans fromage ni sauces ; galette et pain à vérifier (lait ?)"
+          },
+          {
+            "name": "Burger Beyond Meat",
+            "description": "Galette végétale, laitue, oignons rouges, cheddar, sauces ; 10 € en menu",
+            "price": 8,
+            "status": "adapt",
+            "reason": "Sans cheddar ni sauces ; galette Beyond et pain à vérifier"
+          },
+          {
+            "name": "Wrap Paneer",
+            "description": "Paneer grillé, galette de blé, oignons, tomates, laitue ; 10 € en menu",
+            "price": 8,
+            "status": "no",
+            "reason": "Paneer, tomates"
+          }
+        ]
+      },
+      {
+        "name": "Thali",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Doaba Thali",
+            "description": "1 plat du jour, 1 dal ou sholey, 1 yaourt, 1 accompagnement (chapattis, naans, cheese naan ou riz)",
+            "price": 10,
+            "status": "check",
+            "reason": "Dal et sholey à la tomate, yaourt : selon le plat du jour"
+          },
+          {
+            "name": "Majha Thali",
+            "description": "2 plats du jour, 1 yaourt, 1 accompagnement",
+            "price": 12,
+            "status": "check",
+            "reason": "Selon les plats du jour ; sans yaourt, riz plutôt que naan"
+          },
+          {
+            "name": "Malwa Thali",
+            "description": "2 plats du jour, 1 dal ou sholey, 1 yaourt, 1 accompagnement, 2 pâtisseries",
+            "price": 16,
+            "status": "check",
+            "reason": "Dal ou sholey à la tomate, pâtisseries au lait ; selon le jour"
+          }
+        ]
+      },
+      {
+        "name": "Plats (selon disponibilité)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Shahi Paneer",
+            "description": "Portion à 5, 7 ou 9 €. Curry de paneer, beurre, gingembre, sauce aux noix de cajou",
+            "price": null,
+            "status": "no",
+            "reason": "Paneer, beurre"
+          },
+          {
+            "name": "Mattar Paneer",
+            "description": "Portion à 5, 7 ou 9 €. Curry de fromage aux petits pois",
+            "price": null,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Palak Paneer",
+            "description": "Portion à 5, 7 ou 9 €. Épinards et paneer, ail, épices",
+            "price": null,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Chilli Paneer",
+            "description": "Portion à 5, 7 ou 9 €. Paneer, piments, poivrons, oignons, tomates",
+            "price": null,
+            "status": "no",
+            "reason": "Paneer, poivrons, tomates"
+          },
+          {
+            "name": "Paneer Bhurji",
+            "description": "Portion à 5, 7 ou 9 €. Paneer émietté, oignons, petits pois, tomates, épices",
+            "price": null,
+            "status": "no",
+            "reason": "Paneer, tomates"
+          },
+          {
+            "name": "Paneer Tikka Masala",
+            "description": "Portion à 5, 7 ou 9 €. Paneer grillé mijoté dans une sauce masala",
+            "price": null,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Aloo Mattar",
+            "description": "Portion à 5, 7 ou 9 €. Pommes de terre et petits pois aux épices",
+            "price": null,
+            "status": "check",
+            "reason": "Curry souvent à la tomate ; ghee ou beurre fréquents"
+          },
+          {
+            "name": "Aloo Rajmah",
+            "description": "Portion à 5, 7 ou 9 €. Haricots rouges, pommes de terre, oignons, tomates, épices",
+            "price": null,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Aloo Gobi",
+            "description": "Portion à 5, 7 ou 9 €. Pommes de terre et chou-fleur aux épices",
+            "price": null,
+            "status": "check",
+            "reason": "Souvent cuit avec tomate et ghee, à demander"
+          },
+          {
+            "name": "Keema Gobi",
+            "description": "Portion à 5, 7 ou 9 €. Chou-fleur râpé, petits pois, tomates, épices douces",
+            "price": null,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Baigan Bhartha",
+            "description": "Portion à 5, 7 ou 9 €. Purée d'aubergines, coriandre, piments, oignons",
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Malai Kofta",
+            "description": "Portion à 5, 7 ou 9 €. Boulettes de paneer, sauce curry",
+            "price": null,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Curry Pakora",
+            "description": "Portion à 5, 7 ou 9 €. Beignets dans une sauce à la farine de pois chiches et au yaourt",
+            "price": null,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Dal Makhni",
+            "description": "Portion à 5, 7 ou 9 €. Lentilles noires, haricots rouges, purée de tomates, ghee",
+            "price": null,
+            "status": "no",
+            "reason": "Tomate, ghee"
+          },
+          {
+            "name": "Sholey",
+            "description": "Portion à 5, 7 ou 9 €. Pois chiches en sauce tomate, coriandre, oignons",
+            "price": null,
+            "status": "no",
+            "reason": "Sauce tomate"
+          },
+          {
+            "name": "Mix Veg",
+            "description": "Portion à 5, 7 ou 9 €. Légumes croquants et épices indiennes",
+            "price": null,
+            "status": "check",
+            "reason": "Tomate, poivron ou ghee fréquents, à demander"
+          },
+          {
+            "name": "Mattar Mushroom",
+            "description": "Portion à 5, 7 ou 9 €. Champignons et petits pois aux épices",
+            "price": null,
+            "status": "check",
+            "reason": "Curry souvent à la tomate ; ghee ou crème fréquents"
+          },
+          {
+            "name": "Soya Tikka Masala",
+            "description": "Portion à 5, 7 ou 9 €. Soja grillé mijoté dans une sauce masala",
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          }
+        ]
+      },
+      {
+        "name": "Punjabi Bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "1 plat au choix + riz",
+            "description": "Bowl de riz basmati avec le plat du jour",
+            "price": 8,
+            "status": "check",
+            "reason": "Selon le plat : la plupart contiennent tomate, paneer ou ghee"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Frites la barquette",
+            "description": null,
+            "price": 2,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Parantha nature",
+            "description": "Pain plat à la farine de blé entier, feuilleté au ghee",
+            "price": 2.5,
+            "status": "no",
+            "reason": "Ghee"
+          },
+          {
+            "name": "Aloo Parantha",
+            "description": "Pain plat fourré de purée de pommes de terre épicées",
+            "price": 4,
+            "status": "check",
+            "reason": "Parantha souvent cuit au ghee ou au beurre"
+          },
+          {
+            "name": "Aloo Paneer Parantha",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Naan nature / butter",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Naan : yaourt ou lait dans la pâte classique ; beurre"
+          },
+          {
+            "name": "Naan fromage",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Naan garlic",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Naan : yaourt ou lait dans la pâte classique"
+          },
+          {
+            "name": "Naan fromage garlic",
+            "description": null,
+            "price": 4,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Chapatti",
+            "description": "Pain à la farine de blé complète",
+            "price": 2,
+            "status": "check",
+            "reason": "Souvent badigeonné de ghee, demander sans"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Gajar Halwa",
+            "description": "Carottes, khoya, cardamome, noix de cajou",
+            "price": 4,
+            "status": "no",
+            "reason": "Khoya (lait)"
+          },
+          {
+            "name": "Ras Malai",
+            "description": "Boulettes dans un lait parfumé, pistache, cardamome",
+            "price": 4,
+            "status": "no",
+            "reason": "Lait, pistache"
+          },
+          {
+            "name": "Rasgulla & Gulab Jamun 2 pièces",
+            "description": null,
+            "price": 3,
+            "status": "no",
+            "reason": "Recette classique au lait (chhena, khoya)"
+          },
+          {
+            "name": "Jalebi",
+            "description": null,
+            "price": 2,
+            "status": "check",
+            "reason": "Pâte souvent fermentée au yaourt ; friture parfois au ghee"
+          }
+        ]
+      },
+      {
+        "name": "Confiseries (au poids)",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Burfi / Pedda",
+            "description": "Au poids : 6 € les 500 g, 12 € le kg ; gâteau à base de lait",
+            "price": null,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Gajrella",
+            "description": "Au poids : 6 € les 500 g, 12 € le kg ; gâteau à base de carotte",
+            "price": null,
+            "status": "no",
+            "reason": "Recette classique au lait et au ghee"
+          },
+          {
+            "name": "Rasgulla",
+            "description": "Au poids : 4,50 € les 500 g, 8 € le kg",
+            "price": null,
+            "status": "no",
+            "reason": "Lait caillé"
+          },
+          {
+            "name": "Gulab Jamun",
+            "description": "Au poids : 4,50 € les 500 g, 8 € le kg",
+            "price": null,
+            "status": "no",
+            "reason": "Recette classique au khoya (lait)"
+          },
+          {
+            "name": "Chumchum",
+            "description": "4,50 € les 500 g, 9 € le kg ; gâteau au sirop et à la crème",
+            "price": null,
+            "status": "no",
+            "reason": "Crème"
+          },
+          {
+            "name": "Ladoo",
+            "description": "Au poids : 4,50 € les 500 g, 8 € le kg ; boules de farine au sirop",
+            "price": null,
+            "status": "check",
+            "reason": "Ladoo souvent au ghee"
+          },
+          {
+            "name": "Besan",
+            "description": "Au poids : 4,50 € les 500 g, 8 € le kg ; farine de pois chiches, ghee, cardamome",
+            "price": null,
+            "status": "no",
+            "reason": "Ghee"
+          },
+          {
+            "name": "Besan Ladoo",
+            "description": "Au poids : 4,50 € les 500 g, 8 € le kg ; farine de pois chiches, ghee, cardamome",
+            "price": null,
+            "status": "no",
+            "reason": "Ghee"
+          },
+          {
+            "name": "Jalebi",
+            "description": "Au poids : 4,50 € les 500 g, 8 € le kg",
+            "price": null,
+            "status": "check",
+            "reason": "Pâte souvent fermentée au yaourt ; friture parfois au ghee"
+          },
+          {
+            "name": "Milk-Cake",
+            "description": "Au poids : 6 € les 500 g, 12 € le kg",
+            "price": null,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Cajou Katri",
+            "description": "Au poids : 6 € les 500 g, 12 € le kg ; noix de cajou",
+            "price": null,
+            "status": "check",
+            "reason": "Kaju katli parfois au ghee"
+          },
+          {
+            "name": "Khoya Burfi",
+            "description": "Au poids : 6 € les 500 g, 12 € le kg",
+            "price": null,
+            "status": "no",
+            "reason": "Khoya (lait)"
+          },
+          {
+            "name": "Kalakand",
+            "description": "Au poids : 6 € les 500 g, 12 € le kg",
+            "price": null,
+            "status": "no",
+            "reason": "Lait entier"
+          },
+          {
+            "name": "Badana",
+            "description": "Au poids : 4,50 € les 500 g, 8 € le kg ; boules de farine de pois chiches frites",
+            "price": null,
+            "status": "check",
+            "reason": "Friture souvent au ghee"
+          },
+          {
+            "name": "Shakker Parey",
+            "description": "Au poids : 4,50 € les 500 g, 8 € le kg ; biscuits frits enrobés de sucre",
+            "price": null,
+            "status": "check",
+            "reason": "Pâte souvent au ghee"
+          }
+        ]
+      },
+      {
+        "name": "Grignotages salés (au poids)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Bhujia",
+            "description": "Au poids : 4,50 € les 500 g, 8 € le kg ; pommes de terre, épices, herbes, farine",
+            "price": null,
+            "status": "check",
+            "reason": "Huile de friture non précisée"
+          },
+          {
+            "name": "Mathian",
+            "description": "Au poids : 4,50 € les 500 g, 8 € le kg ; semoule, maida, ajowan, poivre noir, ghee",
+            "price": null,
+            "status": "no",
+            "reason": "Ghee"
+          },
+          {
+            "name": "Mattri",
+            "description": "Au poids : 4,50 € les 500 g, 8 € le kg ; collation salée frite",
+            "price": null,
+            "status": "check",
+            "reason": "Souvent au ghee ou au beurre"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun curry conforme sûr : la plupart sont au paneer, au yaourt, à la tomate ou au ghee. Deux burgers sont adaptables (sans fromage ni sauces, pain et galette à vérifier). À demander : aloo gobi, aloo mattar, mix veg ou mattar mushroom sans tomate, sans ghee ni crème, avec riz ou chapatti sans ghee. Carte lue sur le PDF officiel de juillet 2024 (lien Linktree du restaurant) : elle a pu changer.",
+  "researched": "2026-12-04"
+}

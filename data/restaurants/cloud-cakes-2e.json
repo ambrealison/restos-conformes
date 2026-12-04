@@ -1,0 +1,110 @@
+{
+  "id": "cloud-cakes-2e",
+  "name": "Cloud Cakes",
+  "type": "vegan",
+  "cuisine": ["Brunch", "Cantine healthy"],
+  "address": "6 rue Mandar, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": 48.865673,
+  "lng": 2.34635,
+  "summary": "Café-pâtisserie 100 % vegan : brunch salé et sucré, bowls, salades, sandwichs, pancakes et vitrine de gâteaux. Allergènes affichés plat par plat ; commande au comptoir.",
+  "tags": ["brunch", "ouvert le dimanche", "ouvert le lundi", "à emporter", "sans gluten possible", "terrasse"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.5, "scale": 5, "count": 2090, "url": "https://www.google.com/maps/search/?api=1&query=Cloud%20Cakes+Paris&query_place_id=ChIJQQzvGRhu5kcRy8jvfziRPIA", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.cloudcakes.fr",
+    "menu": "https://www.cloudcakes.fr/menu",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Cloud%20Cakes+Paris&query_place_id=ChIJQQzvGRhu5kcRy8jvfziRPIA",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/cloud-cakes-paris-80175",
+    "instagram": "https://www.instagram.com/cloudcakesfr",
+    "reservation": null
+  },
+  "hours": "Lun-sam 9h30-18h30, dim 11h-16h ; cuisine lun-sam 9h30-11h20 et 12h-15h, dim 11h-15h30",
+  "menu": {
+    "source": "https://www.cloudcakes.fr/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Carte salée",
+        "course": "plat",
+        "items": [
+          { "name": "Egg & bacon muffin", "description": "omelette « Le Papondu », tomates cerises rôties, bacon végétal « La Vie », muffin anglais, sauce hollandaise, paprika, cébette", "price": 15, "status": "no", "reason": "Bacon végétal (soja), tomates, hollandaise (moutarde)" },
+          { "name": "Tofu scramble pancakes", "description": "tofu brouillé, légumes, champignons, haricots rouges, avocat, salade, coriandre, sirop d'érable", "price": 15, "status": "no", "reason": "Tofu brouillé (soja), avocat" },
+          { "name": "Avocado Toast", "description": "pain moulé toasté, avocat, coriandre, radis, oignon rouge, grenade, vinaigrette", "price": 12.5, "status": "no", "reason": "Avocat (base du plat)" },
+          { "name": "Grilled Cheese", "description": "pain moulé, fromage végétal, salade, crudités, champignons et poivrons rouges ou jambon végétal ; allergènes : gluten, moutarde (retirables)", "price": 12.5, "status": "adapt", "reason": "Version champignons sans poivrons ni moutarde ; fromage végétal à vérifier" },
+          { "name": "Breakfast Burrito", "description": "wrap, tofu brouillé, sauce queso, avocat, pomme de terre, patate douce, haricots rouges, pico de gallo, salade", "price": 13.5, "status": "no", "reason": "Tofu (soja), avocat, pico de gallo (tomate), moutarde" }
+        ]
+      },
+      {
+        "name": "Soupe",
+        "course": "entrée",
+        "items": [
+          { "name": "Soupe potimarron curry", "description": "soupe au potimarron et curry ; allergènes : aucun", "price": 7.5, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Carte salée : bowls, salades et sandwichs",
+        "course": "plat",
+        "items": [
+          { "name": "Cloud Bowl", "description": "riz basmati, patates douces, brocolis et chou rouge au four, coriandre, sauce curry au lait de coco, tofu fumé, citron vert ; amande, soja, sésame retirables", "price": 15, "status": "adapt", "reason": "Sans tofu fumé, amande ni citron vert ; sauce curry à vérifier" },
+          { "name": "Cloud Salade", "description": "épinards, patate douce, poire, feta végétale, noix de pécan, grenade, vinaigrette à l'ail ; allergènes : pécan, soja", "price": 10, "status": "adapt", "reason": "Sans feta végétale (soja) ; vinaigrette à l'ail à vérifier (citron ?)" },
+          { "name": "Salade houmous", "description": "salade, houmous, concombre, tomate cerise, chou rouge, carotte, pois chiches, galette de blé, vinaigrette", "price": 10, "status": "no", "reason": "Houmous (citron), tomate cerise, vinaigrette (moutarde)" },
+          { "name": "Quiche", "description": "potimarron et tofu fumé", "price": 5.5, "status": "no", "reason": "Tofu fumé (soja), amande" },
+          { "name": "Sandwich houmous", "description": "houmous, avocat, carottes, chou rouge", "price": 5.3, "status": "no", "reason": "Houmous (citron), avocat" },
+          { "name": "Sandwich jambon", "description": "jambon « La Vie », beurre végétal, tomate, salade", "price": 6.5, "status": "no", "reason": "Jambon végétal (soja), tomate" },
+          { "name": "Sandwich cream cheese", "description": "cream cheese, avocat, concombre", "price": 5.6, "status": "no", "reason": "Avocat ; cream cheese végétal non précisé" },
+          { "name": "Sandwich poulet", "description": "poulet « Swap », mayonnaise, tomate, concombre, salade", "price": 6.5, "status": "no", "reason": "Poulet végétal (soja), mayonnaise (moutarde), tomate" },
+          { "name": "Sandwich thon", "description": "thon « Ocean Chunks », mayonnaise, concombre, oignon rouge, salade", "price": 6.5, "status": "no", "reason": "Thon végétal (soja), mayonnaise (moutarde)" }
+        ]
+      },
+      {
+        "name": "Carte sucrée",
+        "course": "brunch",
+        "items": [
+          { "name": "Pumpkin Vanilla Pancakes", "description": "pancakes, sirop d'érable, sauce potimarron, crème vanille, granola", "price": 14, "status": "no", "reason": "Soja non retirable, granola (avoine)" },
+          { "name": "Brioche perdue Pumpkin Vanilla", "description": "brioche perdue, sirop d'érable, sauce potimarron, crème vanille, granola", "price": 14, "status": "no", "reason": "Soja non retirable, granola (avoine)" },
+          { "name": "Pancakes Mocaccino", "description": "pancakes, crème anglaise au café, sauce chocolat et praliné, chantilly, granola", "price": 14, "status": "no", "reason": "Praliné (amande, noisette), granola, soja" },
+          { "name": "Granola yaourt", "description": "granola maison aux noix, compotée de cerise, fruits frais, yaourt végétal", "price": 10.5, "status": "no", "reason": "Granola (avoine, amande, noix), cerise, soja" },
+          { "name": "Brioche perdue Mocaccino", "description": "brioche perdue, crème anglaise au café, sauce chocolat et praliné, chantilly, granola", "price": 14, "status": "no", "reason": "Praliné (amande, noisette), granola, soja" },
+          { "name": "Granola lait", "description": "granola maison aux noix, compotée de cerise, fruits frais, lait végétal", "price": 10.5, "status": "no", "reason": "Granola (avoine, amande, noix), cerise" },
+          { "name": "Açaï bowl", "description": "smoothie açaï, banane et fruits rouges, fruits frais, granola", "price": 11.5, "status": "no", "reason": "Banane, granola (avoine, amande, noisette)" },
+          { "name": "Cloud Breakfast", "description": "boisson chaude, jus de fruits, croissant, pain, beurre végétal, confitures, pâte à tartiner au chocolat", "price": 15, "status": "adapt", "reason": "Sans pâte à tartiner (noisette) ni soja ; jus de pomme ou fraise-framboise" }
+        ]
+      },
+      {
+        "name": "Pâtisseries",
+        "course": "dessert",
+        "items": [
+          { "name": "Part de gâteau", "description": "à partir de 6,50 €", "price": 6.5, "status": "check", "reason": "Recette variable (fruits à coque, soja fréquents)" },
+          { "name": "Part de cake", "description": null, "price": 5.5, "status": "check", "reason": "Recette variable (fruits à coque, soja fréquents)" },
+          { "name": "Cupcake", "description": "à partir de 2,80 €", "price": 2.8, "status": "check", "reason": "Recette variable (fruits à coque, soja fréquents)" },
+          { "name": "Cookie", "description": null, "price": 5, "status": "check", "reason": "Recette non précisée (fruits à coque, avoine ?)" },
+          { "name": "Brownie", "description": null, "price": 4.5, "status": "check", "reason": "Souvent aux noix ou noisettes" },
+          { "name": "Croissant", "description": null, "price": 2, "status": "check", "reason": "Matière grasse végétale (soja ?) à vérifier" },
+          { "name": "Macaron", "description": null, "price": 2.7, "status": "no", "reason": "Macaron : poudre d'amande" }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          { "name": "Soupe + Grilled Cheese", "description": null, "price": 18, "status": "adapt", "reason": "Grilled cheese version champignons sans poivrons ni moutarde" },
+          { "name": "Soupe + Avocado Toast", "description": null, "price": 18, "status": "no", "reason": "Avocat" },
+          { "name": "Soupe + Cloud Salade ou Salade Houmous", "description": null, "price": 15.5, "status": "adapt", "reason": "Cloud Salade sans feta végétale (soja)" },
+          { "name": "Cloud Salade ou Salade Houmous + Grilled Cheese", "description": null, "price": 21, "status": "adapt", "reason": "Cloud Salade sans feta ; grilled cheese champignons sans poivrons" },
+          { "name": "Cloud Salade ou Salade Houmous + Avocado Toast", "description": null, "price": 21, "status": "no", "reason": "Avocat" },
+          { "name": "Menu brunch", "description": "viennoiserie, boisson chaude, jus ou soft, une option salée et une option sucrée", "price": 34, "status": "no", "reason": "Aucune option sucrée conforme (granola, soja, banane)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "3 plats principaux adaptables : grilled cheese version champignons (sans poivrons ni moutarde), Cloud Bowl sans tofu fumé, amande ni citron vert, Cloud Salade sans feta végétale. Soupe potimarron curry conforme. Carte sucrée exclue (soja, avoine, fruits à coque).",
+  "researched": "2026-12-04"
+}

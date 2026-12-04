@@ -1,0 +1,356 @@
+{
+  "id": "bep-viet-13e",
+  "name": "Bếp Việt",
+  "type": "vegetarien",
+  "cuisine": [
+    "Vietnamienne"
+  ],
+  "address": "14 rue Caillaux, 75013 Paris",
+  "postcode": "75013",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Vietnamien végétarien du quartier asiatique, carte presque entièrement vegan (l'œuf n'apparaît que sur quelques plats signalés) : phở, bún, bánh xèo, « viandes » et « poissons » végétaux. Le site officiel ne donne pas les prix.",
+  "tags": [
+    "réservation",
+    "terrasse",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 692,
+      "url": "https://www.google.com/maps/search/Bep+Viet+14+rue+Caillaux+75013+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://bepviet.fr",
+    "menu": "https://bepviet.fr/#menu",
+    "google_maps": "https://maps.app.goo.gl/XVy1au7WzYQZzTtQ7",
+    "thefork": null,
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d27996465-Reviews-Bep_Viet_Vegetarien-Paris_Ile_de_France.html",
+    "happycow": "https://www.happycow.net/reviews/bep-viet-paris-400829",
+    "instagram": "https://www.instagram.com/bepvietvegetarien/",
+    "reservation": "https://bepviet.fr/#reservation"
+  },
+  "hours": "Tous les jours : lun-ven 11h-14h30 et 18h-22h30 ; sam, dim et fériés 10h30-22h30 en continu",
+  "menu": {
+    "source": "https://bepviet.fr/#menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Bánh cuốn",
+            "description": "Crêpes de riz aux champignons et tofu",
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Gỏi hoa chuối rau thơm",
+            "description": "Salade de fleurs de bananier, vinaigrette au tamarin",
+            "price": null,
+            "status": "check",
+            "reason": "Fleur de bananier (banane ?) ; cacahuètes et citron vert fréquents"
+          },
+          {
+            "name": "Gỏi cuốn",
+            "description": "Rouleaux de printemps aux champignons et légumes",
+            "price": null,
+            "status": "check",
+            "reason": "Sauce souvent hoisin (soja) et cacahuète, demander laquelle"
+          },
+          {
+            "name": "Bò cuốn",
+            "description": "Rouleaux de printemps au tofu à la citronnelle",
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Nấm cây bột chiên sauce me",
+            "description": "Champignons énoki en beignet, sauce sésame",
+            "price": null,
+            "status": "check",
+            "reason": "Sauce souvent à base de sauce soja ; pâte à beignet à vérifier"
+          },
+          {
+            "name": "Chả giò nấm",
+            "description": "Nems aux champignons et taro",
+            "price": null,
+            "status": "check",
+            "reason": "Nems souvent au tofu ou soja ; nuoc cham (citron vert)"
+          },
+          {
+            "name": "Các loai tapas chiên",
+            "description": "Assortiment de tapas frits",
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Brochettes de Poulet Végé sauce cacahuète",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Sauce cacahuète ; « poulet » végé souvent au soja"
+          },
+          {
+            "name": "Các loại bếp việt pour deux personnes",
+            "description": "Assortiment d'entrées à partager",
+            "price": null,
+            "status": "check",
+            "reason": "Assortiment non détaillé, plusieurs entrées au tofu"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Phở nấm",
+            "description": "Soupe tonkinoise végane",
+            "price": null,
+            "status": "check",
+            "reason": "Tofu, sauce hoisin (soja) et citron vert souvent servis : demander sans"
+          },
+          {
+            "name": "Bún bò Huế",
+            "description": "Soupe royale de la ville de Huế",
+            "price": null,
+            "status": "check",
+            "reason": "Garniture souvent tofu ou « viande » de soja ; citron vert servi"
+          },
+          {
+            "name": "Hủ tiếu",
+            "description": "Soupe saïgonnaise",
+            "price": null,
+            "status": "check",
+            "reason": "Garniture souvent au tofu ; citron vert servi à part"
+          },
+          {
+            "name": "Soupe Bepviet au curry & lait de coco",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Tofu et poudre de curry (moutarde ?) fréquents"
+          },
+          {
+            "name": "Bò bún nấm",
+            "description": "Vermicelle de riz, tofu et nems",
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja) ; nuoc cham (citron vert)"
+          },
+          {
+            "name": "Mì xào",
+            "description": "Nouilles sautées, légumes et tofu",
+            "price": null,
+            "status": "no",
+            "reason": "Tofu ; nouilles sautées souvent à la sauce soja"
+          },
+          {
+            "name": "Thịt kho cháy",
+            "description": "Marmite de tofu et champignons mijotée",
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Brochettes de Poulet Végé sauce cacahuète",
+            "description": "Accompagnées d'une soupe et de riz sauté",
+            "price": null,
+            "status": "no",
+            "reason": "Sauce cacahuète"
+          },
+          {
+            "name": "Cơm sườn bì chả",
+            "description": "Assiette de riz aux trois trésors",
+            "price": null,
+            "status": "no",
+            "reason": "Œuf (non vegan selon la carte)"
+          },
+          {
+            "name": "Vermicelle au porc végé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "« Porc » végé souvent au soja ; nuoc cham (citron vert)"
+          },
+          {
+            "name": "Bánh hỏi vit quay",
+            "description": "Vermicelle au canard rôti végétarien grillé au cinq épices",
+            "price": null,
+            "status": "check",
+            "reason": "« Canard » végétarien : seitan ou yuba (soja), à demander"
+          },
+          {
+            "name": "Vermicelle au boeuf lalot",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "« Bœuf » végétal non précisé (soja ?) ; nuoc cham (citron vert)"
+          },
+          {
+            "name": "Cà ri nam, cà rot và khoai lang",
+            "description": "Curry aux champignons, carottes et patates douces",
+            "price": null,
+            "status": "check",
+            "reason": "Poudre de curry (moutarde ?) et tofu fréquents, à demander"
+          },
+          {
+            "name": "Cá kho chay",
+            "description": "Poisson végétarien caramélisé",
+            "price": null,
+            "status": "check",
+            "reason": "« Poisson » végétal souvent au soja ; caramel à la sauce soja"
+          },
+          {
+            "name": "Cải xào",
+            "description": "Légumes de saison sautés au wok",
+            "price": null,
+            "status": "check",
+            "reason": "Légumes au wok souvent à la sauce soja"
+          },
+          {
+            "name": "Pad Thaï",
+            "description": "Pâte de riz sautée à la sauce tamarin (œuf en option +1,5 €)",
+            "price": null,
+            "status": "no",
+            "reason": "Pad thaï : tofu, cacahuètes, citron vert habituels"
+          },
+          {
+            "name": "Pad Thaï avec œuf",
+            "description": "Pâte de riz sautée à la sauce tamarin avec œuf, non végan",
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Bành xèo chay",
+            "description": "Crêpe végane servie avec de la salade et des herbes vietnamiennes",
+            "price": null,
+            "status": "check",
+            "reason": "Garniture souvent au tofu ; nuoc cham (citron vert)"
+          },
+          {
+            "name": "Phi lê ca chay ba vi",
+            "description": "Filet de poisson végane, protéine de soja et algues, aux trois saveurs",
+            "price": null,
+            "status": "no",
+            "reason": "Protéine de soja"
+          },
+          {
+            "name": "Bol nouilles aux trois trésors",
+            "description": "Loc lac, version sans œuf ou avec œuf en supplément",
+            "price": null,
+            "status": "no",
+            "reason": "Loc lac : marinade à la sauce soja ; œuf en option"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnement",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Com trǎng",
+            "description": "Riz parfumé",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Sinh tổ mãng cầu",
+            "description": "Milk shake corossol",
+            "price": null,
+            "status": "check",
+            "reason": "Lait végétal non précisé (soja ?)"
+          },
+          {
+            "name": "Chè ba màu",
+            "description": "Trois couleurs au lait de coco",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chè bảy màu",
+            "description": "Sept couleurs au lait de coco (corossol)",
+            "price": null,
+            "status": "check",
+            "reason": "Sept garnitures non détaillées"
+          },
+          {
+            "name": "Đậu đỏ bánh lọt",
+            "description": "Haricot rouge au lait de coco",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Đậu hù",
+            "description": "Tofu gingembre et caramel",
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Café gourmand",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Riz gluant au lait de coco et à la mangue fraîche",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Flan au lait de coco et pandan",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Bouchés de noix coco et sucre de palm en papillote",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Perles de tapioca au lait de coco et à la mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme sans vérification : tofu et protéines de soja sont partout. À demander : phở, hủ tiếu, curry champignons-patate douce, légumes sautés au wok ou bánh xèo, sans tofu, sans citron vert, sans sauce soja (nuoc cham, hoisin). Plusieurs desserts au lait de coco conviennent. Prix non publiés sur le site officiel.",
+  "researched": "2026-12-04"
+}

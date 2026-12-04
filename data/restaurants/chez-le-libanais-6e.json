@@ -1,0 +1,154 @@
+{
+  "id": "chez-le-libanais-6e",
+  "name": "Chez Le Libanais",
+  "type": "classique",
+  "cuisine": ["Libanaise", "Street food"],
+  "address": "35 rue Saint-André-des-Arts, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": 48.853273,
+  "lng": 2.341615,
+  "summary": "Street food libanaise depuis 2007 : manakiches au pain maison bio, plateaux, salades et beignets, avec une rubrique vegan marquée. Peu de places assises, beaucoup de vente à emporter.",
+  "tags": ["à emporter", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.4, "scale": 5, "count": 2753, "url": "https://www.google.com/maps/search/?api=1&query=Chez%20Le%20Libanais+Paris&query_place_id=ChIJkTahVt5x5kcRjJQVcVcCTCk", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://chezlelibanais.com",
+    "menu": "https://chezlelibanais.com/fr/paris-6/menu",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Chez%20Le%20Libanais+Paris&query_place_id=ChIJkTahVt5x5kcRjJQVcVcCTCk",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours 11h-0h (Spinach)",
+  "menu": {
+    "source": "https://chezlelibanais.com/fr/paris-6/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Manakiches végétariennes & vegan",
+        "course": "plat",
+        "items": [
+          { "name": "Le Falafel O'Saj", "description": "pois chiches et fèves décortiquées hachés aux épices, tartinés sur le pain, salade, tomate, menthe, cornichons, persil-oignons, taratore (vegan)", "price": 7.7, "status": "adapt", "reason": "Sans tomate ni taratore (citron)" },
+          { "name": "Foul moudamas", "description": "fèves et pois chiches écrasés, citron, ail, huile d'olive, cumin, coriandre, garnis de tomates et de menthe (vegan)", "price": 7.7, "status": "no", "reason": "Citron dans la purée de fèves" },
+          { "name": "Le Falafel", "description": "boulettes de pois chiches et de fèves aux épices, salade, tomates, menthe, cornichons, persil-oignons, taratore (vegan)", "price": 7.4, "status": "adapt", "reason": "Sans tomates ni taratore (citron)" },
+          { "name": "Halloum", "description": "fromage libanais légèrement salé, olives vertes, tomates, menthe fraîche", "price": 7.7, "status": "no", "reason": "Halloumi (fromage)" },
+          { "name": "Makali", "description": "chou-fleur, aubergines et courgettes frits, garnis de tomates, cornichons, salade et taratore (vegan)", "price": 7.7, "status": "adapt", "reason": "Sans aubergines, tomates ni taratore (citron)" },
+          { "name": "Mouhamara", "description": "sauce tomate, épices, noix, poivrons grillés, huile d'olive, mélasse de grenade, ail", "price": 7.7, "status": "no", "reason": "Tomate, noix, poivron" },
+          { "name": "Jebné", "description": "mélange de 2 fromages (halloum, emmental), tomates, menthe fraîche, olives", "price": 7, "status": "no", "reason": "Fromage" },
+          { "name": "Le Battata", "description": "pommes de terre cuites au four à la coriandre fraîche, sauce à l'ail, tomates, salade et cornichons (vegan)", "price": 7, "status": "adapt", "reason": "Sans tomates ni sauce à l'ail (citron fréquent)" },
+          { "name": "Le Sabbanegh", "description": "épinards hachés marinés au citron et à l'huile d'olive, pignons de pin, oignons (vegan)", "price": 7, "status": "no", "reason": "Épinards marinés au citron" },
+          { "name": "Le Hommos", "description": "purée de pois chiches garnie de tomates, persil, oignons et cornichons (vegan)", "price": 7, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Le Moutabal", "description": "caviar d'aubergines garni de cornichons et de menthe fraîche (vegan)", "price": 7, "status": "no", "reason": "Aubergine" },
+          { "name": "Le Labné", "description": "yaourt séché et fermenté, tomates, menthe fraîche, olives", "price": 6, "status": "no", "reason": "Yaourt" },
+          { "name": "Le Zaatar", "description": "thym libanais mélangé à l'huile d'olive et au sésame, garni de tomates, d'olives vertes et de menthe fraîche (vegan)", "price": 6, "status": "adapt", "reason": "Sans tomates" }
+        ]
+      },
+      {
+        "name": "Manakiches au poulet",
+        "course": "plat",
+        "items": [
+          { "name": "Le Libanais", "description": "blanc de poulet, fromage, champignons, mayonnaise, olives, cornichons", "price": 9, "status": "no", "reason": "Poulet, fromage" },
+          { "name": "Le Shawarma poulet", "description": "blanc de poulet mariné cuit au four, salade, crème d'ail, cornichons", "price": 8.5, "status": "no", "reason": "Poulet" },
+          { "name": "Le Dajaj", "description": "blanc de poulet, ananas, menthe fraîche, olives", "price": 8.5, "status": "no", "reason": "Poulet, ananas" },
+          { "name": "Le Chiche Taouk", "description": "blanc de poulet au mélange d'épices maison, salade, tomates, cornichons, sauce à l'ail", "price": 8.5, "status": "no", "reason": "Poulet" },
+          { "name": "Le Foie de volaille", "description": "foie de volaille mariné aux épices et au citron, garni d'ail ou de hommos, tomates, cornichons", "price": 8, "status": "no", "reason": "Foie de volaille" },
+          { "name": "Jebné et dinde", "description": "emmental et halloum, jambon de dinde, salade, tomates, cornichons et savora (moutarde allégée)", "price": 8, "status": "no", "reason": "Fromage, dinde" },
+          { "name": "Le Kafta poulet", "description": "blanc de poulet haché à la coriandre et aux épices, persil-oignons, sauce à l'ail, salade, cornichons", "price": 8, "status": "no", "reason": "Poulet" }
+        ]
+      },
+      {
+        "name": "Manakiches viande & poisson",
+        "course": "plat",
+        "items": [
+          { "name": "Samak (poisson)", "description": "filet de colin haché, persil-oignons, ail, taratore, cornichons, citron", "price": 9, "status": "no", "reason": "Poisson" },
+          { "name": "L'Awarma", "description": "agneau haché au laurier et à la cannelle, garni de hommos ou de labné", "price": 9, "status": "no", "reason": "Agneau" },
+          { "name": "Le Shawarma viande", "description": "bœuf émincé mariné cuit au four, laurier, épices, persil-oignons, tomates, cornichons, sauce taratore", "price": 8.7, "status": "no", "reason": "Bœuf" },
+          { "name": "Le Kebbé", "description": "blé concassé à la viande (bœuf et agneau) cuit au four, hommos, salade, tomates et cornichons", "price": 8.7, "status": "no", "reason": "Viande" },
+          { "name": "Le Kafta", "description": "bœuf haché persillé, hommos, persil-oignons, cornichons", "price": 8.3, "status": "no", "reason": "Bœuf" },
+          { "name": "Le Bastorma", "description": "bœuf séché, mayonnaise, tomates, cornichons", "price": 8.3, "status": "no", "reason": "Bœuf" },
+          { "name": "Le Soujouk", "description": "bœuf haché épicé, tomates, mayonnaise, cornichons", "price": 8.3, "status": "no", "reason": "Bœuf" },
+          { "name": "L'Arayess", "description": "bœuf et agneau hachés à la crème de sésame et aux pignons de pin, tomates, cornichons, sauce à l'ail", "price": 8.3, "status": "no", "reason": "Viande" },
+          { "name": "Le Makanek", "description": "agneau haché épicé, hommos, tomates, cornichons, citron", "price": 8.3, "status": "no", "reason": "Agneau" },
+          { "name": "Le Lahmé", "description": "agneau haché aux tomates et oignons, cornichons et jus de citron", "price": 8.3, "status": "no", "reason": "Agneau" },
+          { "name": "La Pizza libanaise", "description": "sauce tomate, thym libanais, emmental et halloum, olives vertes, champignons, jambon ou jambon de dinde", "price": 8.3, "status": "no", "reason": "Tomate, fromage, jambon" },
+          { "name": "Jebné et jambon ou bacon", "description": "emmental et halloum, jambon ou bacon, tomates et cornichons", "price": 8, "status": "no", "reason": "Fromage, porc" }
+        ]
+      },
+      {
+        "name": "Nos plateaux",
+        "course": "plat",
+        "items": [
+          { "name": "Plateau Mixte", "description": "shawarma bœuf et poulet, hommos, ail, crudités, pain bio ; 1 beignet, 1 pâtisserie et 1 boisson", "price": 18, "status": "no", "reason": "Viande" },
+          { "name": "Plateau Shawarma viande", "description": "bœuf mariné cuit au four, hommos, crudités, sauce taratore, pain bio ; 1 beignet, 1 pâtisserie et 1 boisson", "price": 17, "status": "no", "reason": "Bœuf" },
+          { "name": "Plateau Shawarma poulet ou Chiche Taouk", "description": "poulet mariné cuit au four, hommos, crème à l'ail, crudités, pain bio ; 1 beignet, 1 pâtisserie et 1 boisson", "price": 17, "status": "no", "reason": "Poulet" },
+          { "name": "Plateau Foie de volaille", "description": "foie de volaille, hommos, crème à l'ail, crudités, pain bio ; 1 beignet, 1 pâtisserie et 1 boisson", "price": 17, "status": "no", "reason": "Foie de volaille" },
+          { "name": "Plateau Végétarien varié", "description": "hommos, taboulé, moutabal, pain bio ; 1 beignet, 1 pâtisserie et 1 boisson", "price": 15, "status": "no", "reason": "Houmous, taboulé, moutabal : tous exclus" },
+          { "name": "Plateau Falafel", "description": "4 pièces de falafel, hommos, sauce taratore, taboulé, crudités, pain bio ; 1 pâtisserie et 1 boisson", "price": 15, "status": "adapt", "reason": "Sans hommos, taratore ni taboulé ; pâtisseries exclues" },
+          { "name": "Assiette Battata", "description": "pommes de terre, hommos, moutabal, crudités, crème à l'ail, pain bio ; 1 beignet, 1 pâtisserie et 1 boisson", "price": 15, "status": "adapt", "reason": "Sans hommos, moutabal ni crème à l'ail ; prendre un falafel en beignet" }
+        ]
+      },
+      {
+        "name": "Nos salades",
+        "course": "entrée",
+        "items": [
+          { "name": "Taboulé libanais", "description": "persil, tomates, oignons, menthe, citron, sumac, huile d'olive", "price": 7, "status": "no", "reason": "Tomates, citron" },
+          { "name": "Hommos", "description": "purée de pois chiches", "price": 7, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Moutabal", "description": "caviar d'aubergines", "price": 7, "status": "no", "reason": "Aubergine" },
+          { "name": "Salade Fattouch", "description": "salade verte, radis, tomates, poivrons verts, concombres, oignons, persil, pain grillé, citron, sumac, huile d'olive", "price": 7, "status": "no", "reason": "Tomates, poivrons, citron" },
+          { "name": "Salade le Moine", "description": "aubergines grillées, tomates, oignons, poivrons verts, huile d'olive", "price": 7, "status": "no", "reason": "Aubergine, tomate, poivron" },
+          { "name": "Laban et Khyar", "description": "yaourt, concombres, ail, menthe et basilic sec", "price": 7, "status": "no", "reason": "Yaourt" },
+          { "name": "Warak Inab", "description": "feuilles de vigne farcies au riz, à la tomate et au persil, marinées à l'huile d'olive et au citron", "price": 7, "status": "no", "reason": "Tomate, citron" },
+          { "name": "Fassoulia", "description": "haricots blancs assaisonnés à l'huile d'olive, citron, ail et persil plat", "price": 7, "status": "no", "reason": "Citron" }
+        ]
+      },
+      {
+        "name": "Nos beignets",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Kebbé", "description": "viande de bœuf et d'agneau, blé concassé", "price": 2.3, "status": "no", "reason": "Viande" },
+          { "name": "Samboussek fromage", "description": "pâte fourrée de fromage et de fines herbes", "price": 2, "status": "no", "reason": "Fromage" },
+          { "name": "Rikakat", "description": "feuilles de brick farcies au fromage et aux fines herbes", "price": 2, "status": "no", "reason": "Fromage" },
+          { "name": "Samboussek viande", "description": "bœuf haché, pignons de pin et oignons", "price": 2, "status": "no", "reason": "Bœuf" },
+          { "name": "Fatayer", "description": "épinards, oignon, pignons de pin, citron", "price": 2, "status": "no", "reason": "Citron" },
+          { "name": "Sfiha", "description": "agneau haché, tomates, oignon", "price": 2, "status": "no", "reason": "Agneau, tomate" },
+          { "name": "Falafel (la pièce)", "description": "boulette végétarienne frite à base de pois chiches et de fèves (vegan)", "price": 1.5, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Manakiches sucrées",
+        "course": "dessert",
+        "items": [
+          { "name": "Halwa, banane, miel", "description": "halwa (crème de sésame à la fleur d'oranger et à l'eau de rose), banane, miel", "price": 5, "status": "no", "reason": "Banane, miel" },
+          { "name": "Nocciolata, halwa, banane", "description": "pâte à tartiner cacao-noisette, halwa et banane", "price": 5, "status": "no", "reason": "Noisette, banane" },
+          { "name": "Ricotta, banane, miel", "description": null, "price": 5, "status": "no", "reason": "Ricotta, banane, miel" },
+          { "name": "Nocciolata garnie", "description": "pâte à tartiner cacao-noisette avec banane, halwa ou ananas au choix", "price": 4.5, "status": "no", "reason": "Noisette" },
+          { "name": "Ricotta, miel", "description": null, "price": 4.5, "status": "no", "reason": "Ricotta, miel" },
+          { "name": "Nocciolata et menthe fraîche", "description": "pâte à tartiner cacao-noisette et menthe fraîche", "price": 4.2, "status": "no", "reason": "Noisette" },
+          { "name": "Nocciolata", "description": "pâte à tartiner cacao-noisette", "price": 4, "status": "no", "reason": "Noisette" }
+        ]
+      },
+      {
+        "name": "Desserts & pâtisseries",
+        "course": "dessert",
+        "items": [
+          { "name": "Mouhalabieh (dessert maison)", "description": "crème de lait parfumée à l'eau de rose et à la fleur d'oranger", "price": 4.5, "status": "no", "reason": "Lait" },
+          { "name": "Maamoul", "description": "sablé fourré : datte, noix ou pistache au choix", "price": 2.5, "status": "no", "reason": "Lait (allergènes), noix ou pistache" },
+          { "name": "Chaabiyet", "description": "pâte feuilletée à la fleur d'oranger, noix de cajou et pistaches", "price": 2.5, "status": "no", "reason": "Pistaches" },
+          { "name": "Bourma", "description": "cheveux d'ange à la pistache", "price": 2.5, "status": "no", "reason": "Pistache" },
+          { "name": "Nammoura", "description": "semoule à la fleur d'oranger et à l'amande", "price": 2.5, "status": "no", "reason": "Amande" },
+          { "name": "Baklawa", "description": "pâte feuilletée, noix de cajou et pistaches", "price": 2.2, "status": "no", "reason": "Pistaches" },
+          { "name": "Loukoum", "description": "plusieurs parfums au choix", "price": 2.1, "status": "check", "reason": "Fruits à coque signalés (allergènes) : choisir le parfum" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Une demi-douzaine de manakiches et plateaux adaptables : falafel ou falafel O'Saj sans tomate ni taratore, makali sans aubergines, battata sans tomates ni sauce à l'ail, zaatar sans tomates, plateau falafel sans hommos, taratore ni taboulé. La taratore et les sauces à l'ail contiennent souvent du citron : bien demander sans. Prix « à partir de », pain maison bio.",
+  "researched": "2026-12-04"
+}

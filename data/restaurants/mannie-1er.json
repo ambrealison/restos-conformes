@@ -1,0 +1,85 @@
+{
+  "id": "mannie-1er",
+  "name": "Mannie",
+  "type": "vegetarien",
+  "cuisine": ["Burgers", "Street food"],
+  "address": "32 rue Coquillière, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": 48.864319,
+  "lng": 2.341656,
+  "summary": "Street food végétarienne fait maison : buns, bols, sides et desserts. La carte contient fromage, œuf et miel ; seules les roast potatoes sont indiquées vegan.",
+  "tags": ["à emporter", "livraison"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 963, "url": "https://www.google.com/maps/search/?api=1&query=Mannie+Paris&query_place_id=ChIJd_pRablv5kcRRCtx-jtm5lc", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.manniegroupe.com/",
+    "menu": "https://www.manniegroupe.com/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Mannie+Paris&query_place_id=ChIJd_pRablv5kcRRCtx-jtm5lc",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/mannie.paris/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 12h-14h30 et 19h-22h30, sam 12h-15h et 19h-22h30, fermé le dimanche",
+  "menu": {
+    "source": "https://www.manniegroupe.com/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Buns",
+        "course": "plat",
+        "items": [
+          { "name": "Super Smash", "description": "double galette de pois chiches, haricots rouges et légumes de saison, oignons, double cheddar maturé, sauce signature", "price": 12.9, "status": "no", "reason": "Double cheddar maturé ; sauce signature non précisée" },
+          { "name": "Bun Karaage", "description": "chou-fleur pané façon karaage, coleslaw chou rouge et carotte, mayo gingembre-citron, pickles de jalapeños", "price": 12.9, "status": "no", "reason": "Mayo gingembre-citron ; karaage souvent mariné au soja" },
+          { "name": "Kimchi Folie", "description": "kimchi, tranche de halloumi grillé, mayo épicée au gochujang", "price": 12.9, "status": "no", "reason": "Halloumi ; mayo au gochujang (soja)" }
+        ]
+      },
+      {
+        "name": "Bols",
+        "course": "plat",
+        "items": [
+          { "name": "Mafé de patate douce", "description": "patates douces rôties aux épices cajun, sauce arachide crémeuse, boulghour, cacahuètes", "price": 13.5, "status": "no", "reason": "Sauce arachide et cacahuètes" },
+          { "name": "Salade automnale", "description": "tzatziki, mesclun, vinaigrette au miel, courge spaghetti rôtie, fromage frais, figues ou fruit de saison, noix torréfiées, menthe", "price": 12, "status": "no", "reason": "Tzatziki, fromage frais, miel, noix" },
+          { "name": "Donburi", "description": "riz rond vinaigré, chou-fleur pané façon karaage, œuf nitamago, laquage aigre-doux, pickles de carottes, sésame, cébette", "price": 13.5, "status": "no", "reason": "Œuf nitamago ; karaage souvent mariné au soja" }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Sweet Potato Croquettes", "description": "croquettes de patate douce et comté, sauce curry", "price": 7, "status": "no", "reason": "Comté" },
+          { "name": "Petit Mesclun", "description": "mesclun, vinaigrette au miel, figues, noix torréfiées", "price": 4, "status": "no", "reason": "Vinaigrette au miel, noix" },
+          { "name": "Wings Karaage", "description": "chou-fleur pané façon karaage, laquage aigre-doux", "price": 7, "status": "check", "reason": "Karaage et laquage aigre-doux souvent au soja ; panure à vérifier" },
+          { "name": "Nitamago", "description": "œuf mollet mariné au tamari, mayo gingembre-citron, sésame, cébette", "price": 5, "status": "no", "reason": "Œuf, tamari (soja), citron" },
+          { "name": "Halloumi Frit", "description": "bâtonnets de halloumi frits, sauce miel miso et ciboulette", "price": 6.5, "status": "no", "reason": "Halloumi, miel, miso" },
+          { "name": "Roast potatoes", "description": "potatoes maison assaisonnées au paprika (vegan)", "price": 4, "status": "ok", "reason": null },
+          { "name": "Kimchi", "description": "petit bol de kimchi", "price": 4.5, "status": "check", "reason": "Recette non détaillée (parfois sauce soja ou poisson)" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Carrot Cake", "description": "carrot cake aux épices et son glaçage", "price": 5.5, "status": "no", "reason": "Non indiqué vegan (œufs, glaçage au fromage frais habituels)" },
+          { "name": "Cookie", "description": "cookie fondant chocolat noir et fleur de sel", "price": 3.5, "status": "no", "reason": "Non indiqué vegan (beurre et œuf habituels)" }
+        ]
+      },
+      {
+        "name": "Formules midi",
+        "course": "formule",
+        "items": [
+          { "name": "Petite formule", "description": "bun ou bol + roast potatoes ou petite césar", "price": 15.5, "status": "no", "reason": "Aucun bun ni bol conforme" },
+          { "name": "Grande formule", "description": "bun ou bol + roast potatoes ou petite césar + boisson", "price": 17.5, "status": "no", "reason": "Aucun bun ni bol conforme" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal possible : buns et bols contiennent fromage, œuf, miel, arachide, citron ou soja. Seules les roast potatoes (vegan, paprika) conviennent ; wings de chou-fleur à faire vérifier (soja).",
+  "researched": "2026-12-04"
+}

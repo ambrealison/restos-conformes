@@ -1,0 +1,240 @@
+{
+  "id": "fossette-10e",
+  "name": "Fossette",
+  "type": "vegetarien",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "202 rue du Faubourg Saint-Martin, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Traiteur et cantine végétarienne, plats du jour sur place ou à emporter ; beaucoup d'œufs et de fromage, un seul dessert signalé vegan.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 136,
+      "url": "https://www.google.com/maps/search/Fossette+202+rue+du+Faubourg+Saint-Martin+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://fossette-paris.fr",
+    "menu": "https://fossette-paris.fr/cantine-ou-a-emporter/",
+    "google_maps": "https://www.google.com/maps/search/Fossette+202+rue+du+Faubourg+Saint-Martin+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/fossette.paris/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h-15h et 18h-20h, sam 11h-15h, fermé dimanche (site officiel)",
+  "menu": {
+    "source": "https://fossette-paris.fr/cantine-ou-a-emporter/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Entrées (exemples)",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "L'œuf parfait",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Avocat pressé et tartare tomate-basilic",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat, tomate"
+          },
+          {
+            "name": "Arancini",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage dans la recette classique"
+          },
+          {
+            "name": "Crème de lentilles corail au lait de coco, cajou et coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Plats froids (exemples)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Plat froid",
+            "description": "assortiment de crudités, légumes rôtis et céréales",
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement et légumes du jour à vérifier"
+          },
+          {
+            "name": "Salade d'été",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition et assaisonnement non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Plats chauds (exemples)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Lasagnes d'aubergine au parmesan",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine, parmesan"
+          },
+          {
+            "name": "Gnocchis à la crème de butternut et nuggets de chou-fleur",
+            "description": "le site cite aussi une version à la crème de champignons et chou romanesco",
+            "price": null,
+            "status": "check",
+            "reason": "Gnocchis et crème : œuf, lait ou panure à l'œuf possibles"
+          },
+          {
+            "name": "Couscous aux sept légumes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Bouillon de couscous souvent à la tomate"
+          },
+          {
+            "name": "Risotto à la truffe",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Beurre et parmesan dans la recette classique"
+          },
+          {
+            "name": "Wok de légumes, nouilles udon, lait de coco et curry rouge",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Pâte de curry rouge : combava ou citron vert fréquents ; sauce soja ?"
+          },
+          {
+            "name": "Chili sin carne",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Chili : tomate dans la recette"
+          }
+        ]
+      },
+      {
+        "name": "Burgers et sandwichs (exemples)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Don Quichotte",
+            "description": "burger tortilla de patatas, compotée de tomates, cheddar, roquette, pickles ; pain de la boulangerie Sain",
+            "price": null,
+            "status": "no",
+            "reason": "Œuf (tortilla), tomate, cheddar"
+          },
+          {
+            "name": "Tonkatsu",
+            "description": "céleri-rave pané croustillant",
+            "price": null,
+            "status": "check",
+            "reason": "Panure souvent à l'œuf ; sauce tonkatsu (tomate, soja) ?"
+          },
+          {
+            "name": "Burger quinoa",
+            "description": "galette de quinoa, cheddar, champignons de Paris, ricotta",
+            "price": null,
+            "status": "no",
+            "reason": "Cheddar, ricotta"
+          },
+          {
+            "name": "Falafels de quinoa",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce d'accompagnement à vérifier (citron, yaourt ?)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts (exemples)",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Carrot cake",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs et noix fréquents"
+          },
+          {
+            "name": "Cookies chocolat noir, noisette et fleur de sel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Noisette"
+          },
+          {
+            "name": "Fondant au chocolat sans gluten",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œufs et beurre dans la recette classique"
+          },
+          {
+            "name": "Flan crémeux",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait, œufs"
+          },
+          {
+            "name": "Panna cotta vegan au lait de coco",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pudding de brioche, crème et poires pochées à l'hibiscus",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Brioche, crème"
+          },
+          {
+            "name": "Pavlova, fruits de saison, pécan, romarin",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Meringue (œuf)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte du jour sans prix sur le site (exemples seulement) : aucun plat principal sûr, 7 à vérifier (couscous, wok udon, plat froid, salade, gnocchis, tonkatsu, falafels de quinoa). Dessert possible : panna cotta coco vegan. Demander le vegan du jour.",
+  "researched": "2026-12-04"
+}

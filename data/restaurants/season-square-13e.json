@@ -1,0 +1,249 @@
+{
+  "id": "season-square-13e",
+  "name": "Season Square",
+  "type": "vegan",
+  "cuisine": [
+    "Burgers",
+    "Cantine healthy"
+  ],
+  "address": "3 rue Louise Weiss, 75013 Paris",
+  "postcode": "75013",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine 100 % végétale faite maison près de la BnF : burgers et wrap à 9 €, bowls, soupe de lentilles et desserts, le midi du lundi au samedi, sans réservation.",
+  "tags": [
+    "midi seulement",
+    "ouvert le lundi",
+    "sans gluten possible"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 757,
+      "url": "https://www.google.com/maps/search/Season+Square+3+rue+Louise+Weiss+75013+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "http://www.season-square.com/",
+    "menu": "http://www.season-square.com/",
+    "google_maps": "https://www.google.com/maps/search/Season+Square+3+rue+Louise+Weiss+75013+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/season-square-paris-83791",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam, 12h-14h30 ; fermé le dimanche ; sans réservation",
+  "menu": {
+    "source": "http://www.season-square.com/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Burgers",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Season",
+            "description": "Steak végétal maison grillé, fromage végétal, mayonnaise à l'ancienne, oignon, tomate, salade",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Sans tomate ni mayo (moutarde) ; steak et fromage végétal à vérifier"
+          },
+          {
+            "name": "BBQ",
+            "description": "Steak végétal maison grillé, oignons caramélisés, sauce barbecue, carottes râpées, salade",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Sans sauce barbecue (tomate) ; steak maison à vérifier (soja ?)"
+          },
+          {
+            "name": "Aïoli",
+            "description": "Steak végétal maison grillé, mayonnaise aïoli, champignon rôti, salade",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Sans aïoli (mayo souvent soja, citron) ; steak maison à vérifier"
+          },
+          {
+            "name": "Crispy Teriyaki",
+            "description": "« Poulet » végétal pané, oignons caramélisés, chou chinois, carottes, mayonnaise teriyaki (+2 €)",
+            "price": 11,
+            "status": "no",
+            "reason": "Mayo teriyaki (soja) ; « poulet » végétal souvent à base de soja"
+          },
+          {
+            "name": "Spicy",
+            "description": "Steak végétal grillé, mayonnaise épicée, salade, cornichons, bacon végétal",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Sans bacon végétal ni mayo épicée ; steak à vérifier (soja ?)"
+          },
+          {
+            "name": "Option sans gluten",
+            "description": "Steak Heüra et pain bun Gerblé, +2 €",
+            "price": null,
+            "status": "no",
+            "reason": "Steak Heüra : protéine de soja"
+          }
+        ]
+      },
+      {
+        "name": "Wrap",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Kebab",
+            "description": "Émincé végétal grillé, mayonnaise persillée, oignon, tomate, salade",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Sans tomate ni mayo ; émincé végétal souvent au soja, à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Curry Satay",
+            "description": "Curry de patate douce, lentilles vertes, riz bio demi-complet, houmous et crudités (sans gluten)",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Satay (arachide) ; houmous (citron)"
+          },
+          {
+            "name": "Soba",
+            "description": "Nouilles de blé et de sarrasin sauce soja-sésame, tofu frit sauce teriyaki, crudités",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Sauce soja, tofu, sauce teriyaki"
+          },
+          {
+            "name": "Cesar",
+            "description": "Laitue iceberg, croûtons maison, « poulet » végétal croustillant, sauce césar maison",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Sauce césar (citron, moutarde) ; « poulet » végétal souvent au soja"
+          }
+        ]
+      },
+      {
+        "name": "Soupe",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Soupe",
+            "description": "Lentilles corail, lait de coco, curry de Madras, oignons ; 3,5 € ou 5 €",
+            "price": 3.5,
+            "status": "check",
+            "reason": "Curry de Madras : graines de moutarde fréquentes dans le mélange"
+          }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Frites",
+            "description": "Sauce au choix : ketchup, mayo épicée, aïoli, moutarde, BBQ",
+            "price": 3.5,
+            "status": "adapt",
+            "reason": "Sans sauce : ketchup, moutarde, BBQ exclus ; mayos à vérifier"
+          },
+          {
+            "name": "Petite salade",
+            "description": null,
+            "price": 3.5,
+            "status": "check",
+            "reason": "Vinaigrette souvent citron ou moutarde"
+          },
+          {
+            "name": "Petite soupe",
+            "description": "Lentilles corail, oignons, curry de Madras et lait de coco ; grand format +2 €",
+            "price": 3.5,
+            "status": "check",
+            "reason": "Curry de Madras : graines de moutarde fréquentes dans le mélange"
+          },
+          {
+            "name": "Nuggets Heüra",
+            "description": "Sauce au choix : ketchup, mayo épicée, aïoli, moutarde, BBQ",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Heüra : protéine de soja"
+          },
+          {
+            "name": "Maïs grillé",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Maïs"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Cookie noix de pécan et beurre de cacahuète",
+            "description": null,
+            "price": 3,
+            "status": "no",
+            "reason": "Beurre de cacahuète"
+          },
+          {
+            "name": "Cookie chocolat noisette",
+            "description": null,
+            "price": 3,
+            "status": "no",
+            "reason": "Noisette"
+          },
+          {
+            "name": "Muffin poire chocolat",
+            "description": null,
+            "price": 3,
+            "status": "check",
+            "reason": "Lait végétal non précisé (soja, avoine ou amande ?)"
+          },
+          {
+            "name": "Cinnamon roll / Choco roll",
+            "description": null,
+            "price": 3,
+            "status": "check",
+            "reason": "Lait végétal et margarine non précisés (soja ?)"
+          },
+          {
+            "name": "Fondant au chocolat",
+            "description": "Sans gluten",
+            "price": 3,
+            "status": "check",
+            "reason": "Sans gluten : poudre d'amande ou lait végétal fréquents"
+          },
+          {
+            "name": "Panna cotta lait de coco",
+            "description": "Coulis fruits rouges ou mangue (sans gluten)",
+            "price": 3,
+            "status": "check",
+            "reason": "Coulis parfois relevé au citron ; épaississant à vérifier"
+          },
+          {
+            "name": "Tiramisu café",
+            "description": null,
+            "price": 3,
+            "status": "check",
+            "reason": "Crème végétale et biscuits non précisés (soja ?)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme tel quel. Quatre burgers et le wrap kebab sont adaptables (sans tomate, sans sauce, sans bacon végétal) à condition que le steak végétal maison et l'émincé ne contiennent pas de soja : à demander. Éviter l'option sans gluten (steak Heüra, au soja), les trois bowls et les nuggets Heüra. Frites possibles sans sauce.",
+  "researched": "2026-12-04"
+}

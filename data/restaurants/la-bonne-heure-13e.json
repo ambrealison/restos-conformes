@@ -1,0 +1,99 @@
+{
+  "id": "la-bonne-heure-13e",
+  "name": "La Bonne Heure",
+  "type": "vegetarien",
+  "cuisine": [
+    "Française",
+    "Cantine healthy"
+  ],
+  "address": "72 rue du Moulin des Prés, 75013 Paris",
+  "postcode": "75013",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit restaurant végétarien et végétalien de saison, fruits et légumes bio récoltés en France, carte très courte renouvelée chaque semaine. Le 4 décembre 2026, tous les plats et desserts affichés étaient marqués vegan.",
+  "tags": [
+    "à emporter",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 352,
+      "url": "https://www.google.com/maps/search/La+Bonne+Heure+72+rue+du+Moulin+des+Pres+75013+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://labonneheure.org/",
+    "menu": "https://labonneheure.org/",
+    "google_maps": "https://www.google.com/maps/search/La+Bonne+Heure+72+rue+du+Moulin+des+Pres+75013+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/la-bonne-heure-paris-197917",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun et dim midi ; mar-sam midi et soir (horaires affichés sur le site, à confirmer)",
+  "menu": {
+    "source": "https://labonneheure.org/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Carte du jour (vendredi 4 décembre)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Soupe Repas (vegan)",
+            "description": "Patate douce, lentilles brunes, pomme de terre, carottes et oignons ; croûtons maison, crudités",
+            "price": 16,
+            "status": "check",
+            "reason": "Crudités : vinaigrette souvent citron ou moutarde"
+          },
+          {
+            "name": "Couscous d'hiver (vegan)",
+            "description": "Butternut, pomme de terre, carottes, oignons, navet violet, céleri-rave, raisins secs, pois chiches, sauce tomate et ras el hanout maison ; semoule ; 14 € en plat du jour le midi",
+            "price": 17,
+            "status": "no",
+            "reason": "Sauce tomate"
+          },
+          {
+            "name": "Assiette Végétale (vegan)",
+            "description": "Poireau, pomme de terre, carottes, oignons et flageolets au vin blanc ; riz basmati, crudités ; 14 € en plat du jour le midi",
+            "price": 17,
+            "status": "check",
+            "reason": "Crudités : vinaigrette souvent citron ou moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Desserts (vegan)",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Crumble",
+            "description": null,
+            "price": 7,
+            "status": "check",
+            "reason": "Crumble : avoine ou poudre d'amande fréquentes"
+          },
+          {
+            "name": "Yaourt et Coulis",
+            "description": null,
+            "price": 7,
+            "status": "check",
+            "reason": "Yaourt végétal souvent au soja ; coulis parfois au citron"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte du 4 décembre 2026 : deux plats sans exclu affiché, la soupe repas et l'assiette végétale (poireau, flageolets, riz), à vérifier seulement pour la vinaigrette des crudités ; le couscous d'hiver est à la sauce tomate. La carte change chaque semaine : appeler le 01 45 89 77 00 pour la carte du jour.",
+  "researched": "2026-12-04"
+}

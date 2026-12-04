@@ -1,0 +1,99 @@
+{
+  "id": "judy-6e",
+  "name": "Judy",
+  "type": "classique",
+  "cuisine": ["Cantine healthy", "Brunch"],
+  "address": "18 rue de Fleurus, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine « qualitarienne » 100 % sans gluten, ouverte en journée (petit-déjeuner, déjeuner, brunch le week-end). La carte d'automne 2026 sert aussi poulet, bacon et saumon, et ses plats vegan reposent sur tomate, tofu, miso, amande ou agrumes.",
+  "tags": ["réservation", "brunch", "à emporter", "sans gluten possible", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.5, "scale": 5, "count": 2592, "url": "https://spinach.guide/venues/judy-2694/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.judy-paris.com",
+    "menu": "https://www.judy-paris.com/_files/ugd/731ff6_ede16827359947fc8451c6e239b6c74c.pdf",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/judy-paris-84085",
+    "instagram": "https://www.instagram.com/judy_paris/",
+    "reservation": "https://www.judy-paris.com/reservation-judy-fleurus-paris-6"
+  },
+  "hours": "Lun-ven 8h-17h45 ; sam-dim 8h30-18h15",
+  "menu": {
+    "source": "https://www.judy-paris.com/_files/ugd/731ff6_ede16827359947fc8451c6e239b6c74c.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Breakfast (jusqu'à 11h)",
+        "course": "brunch",
+        "items": [
+          { "name": "Tartines", "description": "Pain aux graines toasté, accompagnement au choix : almond butter ou confiture et beurre bio", "price": 7, "status": "adapt", "reason": "Confiture sans beurre ; parfum de la confiture et pain aux graines à vérifier" },
+          { "name": "Scrambled Eggs", "description": "Trois œufs brouillés, pain aux graines, pickles de fenouil mariné aux agrumes, pistou de persil et herbes fraîches, zaatar", "price": 14, "status": "no", "reason": "Œufs, agrumes" },
+          { "name": "Banana Oat Pancakes", "description": "Pancakes, pommes rôties à la cannelle, noix de pécan, sirop d'érable et yaourt de coco", "price": 14, "status": "no", "reason": "Banane, avoine" },
+          { "name": "Matcha Chia Pudding", "description": "Lait de coco, lait d'amande, banane, graines de sésame grillées et noix de coco", "price": 9, "status": "no", "reason": "Lait d'amande, banane" },
+          { "name": "Granola Bowl", "description": "Yaourt de coco, mangue, coulis mangue-citron vert, fruit de la passion, granola", "price": 10, "status": "no", "reason": "Granola (avoine, fruits à coque ?), citron vert" }
+        ]
+      },
+      {
+        "name": "Lunch (11h-16h) et brunch du week-end",
+        "course": "plat",
+        "items": [
+          { "name": "Roasted Mushrooms on Toast", "description": "Toast de pain aux graines avec des champignons rôtis, purée de chou-fleur rôti au miso et salsa d'edamame, furikake au sésame noir", "price": 18, "status": "no", "reason": "Miso et edamame (soja)" },
+          { "name": "Avoloco Bowl", "description": "Avocat, œuf poché, légumes de saison, légumes fermentés, pain aux graines", "price": 18, "status": "no", "reason": "Avocat, œuf" },
+          { "name": "Red Curry Leaf Kitchari", "description": "Dahl de lentilles, pois chiches, tomate et graines de nigelle, tofu croustillant, coriandre, pousses d'épinard, citron confit, riz infusé à la noix de coco", "price": 19, "status": "no", "reason": "Tomate dans le dahl, tofu, citron confit" },
+          { "name": "Root Vegetable Tortilla", "description": "Tortilla aux légumes racines, labneh au lait de chèvre et au sumac, citron confit, salade d'orange et de poivron piquillo, dukkah rouge", "price": 18.5, "status": "no", "reason": "Labneh, orange, poivron, citron" },
+          { "name": "Veggie Focaccia", "description": "Focaccia, butternut rôti, fenouil mariné, pousses d'épinard, pesto de noisette à la sauge et à l'ail confit, citron confit, fromage Ossau-Iraty, salade d'herbes de saison", "price": 17.5, "status": "no", "reason": "Pesto de noisette, fromage, citron confit" },
+          { "name": "Judy's Chicken Focaccia", "description": "Focaccia, poulet effiloché, pousses d'épinard, avocat, estragon, aïoli au citron", "price": 19.5, "status": "no", "reason": "Poulet" },
+          { "name": "Kid's Bento", "description": "Poulet grillé, légumes de saison, riz infusé à la noix de coco, madeleine et thé glacé maison", "price": 15, "status": "no", "reason": "Poulet" }
+        ]
+      },
+      {
+        "name": "Soupe et extras",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Bouillon Judy ou soupe du jour", "description": "En accompagnement d'un plat ; soupe de saison, recette du jour", "price": 7.5, "status": "check", "reason": "Recette du jour à demander ; le bouillon peut être animal" },
+          { "name": "Légumes fermentés", "description": null, "price": 2, "status": "check", "reason": "Composition non précisée" },
+          { "name": "Tofu fumé français", "description": null, "price": 3.5, "status": "no", "reason": "Tofu (soja)" },
+          { "name": "Poulet français", "description": null, "price": 6.5, "status": "no", "reason": "Poulet" },
+          { "name": "Saumon fumé de l'Atlantique", "description": null, "price": 7, "status": "no", "reason": "Saumon" },
+          { "name": "Œuf poché", "description": null, "price": 2, "status": "no", "reason": "Œuf" },
+          { "name": "Halloumi frit", "description": null, "price": 3.5, "status": "no", "reason": "Fromage" },
+          { "name": "Bacon français", "description": null, "price": 3.5, "status": "no", "reason": "Porc" }
+        ]
+      },
+      {
+        "name": "Desserts (jusqu'à 17h)",
+        "course": "dessert",
+        "items": [
+          { "name": "Gâteau cru au chocolat", "description": "Chocolat noir, noix de pécan, noisettes, noix, amandes, dattes", "price": 10, "status": "no", "reason": "Noisettes, noix, amandes" },
+          { "name": "Chai Poached Pear", "description": "Poire aux épices chaï, crumble d'avoine, noix, graines, baies de goji, gelée de mandarine et glace vanille végétale", "price": 11.5, "status": "no", "reason": "Avoine, noix, mandarine" }
+        ]
+      },
+      {
+        "name": "Judy's Bakery",
+        "course": "dessert",
+        "items": [
+          { "name": "Carrot Cupcake", "description": "Glaçage cajou, épices (cupcake aux noix selon le site)", "price": 7, "status": "no", "reason": "Noix" },
+          { "name": "Cake Matcha", "description": null, "price": 6, "status": "check", "reason": "Recette non précisée (œufs, lait végétal ?)" },
+          { "name": "Banana Bread", "description": "Toasté et almond butter", "price": 7.5, "status": "no", "reason": "Banane, beurre d'amande" },
+          { "name": "Cake Citron Pavot", "description": null, "price": 5, "status": "no", "reason": "Citron" },
+          { "name": "Cinnamon Roll", "description": null, "price": 5.5, "status": "check", "reason": "Recette non précisée (beurre, lait ?)" },
+          { "name": "Brownie", "description": null, "price": 6, "status": "check", "reason": "Recette non précisée (souvent noix, œufs)" },
+          { "name": "Aussie Cookie", "description": null, "price": 4, "status": "check", "reason": "Biscuit australien type Anzac : souvent avoine et beurre" },
+          { "name": "Cookie Cajou", "description": null, "price": 4.5, "status": "check", "reason": "Recette non précisée (beurre, œufs ?)" },
+          { "name": "Madeleine", "description": null, "price": 2.5, "status": "no", "reason": "Madeleine : œufs et beurre (recette classique)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal possible sur la carte d'automne 2026 (miso, edamame, tofu, tomate, agrumes, fromage). Au mieux une tartine à la confiture sans beurre et la soupe du jour, à vérifier sur place.",
+  "researched": "2026-12-04"
+}

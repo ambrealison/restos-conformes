@@ -1,0 +1,168 @@
+{
+  "id": "bob-s-bagels-bob-s-juice-bar-10e",
+  "name": "Bob's Bagel Shop (Bob's Juice Bar)",
+  "type": "classique",
+  "cuisine": [
+    "Américaine"
+  ],
+  "address": "15 rue Lucien Sampaix, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petite adresse façon Brooklyn de Bob's : bagels salés, muffins et cookies, jus. Pas végétarienne : bagels au saumon fumé.",
+  "tags": [
+    "à emporter",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 243,
+      "url": "https://www.google.com/maps/search/Bob's+Juice+Bar+15+rue+Lucien+Sampaix+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://bobsjuicebar.com",
+    "menu": "https://bobsjuicebar.byclickeat.fr/?sid=d5cb8a3c-88d4-4f8e-a496-3a1feffa1279",
+    "google_maps": "https://www.google.com/maps/search/Bob's+Juice+Bar+15+rue+Lucien+Sampaix+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "http://instagram.com/bob_s____",
+    "reservation": null
+  },
+  "hours": "Dim-jeu 9h-15h (site officiel)",
+  "menu": {
+    "source": "https://bobsjuicebar.byclickeat.fr/?sid=d5cb8a3c-88d4-4f8e-a496-3a1feffa1279",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Salé",
+        "course": "plat",
+        "items": [
+          {
+            "name": "B5 BAGEL CSA saumon avocat cream cheese",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Saumon, cream cheese, avocat"
+          },
+          {
+            "name": "B4 SAUMON CREAM CHEESE",
+            "description": null,
+            "price": 11,
+            "status": "no",
+            "reason": "Saumon, cream cheese"
+          },
+          {
+            "name": "B6 BAGEL SAUMON AVOCAT",
+            "description": null,
+            "price": 13,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "B8 AVOCAT CONCOMBRE",
+            "description": null,
+            "price": 8.5,
+            "status": "no",
+            "reason": "Avocat (base du bagel)"
+          },
+          {
+            "name": "B10 BAGEL HOUMOUS LEGUMES ROTIS",
+            "description": null,
+            "price": 8.5,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "B1 BAGEL CREAM CHEESE",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Cream cheese"
+          },
+          {
+            "name": "B14 BAGEL PB&J (BEURRE DE CACAHUÈTE CONFITURE)",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Cacahuète"
+          },
+          {
+            "name": "B12 BREAKFAST BAGEL",
+            "description": "omelette au cheddar, avocats, pickles, oignons marinés",
+            "price": 10,
+            "status": "no",
+            "reason": "Œuf, cheddar, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Health cups sucré",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "YAOURT GRANOLA COMPOTE MAISON",
+            "description": "compote, yaourt, granola, fruits rouges",
+            "price": 5,
+            "status": "no",
+            "reason": "Yaourt ; granola (avoine)"
+          },
+          {
+            "name": "CHOCOLATE CHIP COOKIE",
+            "description": null,
+            "price": 4,
+            "status": "check",
+            "reason": "Beurre et œuf probables"
+          },
+          {
+            "name": "CARROT CAKE MUFFIN",
+            "description": null,
+            "price": 4,
+            "status": "check",
+            "reason": "Œufs, lait et noix fréquents"
+          },
+          {
+            "name": "BANANA BREAD",
+            "description": null,
+            "price": 4,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "CHOCOLATE MUFFIN",
+            "description": "sans gluten",
+            "price": 4,
+            "status": "check",
+            "reason": "Œufs et lait probables"
+          },
+          {
+            "name": "LEMON POPPY MUFFIN",
+            "description": "muffin citron pavot poire",
+            "price": 4,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "PROTEIN BAR",
+            "description": "salty peanut protein bar",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Cacahuète"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat possible : chaque bagel contient fromage, saumon, avocat, houmous ou cacahuète. Carte de click and collect (partielle, lue pour un dimanche). Type corrigé : l'adresse sert du saumon, elle n'est pas végétarienne.",
+  "researched": "2026-12-04"
+}

@@ -1,0 +1,333 @@
+{
+  "id": "sobo-restaurant-17e",
+  "name": "SOBO Restaurant",
+  "type": "vegan",
+  "cuisine": [
+    "Japonaise",
+    "Asiatique",
+    "Fusion"
+  ],
+  "address": "99 rue Jouffroy d'Abbans, 75017 Paris",
+  "postcode": "75017",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant vegan d'inspiration japonaise et asiatique avec listening bar (vinyles du jeudi au samedi) : rolls, plats, bentos le midi.",
+  "tags": [
+    "réservation",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 184,
+      "url": "https://www.google.com/maps/search/restaurant+vegan+75017+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.soborestaurant.fr/",
+    "menu": "https://www.soborestaurant.fr/la-carte/",
+    "google_maps": "https://www.google.com/maps/search/restaurant+vegan+75017+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/sobo.restaurant",
+    "reservation": "https://www.opentable.co.uk/booking/restref/availability?restRef=285057"
+  },
+  "hours": "Tous les jours, 12h-15h et 19h-23h (site officiel)",
+  "menu": {
+    "source": "https://www.soborestaurant.fr/la-carte/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Soupe miso",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Miso (soja)"
+          },
+          {
+            "name": "Edamame aux sept épices",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Dumplings de légumes, émulsion basilic (3 pièces)",
+            "description": null,
+            "price": 7,
+            "status": "check",
+            "reason": "Farce non détaillée (tofu, sauce soja fréquents)"
+          },
+          {
+            "name": "Potatoes douces panées et crème ciboulette",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Crème végétale non précisée (soja ?) ; panure à vérifier"
+          },
+          {
+            "name": "Croustillant de daïkon, sauce XO (2 pièces)",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Sauce XO végétale souvent à base de sauce soja"
+          },
+          {
+            "name": "Tartare de betterave, sauce thaï",
+            "description": null,
+            "price": 9,
+            "status": "check",
+            "reason": "Sauce thaï : citron vert, sauce soja ou cacahuète fréquents"
+          },
+          {
+            "name": "Crispy nori thon végétal (4 pièces)",
+            "description": "thon végétal, cream cheese, graines de wasabi",
+            "price": 8,
+            "status": "check",
+            "reason": "Thon végétal et cream cheese non précisés (soja ?)"
+          },
+          {
+            "name": "Crispy nori mijoté de champignons (4 pièces)",
+            "description": "mijoté de champignons, poivron rouge, graines de wasabi, sauce pesto rouge",
+            "price": 8,
+            "status": "no",
+            "reason": "Poivron rouge ; pesto rouge (tomate)"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Tagliolini de riz",
+            "description": "courgettes sautées, baby maïs, tofu croustillant, émulsion satay coco-cacahuètes",
+            "price": 20,
+            "status": "no",
+            "reason": "Maïs, tofu, cacahuètes"
+          },
+          {
+            "name": "Karaage de seitan croustillant",
+            "description": "daïkon, pak choï, riz parfumé",
+            "price": 19,
+            "status": "check",
+            "reason": "Marinade du karaage souvent à la sauce soja"
+          },
+          {
+            "name": "Chana masala",
+            "description": "pois chiches, patate douce, chou-fleur, tempeh caramélisé, riz parfumé",
+            "price": 20,
+            "status": "adapt",
+            "reason": "Sans tempeh (soja) ; sauce souvent à la tomate, à vérifier"
+          },
+          {
+            "name": "Salade matcha soba",
+            "description": "mesclun, avocat, concombre, fukujinzuke, tofu fumé, émulsion sésame",
+            "price": 19,
+            "status": "no",
+            "reason": "Tofu fumé, avocat ; fukujinzuke souvent à la sauce soja"
+          },
+          {
+            "name": "Portobello katsu",
+            "description": "riz parfumé, sauce tonkatsu",
+            "price": 18,
+            "status": "adapt",
+            "reason": "Sans sauce tonkatsu (tomate, soja) ; panure à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "California rolls (8 pièces)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Houmous",
+            "description": "patate douce au curry, concombre, germes de betterave, houmous togarashi",
+            "price": 13,
+            "status": "no",
+            "reason": "Houmous (citron) ; togarashi (écorce d'orange)"
+          },
+          {
+            "name": "Green roll",
+            "description": "poireaux fondants au miso",
+            "price": 13,
+            "status": "no",
+            "reason": "Miso (soja)"
+          },
+          {
+            "name": "Korean garden",
+            "description": "tofu fumé, daïkon, concombre, basilic, kimchi, émulsion basilic",
+            "price": 12,
+            "status": "no",
+            "reason": "Tofu"
+          },
+          {
+            "name": "Black sésame",
+            "description": "pleurote panée, avocat, fukujinzuke, crème ciboulette, pickles de moutarde",
+            "price": 12,
+            "status": "no",
+            "reason": "Avocat, moutarde"
+          },
+          {
+            "name": "Crispy salmon pesto",
+            "description": "tartare pesto, aneth, mayonnaise, saumon végétal",
+            "price": 13,
+            "status": "check",
+            "reason": "Mayonnaise (moutarde ?), pesto et saumon végétal non précisés"
+          },
+          {
+            "name": "Crispy curry",
+            "description": "chou rouge pickles, kimchi, avocat, patate douce, cébette tempura, sauce curry menthe",
+            "price": 13,
+            "status": "no",
+            "reason": "Avocat"
+          }
+        ]
+      },
+      {
+        "name": "Futo rolls (8 pièces)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Yuba",
+            "description": "tofu pané façon poisson, avocat, yuba, émulsion basilic et petits pois",
+            "price": 13,
+            "status": "no",
+            "reason": "Tofu, yuba (soja), avocat"
+          },
+          {
+            "name": "Poke",
+            "description": "crevettes végétales marinées, mizuna-wasabi, broccolini tempura, émulsion satay coco-cacahuètes",
+            "price": 14,
+            "status": "no",
+            "reason": "Cacahuètes"
+          },
+          {
+            "name": "Aubergine unagi",
+            "description": "aubergine laquée façon unagi, tofu fumé, concombre",
+            "price": 13,
+            "status": "no",
+            "reason": "Aubergine, tofu"
+          }
+        ]
+      },
+      {
+        "name": "Spring rolls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Matcha (6 pièces)",
+            "description": "nouilles matcha soba, courgettes panées, avocat, concombre, aneth, salicorne, crème ciboulette",
+            "price": 11,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Aubergine sésame (8 pièces)",
+            "description": "feuille de sésame, avocat, aubergines panées, chou rouge, tomates séchées, aneth, sauce curry menthe",
+            "price": 12,
+            "status": "no",
+            "reason": "Avocat, aubergine, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule rolls à partager (1 personne, 14 pièces)",
+            "description": "soupe ou edamame, dumpling ou tartare de betterave, plateau de rolls ; 76 € pour 2, 114 € pour 3, 152 € pour 4",
+            "price": 38,
+            "status": "no",
+            "reason": "Soupe miso ou edamame (soja) ; rolls imposés"
+          },
+          {
+            "name": "Bento healthy (midi)",
+            "description": "edamame, 9 pièces de rolls, salade matcha soba",
+            "price": 19,
+            "status": "no",
+            "reason": "Edamame, tofu, avocat"
+          },
+          {
+            "name": "Bento gourmand (midi)",
+            "description": "2 dumplings, 9 pièces de rolls, chana masala",
+            "price": 20,
+            "status": "no",
+            "reason": "Rolls imposés ; tempeh dans le chana masala"
+          },
+          {
+            "name": "Formule déjeuner plat + café ou thé",
+            "description": null,
+            "price": 19,
+            "status": "check",
+            "reason": "Selon le plat choisi"
+          },
+          {
+            "name": "Formule déjeuner entrée + plat + café ou thé",
+            "description": null,
+            "price": 24,
+            "status": "check",
+            "reason": "Selon l'entrée et le plat choisis"
+          },
+          {
+            "name": "Formule déjeuner entrée + plat + dessert + café ou thé",
+            "description": null,
+            "price": 28,
+            "status": "check",
+            "reason": "Selon les plats choisis"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mochi glacé",
+            "description": "prix à la pièce",
+            "price": 4,
+            "status": "check",
+            "reason": "Parfum et glace non précisés"
+          },
+          {
+            "name": "Mousse au chocolat",
+            "description": null,
+            "price": 9,
+            "status": "check",
+            "reason": "Base végétale non précisée (soja ?)"
+          },
+          {
+            "name": "Ube cheesecake",
+            "description": null,
+            "price": 9,
+            "status": "check",
+            "reason": "Base et biscuit non précisés (cajou, soja, amande ?)"
+          },
+          {
+            "name": "Matcha tiramisu",
+            "description": null,
+            "price": 9,
+            "status": "check",
+            "reason": "Crème végétale non précisée (soja ?)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats principaux adaptables : chana masala sans tempeh (sauce à vérifier) et portobello katsu sans sauce tonkatsu ; karaage de seitan à vérifier (marinade). Rolls et entrées : soja, avocat ou poivron presque partout.",
+  "researched": "2026-12-04"
+}

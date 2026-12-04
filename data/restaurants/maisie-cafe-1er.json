@@ -1,0 +1,98 @@
+{
+  "id": "maisie-cafe-1er",
+  "name": "Maisie Café",
+  "type": "vegan",
+  "cuisine": ["Cantine healthy"],
+  "address": "32 rue du Mont Thabor, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": 48.866417,
+  "lng": 2.326856,
+  "summary": "Café 100 % vegan et sans gluten près des Tuileries : plat du jour, salades, tartes et focaccias, soupe, snacks et pâtisseries. Carte lue sur Deliveroo (prix de livraison).",
+  "tags": ["à emporter", "livraison", "sans gluten possible", "terrasse"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 3.9, "scale": 5, "count": 314, "url": "https://www.google.com/maps/search/?api=1&query=Maisie%20Caf%C3%A9.+Paris&query_place_id=ChIJVVUBiy1u5kcRUt0tFDDBBEc", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://maisiecafe.com",
+    "menu": "https://deliveroo.fr/fr/menu/Paris/paris-1-louvre/maisie-cafe",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Maisie%20Caf%C3%A9.+Paris&query_place_id=ChIJVVUBiy1u5kcRUt0tFDDBBEc",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/maisie-cafe-paris-87876",
+    "instagram": "https://www.instagram.com/maisiecafe",
+    "reservation": null
+  },
+  "hours": "Lun-ven 9h-17h30, sam 10h-17h, fermé le dimanche",
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/Paris/paris-1-louvre/maisie-cafe",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Plat du jour",
+        "course": "plat",
+        "items": [
+          { "name": "Dhal Coco", "description": "lentilles, carottes, courgette, lait de coco et curry", "price": 16.5, "status": "check", "reason": "Dal souvent à base de tomate, à vérifier" }
+        ]
+      },
+      {
+        "name": "Salades",
+        "course": "plat",
+        "items": [
+          { "name": "Red Rice & Aubergine", "description": "riz rouge, aubergine grillée, poivron rouge, tofu, tomates, olives, mesclun", "price": 12, "status": "no", "reason": "Aubergine, poivron, tofu, tomates" },
+          { "name": "Quinoa rouge", "description": "salades, quinoa rouge, pois chiche, grenade et boulettes végétales", "price": 12, "status": "check", "reason": "Boulettes végétales et assaisonnement non précisés (soja, citron ?)" }
+        ]
+      },
+      {
+        "name": "Focaccias et tartes",
+        "course": "plat",
+        "items": [
+          { "name": "Tarte épinard champignon", "description": "indisponible sur Deliveroo le 04/12/2026", "price": 12.3, "status": "check", "reason": "Appareil de tarte vegan souvent au tofu ou à la crème de soja" },
+          { "name": "Veggie pizza", "description": null, "price": 6.3, "status": "check", "reason": "Garniture non précisée (sauce tomate fréquente)" },
+          { "name": "Tarte Champignon Persil", "description": null, "price": 12.35, "status": "check", "reason": "Appareil de tarte vegan souvent au tofu ou à la crème de soja" },
+          { "name": "Mini foccacia", "description": null, "price": 1.7, "status": "check", "reason": "Garniture non précisée" }
+        ]
+      },
+      {
+        "name": "Soupes",
+        "course": "entrée",
+        "items": [
+          { "name": "Soupe carotte coco", "description": "légumes de saison, épices, huile végétale", "price": 10.25, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Snacks",
+        "course": "autre",
+        "items": [
+          { "name": "Bounty Balls", "description": "coco râpé, chocolat noir", "price": 6.9, "status": "ok", "reason": null },
+          { "name": "Peanut Butter Balls", "description": "beurre de cacahuète, noix de coco", "price": 6.9, "status": "no", "reason": "Beurre de cacahuète" },
+          { "name": "Homemade flaxseed crackers", "description": "graines de lin et tomates séchées", "price": 3.5, "status": "no", "reason": "Tomates séchées" },
+          { "name": "Energy Balls", "description": "pulpe de légumes, cacao cru, dattes, noix de cajou, café ou coco", "price": 6.9, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Desserts et cake",
+        "course": "dessert",
+        "items": [
+          { "name": "Raw choco mousse", "description": null, "price": 7.5, "status": "check", "reason": "Mousse crue souvent à base d'avocat ou de noix" },
+          { "name": "Cookies chocolat", "description": null, "price": 4, "status": "check", "reason": "Farines non précisées (amande, avoine fréquentes en sans gluten)" },
+          { "name": "Banana bread", "description": null, "price": 4.6, "status": "no", "reason": "Banane" },
+          { "name": "Perle de tapioca de saison", "description": "lait de coco, perles de tapioca, crème de fruits de saison", "price": 7.5, "status": "check", "reason": "Fruit de saison à vérifier" },
+          { "name": "Carrot cake", "description": null, "price": 4.6, "status": "check", "reason": "Souvent aux noix ; glaçage à vérifier" }
+        ]
+      },
+      {
+        "name": "Granola Maisie",
+        "course": "autre",
+        "items": [
+          { "name": "Granola aux fruits", "description": "sachet de granola, fruits secs (cranberry, raisin, noisettes)", "price": 9.2, "status": "no", "reason": "Noisettes, noix" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal sûr : dhal coco (tomate ?), salade quinoa rouge (boulettes) et tartes (tofu ou soja ?) sont à vérifier. La soupe carotte coco est conforme. Demander le plat du jour.",
+  "researched": "2026-12-04"
+}

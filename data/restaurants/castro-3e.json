@@ -1,0 +1,55 @@
+{
+  "id": "castro-3e",
+  "name": "Castro",
+  "type": "vegan",
+  "cuisine": ["Moyen-Orient", "Street food"],
+  "address": "55 rue des Archives, 75003 Paris",
+  "postcode": "75003",
+  "city": "Paris",
+  "lat": 48.861433,
+  "lng": 2.35831,
+  "summary": "Comptoir de pitas 100 % vegan aux quatre garnitures maison, surtout le midi ; commande à l'entrée, salle à l'étage.",
+  "tags": ["à emporter"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 5.0, "scale": 5, "count": 74, "url": "https://www.google.com/maps/search/?api=1&query=Castro+Paris&query_place_id=ChIJNWK_bS1v5kcRMX9kPfp9u1g", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://spinach.guide/venues/castro-258084/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Castro+Paris&query_place_id=ChIJNWK_bS1v5kcRMX9kPfp9u1g",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/castro-paris-516208",
+    "instagram": "https://www.instagram.com/castro.pita.marais",
+    "reservation": null
+  },
+  "hours": "Mar-sam 12h-15h, jeudi aussi 19h-22h ; fermé dimanche et lundi",
+  "menu": {
+    "source": "https://spinach.guide/venues/castro-258084/",
+    "source_kind": "autre",
+    "as_of": "2026-07-13",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Pitas",
+        "course": "plat",
+        "items": [
+          { "name": "Fava", "description": "falafel de fève, caponata (aubergine frite, tomates, oignons, céleri, olives), cornichons, houmous, tahina", "price": null, "status": "no", "reason": "Caponata (aubergine, tomate), houmous (citron)" },
+          { "name": "Patata", "description": "galette pomme de terre-oignon, méchouia (poivron grillé, tomate), citron confit, olives, concombre, houmous, tahina, harissa", "price": null, "status": "no", "reason": "Méchouia (poivron, tomate), citron confit, houmous" },
+          { "name": "Cavolfiore", "description": "chou-fleur doré, tahina, sauce za'atar, grenade, aneth", "price": null, "status": "check", "reason": "Tahina et sauce za'atar souvent au citron, à demander" },
+          { "name": "Spinacha", "description": "pkaïla (épinards frits, haricots blancs, oignons, coriandre, menthe), salade de navet au pamplemousse et harissa, concombre, menthe", "price": null, "status": "adapt", "reason": "Sans la salade de navet au pamplemousse et harissa" }
+        ]
+      },
+      {
+        "name": "Dessert",
+        "course": "dessert",
+        "items": [
+          { "name": "Panna Cotta", "description": "citron vert, fleur d'oranger, menthe", "price": 3, "status": "no", "reason": "Citron vert" }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 pita adaptable : Spinacha sans la salade de navet au pamplemousse. Cavolfiore à vérifier (tahina et sauce za'atar souvent au citron). Carte relevée par Spinach sur une photo, prix des pitas non trouvés.",
+  "researched": "2026-12-04"
+}

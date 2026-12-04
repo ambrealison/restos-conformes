@@ -1,0 +1,79 @@
+{
+  "id": "kocha-1er",
+  "name": "Kocha",
+  "type": "vegetarien",
+  "cuisine": ["Moyen-Orient", "Street food"],
+  "address": "34 rue Coquillière, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": 48.864363,
+  "lng": 2.341517,
+  "summary": "Cantine égyptienne surtout à emporter, centrée sur le kochari (riz, lentilles, pâtes, pois chiches, oignons frits, sauce tomate). Végétarienne : le riz au lait contient du lait.",
+  "tags": ["à emporter", "livraison", "bon rapport qualité-prix"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 390, "url": "https://www.google.com/maps/search/?api=1&query=Kocha%20-%20Street%20Food%20%C3%89gyptienne+Paris&query_place_id=ChIJEV8bF4Rv5kcRsEvOG20A36Q", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.lacantinekocha.fr",
+    "menu": "https://www.lacantinekocha.fr/menu",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Kocha%20-%20Street%20Food%20%C3%89gyptienne+Paris&query_place_id=ChIJEV8bF4Rv5kcRsEvOG20A36Q",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/lacantinekocha/",
+    "reservation": null
+  },
+  "hours": "Lun-mar 12h-14h30, mer-ven 12h-14h30 et 17h30-20h30, fermé le week-end",
+  "menu": {
+    "source": "https://www.lacantinekocha.fr/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Notre plat",
+        "course": "plat",
+        "items": [
+          { "name": "Le Kochari", "description": "riz, lentilles, pâtes, pois chiches, sauce tomate maison, oignons frits, shatta (piment) et dakka (ail)", "price": 9, "status": "adapt", "reason": "Sans sauce tomate ; dakka (ail) et shatta parfois au citron" },
+          { "name": "Le Green Kocha", "description": "version froide et estivale : riz, lentilles, pois chiches, tomate et concombre frais, oignons frits, dakka", "price": 9, "status": "no", "reason": "Tomate fraîche dans la base" },
+          { "name": "Kochari XXL", "description": "kochari pour 3 personnes, portions doublées", "price": 25, "status": "adapt", "reason": "Sans sauce tomate ; dakka (ail) et shatta parfois au citron" }
+        ]
+      },
+      {
+        "name": "Options",
+        "course": "autre",
+        "items": [
+          { "name": "Le Kochari responsable", "description": "le même kochari si l'on apporte son contenant", "price": 8.5, "status": "adapt", "reason": "Comme le kochari : sans sauce tomate" },
+          { "name": "Extra oignons frits", "description": null, "price": 2, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Entrée",
+        "course": "entrée",
+        "items": [
+          { "name": "Salade baladi", "description": "tomate, concombre, coriandre", "price": 4, "status": "no", "reason": "Tomate (base), citron habituel" },
+          { "name": "Bissara", "description": "purée de fèves, ail, cumin, huile d'olive", "price": 4, "status": "check", "reason": "Bissara parfois relevée au citron" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Riz au lait", "description": null, "price": 4, "status": "no", "reason": "Lait" },
+          { "name": "Dessert du jour", "description": null, "price": 4, "status": "check", "reason": "Selon le jour, à demander" }
+        ]
+      },
+      {
+        "name": "Formule",
+        "course": "formule",
+        "items": [
+          { "name": "Formule Kocha", "description": "kochari, dessert au choix et boisson", "price": 14, "status": "adapt", "reason": "Kochari sans sauce tomate ; dessert du jour à vérifier (pas le riz au lait)" },
+          { "name": "Le Pique-nique Égyptien", "description": "petit kochari, bissara, salade baladi", "price": 13, "status": "no", "reason": "Salade baladi (tomate, citron) incluse" }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable : le kochari (ou sa version XXL) sans sauce tomate ; demander si la dakka et la shatta contiennent du citron. Éviter le Green Kocha (tomate), la salade baladi et le riz au lait.",
+  "researched": "2026-12-04"
+}

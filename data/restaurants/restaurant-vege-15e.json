@@ -1,0 +1,391 @@
+{
+  "id": "restaurant-vege-15e",
+  "name": "Restaurant Végé",
+  "type": "vegetarien",
+  "cuisine": [
+    "Moyen-Orient"
+  ],
+  "address": "122 rue du Théâtre, 75015 Paris",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Végétarien turc et méditerranéen : une vingtaine de mezzés, salades, plats mijotés et çiğ köfte maison ; la carte marque les plats vegan V*, mais le burger marqué V* contient miel et feta.",
+  "tags": [
+    "réservation",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 1866,
+      "url": "https://www.google.com/maps/search/Vege+122+rue+du+Theatre+75015+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://restaurantvege.fr",
+    "menu": "https://restaurantvege.fr/fr/services",
+    "google_maps": "https://www.google.com/maps/search/Vege+122+rue+du+Theatre+75015+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/restaurant-vege-paris-114605",
+    "instagram": "https://www.instagram.com/vege15eme/",
+    "reservation": "https://restaurantvege.fr/fr/booking"
+  },
+  "hours": "Tous les jours, 11h-23h",
+  "menu": {
+    "source": "https://restaurantvege.fr/fr/services",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Gambo V *",
+            "description": "Gombo, persil, aneth, huile, piment sec rouge",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Gombo à la turque souvent cuisiné avec tomate et citron"
+          },
+          {
+            "name": "Artichaud V *",
+            "description": "Artichaut, menthe sèche, huile",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Artichaut à la turque souvent cuit au citron"
+          },
+          {
+            "name": "Falafel+ Houmous V*",
+            "description": "Croquette de pois chiche, crème de sésame aux pois chiches",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Tzatziki",
+            "description": "Yaourt, feta, ail, aneth",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Yaourt, feta"
+          },
+          {
+            "name": "Houmous V *",
+            "description": "Crème de sésame aux pois chiches",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Ezme V *",
+            "description": "Purée de tomates, épices, oignon, poivron, persil",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Tomates, poivron"
+          },
+          {
+            "name": "Macedoine",
+            "description": "Petits pois, carotte, pomme de terre, cornichon, yaourt, mayonnaise",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Yaourt, mayonnaise"
+          },
+          {
+            "name": "Sarma V *",
+            "description": "Feuille de vigne farcie au riz",
+            "price": null,
+            "status": "check",
+            "reason": "Feuilles de vigne : citron et tomate fréquents dans la farce"
+          },
+          {
+            "name": "Guven",
+            "description": "Aubergine, courgette, yaourt, ail, aneth",
+            "price": 5,
+            "status": "no",
+            "reason": "Aubergine, yaourt"
+          },
+          {
+            "name": "Lahana",
+            "description": "Chou rouge, noix, yaourt, mayonnaise",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Yaourt, mayonnaise, noix"
+          },
+          {
+            "name": "Mercimek (Protéine) V *",
+            "description": "Lentilles, aneth, persil, maïs, petit pois, cornichon, huile",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Maïs mélangé à la salade"
+          },
+          {
+            "name": "Mantar V *",
+            "description": "Oignon, poivron, champignon",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Havoutch",
+            "description": "Carotte, aneth, noix, yaourt, mayonnaise",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Yaourt, mayonnaise, noix"
+          },
+          {
+            "name": "Ipsanak (Epinard)",
+            "description": "Épinard, yaourt, aneth, ail",
+            "price": 5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Fasulye V *",
+            "description": "Haricot blanc, oignon caramélisé",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Haricots à la turque souvent au concentré de tomate"
+          },
+          {
+            "name": "Nohut V*",
+            "description": "Pois chiches, oignon caramélisé",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Pois chiches à la turque souvent au concentré de tomate"
+          },
+          {
+            "name": "Patlitchan",
+            "description": "Yaourt, aubergine, tahini, ail, noix, cumin",
+            "price": 5,
+            "status": "no",
+            "reason": "Yaourt, aubergine, noix"
+          },
+          {
+            "name": "Feuilleté de fromage",
+            "description": "Feta, persil, oignon",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Feta"
+          },
+          {
+            "name": "Avocat V *",
+            "description": "Avocat, citron, huile d'olive",
+            "price": 5,
+            "status": "no",
+            "reason": "Avocat, citron"
+          },
+          {
+            "name": "Beignet",
+            "description": "Courgette, carotte, raisin, aneth, œuf, lait, farine",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Œuf, lait"
+          },
+          {
+            "name": "Kereviz",
+            "description": "Céleri, yaourt, noix, aneth, mayonnaise",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Yaourt, mayonnaise, noix"
+          },
+          {
+            "name": "Olive V *",
+            "description": "Olives vertes ou noires, huile, piment",
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Soupe de lentilles V *",
+            "description": "Lentille corail, carotte, oignon, piment sec, menthe, origan",
+            "price": 7.9,
+            "status": "check",
+            "reason": "Soupe turque souvent servie avec du citron ; tomate possible"
+          },
+          {
+            "name": "Assortiments d'entrées, 1 personne",
+            "description": "6 entrées, choix du chef",
+            "price": 18,
+            "status": "check",
+            "reason": "Choix du chef : demander seulement les entrées sans exclu"
+          },
+          {
+            "name": "Assortiments d'entrées, 2 personnes",
+            "description": "8 entrées, choix du chef",
+            "price": 27,
+            "status": "check",
+            "reason": "Choix du chef : demander seulement les entrées sans exclu"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade avocat V*",
+            "description": "Salade, chou rouge, avocat, noix, figue ou abricot sec, persil, menthe",
+            "price": 15.5,
+            "status": "adapt",
+            "reason": "Sans avocat ni noix ; assaisonnement (citron ?) à vérifier"
+          },
+          {
+            "name": "Salade végé",
+            "description": "Salade, chou rouge, feta, miel, noix, abricot sec, persil, menthe",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Feta, miel, noix"
+          },
+          {
+            "name": "Salade lentilles V*",
+            "description": "Salade, chou rouge, lentilles, noix, abricot ou figue sec, persil, menthe",
+            "price": 15.5,
+            "status": "adapt",
+            "reason": "Sans noix ; assaisonnement (citron ?) à vérifier"
+          },
+          {
+            "name": "Salade mixte",
+            "description": "Salade, avocat, lentille, chou rouge, concombre, miel, feta, noix, figue et abricot sec, persil, menthe",
+            "price": 17,
+            "status": "no",
+            "reason": "Feta, miel, avocat, noix"
+          },
+          {
+            "name": "Lasagne épinard, salade composée",
+            "description": "Oignon, carotte, mozzarella, sauce béchamel",
+            "price": 18,
+            "status": "no",
+            "reason": "Mozzarella, béchamel"
+          },
+          {
+            "name": "Moussaka, salade composée",
+            "description": "Aubergine, courgette, « pomT » (pommes de terre ?), noix, fromage, raisin",
+            "price": 18,
+            "status": "no",
+            "reason": "Aubergine, fromage, noix"
+          },
+          {
+            "name": "Aubergine farcie, salade composée V*",
+            "description": "Tomate, oignon, poivron rouge, courgette",
+            "price": 18,
+            "status": "no",
+            "reason": "Aubergine, tomate, poivron rouge"
+          },
+          {
+            "name": "Tchi kofte V*",
+            "description": "Spécialité maison : épices, blé, noix, « pomT » (pommes de terre ?), ail, oignon",
+            "price": 18,
+            "status": "no",
+            "reason": "Noix ; çiğ köfte souvent à la tomate et au poivron"
+          },
+          {
+            "name": "Burger végé V*",
+            "description": "Caviar d'aubergine, ezme, avocat, miel, feta, noix, avec « pomT » (pommes de terre ?)",
+            "price": 18,
+            "status": "no",
+            "reason": "Miel, feta, avocat, aubergine, ezme (tomate)"
+          },
+          {
+            "name": "Falafel houmous, salade composée V*",
+            "description": null,
+            "price": 18,
+            "status": "adapt",
+            "reason": "Sans houmous (citron) ; assaisonnement de la salade à vérifier"
+          },
+          {
+            "name": "Poivron farçi au riz épicé, sauce tomate, salade composée végé ou V*",
+            "description": "Avec tzatziki ou mantar",
+            "price": 18,
+            "status": "no",
+            "reason": "Poivron, sauce tomate"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Baklava",
+            "description": "Pâte phyllo, sirop de sucre et noix",
+            "price": 6,
+            "status": "no",
+            "reason": "Noix ; pâte filo souvent au beurre"
+          },
+          {
+            "name": "Kadayif",
+            "description": "Cheveux d'ange au miel et pistache",
+            "price": 6,
+            "status": "no",
+            "reason": "Miel, pistache"
+          },
+          {
+            "name": "Helva V *",
+            "description": "Pâte de sésame et de pistache",
+            "price": 6,
+            "status": "no",
+            "reason": "Pistache"
+          },
+          {
+            "name": "Loukoum V *",
+            "description": "Pâte d'amidon et de sucre",
+            "price": 5,
+            "status": "check",
+            "reason": "Amidon souvent de maïs ; parfois citron"
+          },
+          {
+            "name": "Revani",
+            "description": "Dessert à la semoule aromatisé à l'orange",
+            "price": 6,
+            "status": "no",
+            "reason": "Orange"
+          },
+          {
+            "name": "Abricots secs, figues et noix V*",
+            "description": null,
+            "price": 5,
+            "status": "adapt",
+            "reason": "Sans noix"
+          },
+          {
+            "name": "Yaourt miel noix",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Yaourt, miel, noix"
+          },
+          {
+            "name": "Tiramisu fait maison",
+            "description": null,
+            "price": 8.5,
+            "status": "no",
+            "reason": "Mascarpone et œuf dans la recette classique"
+          },
+          {
+            "name": "Brownie V*",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Brownie vegan : noix ou lait végétal (soja, avoine ?) fréquents"
+          },
+          {
+            "name": "Riz au lait",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Lait"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Trois plats principaux adaptables : salade lentilles (sans noix), salade avocat (sans avocat ni noix) et falafel houmous sans houmous, assaisonnement à vérifier pour les trois. En entrée, demander gombo, artichaut, haricots blancs, pois chiches, olives ou soupe de lentilles (citron et tomate à vérifier). Le tchi köfte maison contient des noix, et le burger marqué V* contient miel et feta.",
+  "researched": "2026-12-04"
+}

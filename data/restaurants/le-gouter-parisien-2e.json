@@ -1,0 +1,56 @@
+{
+  "id": "le-gouter-parisien-2e",
+  "name": "Le Goûter Parisien",
+  "type": "vegan",
+  "cuisine": ["Brunch"],
+  "address": "32 rue du Caire, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": 48.867856,
+  "lng": 2.350012,
+  "summary": "Salon de thé 100 % vegan : viennoiseries, pâtisseries, bowls, sandwichs et snacks salés (banh mi au tofu ou au simili selon les avis), formules brunch.",
+  "tags": ["brunch", "ouvert le dimanche"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 119, "url": "https://www.google.com/maps/search/?api=1&query=Le%20Go%C3%BBter%20Parisien+Paris&query_place_id=ChIJhZRClEFv5kcR7gGoQpFMACM", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://spinach.guide/venues/le-gouter-parisien-232407/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Le%20Go%C3%BBter%20Parisien+Paris&query_place_id=ChIJhZRClEFv5kcR7gGoQpFMACM",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/le-gouter-parisien-ile-de-france-496438",
+    "instagram": "https://www.instagram.com/le.gouter.parisien",
+    "reservation": null
+  },
+  "hours": "Mar 10h-19h, mer-dim 9h-19h, fermé le lundi",
+  "menu": {
+    "source": "https://spinach.guide/venues/le-gouter-parisien-232407/",
+    "source_kind": "autre",
+    "as_of": "2026-09-06",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Sucré",
+        "course": "dessert",
+        "items": [
+          { "name": "Viennoiseries", "description": null, "price": null, "status": "check", "reason": "Pâte et matière grasse végétale non précisées (soja ?)" },
+          { "name": "Healthy Bowl", "description": "granola, fruits à coque, fruits de saison", "price": null, "status": "no", "reason": "Granola (avoine) et fruits à coque" },
+          { "name": "Cookies & Muffins", "description": null, "price": null, "status": "check", "reason": "Recettes non précisées (fruits à coque, avoine, lait végétal ?)" },
+          { "name": "Tarte Tatin Pommes & Poires", "description": null, "price": null, "status": "check", "reason": "Pâte et matière grasse non précisées" }
+        ]
+      },
+      {
+        "name": "Salé",
+        "course": "plat",
+        "items": [
+          { "name": "Snacks salés", "description": null, "price": null, "status": "check", "reason": "Contenu non précisé, à demander" },
+          { "name": "Sandwichs", "description": "banh mi au tofu ou au simili selon les avis", "price": null, "status": "check", "reason": "Garnitures non précisées ; tofu et simili souvent au soja" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte détaillée et prix introuvables (seule la liste des catégories relevée par Spinach sur une photo de carte). Aucun plat principal confirmé : sandwichs et snacks salés à vérifier sur place, le banh mi au tofu est exclu (soja).",
+  "researched": "2026-12-04"
+}

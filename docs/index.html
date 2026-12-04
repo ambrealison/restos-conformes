@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.css">
-  <link rel="stylesheet" href="styles.css?v=mx9co7zb">
+  <link rel="stylesheet" href="styles.css?v=mx9d0jy6">
 </head>
 <body>
   <header class="topbar">
@@ -58,6 +58,11 @@
           </div>
           <label class="switch"><input type="checkbox" id="strict"><span></span>Compter seulement les plats « Conforme » (sans adaptation)</label>
           <label class="switch"><input type="checkbox" id="showAll"><span></span>Afficher aussi les restos sans plat principal possible</label>
+        </div>
+        <div class="f-group">
+          <h3>Note Google</h3>
+          <div class="chips" id="googleChips"></div>
+          <p class="f-hint" id="googleHint"></p>
         </div>
         <div class="f-group"><h3>Nos avis</h3><div class="chips" id="mineChips"></div></div>
         <div class="f-group"><h3>Cuisine</h3><div class="chips" id="cuisineChips"></div></div>
@@ -148,7 +153,7 @@
   <div class="toast" id="toast" role="status" hidden></div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.js"></script>
-  <script src="config.js?v=mx9co7zb"></script>
-  <script type="module" src="app.js?v=mx9co7zb"></script>
+  <script src="config.js?v=mx9d0jy6"></script>
+  <script type="module" src="app.js?v=mx9d0jy6"></script>
 </body>
 </html>

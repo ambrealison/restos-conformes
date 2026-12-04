@@ -1,0 +1,31 @@
+{
+  "id": "daronne-9e",
+  "name": "Daronne",
+  "type": "vegetarien",
+  "cuisine": ["Cantine healthy"],
+  "address": "21 rue Le Peletier, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine végétarienne du midi, cuisine maison de saison selon les avis Google (mafé et desserts souvent cités). Offre vegan non vérifiée.",
+  "tags": ["midi seulement", "ouvert le lundi"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 39, "url": "https://www.google.com/maps/search/Daronne+21+rue+Le+Peletier+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Daronne+21+rue+Le+Peletier+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/daronne_restaurant_",
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h30-15h ; fermé sam et dim",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : seulement un compte Instagram, aucune carte lisible ni plateforme de livraison. Plats du jour à demander sur place, en précisant les plats sans produit animal ; un mafé cité dans les avis contient normalement de l'arachide.",
+  "researched": "2026-12-04"
+}

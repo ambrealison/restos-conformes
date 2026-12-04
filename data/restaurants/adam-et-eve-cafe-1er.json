@@ -1,0 +1,125 @@
+{
+  "id": "adam-et-eve-cafe-1er",
+  "name": "Adam et Eve Café",
+  "type": "vegetarien",
+  "cuisine": ["Cantine healthy", "Asiatique"],
+  "address": "41 rue Saint-Honoré, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": 48.86078,
+  "lng": 2.345498,
+  "summary": "Cantine végétarienne bio près de Châtelet : bols chauds à composer le midi en semaine, carte plus étoffée le soir et le samedi (bibimbaps, curry, salades). Plats vegan signalés, d'autres avec œuf ou comté.",
+  "tags": ["réservation", "sans gluten possible", "à emporter"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 704, "url": "https://www.google.com/maps/search/?api=1&query=Adam%20et%20Eve%20Caf%C3%A9%20-%20Restaurant%20V%C3%A9g%C3%A9tarien+Paris&query_place_id=ChIJ8y7UUR9u5kcRET-9i1oUkVE", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.adametevecafe.fr",
+    "menu": "https://adametevecafe.fr/app/offre.php?r=1424",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Adam%20et%20Eve%20Caf%C3%A9%20-%20Restaurant%20V%C3%A9g%C3%A9tarien+Paris&query_place_id=ChIJ8y7UUR9u5kcRET-9i1oUkVE",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/adametevecafe/",
+    "reservation": "https://wiicmenu-qrcode.com/app/reservation_client.php?resto=1424"
+  },
+  "hours": "Lun-sam 11h30-16h et 19h-22h30, fermé le dimanche (carte du midi lun-ven, carte du soir le soir et le samedi midi)",
+  "menu": {
+    "source": "https://adametevecafe.fr/app/offre.php?r=1424",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Carte du midi (lun-ven) : bols chauds à composer",
+        "course": "plat",
+        "items": [
+          { "name": "Sans protéine", "description": "base au choix, 2 légumes du jour, salade sauce vinaigre de cidre et zeste de citron", "price": 12.6, "status": "adapt", "reason": "Sans la salade (sauce au zeste de citron) ; légumes du jour à vérifier" },
+          { "name": "Oeufs brouillés", "description": "bol chaud avec œufs brouillés", "price": 14.6, "status": "no", "reason": "Œufs" },
+          { "name": "Falafels de pois chiche", "description": "bol chaud avec falafels", "price": 14.6, "status": "adapt", "reason": "Sans la salade (sauce au zeste de citron) ; légumes du jour à vérifier" },
+          { "name": "Boulettes de tofu", "description": "bol chaud avec boulettes de tofu", "price": 14.6, "status": "no", "reason": "Tofu (soja)" },
+          { "name": "Lentille Corail au Curry", "description": "bol chaud avec curry de lentilles corail", "price": 14.6, "status": "adapt", "reason": "Sans la salade (zeste de citron) ; curry de lentilles : tomate ?" },
+          { "name": "Oeufs Parfait", "description": "bol chaud avec œuf parfait", "price": 14.6, "status": "no", "reason": "Œuf" }
+        ]
+      },
+      {
+        "name": "Carte du midi : salades",
+        "course": "plat",
+        "items": [
+          { "name": "Salade à la Burrata Crémeuse", "description": "salade verte, burrata, pomme rôtie, lentille verte, radis, tomates cerises, roquette, légumes rôtis, huile d'olive, balsamique, noisettes grillées", "price": 16.2, "status": "no", "reason": "Burrata, tomates cerises, noisettes" },
+          { "name": "Salade Du moment", "description": null, "price": 14.2, "status": "check", "reason": "Composition du moment, à demander" },
+          { "name": "Salade d'automne", "description": "salade verte, légumes rôtis, boulettes de tofu, pomme rôtie, coleslaw, lentille verte, roquette, tomates cerises, huile d'olive, balsamique, noisettes grillées", "price": 14.2, "status": "adapt", "reason": "Sans tofu, tomates cerises ni noisettes ; coleslaw à vérifier" }
+        ]
+      },
+      {
+        "name": "Carte du midi : soupes",
+        "course": "entrée",
+        "items": [
+          { "name": "Grande Soupe (480ml)", "description": "vegan et sans gluten", "price": 7, "status": "check", "reason": "Soupe du jour, recette à demander (tomate ?)" },
+          { "name": "Petite Soupe (360ml)", "description": "vegan et sans gluten", "price": 6.5, "status": "check", "reason": "Soupe du jour, recette à demander (tomate ?)" }
+        ]
+      },
+      {
+        "name": "Carte du midi : desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Perle de Chia", "description": "vegan et sans gluten", "price": 4, "status": "check", "reason": "Lait végétal non précisé ; garniture à vérifier" },
+          { "name": "Crème au Chocolat", "description": "vegan et sans gluten", "price": 4, "status": "check", "reason": "Base non précisée (soja, amande ?)" },
+          { "name": "Cake au Citron", "description": null, "price": 4, "status": "no", "reason": "Citron" }
+        ]
+      },
+      {
+        "name": "Carte du soir et samedi midi : entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Spicy Carottes", "description": "carottes rôties, spicy mayo végane, amandes grillées", "price": 8, "status": "adapt", "reason": "Sans amandes ; mayo végane souvent au soja, à la moutarde ou au citron" },
+          { "name": "Patate douce au comté", "description": "patate douce, crème de comté, sauce verte maison", "price": 8, "status": "no", "reason": "Crème de comté" },
+          { "name": "Houmous", "description": "crème de pois chiches et sésame, huile pimentée aux champignons, huile d'olive, ciboulette", "price": 7, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Nuage de ricotta", "description": "ricotta, compote de pomme, chips de feuille de riz", "price": 8, "status": "no", "reason": "Ricotta" },
+          { "name": "Salade de Saison", "description": "feuilles de chêne, coleslaw, légumes rôtis, boulette de tofu, graines torréfiées", "price": 7, "status": "adapt", "reason": "Sans boulette de tofu ; coleslaw et assaisonnement à vérifier" },
+          { "name": "Soupe du Jour", "description": "vegan et sans gluten", "price": 7, "status": "check", "reason": "Recette du jour, à demander" }
+        ]
+      },
+      {
+        "name": "Carte du soir et samedi midi : plats",
+        "course": "plat",
+        "items": [
+          { "name": "Boulettes de Tofu Croustillantes", "description": "lentille corail au curry et lait de coco, chou-fleur rôti, boulettes de tofu, huile épicée aux champignons, amandes grillées", "price": 17, "status": "no", "reason": "Boulettes de tofu (soja), amandes grillées" },
+          { "name": "Crémeux de potimarron", "description": "purée de potimarron, crème de comté, champignons sautés, œuf parfait", "price": 17, "status": "no", "reason": "Crème de comté, œuf parfait" },
+          { "name": "Curry Rouge Thaï", "description": "curry rouge maison au lait de coco, légumes de saison, champignons, riz thaï ; no-chicken (seitan) ou tofu nature", "price": 18, "status": "no", "reason": "Curry rouge thaï : combava et souvent sauce soja ; tofu ou seitan" },
+          { "name": "Bol Équilibré", "description": "riz thaï et quinoa au bouillon de tomates et oignons, crudités, légumes du jour, boulettes de pois chiches, houmous, graines", "price": 16, "status": "no", "reason": "Riz au bouillon de tomate, houmous (citron)" }
+        ]
+      },
+      {
+        "name": "Les Bibimbaps",
+        "course": "plat",
+        "items": [
+          { "name": "Bi Bim Bap au tempura de tofu", "description": "riz thaï, légumes du jour, crudités, shiitake, kimchi, tempura de tofu ; sauce gochujang ou non pimentée", "price": 17, "status": "no", "reason": "Tempura de tofu (soja) ; gochujang au soja" },
+          { "name": "Bi Bim Bap au croustillant végétale", "description": "riz thaï, légumes du jour, crudités, shiitake, kimchi, croustillant de seitan ; sauce gochujang ou non pimentée", "price": 18, "status": "check", "reason": "Éviter le gochujang (soja) ; sauce douce et seitan souvent au soja" },
+          { "name": "Bi Bim Bap aux Œufs Parfaits", "description": "riz thaï, légumes du jour, crudités, œufs parfaits, shiitake, kimchi", "price": 17, "status": "no", "reason": "Œufs parfaits" }
+        ]
+      },
+      {
+        "name": "Les Salades",
+        "course": "plat",
+        "items": [
+          { "name": "Salade Fraîcheur", "description": "feuilles de chêne, quinoa, œufs parfaits, légumes rôtis, roquette, graines", "price": 17, "status": "no", "reason": "Œufs parfaits" },
+          { "name": "Salade Bien-Être", "description": "feuilles de chêne, boulgour, boulettes de pois chiche, houmous, légumes rôtis, pomme rôtie, roquette, graines", "price": 17, "status": "adapt", "reason": "Sans houmous (citron) ; assaisonnement à vérifier" },
+          { "name": "Salade d'automne", "description": "feuilles de chêne, lentilles vertes, légumes rôtis, boulettes de tofu, pomme rôtie, coleslaw, roquette, graines", "price": 17, "status": "adapt", "reason": "Sans boulettes de tofu ; coleslaw et assaisonnement à vérifier" }
+        ]
+      },
+      {
+        "name": "Les Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Crème chocolat & noisettes caramélisées", "description": "crème au chocolat noir, praliné amande, noisettes caramélisées", "price": 8, "status": "no", "reason": "Praliné amande, noisettes" },
+          { "name": "Chia crémeux, poire pochée à l'hibiscus", "description": "vegan et sans gluten", "price": 8, "status": "check", "reason": "Lait végétal (coco ?) ; pochage parfois au citron" },
+          { "name": "Crème brûlée au matcha", "description": "vegan", "price": 7, "status": "check", "reason": "Crème vegan souvent au soja ou à la fécule de maïs" }
+        ]
+      }
+    ]
+  },
+  "verdict": "6 plats principaux adaptables : le midi en semaine, bol sans protéine, aux falafels ou au curry de lentilles (sans la salade au zeste de citron) et salade d'automne ; le soir, salades Bien-Être (sans houmous) et d'automne (sans tofu). Demander les légumes du jour et les sauces.",
+  "researched": "2026-12-04"
+}

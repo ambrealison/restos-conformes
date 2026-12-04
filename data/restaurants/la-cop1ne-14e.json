@@ -1,0 +1,48 @@
+{
+  "id": "la-cop1ne-14e",
+  "name": "La Cop1ne",
+  "type": "vegetarien",
+  "cuisine": [
+    "Autre"
+  ],
+  "address": "1 place Alice Guy, 75014 Paris",
+  "postcode": "75014",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine solidaire végétarienne de l'association Cop1 (Solidarités étudiantes), ouverte à toutes et tous, avec un nouveau menu chaque jour : menu jeune à 3 €, menu soutien à 10 €.",
+  "tags": [],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 5.0,
+      "scale": 5,
+      "count": 191,
+      "url": "https://www.google.com/maps/search/La+Cop1ne+1+Place+Alice+Guy+75014+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Spinach",
+      "score": 4.7,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/la-cop1ne-243495/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://lacop1ne.fr",
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/La+Cop1ne+1+Place+Alice+Guy+75014+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/la-cop1ne-paris-480629",
+    "instagram": "https://www.instagram.com/lacop1ne/",
+    "reservation": null
+  },
+  "hours": "Service du midi 12h-13h30, service du soir 19h30-21h30 (jours non précisés)",
+  "menu": null,
+  "verdict": "Menu unique qui change chaque jour, non publié en ligne : impossible de savoir à l'avance s'il y a un plat conforme, et Spinach juge les options vegan limitées. Statut à confirmer : Spinach la dit fermée définitivement, mais Google la montre ouverte avec un avis récent et le site est en ligne.",
+  "researched": "2026-12-04"
+}

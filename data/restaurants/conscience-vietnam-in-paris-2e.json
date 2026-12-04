@@ -1,0 +1,64 @@
+{
+  "id": "conscience-vietnam-in-paris-2e",
+  "name": "Conscience - Vietnam in Paris",
+  "type": "vegan",
+  "cuisine": ["Vietnamienne"],
+  "address": "14 rue d'Alexandrie, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": 48.868271,
+  "lng": 2.3504,
+  "summary": "Restaurant vietnamien familial 100 % végétal (sans œuf, lait ni sauce poisson) : phở, bò bún, bánh cuốn, bánh xèo et chè. Tofu et soja sont présents dans presque tous les plats.",
+  "tags": ["réservation", "à emporter", "livraison", "sans gluten possible"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.9, "scale": 5, "count": 320, "url": "https://www.google.com/maps/search/?api=1&query=Conscience%20-%20Vietnam%20in%20Paris+Paris&query_place_id=ChIJ9_H-Q41v5kcRc2rQPs35KvU", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.consciencevip.com/",
+    "menu": "https://www.consciencevip.com/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Conscience%20-%20Vietnam%20in%20Paris+Paris&query_place_id=ChIJ9_H-Q41v5kcRc2rQPs35KvU",
+    "thefork": null,
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187147-d33306446-Reviews-Conscience_Vietnam_In_Paris-Paris_Ile_de_France.html",
+    "happycow": "https://www.happycow.net/reviews/conscience-paris-465762",
+    "instagram": "https://www.instagram.com/conscience.vip/",
+    "reservation": "https://widget.thefork.com/2939a4ad-76ee-4e5c-9e90-97284903e4f1"
+  },
+  "hours": "Lun-ven 12h-14h30 et 19h-21h30, sam 12h30-15h et 19h-21h30, fermé le dimanche",
+  "menu": {
+    "source": "https://www.consciencevip.com/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Rouleaux de printemps – Bì cuốn (Harmonie)", "description": "galette de riz, tofu, légumes, herbes fraîches", "price": 12, "status": "no", "reason": "Tofu (soja) ; sauce souvent arachide ou citron vert" },
+          { "name": "Crêpe – Bánh cuốn (Équilibre)", "description": "crêpes de riz vapeur, farce maison, oignons frits", "price": 12, "status": "no", "reason": "Farce tofu-champignons (soja) selon une carte antérieure ; sauce" }
+        ]
+      },
+      {
+        "name": "Plats signature",
+        "course": "plat",
+        "items": [
+          { "name": "Phở (Gratitude)", "description": "bouillon de légumes frais, tofu, champignons, soja, seitan, pâtes de riz, herbes fraîches", "price": 17, "status": "adapt", "reason": "Sans tofu, soja ni seitan ; bouillon (sauce soja ?) et citron vert à vérifier" },
+          { "name": "Bò bún (Ancrage)", "description": "nems maison, soja, citronnelle, crudités, vermicelle de riz, sauce maison", "price": 18, "status": "no", "reason": "Soja ; nems et sauce maison (citron vert, arachide habituels)" },
+          { "name": "Crêpe « Bánh xèo » (Chemin)", "description": "crêpe au curcuma et lait de coco, tofu, champignon, pousses de soja, salade crudités", "price": 19, "status": "adapt", "reason": "Sans tofu ; sauce d'accompagnement souvent au citron vert, à part" },
+          { "name": "Mì xào giòn – Florilège vegan (Présence)", "description": "assortiment végétal, soja et champignons marinés, nid de nouilles croustillantes", "price": 24, "status": "no", "reason": "Soja mariné" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Banane « Chè chuối »", "description": "banane, perles de tapioca, lait de coco (petit 6 €, grand 8 €)", "price": 6, "status": "no", "reason": "Banane" },
+          { "name": "Mungo « Chè Hoa Cau »", "description": "haricot mungo, tapioca, lait de coco (petit 6 €, grand 8 €)", "price": 6, "status": "ok", "reason": null }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats principaux adaptables : le phở sans tofu, soja ni seitan (vérifier l'assaisonnement du bouillon, citron vert à part) et le bánh xèo sans tofu (sauce à part). Dessert conforme : chè au haricot mungo.",
+  "researched": "2026-12-04"
+}

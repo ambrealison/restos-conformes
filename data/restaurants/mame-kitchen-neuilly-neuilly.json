@@ -1,0 +1,505 @@
+{
+  "id": "mame-kitchen-neuilly-neuilly",
+  "name": "MAMÉ Kitchen Neuilly",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "154 avenue Charles de Gaulle, 92200 Neuilly-sur-Seine",
+  "postcode": "92200",
+  "city": "Neuilly-sur-Seine",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine flexitarienne de bols à composer (3 recettes de légumes, 1 protéine, 1 sauce, 1 topping), pitas et desserts. La seule protéine vegan est un tofu à la sauce tomate.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 191,
+      "url": "https://www.google.com/maps/search/MAM%C3%89+Kitchen+Neuilly+154+avenue+Charles+de+Gaulle",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://mame-kitchen.com",
+    "menu": "https://mame-kitchen.belorder.com/order/pickUp/66a0bff9ad1ef000124c1d1d",
+    "google_maps": "https://www.google.com/maps/search/MAM%C3%89+Kitchen+Neuilly+154+avenue+Charles+de+Gaulle",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/mame_kitchen_france/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h30-15h30 et 19h-22h30 (site officiel)",
+  "menu": {
+    "source": "https://mame-kitchen.belorder.com/order/pickUp/66a0bff9ad1ef000124c1d1d",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées, dips & soupe",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Burrata crémeuse & huile d'olive extra-vierge",
+            "description": "Burratina, filet d'huile d'olive et pointe de sel",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Soupe Potiron Lait de coco citronnelle (Vegan)",
+            "description": "Soupe au potiron et coco avec une pointe de citronnelle",
+            "price": 3.9,
+            "status": "check",
+            "reason": "Fiche allergènes : fruit à coque déclaré (coco ou autre ?)"
+          },
+          {
+            "name": "Œuf dur \"Plein Air\", Salade d'herbes, sauce Miel moutarde & Oignons frits",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Œuf, miel, moutarde"
+          }
+        ]
+      },
+      {
+        "name": "MAMÉ à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "MAMÉ à composer",
+            "description": "3 recettes veggie + 1 protéine + 1 sauce & 1 topping",
+            "price": 12.9,
+            "status": "adapt",
+            "reason": "Sans protéine ni sauce ; riz, potatoes, frites de patate douce, oignons frits"
+          },
+          {
+            "name": "LITTLE MAMÉ à composer",
+            "description": "2 recettes veggie + 1 protéine + 1 sauce & 1 topping",
+            "price": 10.9,
+            "status": "adapt",
+            "reason": "Sans protéine ni sauce ; riz, potatoes ou frites de patate douce"
+          },
+          {
+            "name": "MAMÉ TASTY à composer",
+            "description": "Double portion de riz + 1 recette végétale + 1 protéine + 2 sauces & 1 topping",
+            "price": 11.5,
+            "status": "adapt",
+            "reason": "Sans protéine ni sauce ; double riz + potatoes ou frites de patate douce"
+          }
+        ]
+      },
+      {
+        "name": "MAMÉ création",
+        "course": "plat",
+        "items": [
+          {
+            "name": "MAMÉ Effiloché de poulet français",
+            "description": "Poulet effiloché, duo de riz à l'origan, brocolis rôtis au citron & sésame, salade de chou et carottes",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "MAMÉ Boulettes de Boeuf",
+            "description": "Boulettes de bœuf, polenta au Cantal, brocolis rôtis au citron & sésame, curry coco carottes et pois chiches",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "MAMÉ Tofu BIO façon Marinara (vegan)",
+            "description": "Tofu grillé dans une sauce aux tomates fumée, duo de riz à l'origan, brocolis rôtis au citron & sésame, salade de chou & carottes au soja",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Tofu, sauce tomate, brocolis au citron"
+          },
+          {
+            "name": "MAMÉ Halloumi grillé",
+            "description": "Halloumi grillé, brocolis rôtis au citron & sésame, polenta au Cantal, curry coco carottes",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Pitas du moment",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pita Halloumi Grillé & Œuf Dur Plein Air",
+            "description": null,
+            "price": 9.9,
+            "status": "no",
+            "reason": "Fromage, œuf"
+          },
+          {
+            "name": "Pita Pulled Chicken Français",
+            "description": null,
+            "price": 9.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Pita Tenders de Poulet",
+            "description": null,
+            "price": 9.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Pita Boulettes de Bœuf",
+            "description": null,
+            "price": 9.9,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Pita Burrata des Pouilles",
+            "description": "Crudités, graines toastées, herbes fraîches, burrata, sauce sweet balsamique",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Sides veggie",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Curry Coco de carottes & pois chiches, Coriandre (Vegan)",
+            "description": "Curry doux de carottes et pois chiches au lait de coco & coriandre fraîche",
+            "price": 3,
+            "status": "check",
+            "reason": "Fiche allergènes : fruit à coque déclaré (coco ou autre ?)"
+          },
+          {
+            "name": "Brocolis rôtis au citron & huile de sésame",
+            "description": null,
+            "price": 3,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Polenta crémeuse au Cantal AOP",
+            "description": null,
+            "price": 3,
+            "status": "no",
+            "reason": "Polenta (maïs), fromage"
+          },
+          {
+            "name": "Frites de patate douce (VIP!) (Vegan)",
+            "description": "Assaisonnées d'un mélange d'épices douces",
+            "price": 4,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Potatoes rôties aux épices douces & Persil (Vegan)",
+            "description": null,
+            "price": 3,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Duo de Riz à l'origan, huile d'olive & Persil (Vegan)",
+            "description": null,
+            "price": 3,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade fraîche, edamame, pickles d'oignons rouges & herbes",
+            "description": "Assaisonnée de la vinaigrette maison",
+            "price": 3,
+            "status": "no",
+            "reason": "Edamame (soja)"
+          },
+          {
+            "name": "Salade de Pois chiches aux tomates séchées, balsamique & persil frais",
+            "description": null,
+            "price": 3,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Trio de salade croquant au soja, sésame & herbes fraîches",
+            "description": null,
+            "price": 3,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Kale, sauce balsamique & graines toastées",
+            "description": "Graines toastées : amande, courge, tournesol, kasha",
+            "price": 3,
+            "status": "adapt",
+            "reason": "Sans graines toastées (amande, miso)"
+          }
+        ]
+      },
+      {
+        "name": "Sides protéine",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Tofu français BIO grillé façon Marinara (Vegan)",
+            "description": "Tofu grillé, sauce tomate façon Marinara légèrement fumée",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Tofu (soja), sauce tomate"
+          },
+          {
+            "name": "Burrata crémeuse",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Effiloché de Poulet Français",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Œufs Brouillés \"Plein Air\"",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Œufs"
+          },
+          {
+            "name": "3 x Stick d'Halloumi grillé, herbes fraîches & citron",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "3 x Tenders croustillants de poulet",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "3 x Boulettes de bœuf, sauce secrète",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "1 x Stick d'Halloumi grillé",
+            "description": null,
+            "price": 0.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "1 x Tender croustillant de poulet",
+            "description": null,
+            "price": 1.1,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "1 x Boulette de bœuf",
+            "description": null,
+            "price": 0.9,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Œuf dur \"Plein Air\", Gomasio et Herbes fraîches",
+            "description": null,
+            "price": 0.9,
+            "status": "no",
+            "reason": "Œuf"
+          }
+        ]
+      },
+      {
+        "name": "Sauces, toppings et pain",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Sauce Miel & Moutarde",
+            "description": null,
+            "price": 0.3,
+            "status": "no",
+            "reason": "Miel, moutarde"
+          },
+          {
+            "name": "Sauce secrète (au paprika fumé) (Vegan)",
+            "description": null,
+            "price": 0.3,
+            "status": "check",
+            "reason": "Recette secrète ; base souvent mayonnaise végétale (soja, moutarde)"
+          },
+          {
+            "name": "Sauce Fromage blanc allégé aux herbes",
+            "description": null,
+            "price": 0.3,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Mayo Sriracha & black sesame (Vegan)",
+            "description": null,
+            "price": 0.3,
+            "status": "check",
+            "reason": "Mayonnaise vegan : souvent soja ou moutarde"
+          },
+          {
+            "name": "Herbes fraîches",
+            "description": "Ciboulette & cerfeuil",
+            "price": 0.3,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines toastées",
+            "description": null,
+            "price": 0.3,
+            "status": "no",
+            "reason": "Amande ; graines au miso (soja) selon la fiche allergènes"
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": 0.3,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pickles d'oignons rouges",
+            "description": null,
+            "price": 0.3,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Feta émiettée",
+            "description": null,
+            "price": 1,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Pain pita artisanale",
+            "description": null,
+            "price": 1,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Brookie fondant façon « Cookie Dough »",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Lait (fiche allergènes)"
+          },
+          {
+            "name": "Cookie moelleux Chocolat & Noisette",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Noisette"
+          },
+          {
+            "name": "Mangue fraîche & citron vert",
+            "description": "Mangue fraîche et une tranche de citron vert à presser",
+            "price": 3.7,
+            "status": "adapt",
+            "reason": "Sans la tranche de citron vert"
+          },
+          {
+            "name": "Cake marbré Chocolat & Vanille",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Lait (fiche allergènes)"
+          },
+          {
+            "name": "Muffin Pécan cœur Caramel",
+            "description": null,
+            "price": 3.7,
+            "status": "no",
+            "reason": "Lait (fiche allergènes)"
+          },
+          {
+            "name": "Brownie Chocolat Pécan",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Lait (fiche allergènes)"
+          },
+          {
+            "name": "Pita Pâte à Tartiner noisette & riz soufflé choco",
+            "description": "Praliné noisette amande et riz soufflé au chocolat",
+            "price": 3.7,
+            "status": "no",
+            "reason": "Noisette, amande"
+          },
+          {
+            "name": "Fromage blanc allégé, miel & fleur d'oranger, pistaches",
+            "description": null,
+            "price": 3.7,
+            "status": "no",
+            "reason": "Fromage blanc, miel, pistache"
+          },
+          {
+            "name": "Carrot Cake (vegan)",
+            "description": "Carrot cake ultra moelleux et totalement vegan",
+            "price": 2.9,
+            "status": "no",
+            "reason": "Noix ; soja déclaré (fiche allergènes)"
+          },
+          {
+            "name": "Muffin au Chocolat",
+            "description": null,
+            "price": 3.7,
+            "status": "no",
+            "reason": "Lait (fiche allergènes)"
+          },
+          {
+            "name": "Mousse au chocolat (Végétarien)",
+            "description": null,
+            "price": 3.7,
+            "status": "no",
+            "reason": "Lait, soja (fiche allergènes)"
+          },
+          {
+            "name": "Salade d'orange aux épices (Vegan)",
+            "description": null,
+            "price": 3.7,
+            "status": "no",
+            "reason": "Orange"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat complet conforme, mais un MAMÉ à composer est possible sans protéine ni sauce : duo de riz, potatoes et frites de patate douce, avec herbes, oignons frits ou pickles. Demander quel fruit à coque contient le curry coco.",
+  "researched": "2026-12-04"
+}

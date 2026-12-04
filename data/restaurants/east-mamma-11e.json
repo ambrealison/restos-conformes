@@ -1,0 +1,131 @@
+{
+  "id": "east-mamma-11e",
+  "name": "East Mamma",
+  "type": "classique",
+  "cuisine": ["Italienne", "Pizza"],
+  "address": "133 rue du Faubourg Saint-Antoine, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Trattoria du groupe Big Mamma (carte automne 2026) : antipasti, pâtes fraîches, pizzas napolitaines. Un seul plat marqué vegan, les spaghettoni à la sauce tomate.",
+  "tags": ["réservation"],
+  "price_level": "€€",
+  "ratings": [],
+  "links": {
+    "website": "https://www.bigmammagroup.com/fr/trattorias/east-mamma",
+    "menu": "https://menu.bigmammagroup.com/east?service=all",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://menu.bigmammagroup.com/east?service=all",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Menu Dolce Vita (lundi-vendredi midi)",
+        "course": "formule",
+        "items": [
+          { "name": "Menu Dolce Vita : entrée + plat ou plat + dessert", "description": "Antipasti, piatti et dolci au choix dans une sélection", "price": 19, "status": "no", "reason": "Aucun choix conforme (seul plat vegan à la tomate)" },
+          { "name": "Menu Dolce Vita : entrée + plat + dessert", "description": "Antipasti, piatti et dolci au choix dans une sélection", "price": 23, "status": "no", "reason": "Aucun choix conforme (seul plat vegan à la tomate)" }
+        ]
+      },
+      {
+        "name": "Buoni prodotti",
+        "course": "entrée",
+        "items": [
+          { "name": "Focaccia tradizionale (VEG)", "description": "L'originale, cuite au four tous les matins", "price": 3.5, "status": "ok", "reason": null },
+          { "name": "Stracciatella", "description": "Le cœur crémeux et fumé de la Burrata", "price": 5, "status": "no", "reason": "Fromage" },
+          { "name": "Mortadella e Parmigiano", "description": "Mortadella al pistacchio et Parmigiano Reggiano 24 mesi", "price": 7, "status": "no", "reason": "Charcuterie, fromage" },
+          { "name": "Prosciutto di Parma 24 mesi", "description": null, "price": 9, "status": "no", "reason": "Jambon" },
+          { "name": "Bresaola e grissini", "description": "Bresaola de bœuf et grissini maison", "price": 10, "status": "no", "reason": "Bœuf" },
+          { "name": "Burrata al pesto", "description": "Burrata de 250 g, pesto de basilic, pain carasau sarde", "price": 14, "status": "no", "reason": "Fromage" },
+          { "name": "L'Aperitivo", "description": "Prosciutto di Parma 24 mois, burrata 250 g au pesto et focaccia", "price": 22, "status": "no", "reason": "Jambon, fromage" }
+        ]
+      },
+      {
+        "name": "Antipasti",
+        "course": "entrée",
+        "items": [
+          { "name": "Insalata di indivia e pere", "description": "Roquette, endives, poires, ricotta salata, noix et vinaigrette au miel et à la moutarde", "price": 7, "status": "no", "reason": "Ricotta, noix, miel, moutarde" },
+          { "name": "Bruschetta caprese", "description": "Bruschetta à la pappa al pomodoro et mozzarella di bufala", "price": 8.5, "status": "no", "reason": "Tomate, mozzarella" },
+          { "name": "Arancini al tartufo", "description": "Arancini de riz crémeux à la truffe, mozzarella, Parmigiano et truffe fraîche", "price": 11.5, "status": "no", "reason": "Fromage" },
+          { "name": "Tartare di manzo", "description": "Tartare de faux-filet de bœuf aux échalotes, cornichons, moutarde et jaune d'œuf", "price": 12, "status": "no", "reason": "Bœuf" }
+        ]
+      },
+      {
+        "name": "Primi piatti",
+        "course": "plat",
+        "items": [
+          { "name": "Spaghettoni al pomodoro", "description": "Spaghettoni à la sauce tomate italienne (marqué VEG au menu du midi)", "price": 13.5, "status": "no", "reason": "Sauce tomate" },
+          { "name": "La Gran Carbonara", "description": "Mezzi rigatoni, pecorino, guanciale, jaune d'œuf, poivre noir", "price": 16.5, "status": "no", "reason": "Guanciale, œuf, fromage" },
+          { "name": "Casoncelli tre carni al tartufo", "description": "Pâtes fraîches farcies au veau, à la mortadelle et au bœuf, sauce au beurre et à la sauge", "price": 24, "status": "no", "reason": "Viandes, beurre" },
+          { "name": "Spaghettone alle vongole", "description": "Spaghettoni aux palourdes et tomates Datterini", "price": 19, "status": "no", "reason": "Palourdes" },
+          { "name": "Mafaldine al tartufo", "description": "Mafaldine, mascarpone et crème de truffe, truffe fraîche", "price": 21, "status": "no", "reason": "Mascarpone" },
+          { "name": "Mafaldine al tartufo (per 2)", "description": "Servies dans une meule de pecorino (prix par personne)", "price": 22.5, "status": "no", "reason": "Fromage" }
+        ]
+      },
+      {
+        "name": "Pizza napoletana",
+        "course": "plat",
+        "items": [
+          { "name": "Mammargherita", "description": "Sauce tomate San Marzano AOP, mozzarella et Parmigiano", "price": 12.5, "status": "no", "reason": "Tomate, fromage" },
+          { "name": "Provola e pepe", "description": "Sauce tomate San Marzano AOP, provola fumée, Parmigiano et poivre noir", "price": 14, "status": "no", "reason": "Tomate, fromage" },
+          { "name": "4 formaggi e salsa verde", "description": "Crème fraîche, mozzarella, provola, gorgonzola, Parmigiano, salsa verde", "price": 17.5, "status": "no", "reason": "Fromages, crème" },
+          { "name": "Regina capricciosa", "description": "Sauce tomate San Marzano AOP, mozzarella, prosciutto cotto, artichauts, champignons, olives taggiasche", "price": 19.5, "status": "no", "reason": "Jambon, fromage, tomate" },
+          { "name": "Parmatador", "description": "Sauce tomate San Marzano AOP, mozzarella, prosciutto crudo et épinards sautés", "price": 18.5, "status": "no", "reason": "Jambon, fromage, tomate" },
+          { "name": "Ricotta e 'nduja", "description": "Crème de ricotta et 'nduja de porc, mozzarella, salame piccante", "price": 16, "status": "no", "reason": "Porc, fromage" },
+          { "name": "Squash or pass", "description": "Crème de courge butternut, mozzarella, gorgonzola, pecorino et noisettes", "price": 16.5, "status": "no", "reason": "Fromages, noisettes" },
+          { "name": "Moment of truffe", "description": "Crème de ricotta et truffe, mozzarella, champignons sautés et truffe fraîche", "price": 19.5, "status": "no", "reason": "Fromage" }
+        ]
+      },
+      {
+        "name": "Secondi piatti",
+        "course": "plat",
+        "items": [
+          { "name": "Insalta Amalfi", "description": "Laitue romaine, roquette, orge, mozzarella di Bufala, pesto verde, tomates séchées, pistaches et olives Taggiasche", "price": 16, "status": "no", "reason": "Mozzarella, tomates séchées, pistaches" },
+          { "name": "Carpaccio di manzo", "description": "Carpaccio de bœuf, tomates confites, roquette et Parmigiano Reggiano", "price": 17, "status": "no", "reason": "Bœuf" },
+          { "name": "Saltimbocca alla romana", "description": "Fines tranches de veau et prosciutto crudo, beurre-sauge et pommes de terre sautées", "price": 24, "status": "no", "reason": "Veau, jambon" },
+          { "name": "Spalla di agnello con polenta", "description": "Épaule d'agneau braisée, polenta crémeuse et demi-glace d'agneau", "price": 25, "status": "no", "reason": "Agneau, polenta (maïs)" }
+        ]
+      },
+      {
+        "name": "Side",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Insalata verde", "description": "Romaine, baby gem et iceberg", "price": 5, "status": "check", "reason": "Assaisonnement non précisé (vinaigrette souvent moutarde ou citron)" },
+          { "name": "Patate croccanti", "description": "Pommes de terre rôties au beurre, romarin et ail", "price": 5, "status": "no", "reason": "Beurre" }
+        ]
+      },
+      {
+        "name": "Dolci",
+        "course": "dessert",
+        "items": [
+          { "name": "Tigramisù", "description": "Avec une touche de marsala", "price": 8, "status": "no", "reason": "Mascarpone, œufs" },
+          { "name": "Profiterole napoletana", "description": "Chou à la glace fior di latte, noix caramélisées et sauce au chocolat noir", "price": 12, "status": "no", "reason": "Pâte à choux, glace au lait, noix" },
+          { "name": "Panna cotta al limone", "description": "Panna cotta à la vanille, compotée de citron", "price": 7, "status": "no", "reason": "Crème, citron" },
+          { "name": "Mousse al cioccolato", "description": "Mousse au chocolat noir, praliné et noisettes grillées", "price": 9, "status": "no", "reason": "Praliné, noisettes" },
+          { "name": "Nocciolamisù", "description": "Tiramisù à la noisette", "price": 9.5, "status": "no", "reason": "Mascarpone, noisette" },
+          { "name": "Il Montebianco", "description": "Crème de marrons, génoise, meringue, cerises noires confites et marrons, glace fior di latte", "price": 10, "status": "no", "reason": "Meringue, cerises, glace au lait" },
+          { "name": "Affogato al caffè", "description": "Glace vanille, caffè della moka", "price": 5.5, "status": "no", "reason": "Glace au lait" }
+        ]
+      },
+      {
+        "name": "Menu bambini",
+        "course": "formule",
+        "items": [
+          { "name": "Menu bambini", "description": "Petite portion de pasta (salsa du jour), petite mousse au chocolat, boisson", "price": 12, "status": "no", "reason": "Mousse au chocolat ; pâtes fraîches souvent aux œufs" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal possible : le seul plat vegan (spaghettoni al pomodoro) est à la tomate et tout le reste contient fromage, viande ou fruits à coque. Seule la focaccia est conforme.",
+  "researched": "2026-12-04"
+}

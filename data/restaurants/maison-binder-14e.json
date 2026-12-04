@@ -1,0 +1,153 @@
+{
+  "id": "maison-binder-14e",
+  "name": "Maison Binder",
+  "type": "vegetarien",
+  "cuisine": [
+    "Bistronomie",
+    "Française"
+  ],
+  "address": "43 rue Hallé, 75014 Paris",
+  "postcode": "75014",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant végétarien de quartier tenu par deux frères, carte de saison (menu automnal en ligne) et vins bio ou nature, brunch le dimanche ; labellisé Écotable. Beaucoup de plats au fromage, au miel ou aux fruits à coque.",
+  "tags": [
+    "réservation",
+    "brunch",
+    "ouvert le dimanche"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 1061,
+      "url": "https://www.google.com/maps/search/Maison+Binder+43+rue+Halle+75014+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://maisonbinder.fr",
+    "menu": "https://maisonbinder.fr",
+    "google_maps": "https://maps.app.goo.gl/pF8FsWXu9fMSpsVi7",
+    "thefork": null,
+    "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d24973910-Reviews-Maison_Binder-Paris_Ile_de_France.html",
+    "happycow": "https://www.happycow.net/reviews/maison-binder-paris-329498",
+    "instagram": "https://www.instagram.com/maisonbinder",
+    "reservation": "https://bookings.zenchef.com/results?rid=361037&pid=1001"
+  },
+  "hours": "Dimanche : brunch uniquement ; autres horaires non affichés sur le site",
+  "menu": {
+    "source": "https://maisonbinder.fr",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Spanakopita",
+            "description": "Épinards, feuille filo, féta, herbes, sésame et miel",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Feta, miel"
+          },
+          {
+            "name": "Portobello farci",
+            "description": "Duxelles de champignons et oignons, chapelure à l'ail confit et persil, sauce yaourt",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Sans sauce yaourt ; duxelles souvent au beurre, à vérifier"
+          },
+          {
+            "name": "Chou-fleur rôti, crème sésame",
+            "description": "Chou-fleur épicé et rôti au tahini, pickles d'oignon rouge",
+            "price": 9,
+            "status": "check",
+            "reason": "Crème de sésame souvent au citron"
+          }
+        ]
+      },
+      {
+        "name": "Plats du moment",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade de courges rôties, lentilles",
+            "description": "Courges et échalotes rôties, lentilles, bleu d'Auvergne, poire, noix, vinaigrette au miel",
+            "price": 15.5,
+            "status": "adapt",
+            "reason": "Sans bleu, sans noix, sans vinaigrette au miel"
+          },
+          {
+            "name": "Curry de légumes, crème de coco & riz noir",
+            "description": "Légumes de saison mijotés, pois chiches et raisins secs",
+            "price": 16.5,
+            "status": "check",
+            "reason": "Curry : tomate ou graines de moutarde fréquentes, à vérifier"
+          },
+          {
+            "name": "Brochette de pleurotes & polenta crémeuse",
+            "description": "Pleurotes et champignons rôtis, polenta au parmesan et à la sauge, sauce tomate à l'ail confit, câpres et tomates séchées",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Polenta (maïs), parmesan, sauce tomate"
+          },
+          {
+            "name": "À l'ardoise : Poivron rouge farci, fregola sarda au pesto",
+            "description": "Poivron rouge farci aux légumes de saison et fregola sarda, sauce romesco",
+            "price": 17.5,
+            "status": "no",
+            "reason": "Poivron, sauce romesco, pesto"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mousse au chocolat",
+            "description": "Chocolat Xoco, piment d'Espelette, fleur de sel",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Mousse souvent aux œufs (ou aquafaba), à demander"
+          },
+          {
+            "name": "Figues rôties au miel de sarrasin",
+            "description": "Figues, miel, fromage blanc, noisettes, amandes, flocons d'avoine",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Miel, fromage blanc, noisettes, amandes, avoine"
+          },
+          {
+            "name": "Tatin d'abricots",
+            "description": "Abricots, sorbet abricot",
+            "price": 8.5,
+            "status": "check",
+            "reason": "Pâte souvent au beurre ; sorbet parfois au citron"
+          }
+        ]
+      },
+      {
+        "name": "Supplément",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Pain sans gluten maison",
+            "description": "Farine de riz, fromage blanc, graines de lin et de sésame noir, flocons d'avoine",
+            "price": 1,
+            "status": "no",
+            "reason": "Fromage blanc, flocons d'avoine"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un seul plat principal adaptable : la salade de courges rôties et lentilles, sans bleu, sans noix et sans vinaigrette au miel. Le curry de légumes au lait de coco n'affiche aucun exclu (tomate ou moutarde à vérifier). La carte change avec les saisons (menu automnal en ligne) : vérifier sur place et demander si la mousse au chocolat est vegan.",
+  "researched": "2026-12-04"
+}

@@ -1,0 +1,549 @@
+{
+  "id": "vegebowl-10e",
+  "name": "Vegebowl",
+  "type": "vegetarien",
+  "cuisine": [
+    "Chinoise",
+    "Vietnamienne",
+    "Asiatique"
+  ],
+  "address": "24 rue du Faubourg Saint-Martin, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Asiatique végétarien (chinois, vietnamien, thaï) à base de tofu et de simili-viandes, en grande partie vegan selon Spinach.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 743,
+      "url": "https://www.google.com/maps/search/Vegebowl+24+rue+du+Faubourg+Saint-Martin+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://vegebowl.com",
+    "menu": "http://www.vegebowl.com/index.php?id_category=4&controller=category",
+    "google_maps": "https://www.google.com/maps/search/Vegebowl+24+rue+du+Faubourg+Saint-Martin+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://instagram.com/vegebowl.paris10",
+    "reservation": null
+  },
+  "hours": "Lun-sam 12h-15h et 19h-23h, fermé dimanche (Spinach)",
+  "menu": {
+    "source": "http://www.vegebowl.com/index.php?id_category=4&controller=category",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Potage au lait de coco",
+            "description": "tomate, champignons de paille, jeunes maïs, ananas, ail, « crevettes », « poulet »",
+            "price": 6,
+            "status": "no",
+            "reason": "Tomate, maïs, ananas"
+          },
+          {
+            "name": "Bành Cuôn (raviolis vietnamiens)",
+            "description": "« viande hachée », champignons noirs, germes de soja, ail, menthe",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Simili-viande souvent à base de soja ; sauce soja probable"
+          },
+          {
+            "name": "Raviolis chinois grillés (5 pièces)",
+            "description": "« viande hachée », chou, oignon, carotte, poireau",
+            "price": 6,
+            "status": "check",
+            "reason": "Simili-viande souvent à base de soja ; sauce soja probable"
+          },
+          {
+            "name": "Salade thaïlandaise",
+            "description": "chou, ananas, poivron, carotte, tomate, vermicelles de soja, « jambon », cacahuètes, menthe, salade",
+            "price": 7,
+            "status": "no",
+            "reason": "Ananas, poivron, tomate, cacahuètes"
+          },
+          {
+            "name": "Salade à la papaye",
+            "description": "papaye, carotte, tomate, citron vert, cacahuètes, ail",
+            "price": 8,
+            "status": "no",
+            "reason": "Tomate, citron vert, cacahuètes"
+          },
+          {
+            "name": "Rouleau de printemps",
+            "description": "germes de soja, menthe, tofu, vermicelles, salade, cacahuètes, « porc »",
+            "price": 6,
+            "status": "no",
+            "reason": "Tofu, cacahuètes"
+          },
+          {
+            "name": "Beignets de champignons parfumés",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Pâte à beignet et sauce à vérifier"
+          },
+          {
+            "name": "Assortiment chaud",
+            "description": "2 nems, 2 raviolis aux « crevettes », « steak », 2 tofus frits",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Tofu"
+          },
+          {
+            "name": "Poulet frit",
+            "description": "« poulet » frit",
+            "price": 8,
+            "status": "check",
+            "reason": "Simili-poulet souvent à base de soja"
+          },
+          {
+            "name": "Nêms (4 pièces)",
+            "description": "taro, vermicelles de soja, carotte, « poulet »",
+            "price": 6,
+            "status": "check",
+            "reason": "Simili-poulet à vérifier ; sauce nems souvent au citron vert"
+          },
+          {
+            "name": "NUGGET (4 pièces)",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Composition non précisée (soja ?)"
+          },
+          {
+            "name": "Raviolis chinois à la vapeur (5 pièces)",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Farce non précisée (simili souvent au soja)"
+          },
+          {
+            "name": "Beignets de crevettes",
+            "description": "« crevettes » végétales",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Simili non précisé (soja ?)"
+          },
+          {
+            "name": "Bao aux légumes",
+            "description": null,
+            "price": 7.5,
+            "status": "check",
+            "reason": "Farce non précisée (sauce soja probable)"
+          },
+          {
+            "name": "Boulettes de « coquille St-Jacques »",
+            "description": null,
+            "price": 7.5,
+            "status": "check",
+            "reason": "Simili non précisé (soja ?)"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Ragoût végétal",
+            "description": "tofu, vermicelles de soja, trio de champignons, bambou, jeunes maïs, chou de Chine, carotte, radis blanc",
+            "price": 10,
+            "status": "no",
+            "reason": "Tofu, maïs"
+          },
+          {
+            "name": "Marmite au « poulet » caramélisé",
+            "description": null,
+            "price": 10,
+            "status": "check",
+            "reason": "Simili-viande souvent à base de soja ; sauce soja probable"
+          },
+          {
+            "name": "Marmite au curry",
+            "description": "« poulet », pommes de terre, tomate, ananas, champignons de Paris, poivrons",
+            "price": 10,
+            "status": "no",
+            "reason": "Tomate, ananas, poivrons"
+          },
+          {
+            "name": "Tofu grillé sur plaque chauffante",
+            "description": null,
+            "price": 11,
+            "status": "no",
+            "reason": "Tofu"
+          },
+          {
+            "name": "« Poulet » grillé sur plaque chauffante",
+            "description": null,
+            "price": 11,
+            "status": "check",
+            "reason": "Simili-viande souvent à base de soja ; sauce soja probable"
+          },
+          {
+            "name": "Brochettes de « bœuf » à la citronnelle",
+            "description": null,
+            "price": 11,
+            "status": "check",
+            "reason": "Simili-viande souvent à base de soja ; sauce soja probable"
+          },
+          {
+            "name": "Tofu à la sauce piquante",
+            "description": "mapo tofu",
+            "price": 10,
+            "status": "no",
+            "reason": "Tofu"
+          },
+          {
+            "name": "Tofu sauté à la citronnelle",
+            "description": null,
+            "price": 10,
+            "status": "no",
+            "reason": "Tofu"
+          },
+          {
+            "name": "« Poulet » sauté à la citronnelle",
+            "description": null,
+            "price": 10,
+            "status": "check",
+            "reason": "Simili-viande souvent à base de soja ; sauce soja probable"
+          },
+          {
+            "name": "Tofu ou « porc » à la sauce aigre douce",
+            "description": null,
+            "price": 10,
+            "status": "no",
+            "reason": "Tofu ; sauce aigre-douce souvent à la tomate et à l'ananas"
+          },
+          {
+            "name": "« Bœuf » au poivre noir",
+            "description": null,
+            "price": 10,
+            "status": "check",
+            "reason": "Simili-viande souvent à base de soja ; sauce soja probable"
+          },
+          {
+            "name": "« Poulet » aux noix de cajou",
+            "description": null,
+            "price": 10,
+            "status": "check",
+            "reason": "Simili et sauce souvent au soja ; poivrons fréquents"
+          },
+          {
+            "name": "« Poulet » à la sauce piquante",
+            "description": "sauce au gingembre, oignons, piments",
+            "price": 10,
+            "status": "check",
+            "reason": "Simili-viande souvent à base de soja ; sauce soja probable"
+          },
+          {
+            "name": "« Canard » laqué à la sauce brune",
+            "description": null,
+            "price": 10,
+            "status": "no",
+            "reason": "Laquage et sauce brune à base de soja (type hoisin)"
+          },
+          {
+            "name": "Légumes Chop Suey",
+            "description": "mélange de légumes sautés",
+            "price": 9,
+            "status": "check",
+            "reason": "Sauce soja probable"
+          }
+        ]
+      },
+      {
+        "name": "Plats complets",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Marmite de udon nouilles dans leur sauce saté",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Sauce saté (cacahuète)"
+          },
+          {
+            "name": "Soupe PHO",
+            "description": "rubans de riz, « bœuf, jambon », tofu, germes de soja, menthe, citron, basilic, ail",
+            "price": 10,
+            "status": "no",
+            "reason": "Tofu, citron"
+          },
+          {
+            "name": "Vermicelles de riz au bouillon de curry (thaï)",
+            "description": null,
+            "price": 10,
+            "status": "check",
+            "reason": "Curry thaï : citron vert ou combava fréquents"
+          },
+          {
+            "name": "Riz gluant au « poulet » dans une feuille de lotus",
+            "description": null,
+            "price": 12,
+            "status": "check",
+            "reason": "Simili-viande souvent à base de soja ; sauce soja probable"
+          },
+          {
+            "name": "« Bœuf » et son riz Lok Lak",
+            "description": "tomates, sauce saté, oignons",
+            "price": 11,
+            "status": "no",
+            "reason": "Tomate, sauce saté (cacahuète)"
+          },
+          {
+            "name": "Vermicelles de riz aux nêms - Bo Bun",
+            "description": null,
+            "price": 10,
+            "status": "adapt",
+            "reason": "Sans cacahuètes ni sauce au citron vert ; nems à vérifier"
+          },
+          {
+            "name": "Pâtes de riz sautées thaïlandaise",
+            "description": "« jambon », germes de soja, poivrons, champignons de Paris, sauce thaï ; légèrement épicées",
+            "price": 10,
+            "status": "no",
+            "reason": "Poivrons ; sauce thaï non précisée"
+          },
+          {
+            "name": "Ramen « porc pané »",
+            "description": null,
+            "price": 12,
+            "status": "check",
+            "reason": "Bouillon et simili non précisés (soja, miso ?)"
+          },
+          {
+            "name": "Ramen « fruits de mer »",
+            "description": null,
+            "price": 14,
+            "status": "check",
+            "reason": "Bouillon et simili non précisés (soja, miso ?)"
+          },
+          {
+            "name": "POKE BOWL",
+            "description": null,
+            "price": 13,
+            "status": "check",
+            "reason": "Composition non précisée (avocat, edamame, sauce soja fréquents)"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Nouilles sautées",
+            "description": null,
+            "price": 7,
+            "status": "check",
+            "reason": "Sauce soja probable"
+          },
+          {
+            "name": "Riz nature",
+            "description": null,
+            "price": 3,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz gluant",
+            "description": null,
+            "price": 4,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz gluant sauté",
+            "description": "« jambon », tofu, champignons parfumés, petits pois, carottes",
+            "price": 7,
+            "status": "no",
+            "reason": "Tofu"
+          },
+          {
+            "name": "Riz cantonais",
+            "description": "« jambon », tofu, carottes, petits pois",
+            "price": 7,
+            "status": "no",
+            "reason": "Tofu"
+          },
+          {
+            "name": "Riz thaïlandais",
+            "description": "« poulet », ananas, carotte, tofu, basilic, sauce thaï ; légèrement épicé",
+            "price": 7,
+            "status": "no",
+            "reason": "Ananas, tofu"
+          }
+        ]
+      },
+      {
+        "name": "Japonais",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Edamamé",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sushi « saumon »",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Simili non précisé ; sauce soja à part"
+          },
+          {
+            "name": "California roll",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Avocat dans la recette classique"
+          },
+          {
+            "name": "Futo maki",
+            "description": null,
+            "price": 7,
+            "status": "check",
+            "reason": "Garniture non précisée"
+          },
+          {
+            "name": "Printemps roll",
+            "description": null,
+            "price": 8,
+            "status": "check",
+            "reason": "Garniture non précisée"
+          },
+          {
+            "name": "Yakitori",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Sauce yakitori à base de sauce soja"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Glace 1 boule (vanille, chocolat, fraise)",
+            "description": "2 boules 3 €, 3 boules 4 €",
+            "price": 2,
+            "status": "check",
+            "reason": "Glace : lait animal possible"
+          },
+          {
+            "name": "Litchis au sirop",
+            "description": null,
+            "price": 3,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Nougats chinois",
+            "description": null,
+            "price": 3,
+            "status": "check",
+            "reason": "Souvent aux cacahuètes"
+          },
+          {
+            "name": "Banane au lait de coco",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Beignet (banane, pomme ou ananas)",
+            "description": null,
+            "price": 4.5,
+            "status": "adapt",
+            "reason": "Choisir pomme ; pâte à beignet à vérifier (œuf ?)"
+          },
+          {
+            "name": "Beignet (banane, pomme ou ananas) caramélisé",
+            "description": null,
+            "price": 7.5,
+            "status": "adapt",
+            "reason": "Choisir pomme ; pâte à beignet à vérifier (œuf ?)"
+          },
+          {
+            "name": "Boulettes de riz gluant",
+            "description": null,
+            "price": 5.5,
+            "status": "check",
+            "reason": "Farce souvent cacahuète ou sésame"
+          },
+          {
+            "name": "Gâteau aux graines de lotus",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Pâte : œuf ou beurre possibles"
+          },
+          {
+            "name": "Perles de coco",
+            "description": null,
+            "price": 4,
+            "status": "check",
+            "reason": "Farce non précisée"
+          },
+          {
+            "name": "Gelée d'amande",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Amande"
+          },
+          {
+            "name": "Salade des fruits frais au lait de coco",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Fruits non précisés (ananas, agrumes ?)"
+          },
+          {
+            "name": "Gingembres confits",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue fraîche",
+            "description": null,
+            "price": 7.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue avec riz gluant au lait de coco",
+            "description": null,
+            "price": 8,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable (bo bun sans cacahuètes ni sauce au citron vert) ; les plats au simili-poulet ou simili-bœuf sont à vérifier (soja dans les simili et la sauce soja). Tofu dans beaucoup d'autres plats. Carte du site ancienne (avis de fermeture daté de 2021) : prix à confirmer.",
+  "researched": "2026-12-04"
+}

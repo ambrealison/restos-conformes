@@ -1,0 +1,357 @@
+{
+  "id": "buja-vegetarien-13e",
+  "name": "Buja Végétarien",
+  "type": "vegetarien",
+  "cuisine": [
+    "Thaïlandaise",
+    "Vietnamienne",
+    "Asiatique"
+  ],
+  "address": "19 rue du Père Guérin, 75013 Paris",
+  "postcode": "75013",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Asiatique végétarien, surtout thaï avec quelques plats vietnamiens et coréens. La carte signale par pictogrammes le soja, l'arachide, l'œuf et le gluten, et presque tous les plats contiennent du soja.",
+  "tags": [
+    "réservation",
+    "terrasse",
+    "à emporter"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 724,
+      "url": "https://www.google.com/maps/search/Buja+Vegetarien+19+rue+du+Pere+Guerin+75013+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://buja-restaurant.eatbu.com",
+    "menu": "https://cdn.website.dish.co/media/6f/e6/8244083/Menu.pdf",
+    "google_maps": "https://www.google.com/maps/search/Buja+Vegetarien+19+rue+du+Pere+Guerin+75013+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/buja-vegetarien-paris-209891",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://cdn.website.dish.co/media/6f/e6/8244083/Menu.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Som Tam",
+            "description": "Salade de papaye verte",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Arachide et soja signalés ; citron vert et tomate habituels"
+          },
+          {
+            "name": "Larb Head",
+            "description": "Salade de champignons à la citronnelle, au citron vert et aux herbes thaïes",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Citron vert ; arachide et soja signalés"
+          },
+          {
+            "name": "Larb Tofu",
+            "description": "Salade de tofu à la citronnelle, au citron vert et aux herbes thaïes",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Tofu (soja), citron vert ; arachide signalée"
+          },
+          {
+            "name": "Nem",
+            "description": "Rouleaux de feuille de riz frits farcis de vermicelles et légumes",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Arachide et soja signalés par la carte"
+          },
+          {
+            "name": "Rouleau de printemps",
+            "description": "Crêpe de riz garnie de vermicelles, légumes et œuf",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Œuf ; arachide et soja signalés"
+          },
+          {
+            "name": "Crêpe aux champignons à la vapeur",
+            "description": "Crêpe de riz vietnamienne fourrée aux champignons à la vapeur",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Soja signalé par la carte"
+          },
+          {
+            "name": "Chips d'algues Nori au sésame",
+            "description": null,
+            "price": 6.5,
+            "status": "check",
+            "reason": "Algues frites souvent assaisonnées à la sauce soja"
+          },
+          {
+            "name": "Pizza vietnamienne",
+            "description": "Spécialité de Dalat : galette de riz grillé, œuf, fromage et légumes",
+            "price": 8.5,
+            "status": "no",
+            "reason": "Œuf, fromage"
+          },
+          {
+            "name": "Racine de lotus grillée",
+            "description": "Racine de lotus grillée avec du fromage",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Fromage ; soja signalé"
+          },
+          {
+            "name": "Yam Sapparot",
+            "description": "Salade d'ananas",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Ananas ; arachide et soja signalés"
+          },
+          {
+            "name": "Tofu des Trois Rois",
+            "description": "Beignets de tofu, boulettes végétariennes, gâteaux de riz coréens frits, sauce pimentée coréenne",
+            "price": 10,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bò Bún Coco",
+            "description": "Vermicelles de riz, légumes frais (carottes, concombre), nappés de lait de coco",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Arachide et soja signalés par la carte"
+          },
+          {
+            "name": "Bò Bún",
+            "description": "Vermicelles de riz, légumes frais (carottes, concombre)",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Arachide et soja signalés par la carte"
+          },
+          {
+            "name": "Soupe Phô",
+            "description": "Soupe vietnamienne : vermicelles de riz dans un bouillon de légumes",
+            "price": 13.5,
+            "status": "check",
+            "reason": "Pas de soja signalé ; citron vert et sauce hoisin (soja) souvent servis"
+          },
+          {
+            "name": "Khao Soi",
+            "description": "Soupe du nord de la Thaïlande : nouilles croustillantes, tofu, légumes, citron vert, curry jaune",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Tofu, citron vert ; soja et œuf signalés"
+          },
+          {
+            "name": "Kang Keaw Wan",
+            "description": "Soupe de légumes au curry vert, lait de coco et tofu",
+            "price": 14,
+            "status": "no",
+            "reason": "Tofu (soja) ; pâte de curry vert souvent au combava"
+          },
+          {
+            "name": "Pad Thai",
+            "description": "Pâtes de riz sautées aux œufs, légumes et cacahuètes",
+            "price": 14,
+            "status": "no",
+            "reason": "Œufs, cacahuètes ; soja signalé"
+          },
+          {
+            "name": "Lad Na",
+            "description": "Pâtes de riz larges et légumes croquants dans une sauce épaisse",
+            "price": 14,
+            "status": "no",
+            "reason": "Soja et œuf signalés par la carte"
+          },
+          {
+            "name": "Pad See EW",
+            "description": "Pâtes de riz sautées dans une sauce épaisse au soja noir, légumes croquants",
+            "price": 14,
+            "status": "no",
+            "reason": "Sauce soja ; œuf signalé"
+          },
+          {
+            "name": "Pad Mee",
+            "description": "Nouilles sautées aux légumes et sauce soja noir",
+            "price": 13,
+            "status": "no",
+            "reason": "Sauce soja ; œuf signalé"
+          },
+          {
+            "name": "Tteok-Bokki",
+            "description": "Gâteaux de riz sautés avec une sauce coréenne gochujang épicée",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Soja et œuf signalés (sauce gochujang)"
+          },
+          {
+            "name": "Khao Pad Pak",
+            "description": "Riz sauté aux légumes et sauce soja",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Sauce soja ; œuf signalé"
+          },
+          {
+            "name": "Pad Tofu",
+            "description": "Tofus frits sautés au wok dans une sauce pimentée coréenne",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Pad Tofu au Tamarin",
+            "description": "Tofus frits sautés au wok dans une sauce tamarin",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Pak Pad",
+            "description": "Légumes croquants sautés au wok avec de la sauce soja",
+            "price": 13,
+            "status": "no",
+            "reason": "Sauce soja"
+          },
+          {
+            "name": "Yaki Soba",
+            "description": "Nouilles japonaises soba sautées avec des légumes",
+            "price": 13,
+            "status": "no",
+            "reason": "Soja signalé par la carte"
+          },
+          {
+            "name": "Faux Poisson Végétarien épicé au lait de coco",
+            "description": "Curry thaïlandais épicé, crémeux et parfumé au lait de coco",
+            "price": 16,
+            "status": "check",
+            "reason": "Faux poisson non détaillé (souvent soja) ; pâte de curry (combava ?)"
+          },
+          {
+            "name": "Tofu Sauté épicé au lait de coco et curry rouge",
+            "description": null,
+            "price": 16,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Tom Kha",
+            "description": "Soupe de champignons au lait de coco et citronnelle",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Tom kha : citron vert et feuilles de combava dans la recette"
+          },
+          {
+            "name": "Tofu sauté aux noix de cajou",
+            "description": null,
+            "price": 16,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Nouilles coréennes épicées végétariennes",
+            "description": "Soupe coréenne épicée aux légumes",
+            "price": 13.5,
+            "status": "check",
+            "reason": "Bouillon coréen souvent au soja ; tranche de fromage sur la photo"
+          },
+          {
+            "name": "Les udons",
+            "description": "Soupe de nouilles udon",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Soja signalé par la carte"
+          },
+          {
+            "name": "Khao Pad Sapparot",
+            "description": "Riz sauté à l'ananas",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Ananas ; soja signalé"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnement",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Riz Nature",
+            "description": null,
+            "price": 3,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz Cantonais",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Riz cantonais : œuf et sauce soja habituels"
+          },
+          {
+            "name": "Riz Gluant",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Trois couleurs",
+            "description": "Dessert au lait de coco, fruit du jacquier et châtaigne d'eau",
+            "price": 7,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Khao Neaw Mamuang",
+            "description": "Mangue au lait de coco et riz gluant",
+            "price": 8.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tapioca au lait de coco et mangue",
+            "description": null,
+            "price": 7,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Glaces (2 boules au choix)",
+            "description": "Matcha, sésame, taro, durian, coco, thé thaï, gingembre",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Glaces souvent au lait ou à la crème, à demander"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable : presque toute la carte est marquée soja, arachide ou œuf. Trois plats sans pictogramme soja sont à vérifier : la soupe phô (sans citron vert ni sauce hoisin), le faux poisson au lait de coco (composition, pâte de curry) et les nouilles coréennes (bouillon, fromage). Riz nature ou gluant et desserts coco-mangue possibles.",
+  "researched": "2026-12-04"
+}

@@ -1,0 +1,273 @@
+{
+  "id": "acai-and-you-brunch-et-coffee-11e",
+  "name": "Açaï & You - Brunch & Coffee",
+  "type": "classique",
+  "cuisine": [
+    "Brunch",
+    "Cantine healthy"
+  ],
+  "address": "70 rue Saint-Maur, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Café-brunch de la chaîne Açaï & You : bols d'açaï, gaufres, bagels et poké bowls. Pas 100 % vegan (saumon, bœuf, œufs, fromage) ; les bols d'açaï sont garnis de banane, cacahuète et granola aux fruits à coque.",
+  "tags": [
+    "brunch",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 399,
+      "url": "https://www.google.com/maps/search/caf%C3%A9+vegan+75011+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.7,
+      "scale": 5,
+      "count": null,
+      "url": "https://www.ubereats.com/fr/store/acai-%26-you-saint-maur/FQ6AW92hRaS7EkQoDntzMg",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/acai-%26-you-saint-maur/FQ6AW92hRaS7EkQoDntzMg",
+    "google_maps": "https://www.google.com/maps/search/caf%C3%A9+vegan+75011+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 9h-17h ; sam-dim 10h-18h",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/acai-%26-you-saint-maur/FQ6AW92hRaS7EkQoDntzMg",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Açaï bowls",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "(New) Winter Bowl",
+            "description": "Base de crème d'açaï. Toppings : beurre de cacahuètes maison, banane, kiwi, grenade, granola croquant maison aux noix, amandes, baies de goji et graines de courge",
+            "price": 13,
+            "status": "adapt",
+            "reason": "Sans cacahuète, banane, kiwi, granola ni amandes ; base açaï à vérifier"
+          },
+          {
+            "name": "Super Bowl Caramel Cashew",
+            "description": "Base de crème d'açaï. Toppings : beurre de cacahuètes maison, banane, noix de cajou torréfiées, caramel beurre salé, myrtilles, granola croquant maison aux noix, amandes, baies de goji et graines de courge",
+            "price": 13,
+            "status": "adapt",
+            "reason": "Sans cacahuète, banane, caramel au beurre, granola ni amandes ; base à vérifier"
+          },
+          {
+            "name": "Mango Bowl",
+            "description": "Base de crème d'açaï. Toppings : beurre de cacahuètes maison, banane, mangue, granola croquant maison aux noix, amandes, baies de goji et graines de courge",
+            "price": 11.5,
+            "status": "adapt",
+            "reason": "Sans cacahuète, banane, granola ni amandes ; base açaï à vérifier (banane ?)"
+          },
+          {
+            "name": "Berry Bowl - Myrtilles",
+            "description": "Base de crème d'açaï. Toppings : beurre de cacahuètes maison, banane, myrtilles, granola croquant maison aux noix, amandes, baies de goji et graines de courge",
+            "price": 11.5,
+            "status": "adapt",
+            "reason": "Sans cacahuète, banane, granola ni amandes ; base açaï à vérifier (banane ?)"
+          },
+          {
+            "name": "Framboises Bowl",
+            "description": "Base de crème d'açaï. Toppings : beurre de cacahuètes maison, banane, framboise, granola croquant maison aux noix, amandes, baies de goji et graines de courge",
+            "price": 12,
+            "status": "adapt",
+            "reason": "Sans cacahuète, banane, granola ni amandes ; base açaï à vérifier (banane ?)"
+          }
+        ]
+      },
+      {
+        "name": "Brunchs all day",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Miso grilled cheese",
+            "description": "Pain brioché grillé, tomates confites, caviar d'aubergine au miso blanc & ciboulette, oignons et cheddar",
+            "price": 17,
+            "status": "no",
+            "reason": "Cheddar, brioche, tomate, aubergine, miso"
+          },
+          {
+            "name": "Bagel Protéiné - saumon, oeuf, avocat",
+            "description": "Bagel aux céréales, fromage frais, saumon fumé, œuf mollet, avocat, paprika, oignons frits, salade",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Saumon, œuf, fromage"
+          },
+          {
+            "name": "Pulled beef",
+            "description": "Pain brioché grillé, effiloché de bœuf à la brésilienne, sauce yaourt aux poivrons maison, poivrons rôtis, jeunes pousses",
+            "price": 17,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Waffle César",
+            "description": "Gaufre fluffy, sucrine et sauce maison parmesan César, poulet vegan croustillant, œuf mollet, croûtons de pain et pickles d'oignons rouges",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Parmesan, œuf"
+          },
+          {
+            "name": "Sweet & Sour Waffle",
+            "description": "Gaufre fluffy, guacamole maison, pickles d'oignons rouges, saumon fumé & sirop d'érable",
+            "price": 15,
+            "status": "no",
+            "reason": "Saumon, guacamole"
+          },
+          {
+            "name": "(New) Waffle Neve",
+            "description": "Gaufre, oignons caramélisés, effiloché de bœuf à la brésilienne, fromage raclette ; side tomates, concombres, sauce aux agrumes",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Bœuf, fromage"
+          }
+        ]
+      },
+      {
+        "name": "Bowls salés",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bahia Bowl vegan - poké signature",
+            "description": "Riz vinaigré (sans sucre), avocat, radis, mangue, chou rouge, édamamé, concombre, wakamé, duo de sésames, germes de betterave & oignons frits",
+            "price": 12.9,
+            "status": "adapt",
+            "reason": "Sans avocat, edamame ni sauce soja ; wakamé souvent assaisonné au soja"
+          },
+          {
+            "name": "Bahia Bowl protéiné - saumon",
+            "description": "Saumon frais mariné, riz vinaigré, avocat, radis, mangue, chou rouge, édamamé, concombre, wakamé, sésames, germes de betterave & oignons frits",
+            "price": 16.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Samba Bowl protéiné",
+            "description": "Saumon frais mariné, riz vinaigré, avocat, mangue, édamamé, poivrons rouges marinés, duo de sésames & oignons frits",
+            "price": 16.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Curry Bowl",
+            "description": "Base de riz coco, aiguillettes végétales marinées au curry rouge, crème de coco et arachides, avocat, concombre, ananas, poivrons marinés, oignons frits et coco râpée",
+            "price": 16.9,
+            "status": "no",
+            "reason": "Arachides, ananas, poivrons, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Télétravail avec un Bowl d'açaï",
+            "description": "Plat salé au choix + açaï bowl (taille petit : base açaï, banane, granola maison, beurre de cacahuète maison) + option boisson",
+            "price": 21.9,
+            "status": "adapt",
+            "reason": "Bahia vegan adapté + açaï bowl sans banane, granola ni cacahuète"
+          },
+          {
+            "name": "Menu Brunch Coloré",
+            "description": "Plat brunch au choix + açaï bowl au choix + boisson au choix",
+            "price": 34,
+            "status": "no",
+            "reason": "Aucun plat brunch conforme"
+          }
+        ]
+      },
+      {
+        "name": "Les douceurs",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Pão de Queijo x2",
+            "description": "Deux petits pains brésiliens au fromage",
+            "price": 6,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Egg muffin",
+            "description": "Muffin complet, cheddar, œufs brouillés",
+            "price": 7,
+            "status": "no",
+            "reason": "Œufs, cheddar"
+          },
+          {
+            "name": "(New) Carrot Cake",
+            "description": "Cake épicé à la carotte et aux noix, glaçage vanille et zeste de citron",
+            "price": 7,
+            "status": "no",
+            "reason": "Noix, citron"
+          },
+          {
+            "name": "Crunchy Pistachio Balls x2",
+            "description": "Crème de pistache maison et cheveux d'ange enrobés de chocolat au lait",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Pistache, chocolat au lait"
+          },
+          {
+            "name": "Energy balls x2",
+            "description": "Boules de coco et beurre de cacahuète maison enrobées de chocolat noir & pralines",
+            "price": 5,
+            "status": "no",
+            "reason": "Cacahuète, pralines"
+          },
+          {
+            "name": "Banana bread",
+            "description": "Cake à la banane parfumé à la cannelle, chocolat noir & dattes",
+            "price": 5,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Sahale Snack - Mélange glacé mandarine, vanille, noix de cajou et noix de macadamia",
+            "description": "Portion de 42,5 g",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Mandarine"
+          },
+          {
+            "name": "Sahale Snack - Noix de pécan au sirop d'érable",
+            "description": "Noix de pécan, pommes, cerises séchées, sirop d'érable et cannelle",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Cerises séchées"
+          },
+          {
+            "name": "Sahale Snack - Mélange glacé pistache à la grenade",
+            "description": "Pistaches grillées, amandes, cerise et grenade",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Pistaches, amandes, cerise"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat salé adaptable : Bahia Bowl vegan sans avocat, edamame ni sauce soja (demander l'assaisonnement du wakamé). Bols d'açaï possibles sans banane, cacahuète ni granola, à condition que la base d'açaï ne soit pas mixée à la banane.",
+  "researched": "2026-12-04"
+}

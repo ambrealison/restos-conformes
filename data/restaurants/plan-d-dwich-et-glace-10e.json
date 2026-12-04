@@ -1,0 +1,106 @@
+{
+  "id": "plan-d-dwich-et-glace-10e",
+  "name": "Plan D - DWICH & GLACE",
+  "type": "vegan",
+  "cuisine": [
+    "Street food"
+  ],
+  "address": "22 rue des Vinaigriers, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir 100 % vegan de sandwichs chauds (« dwichs ») et de glaces près du canal Saint-Martin ; deux dwichs de saison à la fois, autour d'un légume.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "terrasse",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 780,
+      "url": "https://www.google.com/maps/search/Plan+D+22+rue+des+Vinaigriers+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.daimant.co/plan-d.html",
+    "menu": "https://www.daimant.co/plan-d.html",
+    "google_maps": "https://www.google.com/maps/search/Plan+D+22+rue+des+Vinaigriers+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/daimant.co/",
+    "reservation": null
+  },
+  "hours": "Lun-mar 12h-15h30 ; mer-ven 12h-15h30 et 19h-21h30 ; sam 12h-21h30 ; dim 12h-19h (site officiel)",
+  "menu": {
+    "source": "https://www.daimant.co/plan-d.html",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Dwichs",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Dwich du moment (2 au choix)",
+            "description": "un légume de saison, mayo maison, crème de légume, jus fumé, légume pané, pain au levain à l'huile d'olive toasté",
+            "price": null,
+            "status": "check",
+            "reason": "Mayo maison (moutarde, soja ?) et légumes du moment à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Frites maison",
+            "description": "pommes de terre coupées et cuites deux fois",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Patates douces rôties",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement à vérifier (cacahuètes signalées dans un avis)"
+          },
+          {
+            "name": "Jeunes pousses",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (vinaigrette ?)"
+          }
+        ]
+      },
+      {
+        "name": "Dessert",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Sundae façon Snickers",
+            "description": "base lait d'avoine, parfum qui change",
+            "price": null,
+            "status": "no",
+            "reason": "Lait d'avoine ; version Snickers à la cacahuète"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte du moment non publiée (ni dwichs ni prix sur le site) : le dwich est à vérifier (mayo maison, légume de saison) ; frites maison possibles. Le sundae est au lait d'avoine. Spinach indique des sandwichs à 10-13 €.",
+  "researched": "2026-12-04"
+}

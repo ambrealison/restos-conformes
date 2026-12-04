@@ -84,6 +84,7 @@ const state = {
     prices: new Set(),
     tags: new Set(),
     mine: "",
+    minGoogle: null,
     minOk: 1,
     strict: false,
     showAll: false,
@@ -97,6 +98,32 @@ const state = {
 };
 
 const score = (r) => (state.f.strict ? r.mains.ok : r.mains.ok + r.mains.adapt);
+
+// ---------- note Google : seuils tirés des déciles des notes du site ----------
+const googleOf = (r) => {
+  const g = r.ratings.find((x) => /google/i.test(x.platform) && x.scale === 5);
+  return g ? g.score : null;
+};
+const gStats = { scores: [], thresholds: [], median: null };
+
+function computeGoogleStats() {
+  const s = state.all.map(googleOf).filter((x) => x != null).sort((a, b) => a - b);
+  gStats.scores = s;
+  if (!s.length) return;
+  const q = (p) => s[Math.floor(p * (s.length - 1))];
+  gStats.median = q(0.5);
+  const cuts = new Set();
+  for (let d = 1; d <= 9; d++) cuts.add(Math.floor(q(d / 10) * 10 + 1e-6) / 10);
+  gStats.thresholds = [...cuts].sort((a, b) => a - b).map((t) => ({ t, share: topShare(t) }));
+}
+
+// Part des restos notés sur Google dont la note est au moins t.
+function topShare(t) {
+  const s = gStats.scores;
+  if (!s.length) return null;
+  return s.filter((x) => x >= t - 1e-9).length / s.length;
+}
+const pct = (x) => `${Math.max(1, Math.round(x * 100))} %`;
 
 // ---------- reviews API (Supabase REST, ou stockage local) ----------
 const api = {
@@ -176,6 +203,10 @@ function matches(r) {
   if (f.arrs.size && !f.arrs.has(r.arr.key)) return false;
   if (f.prices.size && !f.prices.has(r.price_level)) return false;
   for (const t of f.tags) if (!r.tags.includes(t)) return false;
+  if (f.minGoogle != null) {
+    const g = googleOf(r);
+    if (g == null || g < f.minGoogle - 1e-9) return false;
+  }
   if (f.mine) {
     const rv = state.reviews[r.id] || {};
     const rows = AUTHORS.map((a) => rv[a]).filter(Boolean);
@@ -214,6 +245,7 @@ function activeFilterCount() {
     f.prices.size +
     f.tags.size +
     (f.mine ? 1 : 0) +
+    (f.minGoogle != null ? 1 : 0) +
     (f.minOk !== 1 ? 1 : 0) +
     (f.strict ? 1 : 0) +
     (f.showAll ? 1 : 0) +
@@ -343,6 +375,15 @@ function renderFilters() {
     (v) => f.tags.has(v),
     "tag"
   );
+  const gOpts = [["", "Toutes", null], ...gStats.thresholds.map(({ t, share }) => [String(t), `${num(t, 1)}+`, `top ${pct(share)}`])];
+  $("#googleChips").innerHTML = chipsHTML(
+    gOpts,
+    (v) => (v === "" ? f.minGoogle == null : f.minGoogle === Number(v)),
+    "google"
+  );
+  $("#googleHint").textContent = gStats.median != null
+    ? `Seuils calés sur les déciles des ${gStats.scores.length} notes Google du site (médiane ${num(gStats.median, 1)}). « top 30 % » : 30 % des restos notés ont au moins cette note.`
+    : "";
   $("#mineChips").innerHTML = chipsHTML(
     MINE_FILTERS.map(([v, l]) => [v, l, null]),
     (v) => f.mine === v,
@@ -464,6 +505,7 @@ function renderDetail() {
             <small><span>${esc(x.platform)}</span>${u ? ICON.ext : ""}</small>
             <b>${num(x.score, 1)}</b><i> / ${x.scale}</i>
             <p>${x.count ? `${x.count.toLocaleString("fr-FR")} avis` : "nombre d'avis inconnu"}</p>
+            ${/google/i.test(x.platform) && x.scale === 5 && gStats.scores.length ? `<p class="decile">top ${pct(topShare(x.score))} du site</p>` : ""}
           </${tag}>`;
         })
         .join("")
@@ -845,6 +887,7 @@ function bind() {
     else if (b.dataset.price != null) toggle(f.prices, b.dataset.price);
     else if (b.dataset.tag != null) toggle(f.tags, b.dataset.tag);
     else if (b.dataset.mine != null) f.mine = b.dataset.mine;
+    else if (b.dataset.google != null) f.minGoogle = b.dataset.google === "" ? null : Number(b.dataset.google);
     else if (b.dataset.step) f.minOk = Math.max(1, Math.min(8, f.minOk + Number(b.dataset.step)));
     else return;
     renderFilters();
@@ -858,7 +901,7 @@ function bind() {
     });
   }
   const reset = () => {
-    Object.assign(state.f, { q: "", type: "", mine: "", minOk: 1, strict: false, showAll: false, inView: false });
+    Object.assign(state.f, { q: "", type: "", mine: "", minGoogle: null, minOk: 1, strict: false, showAll: false, inView: false });
     for (const k of ["cuisines", "arrs", "prices", "tags"]) state.f[k].clear();
     $("#q").value = "";
     renderFilters();
@@ -1002,6 +1045,7 @@ async function boot() {
     return r;
   });
   state.byId = new Map(state.all.map((r) => [r.id, r]));
+  computeGoogleStats();
   renderRules();
 
   try {

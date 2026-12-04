@@ -1,0 +1,131 @@
+{
+  "id": "le-chat-rivari-cafe-13e",
+  "name": "Le Chat-Rivari Café",
+  "type": "vegan",
+  "cuisine": [
+    "Brunch",
+    "Autre"
+  ],
+  "address": "40 boulevard Auguste Blanqui, 75013 Paris",
+  "postcode": "75013",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à chats 100 % végétal (chats à l'adoption) : boissons, pâtisseries et petite offre salée préparées par une pâtissière partenaire. Le temps sur place dépend des consommations (1 h par boisson ou petite assiette, 2 h par grande assiette).",
+  "tags": [
+    "brunch",
+    "ouvert le dimanche"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 278,
+      "url": "https://www.google.com/maps/search/Chat-Rivari+Cafe+40+boulevard+Auguste+Blanqui+75013+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://catcafeparis.fr",
+    "menu": "https://cdn.vivlab.com/viv_rVhUtmdEkYENvl/files/1x8Jgv4LX91pCU/menu_automne-2026_chat-rivari_cafe.pdf",
+    "google_maps": "https://www.google.com/maps/search/Chat-Rivari+Cafe+40+boulevard+Auguste+Blanqui+75013+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/chat-rivari-cafe-paris-476068",
+    "instagram": "https://www.instagram.com/chat.rivari.cafe/",
+    "reservation": null
+  },
+  "hours": "Mer-dim, 12h-19h ; fermé lundi et mardi",
+  "menu": {
+    "source": "https://cdn.vivlab.com/viv_rVhUtmdEkYENvl/files/1x8Jgv4LX91pCU/menu_automne-2026_chat-rivari_cafe.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Petite assiette salée",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Cake méditérranéen",
+            "description": "« Viande » végétale légèrement relevée, poivron rouge, herbes de Provence, paprika, faux-mage",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Poivron rouge ; « viande » végétale non précisée (soja ?)"
+          }
+        ]
+      },
+      {
+        "name": "Grande assiette salée",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Quiche épinards et « feta » végétale",
+            "description": "Servie avec de la salade, vinaigrette au choix",
+            "price": 12.5,
+            "status": "check",
+            "reason": "Quiche vegan souvent au tofu (soja) ; « feta » et vinaigrette à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Assiettes sucrées",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Muffins au chocolat x2",
+            "description": null,
+            "price": 6.9,
+            "status": "check",
+            "reason": "Lait végétal non précisé (soja, avoine ou amande ?)"
+          },
+          {
+            "name": "Roulé à la cannelle",
+            "description": null,
+            "price": 6.9,
+            "status": "check",
+            "reason": "Lait végétal et margarine non précisés"
+          },
+          {
+            "name": "Cheesecake speculoos + 1 boule de sorbet",
+            "description": "Sorbet au choix : citron vert, framboise, mangue",
+            "price": 12.5,
+            "status": "check",
+            "reason": "Base du cheesecake à vérifier (soja ?) ; prendre sorbet framboise ou mangue"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule goûter",
+            "description": "1 boisson chaude ou fraîche + 1 petite assiette sucrée ou salée",
+            "price": 12.5,
+            "status": "check",
+            "reason": "Selon l'assiette choisie ; boissons sans lait (amande, avoine, soja)"
+          },
+          {
+            "name": "Formule gourmande",
+            "description": "1 boisson chaude ou fraîche + 1 grande assiette sucrée ou salée",
+            "price": 18,
+            "status": "check",
+            "reason": "Seule la quiche est envisageable, à vérifier"
+          },
+          {
+            "name": "Formule brunch",
+            "description": "1 boisson chaude + 1 boisson fraîche + 1 petite assiette + 1 grande assiette",
+            "price": 28,
+            "status": "check",
+            "reason": "Petite assiette salée au poivron ; quiche et douceurs à vérifier"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme sûr : seule la quiche épinards et « feta » végétale (12,50 €) peut convenir, si elle n'est pas au tofu et si la « feta » n'est pas au soja ; choisir une vinaigrette sans citron ni moutarde. Le cake méditerranéen contient du poivron. Les laits proposés (amande, avoine, soja) sont tous exclus : boissons sans lait.",
+  "researched": "2026-12-04"
+}

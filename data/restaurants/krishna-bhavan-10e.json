@@ -1,0 +1,630 @@
+{
+  "id": "krishna-bhavan-10e",
+  "name": "Krishna Bhavan",
+  "type": "vegetarien",
+  "cuisine": [
+    "Indienne"
+  ],
+  "address": "24 rue Cail, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine végétarienne indienne près de la gare du Nord : dosas, idlis, thalis et currys. Sa présentation Deliveroo cite le ghee comme ingrédient clé.",
+  "tags": [
+    "livraison",
+    "bon rapport qualité-prix"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.1,
+      "scale": 5,
+      "count": 2430,
+      "url": "https://www.google.com/maps/search/restaurant+indien+v%C3%A9g%C3%A9tarien+Gare+du+Nord+La+Chapelle+Paris+10",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Deliveroo",
+      "score": 4.4,
+      "scale": 5,
+      "count": 373,
+      "url": "https://deliveroo.fr/fr/menu/Paris/paris-10eme-gare-de-lest/krishna-bhavan",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/Paris/paris-10eme-gare-de-lest/krishna-bhavan",
+    "google_maps": "https://www.google.com/maps/search/restaurant+indien+v%C3%A9g%C3%A9tarien+Gare+du+Nord+La+Chapelle+Paris+10",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours, 11h-23h (Time Out, 2021)",
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/Paris/paris-10eme-gare-de-lest/krishna-bhavan",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Curry",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Paneer butter masala",
+            "description": "fromage indien, oignons, tomates et épices",
+            "price": 9,
+            "status": "no",
+            "reason": "Fromage, tomate"
+          },
+          {
+            "name": "Palak paneer",
+            "description": "épinards, fromage indien, cumin, ail et épices",
+            "price": 10,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Mutter paneer",
+            "description": "petits pois et fromage indien, oignon, épices",
+            "price": 10,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Bengan burtha",
+            "description": "caviar d'aubergines, tomates et fines herbes",
+            "price": 10,
+            "status": "no",
+            "reason": "Aubergine, tomate"
+          },
+          {
+            "name": "Kadai paneer",
+            "description": "fromage indien, oignon, poivrons, chili, sauce tomate, tomates",
+            "price": 9,
+            "status": "no",
+            "reason": "Fromage, poivrons, tomate"
+          },
+          {
+            "name": "Aloo channa masala",
+            "description": "oignon, pomme de terre, haricots, pois chiche, tomate et épices",
+            "price": 9,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Dal palak",
+            "description": "curry de lentilles aux épinards et épices",
+            "price": 9,
+            "status": "check",
+            "reason": "Dal souvent à la tomate ; ghee possible"
+          },
+          {
+            "name": "Dal makhani",
+            "description": "lentilles, fromage, oignon, tomate et épices",
+            "price": 9,
+            "status": "no",
+            "reason": "Fromage, tomate"
+          },
+          {
+            "name": "Aloo mutter",
+            "description": "petits pois et pommes de terre, oignon, épices",
+            "price": 9,
+            "status": "check",
+            "reason": "Sauce souvent à la tomate ; ghee possible"
+          },
+          {
+            "name": "Kadai vegetable",
+            "description": "légumes mixtes, oignons, tomates et épices",
+            "price": 9,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Aloo gobi masala",
+            "description": "chou-fleur, pomme de terre et épices",
+            "price": 9,
+            "status": "check",
+            "reason": "Masala souvent à la tomate ; ghee possible"
+          },
+          {
+            "name": "Aloo palak masala",
+            "description": "épinard, pomme de terre, cumin, oignon et épices",
+            "price": 9,
+            "status": "check",
+            "reason": "Tomate ou ghee possibles"
+          },
+          {
+            "name": "Gobi mutter",
+            "description": "chou-fleur et petits pois dans une sauce jaune",
+            "price": 9,
+            "status": "check",
+            "reason": "Sauce non détaillée (ghee, crème, moutarde ?)"
+          }
+        ]
+      },
+      {
+        "name": "Thaali",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Thaali du nord",
+            "description": "chappati, riz, raita, légumes, achar, papadam, gulab jamoun",
+            "price": 16,
+            "status": "check",
+            "reason": "Raita et gulab jamun (lait) à laisser ; légumes et achar à vérifier"
+          },
+          {
+            "name": "Thaali",
+            "description": "riz, légumes, payasam, raita, papadam",
+            "price": 14,
+            "status": "check",
+            "reason": "Raita et payasam (lait) à laisser ; légumes à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Beignets et en-cas",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Samosa légumes",
+            "description": "pâte de blé, pommes de terre, petits pois, carotte râpée",
+            "price": 6.6,
+            "status": "check",
+            "reason": "Ghee possible dans la pâte"
+          },
+          {
+            "name": "Bajji aux aubergines",
+            "description": "avec sauce sambari",
+            "price": 6,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Bajji aux oignons",
+            "description": null,
+            "price": 6,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Bajji aux pommes de terre",
+            "description": null,
+            "price": 6,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Bajji aux bananes",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Vada Ulundu (2)",
+            "description": "beignet de lentilles blanches, pimenté",
+            "price": 4,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Vada sambar",
+            "description": "beignet de lentilles blanches au bouillon de légumes",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Sambar : tomate et graines de moutarde en général"
+          },
+          {
+            "name": "Vada lentilles",
+            "description": "lentilles blanches, pois chiche, pimenté",
+            "price": 4,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Vada yaourt",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Rolle légumes",
+            "description": "légumes et soja roulés dans une pâte de blé",
+            "price": 6,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Bonda masala",
+            "description": "beignet de pommes de terre et oignons aux épices",
+            "price": 6,
+            "status": "check",
+            "reason": "Farce souvent aux graines de moutarde"
+          },
+          {
+            "name": "Bonda keerai",
+            "description": "beignet de pommes de terre, oignons et épinards",
+            "price": 6,
+            "status": "check",
+            "reason": "Farce souvent aux graines de moutarde"
+          },
+          {
+            "name": "3 Idli",
+            "description": "gâteaux de riz salés, sauce sambar et chutney",
+            "price": 8,
+            "status": "adapt",
+            "reason": "Sans sambar ni chutney (tomate, moutarde fréquentes)"
+          }
+        ]
+      },
+      {
+        "name": "Dosa",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Paneer dosa",
+            "description": "crêpe de farines de riz et de lentilles, sauce sambar, chutney de noix de coco et coulis de tomates fraîches, fromage indien, tomate et oignon",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Fromage, tomate"
+          },
+          {
+            "name": "Dosa Ceylon",
+            "description": "crêpe de farines de riz et de lentilles, sauce sambar, chutney de noix de coco et coulis de tomates fraîches, 4 pièces",
+            "price": 9.5,
+            "status": "check",
+            "reason": "Garniture non précisée"
+          },
+          {
+            "name": "Dosa nature",
+            "description": "crêpe de farines de riz et de lentilles, sauce sambar, chutney de noix de coco et coulis de tomates fraîches",
+            "price": 8.5,
+            "status": "adapt",
+            "reason": "Sans sambar, coulis de tomate ni chutney ; demander sans ghee"
+          },
+          {
+            "name": "Dosa champignons",
+            "description": "crêpe de farines de riz et de lentilles, sauce sambar, chutney de noix de coco et coulis de tomates fraîches, champignons au curry",
+            "price": 9.5,
+            "status": "check",
+            "reason": "Curry de champignons à vérifier (tomate ?) ; accompagnements à part"
+          },
+          {
+            "name": "Gobi dosa",
+            "description": "crêpe de farines de riz et de lentilles, sauce sambar, chutney de noix de coco et coulis de tomates fraîches, chou-fleur, oignon, tomate, ail, curry leaf",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Tomate dans la garniture"
+          },
+          {
+            "name": "Dosa au beurre",
+            "description": "crêpe de farines de riz et de lentilles, sauce sambar, chutney de noix de coco et coulis de tomates fraîches, curry et légumes",
+            "price": 9,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Podi dosa",
+            "description": "crêpe de farines de riz et de lentilles, sauce sambar, chutney de noix de coco et coulis de tomates fraîches, lentilles, piment rouge et cumin",
+            "price": 9.5,
+            "status": "adapt",
+            "reason": "Sans sambar, coulis de tomate ni chutney ; demander sans ghee"
+          },
+          {
+            "name": "Oignon dosa",
+            "description": "crêpe de farines de riz et de lentilles, sauce sambar, chutney de noix de coco et coulis de tomates fraîches, oignon, tomate, ail et curry leaf",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Tomate dans la garniture"
+          },
+          {
+            "name": "Coriandre uttapum",
+            "description": "crêpe épaisse à la coriandre",
+            "price": 9,
+            "status": "check",
+            "reason": "Accompagnements non précisés (sambar ?) ; ghee possible"
+          },
+          {
+            "name": "Rava dosa",
+            "description": "crêpe de farines de riz et de lentilles, sauce sambar, chutney de noix de coco et coulis de tomates fraîches, semoule de blé, farine de blé et de lentilles",
+            "price": 9,
+            "status": "adapt",
+            "reason": "Sans sambar, coulis de tomate ni chutney ; demander sans ghee"
+          },
+          {
+            "name": "Tomate uttapum",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Uttapum",
+            "description": "crêpe épaisse à la farine de riz",
+            "price": 8.5,
+            "status": "check",
+            "reason": "Accompagnements non précisés (sambar ?) ; ghee possible"
+          }
+        ]
+      },
+      {
+        "name": "Chappati, parotha et poori",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Parotha fromage",
+            "description": "avec beurre, huile et fromage",
+            "price": 4,
+            "status": "no",
+            "reason": "Beurre, fromage"
+          },
+          {
+            "name": "Parotha fromage set",
+            "description": "2 pièces avec 3 currys de légumes",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Beurre, fromage"
+          },
+          {
+            "name": "Parotha set",
+            "description": null,
+            "price": 9,
+            "status": "check",
+            "reason": "Parotha souvent au beurre ou ghee ; currys à vérifier"
+          },
+          {
+            "name": "Aloo parotha",
+            "description": "pomme de terre",
+            "price": 7,
+            "status": "check",
+            "reason": "Parotha souvent au beurre ou ghee"
+          },
+          {
+            "name": "Chappatti nature",
+            "description": null,
+            "price": 9,
+            "status": "check",
+            "reason": "Accompagnements non précisés"
+          },
+          {
+            "name": "Kottou parotha",
+            "description": "pain en morceaux sauté avec légumes et épices",
+            "price": 9.5,
+            "status": "check",
+            "reason": "Parotha et sauce : ghee ou tomate possibles"
+          },
+          {
+            "name": "Chappatti spécial",
+            "description": "avec beurre",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Poori chola",
+            "description": "pois chiches, chutney de tomates fraîches et oignons",
+            "price": 10.5,
+            "status": "check",
+            "reason": "Chutney de tomates à laisser ; chole souvent à la tomate"
+          },
+          {
+            "name": "Poori nature",
+            "description": null,
+            "price": 9.5,
+            "status": "check",
+            "reason": "Accompagnements non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Pains en supplément",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Parotha sup",
+            "description": null,
+            "price": 3,
+            "status": "check",
+            "reason": "Parotha souvent au beurre ou ghee"
+          },
+          {
+            "name": "Chappatti sup",
+            "description": null,
+            "price": 3,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Poori sup",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Soupes",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Dall",
+            "description": "soupe de lentilles",
+            "price": 6,
+            "status": "check",
+            "reason": "Souvent à la tomate ou au ghee"
+          },
+          {
+            "name": "Tomate",
+            "description": "soupe de tomate fraîche",
+            "price": 6,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Brocolis",
+            "description": "soupe de brocolis",
+            "price": 6,
+            "status": "check",
+            "reason": "Recette non précisée (crème ?)"
+          }
+        ]
+      },
+      {
+        "name": "Riz et spécialités",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Uppuma",
+            "description": "semoule de blé, sel, huile, oignons, carottes",
+            "price": 10,
+            "status": "check",
+            "reason": "Upma : tempérage aux graines de moutarde habituel"
+          },
+          {
+            "name": "Pongale (Nature)",
+            "description": "spécialité à base de riz au lait",
+            "price": 9,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Adai",
+            "description": "crêpe aux 5 lentilles et épices",
+            "price": 9.5,
+            "status": "check",
+            "reason": "Accompagnements non précisés ; ghee possible"
+          },
+          {
+            "name": "« Biryanis » végétarien",
+            "description": "riz avec légumes et épices",
+            "price": 11,
+            "status": "check",
+            "reason": "Biryani souvent à la tomate, au ghee ou au yaourt"
+          },
+          {
+            "name": "Riz noix de coco",
+            "description": "noix de coco râpée, oignons, noix de cajou, légumes",
+            "price": 10.5,
+            "status": "check",
+            "reason": "Tempérage souvent aux graines de moutarde ; ghee possible"
+          },
+          {
+            "name": "Riz au citron",
+            "description": "un peu pimenté",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Riz aux carottes",
+            "description": null,
+            "price": 10.5,
+            "status": "check",
+            "reason": "Tempérage souvent aux graines de moutarde"
+          },
+          {
+            "name": "Riz à la tomate",
+            "description": null,
+            "price": 10.5,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Riz au yaourt",
+            "description": "yaourt nature et sauce au curry",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Puddu",
+            "description": "roulé de farine de riz à la vapeur avec noix de coco",
+            "price": 9,
+            "status": "check",
+            "reason": "Accompagnement non précisé (curry ?)"
+          },
+          {
+            "name": "Iddiyapam",
+            "description": "farine de blé et de riz rouge, légumes et sauces",
+            "price": 9,
+            "status": "check",
+            "reason": "Sauces non précisées"
+          },
+          {
+            "name": "Iddiyapam kottu",
+            "description": "nouilles, sauce curry, légumes ; un peu pimenté",
+            "price": 9.5,
+            "status": "check",
+            "reason": "Sauce curry non précisée (tomate ?)"
+          },
+          {
+            "name": "Puddu kottu",
+            "description": "roulé riz et coco, sauce curry, légumes ; un peu pimenté",
+            "price": 9.5,
+            "status": "check",
+            "reason": "Sauce curry non précisée (tomate ?)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Payasam",
+            "description": "tapioca au lait sucré",
+            "price": 5,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Pongale sucré",
+            "description": "riz au lait",
+            "price": 8,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Laddu",
+            "description": "noix de cajou, raisins secs, farine de pois chiche",
+            "price": 3,
+            "status": "check",
+            "reason": "Laddu souvent au ghee"
+          },
+          {
+            "name": "Bombay barfi noix de coco",
+            "description": null,
+            "price": 3,
+            "status": "check",
+            "reason": "Barfi souvent au lait ou au ghee"
+          },
+          {
+            "name": "Gulab jamun",
+            "description": "beignets dans un sirop sucré",
+            "price": 4,
+            "status": "no",
+            "reason": "Lait dans la recette"
+          },
+          {
+            "name": "Mysore pagu",
+            "description": "à base de farine de pois chiche",
+            "price": 3,
+            "status": "no",
+            "reason": "Mysore pak : ghee dans la recette"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "3 dosas adaptables (nature, podi, rava) en demandant sans ghee, sans sambar, sans coulis de tomate ni chutney ; idli, vadas et bajjis possibles en entrée. Currys et thalis : laitages, tomate et ghee fréquents, à vérifier un par un.",
+  "researched": "2026-12-04"
+}

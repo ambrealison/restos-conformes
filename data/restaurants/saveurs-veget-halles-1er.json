@@ -1,0 +1,142 @@
+{
+  "id": "saveurs-veget-halles-1er",
+  "name": "Végét'Halles",
+  "type": "vegetarien",
+  "cuisine": ["Cantine healthy", "Burgers"],
+  "address": "41 rue des Bourdonnais, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant végétarien et vegan des Halles depuis 2007 (aussi appelé Saveurs Veget'halles) : entrées à partager, salades, pâtes, pokés, burgers et plats garnis. La carte indique les allergènes et les plats végétaliens.",
+  "tags": ["réservation", "terrasse", "brunch", "ouvert le dimanche", "ouvert le lundi", "sans gluten possible", "adapté aux groupes", "à emporter"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.3, "scale": 5, "count": 1861, "url": "https://www.google.com/maps/search/Saveurs+Veget'halles+41+rue+des+Bourdonnais+75001+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.vegethalles.fr",
+    "menu": "https://www.vegethalles.fr/menu",
+    "google_maps": "https://www.google.com/maps/search/Saveurs+Veget'halles+41+rue+des+Bourdonnais+75001+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/vegethalles-paris-13798",
+    "instagram": null,
+    "reservation": "https://www.vegethalles.fr/reservation"
+  },
+  "hours": "Lun-sam 12h-15h et 19h-23h ; brunch le dimanche à partir de 11h",
+  "menu": {
+    "source": "https://www.vegethalles.fr/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Houmous de pois chiches", "description": "pois chiches, tahini, citron, ail, huile d'olive", "price": 6, "status": "no", "reason": "Citron dans la recette" },
+          { "name": "Tapenade d'olives noires", "description": "olives noires, câpres, ail, herbes, huile d'olive", "price": 6, "status": "ok", "reason": null },
+          { "name": "Terrine de champignon", "description": "terrine de champignons, confiture d'oignon", "price": 6.5, "status": "check", "reason": "Non étiquetée végétalienne ici : liant à vérifier" },
+          { "name": "Caviar d'aubergine", "description": null, "price": 6, "status": "no", "reason": "Aubergine" },
+          { "name": "Beignet de légumes façon Pakora", "description": "5 beignets à la farine de pois chiche (carotte, oignon, pleurote, courgette, aubergine), chutney aux raisins", "price": 7, "status": "adapt", "reason": "Sans le beignet d'aubergine ; chutney aux raisins à vérifier" },
+          { "name": "Curry Rolls", "description": "oignon, pomme de terre, petits pois, carotte, sauce sucrée légèrement épicée (2 pièces)", "price": 7, "status": "no", "reason": "Moutarde signalée (farce ou sauce)" },
+          { "name": "Camembert Rôti au miel", "description": "camembert, miel, salade, noix, vinaigrette", "price": 10, "status": "no", "reason": "Camembert, miel, noix" },
+          { "name": "Assiette Vegethalles", "description": "tapenade, houmous, caviar d'aubergine, tofu poêlé, terrine de champignons, confiture d'oignon, chutney", "price": 13, "status": "no", "reason": "Houmous (citron), caviar d'aubergine, tofu" },
+          { "name": "Assiette Mixte Végét'Halles", "description": "assiette Vegethalles et beignets d'oignons", "price": 16, "status": "no", "reason": "Houmous (citron), caviar d'aubergine, tofu" }
+        ]
+      },
+      {
+        "name": "Salades",
+        "course": "plat",
+        "items": [
+          { "name": "Salade Océane", "description": "salade, wakame, tomate, concombre, carotte, betterave, chou, crevette au soja, vinaigrette au sésame", "price": 16, "status": "no", "reason": "Tomate, crevette au soja" },
+          { "name": "Salade de chèvre chaud & miel", "description": "salade, tomate, concombre, noix, pignons, carotte, oignons frits, beignet chèvre et miel", "price": 16, "status": "no", "reason": "Chèvre, miel, noix" },
+          { "name": "Salade Italienne alla Buratta", "description": "salade, burrata, lentilles, courgette et aubergine grillées, poivrons, tomate confite, carotte, câpres", "price": 16, "status": "no", "reason": "Burrata, aubergine, poivrons, tomate" }
+        ]
+      },
+      {
+        "name": "Les Pâtes",
+        "course": "plat",
+        "items": [
+          { "name": "Linguini pesto Forrestier", "description": "pesto maison, champignons poêlés à l'ail et coriandre, steak de seitan pané", "price": 16, "status": "adapt", "reason": "Sans steak de seitan pané (soja) ; pesto à vérifier (citron ?)" },
+          { "name": "Linguini à la Basquaise", "description": "tomate, ail, poivron, oignon, olive, herbes de Provence, steak de seitan pané", "price": 15, "status": "no", "reason": "Tomate, poivron" }
+        ]
+      },
+      {
+        "name": "Poké Bowl",
+        "course": "plat",
+        "items": [
+          { "name": "Poke bowl Chirachi", "description": "riz, graines, avocat, tomates, concombre, saumon vegan (konjac, tapioca), wakame, chou, betterave, gingembre mariné, vinaigrette sésame", "price": 16, "status": "no", "reason": "Avocat, tomates, vinaigrette sésame (soja)" },
+          { "name": "Poke bowl Forrestier", "description": "salade, légumineuse du jour, tomate, concombre, betterave, avocat, champignons à l'ail et coriandre, seitan pané, vinaigrette sésame", "price": 16, "status": "adapt", "reason": "Sans tomate, avocat, seitan ni vinaigrette sésame (soja signalé)" },
+          { "name": "Poke bowl Kimchi", "description": "riz, graines, kimchi, chou, concombre, pousses de soja, épinard, carotte, seitan pané, vinaigrette sésame", "price": 15, "status": "adapt", "reason": "Sans seitan pané ni vinaigrette sésame (soja signalé) ; graines à vérifier" }
+        ]
+      },
+      {
+        "name": "Burger Vegan (pain et frites maison)",
+        "course": "plat",
+        "items": [
+          { "name": "Croustille Burger", "description": "steak de soja pané, vegannaise, cornichon, oignon rouge, tomate, salade, chou, frites", "price": 16, "status": "no", "reason": "Steak de soja, vegannaise (moutarde), tomate" },
+          { "name": "Végét'halles Burger", "description": "steak de seitan, sauce BBQ, oignons frits, tomate, avocat, salade, chou, frites", "price": 16, "status": "no", "reason": "Seitan au soja, tomate, avocat, moutarde signalée" },
+          { "name": "Mega Burger", "description": "double steak (soja pané et seitan), vegannaise, sauce BBQ, oignons, cornichon, tomate, avocat, salade, chou, frites", "price": 21, "status": "no", "reason": "Steak de soja, tomate, avocat, moutarde" }
+        ]
+      },
+      {
+        "name": "Plats principaux",
+        "course": "plat",
+        "items": [
+          { "name": "Assiette Composée", "description": "crudités, tofu poêlé, terrine de champignon, confiture d'oignons, houmous, tapenade, caviar d'aubergine, chutney, légumineuse du jour", "price": 16, "status": "no", "reason": "Tofu, houmous (citron), caviar d'aubergine" },
+          { "name": "Légumes Vapeur Minute", "description": "légumes vapeur, sauce vegannaise, céréales et légumineuses du jour", "price": 15, "status": "adapt", "reason": "Sans sauce vegannaise (moutarde) ; céréales du jour à vérifier" },
+          { "name": "Aubergine basilic au lait de coco vegan", "description": "aubergine, basilic, lait de coco, soja croustillant, céréales et légumineuses du jour", "price": 17, "status": "no", "reason": "Aubergine, soja croustillant" },
+          { "name": "Curry aux légumes", "description": "carotte, oignon, poivron, pomme de terre, courgette au lait de coco, steak de seitan pané, céréale du jour", "price": 16, "status": "no", "reason": "Poivron mijoté dans le curry ; seitan (soja)" },
+          { "name": "Poulet Vegan sauce aigre douce", "description": "poulet végétal (protéine de soja), sauce aigre-douce, ananas, oignon, poivron, carotte, courgette", "price": 16, "status": "no", "reason": "Protéine de soja, ananas, poivron" },
+          { "name": "Rôtie de champignons", "description": "rôti de champignons, sauce mûre et gingembre, céréale, légumineuse et légumes du jour", "price": 16, "status": "check", "reason": "Soja signalé (rôti ou sauce ?), à demander" },
+          { "name": "Escalope de Seitan", "description": "seitan, crème aux champignons, poêlée forestière, céréale, légumineuse et légumes du jour", "price": 16, "status": "no", "reason": "Seitan (soja signalé), crème aux champignons" },
+          { "name": "Lasagnes aux légumes", "description": "courgette, poivron, aubergine, carotte, champignon, oignon, tomate, gratinées au fromage", "price": 16, "status": "no", "reason": "Fromage, tomate, aubergine, poivron" },
+          { "name": "Assiette du Sportif", "description": "steak de seitan sauce champignon, steak de soja pané sauce gochujang, poulet végétal (soja)", "price": 21, "status": "no", "reason": "Soja, moutarde" }
+        ]
+      },
+      {
+        "name": "Menu du midi (lun-ven)",
+        "course": "formule",
+        "items": [
+          { "name": "Plats du jours", "description": null, "price": 14, "status": "check", "reason": "Plat du jour, à demander" },
+          { "name": "Entrée + plats", "description": null, "price": 17, "status": "check", "reason": "Composition du menu du midi non détaillée" },
+          { "name": "Plat + dessert", "description": null, "price": 17, "status": "check", "reason": "Composition du menu du midi non détaillée" },
+          { "name": "Entrée + Plat + dessert", "description": null, "price": 21, "status": "check", "reason": "Composition du menu du midi non détaillée" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Crumble du jour", "description": null, "price": 7, "status": "no", "reason": "Fruits à coque et soja signalés" },
+          { "name": "Gâteau au chocolat & banane", "description": null, "price": 7, "status": "no", "reason": "Banane, soja" },
+          { "name": "Gâteau à la carottes & raisin sec", "description": null, "price": 6.5, "status": "no", "reason": "Soja signalé" },
+          { "name": "Café gourmand", "description": "3 douceurs selon le chef", "price": 11, "status": "no", "reason": "Fruits à coque et soja signalés" },
+          { "name": "Thé gourmand", "description": "3 créations sucrées selon le chef", "price": 12, "status": "no", "reason": "Fruits à coque et soja signalés" },
+          { "name": "Salade de fruits frais", "description": "5 fruits de saison", "price": 11, "status": "check", "reason": "Fruits non précisés (agrumes, banane, kiwi fréquents)" },
+          { "name": "Crème au chocolat & noisette", "description": null, "price": 7, "status": "no", "reason": "Noisette, soja" },
+          { "name": "Tiramisu au sésame", "description": null, "price": 7, "status": "no", "reason": "Lait, œufs" },
+          { "name": "Pudding de chia au lait de coco", "description": "coulis de mangue et salade de fruits frais de saison", "price": 7, "status": "check", "reason": "Salade de fruits non précisée (agrumes, kiwi ?)" }
+        ]
+      },
+      {
+        "name": "Brunch du dimanche (plats propres au brunch)",
+        "course": "brunch",
+        "items": [
+          { "name": "Pancake forestier", "description": "pancakes, 2 œufs parfaits, champignons, seitan, salade", "price": 17, "status": "no", "reason": "Œufs, seitan (soja)" },
+          { "name": "Pancake Œufs bruouillés", "description": "pancakes, œufs brouillés, seitan, avocat, salade", "price": 17, "status": "no", "reason": "Œufs, lait, avocat" },
+          { "name": "Trio de pancakes au sirop d'érable vegan", "description": "boule de glace en option", "price": 9, "status": "no", "reason": "Soja signalé dans les pancakes" },
+          { "name": "Pancake XL aux fruits et coulis chocolat vegan", "description": "crème chocolat-noisette, fruits frais", "price": 12, "status": "no", "reason": "Noisette, soja" },
+          { "name": "Omelette Bio aux champignons", "description": "salade, pommes de terre sautées", "price": 17, "status": "no", "reason": "Œufs, lait" },
+          { "name": "Tarte salée du jour", "description": null, "price": 16, "status": "check", "reason": "Garniture du jour, à demander" },
+          { "name": "Tiramisu au Matcha", "description": null, "price": 7, "status": "no", "reason": "Lait, œufs" },
+          { "name": "crumble aux pommes vegan", "description": null, "price": 7, "status": "no", "reason": "Fruits à coque et soja signalés" }
+        ]
+      }
+    ]
+  },
+  "verdict": "4 plats principaux adaptables : légumes vapeur minute sans vegannaise (moutarde), linguini pesto forestier et pokés Forrestier ou Kimchi sans le seitan pané ni la vinaigrette sésame (soja signalé). Rôti de champignons à vérifier (soja).",
+  "researched": "2026-12-04"
+}
