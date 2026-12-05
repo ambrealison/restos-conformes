@@ -35,7 +35,7 @@
         "name": "Lunch (dès 11h30)",
         "course": "plat",
         "items": [
-          { "name": "Veggie stew (vegan)", "description": "grand bol de riz complet et légumes rôtis, sauce au choix (toutes sans gluten sauf la sauce satay)", "price": 12.5, "status": "check", "reason": "Sauce au choix (satay = arachide) ; légumes rôtis du jour à vérifier" },
+          { "name": "Veggie stew (vegan)", "description": "grand bol de riz complet et légumes rôtis, sauce au choix (toutes sans gluten sauf la sauce satay)", "price": 12.5, "status": "check", "reason": "À composer : riz, légumes rôtis, sauce non satay ; sauce et légumes à vérifier" },
           { "name": "Veggie stew complete", "description": "le même bol avec œuf au plat et avocat", "price": 17, "status": "no", "reason": "Œuf, avocat" },
           { "name": "Salade du jour", "description": "change chaque jour (ex. quinoa, lentilles et feta, pad thaï, quinoa aux légumes rôtis, bol cru)", "price": 9.5, "status": "check", "reason": "Recette du jour : appeler (feta, citron vert possibles)" },
           { "name": "Soupe du jour", "description": "change chaque jour (ex. tomate cajou, lentilles indiennes, patate douce thaï, potiron, lentilles vertes champignons)", "price": 8, "status": "check", "reason": "Recette du jour : tomate ou citron vert possibles" }
@@ -46,7 +46,7 @@
         "course": "brunch",
         "items": [
           { "name": "Pancakes", "description": "2 pancakes à l'américaine, banane, fruits rouges, sirop d'érable, beurre", "price": 12.5, "status": "no", "reason": "Beurre, banane ; pâte non vegan" },
-          { "name": "Pancakes vegan et gluten free", "description": "comme ci-dessus, version vegan et sans gluten", "price": 12.5, "status": "adapt", "reason": "Sans banane ; lait de la pâte à vérifier (avoine au café)" }
+          { "name": "Pancakes vegan et gluten free", "description": "comme ci-dessus, version vegan et sans gluten", "price": 12.5, "status": "no", "reason": "Banane ; pâte peut-être au lait d'avoine (lait du café)" }
         ]
       },
       {
@@ -93,6 +93,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal sûr : le veggie stew vegan (12,50 €) est possible avec une sauce sans arachide ni agrumes et des légumes rôtis sans tomate, poivron ni aubergine, à demander. Pancakes vegan adaptables sans banane, si la pâte n'est pas au lait d'avoine.",
+  "verdict": "Aucun plat principal conforme ni adaptable. À vérifier : le veggie stew vegan (12,50 €), riz et légumes rôtis avec une sauce au choix autre que satay (demander la composition des sauces et des légumes du jour : tomate, poivron, aubergine, agrumes ?). Pancakes vegan exclus (banane, pâte peut-être au lait d'avoine).",
   "researched": "2026-12-04"
 }

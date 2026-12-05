@@ -47,7 +47,7 @@
         "items": [
           { "name": "Steak de pois chiche et quinoa", "description": "tofu fumé rôti, oignons caramélisés à l'agave, sauce « tigre qui pleure » au tamari, épinards, chips de patate douce, ricotta de tofu, kakis rôtis (vegan)", "price": 16.5, "status": "no", "reason": "Tofu fumé, ricotta de tofu, tamari (soja)" },
           { "name": "Chou farci et sa sauce gravy", "description": "duxelle de champignons, lentilles beluga, écrasé de pomme de terre, pleurotes grillées, sauce gravy vegan au vin rouge, émietté de châtaigne (vegan ; allergène : céleri)", "price": 17, "status": "check", "reason": "Carte anglaise : crumble noisette au lieu de châtaigne, confirmer" },
-          { "name": "Saucisse purée revisitée", "description": "saucisse d'haricots blancs, protéine de pois, tomates confites, sauce au poivre de Sichuan, purée de patate douce au gingembre, épinards, chips de patate douce (vegan)", "price": 17, "status": "adapt", "reason": "Sans tomates confites, si garniture et pas dans la saucisse" },
+          { "name": "Saucisse purée revisitée", "description": "saucisse d'haricots blancs, protéine de pois, tomates confites, sauce au poivre de Sichuan, purée de patate douce au gingembre, épinards, chips de patate douce (vegan)", "price": 17, "status": "no", "reason": "Tomates confites (peut-être dans la saucisse)" },
           { "name": "Blanquette végétale", "description": "carottes, shiitakés, poireaux, filet végétal fumé, sauce crémeuse au vin blanc, choux de Bruxelles frits, riz vénéré aux tomates confites (vegan ; allergène : soja)", "price": 18, "status": "no", "reason": "Filet végétal fumé (soja), riz aux tomates confites" },
           { "name": "Merlu façon meunière", "description": "merlu, purée de patate douce au gingembre, épinards, choux de Bruxelles, vierge d'herbes, câpres, pickles d'oignon rouge", "price": 19, "status": "no", "reason": "Poisson" }
         ]
@@ -70,6 +70,6 @@
       }
     ]
   },
-  "verdict": "1 plat principal adaptable (saucisse-purée sans tomates confites, vérifier qu'elles ne sont pas dans la saucisse) et 1 à vérifier (chou farci : châtaigne ou noisette selon la langue de la carte). Velouté de poireaux conforme en entrée ; aucun dessert possible.",
+  "verdict": "Aucun plat principal conforme ni adaptable : la saucisse-purée a des tomates confites (peut-être dans la saucisse) ; 1 à vérifier (chou farci : châtaigne ou noisette selon la langue de la carte). Velouté de poireaux conforme en entrée ; aucun dessert possible.",
   "researched": "2026-12-04"
 }

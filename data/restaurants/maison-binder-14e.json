@@ -60,8 +60,8 @@
             "name": "Portobello farci",
             "description": "Duxelles de champignons et oignons, chapelure à l'ail confit et persil, sauce yaourt",
             "price": 9,
-            "status": "adapt",
-            "reason": "Sans sauce yaourt ; duxelles souvent au beurre, à vérifier"
+            "status": "no",
+            "reason": "Sauce yaourt"
           },
           {
             "name": "Chou-fleur rôti, crème sésame",
@@ -80,8 +80,8 @@
             "name": "Salade de courges rôties, lentilles",
             "description": "Courges et échalotes rôties, lentilles, bleu d'Auvergne, poire, noix, vinaigrette au miel",
             "price": 15.5,
-            "status": "adapt",
-            "reason": "Sans bleu, sans noix, sans vinaigrette au miel"
+            "status": "no",
+            "reason": "Bleu d'Auvergne, noix et vinaigrette au miel"
           },
           {
             "name": "Curry de légumes, crème de coco & riz noir",
@@ -148,6 +148,6 @@
       }
     ]
   },
-  "verdict": "Un seul plat principal adaptable : la salade de courges rôties et lentilles, sans bleu, sans noix et sans vinaigrette au miel. Le curry de légumes au lait de coco n'affiche aucun exclu (tomate ou moutarde à vérifier). La carte change avec les saisons (menu automnal en ligne) : vérifier sur place et demander si la mousse au chocolat est vegan.",
+  "verdict": "Aucun plat principal conforme ni adaptable : la salade de courges a bleu d'Auvergne, noix et vinaigrette au miel. Le curry de légumes au lait de coco n'affiche aucun exclu (tomate ou moutarde à vérifier). La carte change avec les saisons (menu automnal en ligne) : vérifier sur place et demander si la mousse au chocolat est vegan.",
   "researched": "2026-12-04"
 }

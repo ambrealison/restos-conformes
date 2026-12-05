@@ -48,14 +48,31 @@ abricot, pomme, poire, fraise, framboise, myrtille, raisin, mangue, melon, past�
 - `ok` **Conforme** : rien d'exclu sur la carte ET la recette habituelle n'en contient pas. Risque caché faible.
 - `check` **À vérifier** : rien d'exclu sur la carte, mais un élément en contient souvent (vinaigrette,
   sauce, dessert, lait végétal non précisé, fromage végétal non précisé, marinade). Dire lequel.
-- `adapt` **Adaptable** : un aliment exclu est un élément qu'on peut retirer (garniture, topping, accompagnement,
-  sauce servie à part). Dire quoi demander : « sans avocat ».
-- `no` **Non conforme** : un aliment exclu fait partie du plat (base, sauce cuisinée, protéine principale),
-  ou le plat contient un produit animal.
+- `adapt` **Adaptable** (règle stricte du 5 décembre 2026) : le plat devient conforme en retirant **un seul
+  petit élément accessoire**, sans importance pour le plat. Seuls cas admis : une garniture ou une décoration
+  posée dessus (quartier ou zeste de citron, rondelle de tomate dans un burger ou un sandwich, cacahuètes,
+  amandes ou pistaches parsemées, graines ou éclats en topping, quelques chips de maïs), ou un condiment servi
+  à part (ketchup, sauce en ramequin). Une fois l'élément retiré, le reste doit être conforme.
+  Raison : « Sans X » (ex. « Sans le quartier de citron »).
+  **Jamais adaptable** :
+  - la base (riz, pâtes, pain, pâte à pizza, galette, tortilla, bouillon, purée), la protéine, la sauce du plat
+    (cuisinée, qui nappe ou qui assaisonne, vinaigrette d'une salade), un ingrédient cité dans le nom du plat,
+    un des légumes principaux, un accompagnement qui est une vraie portion (salade, frites, taboulé, houmous) ;
+  - deux éléments ou plus à retirer ;
+  - un remplacement (fromage vegan à la place du fromage, sans œuf, version vegan qui n'est pas écrite sur la carte) ;
+  Dans ces cas : `no`. Si le retrait est petit mais qu'il reste un élément incertain : `check`,
+  raison « Sans X ; Y à vérifier ».
+  **Plat à composer** (le client choisit ses éléments dans une liste écrite : bowl à composer, mezzés au choix,
+  garnitures au choix) : ce n'est pas un retrait. Évalue la meilleure composition possible avec les choix
+  écrits : `ok` si chaque élément choisi est conforme, `check` si l'un d'eux est incertain, `no` sinon.
+  Raison (même pour `ok`) : « À composer : riz, mangue, concombre, sésame ».
+- `no` **Non conforme** : un aliment exclu fait partie du plat (base, sauce, protéine, légume principal,
+  ingrédient du nom), ou il faudrait retirer plus d'un élément ou un élément important, ou le plat contient
+  un produit animal.
 
-`reason` : obligatoire sauf pour `ok`, 80 caractères maximum, en français. Exemples :
+`reason` : obligatoire sauf pour `ok` (permise pour un plat à composer), 80 caractères maximum, en français. Exemples :
 « Tofu (soja) », « Sauce tomate », « Houmous : citron dans la recette », « Vinaigrette souvent citron ou moutarde »,
-« Sans avocat », « Lait végétal non précisé (soja, avoine ou amande ?) », « Poulet ».
+« Sans le quartier de citron », « Lait végétal non précisé (soja, avoine ou amande ?) », « Poulet ».
 
 Une recette classique compte même si la carte ne détaille pas : un houmous contient du citron (`no`),
 un guacamole de l'avocat (`no`), une ratatouille de la tomate (`no`), une bolognaise de la tomate (`no`).
@@ -105,12 +122,12 @@ Un fichier par restaurant : `data/restaurants/<id>.json`, `id` en minuscules, sa
         "course": "plat",
         "items": [
           { "name": "Risotto de petit épeautre aux champignons", "description": "crème de cajou, persil", "price": 19, "status": "ok", "reason": null },
-          { "name": "Burger maison", "description": "steak de pois, tomate, cheddar végétal", "price": 17, "status": "adapt", "reason": "Sans tomate ; cheddar végétal non précisé" }
+          { "name": "Burger maison", "description": "steak de pois chiches maison, oignons, rondelle de tomate", "price": 17, "status": "adapt", "reason": "Sans la rondelle de tomate" }
         ]
       }
     ]
   },
-  "verdict": "3 plats principaux conformes ou adaptables. Demander la vinaigrette à part.",
+  "verdict": "3 plats principaux conformes ou adaptables. Burger : sans la rondelle de tomate.",
   "researched": "2026-12-04"
 }
 ```
@@ -120,7 +137,7 @@ Champs :
 - `type` : `vegan` (100 % végétal), `vegetarien` (végétarien avec plats vegan), `classique` (non végétarien).
 - `cuisine` : 1 à 3 libellés parmi : Française, Bistronomie, Italienne, Libanaise, Moyen-Orient, Israélienne,
   Grecque, Indienne, Sri-lankaise, Népalaise, Éthiopienne, Africaine, Marocaine, Japonaise, Coréenne, Chinoise,
-  Vietnamienne, Thaïlandaise, Asiatique, Mexicaine, Latino, Américaine, Burgers, Pizza, Crêperie, Brunch,
+  Vietnamienne, Thaïlandaise, Asiatique, Poké, Mexicaine, Latino, Américaine, Burgers, Pizza, Crêperie, Brunch,
   Cantine healthy, Street food, Gastronomique, Fusion, Autre.
 - `tags` : parmi réservation, terrasse, brunch, midi seulement, à emporter, livraison, sans gluten possible,
   ouvert le dimanche, ouvert le lundi, gastronomique, bon rapport qualité-prix, adapté aux groupes, cadre soigné.

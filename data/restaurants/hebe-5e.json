@@ -36,7 +36,7 @@
         "name": "Menus",
         "course": "formule",
         "items": [
-          { "name": "Menu végétarien ou végan individuel", "description": "1 entrée vég + 1 plat vég + 1 accompagnement + 1 dessert ou fromage", "price": 65, "status": "check", "reason": "Entrée vegan à la tomate (exclue) : demander une autre entrée" },
+          { "name": "Menu végétarien ou végan individuel", "description": "1 entrée vég + 1 plat vég + 1 accompagnement + 1 dessert ou fromage", "price": 65, "status": "no", "reason": "Entrées végétales exclues (tomate, crème)" },
           { "name": "Menu Gourmet individuel", "description": "1 entrée + 1 plat + 1 dessert ou 1 fromage", "price": 71, "status": "no", "reason": "Aucune entrée compatible à la carte" },
           { "name": "Menu dégustation pour 2 personnes", "description": "6 services à partager (77 € par personne), toute la table passe au menu", "price": 154, "status": "no", "reason": "Trop peu de plats compatibles pour le composer" },
           { "name": "Menu dégustation pour 3 personnes", "description": "9 ou 10 services à partager (77 € par personne), toute la table passe au menu", "price": 231, "status": "no", "reason": "Trop peu de plats compatibles pour le composer" }
@@ -56,7 +56,7 @@
         "name": "Plats",
         "course": "plat",
         "items": [
-          { "name": "Céleri (vegan)", "description": "en ravioles, truffe, consommé au kombu royal, pickles de shimeji", "price": 27, "status": "adapt", "reason": "Soja dans un élément retirable (allergènes) : demander lequel" },
+          { "name": "Céleri (vegan)", "description": "en ravioles, truffe, consommé au kombu royal, pickles de shimeji", "price": 27, "status": "no", "reason": "Soja dans un élément du plat (liste des allergènes)" },
           { "name": "Gnocchis (végétarien)", "description": "snackés, haricots verts, chou-fleur en pickles, crème d'ail confit, crème d'ail noir au gingembre", "price": 28, "status": "no", "reason": "Œufs et lait (liste des allergènes)" },
           { "name": "Maigre", "description": "à la plancha, guacamole de brocoli, tartare d'algues et huîtres, fumet à la carambole, romanesco en pickles", "price": 42, "status": "no", "reason": "Poisson, huîtres" },
           { "name": "Cabillaud", "description": "rôti et laqué à la mélasse de grenade, salsa verde au kiwi, jalapenos, épinard", "price": 44, "status": "no", "reason": "Poisson" },
@@ -71,8 +71,8 @@
         "course": "accompagnement",
         "items": [
           { "name": "Aubergine grillée", "description": "avec miso, roquette, sésame noir et grenade", "price": 6, "status": "no", "reason": "Aubergine, miso (soja)" },
-          { "name": "Pommes de terre grenaille", "description": "rôties et beurre persillade", "price": 6, "status": "adapt", "reason": "Sans beurre persillade" },
-          { "name": "Mesclun", "description": "avec vinaigrette thaï, pickles de graines de moutarde et oignons frits", "price": 6, "status": "adapt", "reason": "Sans vinaigrette thaï (poisson) ni pickles de moutarde" }
+          { "name": "Pommes de terre grenaille", "description": "rôties et beurre persillade", "price": 6, "status": "no", "reason": "Beurre persillade" },
+          { "name": "Mesclun", "description": "avec vinaigrette thaï, pickles de graines de moutarde et oignons frits", "price": 6, "status": "no", "reason": "Vinaigrette thaï (poisson) et pickles de moutarde" }
         ]
       },
       {
@@ -81,7 +81,7 @@
         "items": [
           { "name": "Avocat", "description": "crémeux, espuma de lait fermenté à l'eau de rose, sablé à la pistache, vinaigrette huile d'olive et miel", "price": 17, "status": "no", "reason": "Avocat, lait, pistache, miel" },
           { "name": "Chocolat", "description": "en ganache à la cardamome, financier, cacahuètes caramélisées et en glace", "price": 17, "status": "no", "reason": "Œufs, lait, cacahuètes" },
-          { "name": "Blanc-manger coco (vegan)", "description": "avec génoise aux amandes, ananas flambé aux baies de Timut et citron vert, sorbet coco", "price": 17, "status": "adapt", "reason": "Sans génoise (amande, soja) ni ananas au citron vert" },
+          { "name": "Blanc-manger coco (vegan)", "description": "avec génoise aux amandes, ananas flambé aux baies de Timut et citron vert, sorbet coco", "price": 17, "status": "no", "reason": "Génoise aux amandes et ananas au citron vert" },
           { "name": "Duo de fromages", "description": "Pélardon et tomme au fenugrec, compotée de figues au balsamique et miel à l'estragon", "price": 20, "status": "no", "reason": "Fromage, miel" }
         ]
       },
@@ -99,6 +99,6 @@
       }
     ]
   },
-  "verdict": "1 plat principal adaptable : Céleri en ravioles (vegan), en retirant l'élément au soja signalé par la liste des allergènes. Dessert blanc-manger coco sans génoise ni ananas ; accompagnements grenaille sans beurre ou mesclun nu. L'entrée vegan est à la tomate : demander une alternative pour le menu vegan à 65 €. La page web montre aussi une entrée Chou-fleur (citron confit) et un potimarron (féta, miel) absents du PDF du 23 octobre.",
+  "verdict": "Aucun plat principal conforme ni adaptable : le Céleri (vegan) contient du soja selon la liste des allergènes, et les deux entrées végé ont tomate ou crème. Pour le menu vegan à 65 €, il faudrait une autre entrée et un plat sans soja. La page web montre aussi une entrée Chou-fleur (citron confit) et un potimarron (féta, miel) absents du PDF du 23 octobre.",
   "researched": "2026-12-04"
 }

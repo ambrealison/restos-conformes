@@ -1,0 +1,40 @@
+{
+  "id": "ah-juliette-11e",
+  "name": "Ah Juliette",
+  "type": "vegetarien",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "48 rue de la Fontaine au Roi, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": 48.868024,
+  "lng": 2.3730825,
+  "summary": "Petit restaurant végétarien de quartier près de Goncourt : cuisine maison de légumes de saison, jus frais du moment et gâteaux. Classé « Restaurant végétarien » sur Google, décrit comme tel dans les avis.",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 5.0,
+      "scale": 5,
+      "count": 51,
+      "url": "https://www.google.com/maps/search/Ah+Juliette+48+Rue+de+la+Fontaine+au+Roi+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Ah+Juliette+48+Rue+de+la+Fontaine+au+Roi+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/ah_juliette/",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": null,
+  "verdict": "Carte introuvable en ligne (seulement Instagram, aucun site, aucune plateforme de commande). Restaurant végétarien ouvert : plats du jour à demander sur place, en précisant végétalien et les exclusions.",
+  "researched": "2026-12-04"
+}

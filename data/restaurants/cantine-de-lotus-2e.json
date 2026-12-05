@@ -35,8 +35,8 @@
         "name": "Entrée",
         "course": "entrée",
         "items": [
-          { "name": "Nems aux légumes (Fait maison)", "description": "3 pièces : feuille de blé, carotte, champignon parfumé, vermicelle, chou, huile de sésame", "price": 6, "status": "check", "reason": "Sauce nuoc cham (citron vert) à éviter ; assaisonnement à vérifier" },
-          { "name": "Boule Taro aux légumes", "description": "3 pièces : taro, carotte, champignon, farine de blé, huile de sésame, oignon, ail ; sauce mayo spicy vegan", "price": 6.5, "status": "adapt", "reason": "Sans la mayo spicy vegan (souvent soja ou moutarde)" },
+          { "name": "Nems aux légumes (Fait maison)", "description": "3 pièces : feuille de blé, carotte, champignon parfumé, vermicelle, chou, huile de sésame", "price": 6, "status": "check", "reason": "Sans le nuoc cham (citron vert) ; assaisonnement à vérifier" },
+          { "name": "Boule Taro aux légumes", "description": "3 pièces : taro, carotte, champignon, farine de blé, huile de sésame, oignon, ail ; sauce mayo spicy vegan", "price": 6.5, "status": "adapt", "reason": "Sans la sauce mayo spicy vegan (souvent soja ou moutarde)" },
           { "name": "Bao-poulet frit végétal", "description": "1 pièce : farine de blé, concombre, protéine de soja, blé, huile de sésame", "price": 6.8, "status": "no", "reason": "Protéine de soja" }
         ]
       },
@@ -44,12 +44,12 @@
         "name": "Lok-Lok végétal (à partir de 2 brochettes, sauce barbecue vegan aux cacahuètes)",
         "course": "entrée",
         "items": [
-          { "name": "Courgette", "description": null, "price": 1.7, "status": "adapt", "reason": "Sans sauce barbecue (cacahuètes)" },
-          { "name": "Champignon blanc", "description": null, "price": 1.7, "status": "adapt", "reason": "Sans sauce barbecue (cacahuètes)" },
+          { "name": "Courgette", "description": null, "price": 1.7, "status": "no", "reason": "Sauce barbecue aux cacahuètes" },
+          { "name": "Champignon blanc", "description": null, "price": 1.7, "status": "no", "reason": "Sauce barbecue aux cacahuètes" },
           { "name": "Aubergine", "description": null, "price": 1.8, "status": "no", "reason": "Aubergine" },
           { "name": "Tofu parfumé", "description": null, "price": 2, "status": "no", "reason": "Tofu (soja)" },
-          { "name": "Brocoli", "description": null, "price": 2, "status": "adapt", "reason": "Sans sauce barbecue (cacahuètes)" },
-          { "name": "Tteokbokki", "description": null, "price": 2, "status": "adapt", "reason": "Sans sauce barbecue (cacahuètes)" },
+          { "name": "Brocoli", "description": null, "price": 2, "status": "no", "reason": "Sauce barbecue aux cacahuètes" },
+          { "name": "Tteokbokki", "description": null, "price": 2, "status": "no", "reason": "Sauce barbecue aux cacahuètes" },
           { "name": "Boulette poisson végétal", "description": null, "price": 2.8, "status": "no", "reason": "Simili-viande à base de soja" },
           { "name": "Boulette bœuf végétal", "description": null, "price": 2.8, "status": "no", "reason": "Simili-viande à base de soja" },
           { "name": "Boulette poulet végétal", "description": null, "price": 2.8, "status": "no", "reason": "Simili-viande à base de soja" }
@@ -101,6 +101,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal possible : tous reposent sur simili-viande au soja, tofu, aubergine ou cacahuète. Seulement des petites choses : brochettes lok-lok courgette, champignon, brocoli ou tteokbokki sans sauce barbecue, boules de taro sans mayo, bol de riz.",
+  "verdict": "Aucun plat principal conforme ou adaptable : tous reposent sur simili-viande au soja, tofu, aubergine ou cacahuète, et les brochettes lok-lok sont à la sauce barbecue aux cacahuètes. Seulement des petites choses : boules de taro sans la sauce mayo spicy, bol de riz, nems sans nuoc cham (assaisonnement à vérifier).",
   "researched": "2026-12-04"
 }

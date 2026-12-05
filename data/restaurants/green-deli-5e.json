@@ -1,0 +1,352 @@
+{
+  "id": "green-deli-5e",
+  "name": "Green Deli",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "45 rue Censier, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": 48.8395185,
+  "lng": 2.3507337,
+  "summary": "Bar à salades et bowls du Quartier latin (bowls, wraps, soupes), avec viande, poisson et quelques plats vegan. Les plats tout faits contiennent tous un exclu, mais le bowl et le wrap à composer permettent un repas conforme.",
+  "tags": [
+    "réservation",
+    "terrasse",
+    "à emporter",
+    "livraison",
+    "brunch",
+    "sans gluten possible",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 492,
+      "url": "https://www.google.com/maps/place/Green+Deli/@48.8395185,2.3507337,17z/data=!3m1!4b1!4m6!3m5!1s0x47e6710689875b9b:0x6f34b67fb263da!8m2!3d48.8395185!4d2.3507337!16s%2Fg%2F11h8c_2ns5",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://greendeli.fr/fr",
+    "menu": "https://greendeli.byclickeat.fr/",
+    "google_maps": "https://www.google.com/maps/place/Green+Deli/@48.8395185,2.3507337,17z/data=!3m1!4b1!4m6!3m5!1s0x47e6710689875b9b:0x6f34b67fb263da!8m2!3d48.8395185!4d2.3507337!16s%2Fg%2F11h8c_2ns5",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://instagram.com/greendeliparis",
+    "reservation": null
+  },
+  "hours": "Lun-dim, 11h30-21h (site officiel)",
+  "menu": {
+    "source": "https://greendeli.byclickeat.fr/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Les formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule midi en semaine",
+            "description": "plat + boisson + dessert, du lundi au vendredi",
+            "price": 16.5,
+            "status": "ok",
+            "reason": "À composer : bowl composé, boisson, pot de mangue en dés"
+          },
+          {
+            "name": "Formule hiver",
+            "description": "plat + soupe maison du jour, tous les jours",
+            "price": 16.5,
+            "status": "check",
+            "reason": "Soupe du jour : bouillon et curry non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Les entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Nachos et guacamole maison",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Nachos (maïs) et guacamole (avocat)"
+          },
+          {
+            "name": "Salade d’edamame",
+            "description": "fèves de soja, sauce tamarin, graines de sésame",
+            "price": 3,
+            "status": "no",
+            "reason": "Edamame (soja)"
+          },
+          {
+            "name": "Soupe 300 ml butternut & carottes",
+            "description": "en rupture de stock le 05/12/2026",
+            "price": 5.5,
+            "status": "check",
+            "reason": "Bouillon et crème non précisés"
+          },
+          {
+            "name": "Soupe 300 ml lentilles corail, lait de coco, carottes & curry",
+            "description": null,
+            "price": 5.5,
+            "status": "check",
+            "reason": "Bouillon et pâte de curry non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Les plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bowl au boeuf - plat chaud",
+            "description": "bœuf effiloché, chili (haricots rouges, maïs, poivron, tomates, coriandre), cheddar, champignons, patate douce, oignons grillés, riz, sauce chipotle, ciboulette",
+            "price": 14,
+            "status": "no",
+            "reason": "Bœuf ; chili à la tomate, au maïs et au poivron"
+          },
+          {
+            "name": "Golden bowl",
+            "description": "poulet parfumé, lentilles, patate douce, poivrons rouges, feta, coriandre, sauce tahini",
+            "price": 14,
+            "status": "no",
+            "reason": "Poulet, feta, poivron"
+          },
+          {
+            "name": "Nordic bowl",
+            "description": "saumon cuit, lentilles, patate douce, brocoli, oignons rouges, ciboulette, graines de sésame, sauce miel et sésame",
+            "price": 15,
+            "status": "no",
+            "reason": "Saumon, sauce au miel"
+          },
+          {
+            "name": "Creamy Deli - plat chaud",
+            "description": "poulet parfumé aux épices douces, guacamole, feta, brocoli, patate douce, champignons, granola tomate estragon, quinoa, sauce crème au citron",
+            "price": 14,
+            "status": "no",
+            "reason": "Poulet, feta, guacamole, sauce crème au citron"
+          },
+          {
+            "name": "Power bowl - plat chaud",
+            "description": "tofu au miel et au soja, houmous de curry, brocoli, patate douce, edamame, quinoa, sauce tahini au curry, graines de sésame",
+            "price": 14,
+            "status": "no",
+            "reason": "Tofu et sauce soja, miel, edamame"
+          },
+          {
+            "name": "Curry de pois chiches - plat chaud",
+            "description": "riz, pois chiches, sauce curry et lait de coco, cacahuètes, tomates confites, coriandre ; plat vegan",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Cacahuètes et tomates confites (deux retraits)"
+          },
+          {
+            "name": "Chili végétarien - plat chaud",
+            "description": "riz, haricots rouges, maïs, poivron, tomates, épices douces, patate douce, cheddar, coriandre",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Tomate, maïs, poivron, cheddar"
+          },
+          {
+            "name": "Wrap poulet quito - plat chaud",
+            "description": "tortilla de blé, poulet pané, oignons grillés, cheddar, champignons, germes de soja, riz, salade, sauce chipotle",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poulet pané, cheddar, sauce chipotle"
+          },
+          {
+            "name": "Wrap poulet canaima - plat chaud",
+            "description": "tortilla de blé, poulet parfumé aux épices, patate douce, feta, poivrons, riz, salade, oignons grillés, sauce miel sésame mayonnaise",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poulet, feta, poivron, mayonnaise"
+          },
+          {
+            "name": "Wrap poulet caracas - plat chaud",
+            "description": "tortilla de blé, poulet parfumé aux épices douces, chili (haricots rouges, maïs, poivron, tomates, coriandre), cheddar, oignons grillés, riz, salade, sauce crème au citron",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poulet ; chili à la tomate ; sauce crème au citron"
+          },
+          {
+            "name": "Wrap végétarien - plat chaud",
+            "description": "tortilla de blé, pois chiches aux épices douces, feta, patate douce, grenade, concombre, menthe, chou rouge, riz, salade, sauce tamarin",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Feta dans le wrap"
+          },
+          {
+            "name": "Poke bowl saumon hawaien",
+            "description": "saumon cru, mangue, edamame, cream cheese, chou rouge, salade, riz, aneth, sauce crème au citron",
+            "price": 16,
+            "status": "no",
+            "reason": "Saumon, edamame, cream cheese"
+          },
+          {
+            "name": "Bowl poulet Frida",
+            "description": "poulet pané, guacamole, cheddar, chili (haricots rouges, maïs, poivron rouge, tomates, coriandre), poivron rouge, nachos chips, salade, riz, coriandre, sauce cóctel",
+            "price": 13,
+            "status": "no",
+            "reason": "Poulet, guacamole, cheddar, chili à la tomate"
+          },
+          {
+            "name": "Bowl poulet cacahuète",
+            "description": "poulet parfumé, sauce cacahuète, carottes, chou rouge, poivrons, germes de soja, riz, cacahuètes, coriandre",
+            "price": 13,
+            "status": "no",
+            "reason": "Poulet, sauce cacahuète"
+          },
+          {
+            "name": "Bowl poulet crispy",
+            "description": "poulet pané, patate douce, concombre, feta, oignons grillés, riz, salade, sauce miel sésame mayonnaise",
+            "price": 13,
+            "status": "no",
+            "reason": "Poulet pané, feta, mayonnaise"
+          },
+          {
+            "name": "Buddha bowl",
+            "description": "quinoa, pois chiches, mangue, poivrons, concombre, chou rouge, menthe, granola coco & curry, sauce tamarin",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poivrons et granola (avoine probable) : deux retraits"
+          },
+          {
+            "name": "Avocado toast",
+            "description": "pain toasté, guacamole maison, 2 œufs, grenade, edamame, feta, poivre 5 baies",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Guacamole (avocat), œufs, feta, edamame"
+          }
+        ]
+      },
+      {
+        "name": "A composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bowl composé",
+            "description": "au choix : riz ou quinoa ; base carottes râpées, salade ou chou rouge ; 1 à 3 ingrédients (brocoli, concombre, champignons, mangue, patate douce, grenade, oignon rouge…) ; 1 protéine (pois chiches, lentilles…) ; sauce, dip et topping en option. 11,50 € sans protéine, 12 € avec pois chiches, 12,50 € avec lentilles",
+            "price": 12,
+            "status": "ok",
+            "reason": "À composer : riz, chou rouge, brocoli, patate douce, pois chiches, sans sauce"
+          },
+          {
+            "name": "Wrap composé",
+            "description": "mêmes choix que le bowl composé, avec ou sans riz ; les wraps de la carte sont en tortilla de blé. 12 € avec pois chiches",
+            "price": 12,
+            "status": "ok",
+            "reason": "À composer : tortilla, riz, chou rouge, brocoli, pois chiches, sans sauce"
+          }
+        ]
+      },
+      {
+        "name": "Les desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Cake pomme vanille",
+            "description": "cake fait maison sans gluten (farine de riz) ; en rupture de stock le 05/12/2026",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Non signalé vegan : œufs et beurre probables"
+          },
+          {
+            "name": "Amandier",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Amande"
+          },
+          {
+            "name": "Cake vegan banane & chocolat",
+            "description": "gâteau fait maison ; en rupture de stock le 05/12/2026",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Moelleux au chocolat",
+            "description": "fait maison, sans gluten",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Non signalé vegan : œufs et beurre probables"
+          },
+          {
+            "name": "Pudding de graines de chia mangue & lait de coco",
+            "description": null,
+            "price": 4,
+            "status": "check",
+            "reason": "Sucrant non précisé (miel fréquent sur la carte)"
+          },
+          {
+            "name": "Pudding de graines de chia framboise et lait de coco",
+            "description": null,
+            "price": 4,
+            "status": "check",
+            "reason": "Sucrant non précisé (miel fréquent sur la carte)"
+          },
+          {
+            "name": "Pot de mangue en dés",
+            "description": null,
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cookie pépites de chocolat",
+            "description": null,
+            "price": 4,
+            "status": "no",
+            "reason": "Non signalé vegan : beurre et œufs probables"
+          },
+          {
+            "name": "Cookie triple chocolat",
+            "description": "en rupture de stock le 05/12/2026",
+            "price": 4,
+            "status": "no",
+            "reason": "Non signalé vegan : beurre et œufs probables"
+          },
+          {
+            "name": "Cookie macadamia chocolat blanc",
+            "description": null,
+            "price": 4,
+            "status": "no",
+            "reason": "Chocolat blanc (lait)"
+          },
+          {
+            "name": "Açaï bowl",
+            "description": "purée d'açaï et de fruits rouges, banane, granola, coco râpée",
+            "price": 9,
+            "status": "no",
+            "reason": "Banane, granola (avoine)"
+          },
+          {
+            "name": "Granola bowl",
+            "description": "fromage blanc au miel et au cassis, granola croustillant, chocolat noir, coco râpée",
+            "price": 7,
+            "status": "no",
+            "reason": "Fromage blanc, miel, granola"
+          },
+          {
+            "name": "Fromage blanc au miel",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Fromage blanc, miel"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats principaux possibles, tous deux à composer : bowl ou wrap avec riz ou quinoa, crudités, légumes (brocoli, patate douce, champignons, concombre, mangue) et pois chiches ou lentilles, sans sauce (citron, soja, mayonnaise ou cacahuète dans presque toutes ; demander la composition de la sauce tamarin). Éviter granola et tortilla chips en topping. Dessert : pot de mangue. Carte du brunch du week-end non lue.",
+  "researched": "2026-12-05"
+}

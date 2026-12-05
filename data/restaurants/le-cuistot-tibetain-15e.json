@@ -40,7 +40,7 @@
           { "name": "E3 - Soupe aux tomates et aux oeufs", "description": null, "price": 5.8, "status": "no", "reason": "Tomate et œufs" },
           { "name": "E4 - Poulet croustillant", "description": null, "price": 6.9, "status": "no", "reason": "Poulet" },
           { "name": "E5 - Ravioles au poulet grillé (5 pcs)", "description": null, "price": 6.5, "status": "no", "reason": "Poulet" },
-          { "name": "E6 - Nems poulet ou porc ou légumes (4 pcs)", "description": null, "price": 6.5, "status": "check", "reason": "Version légumes ; œuf dans la farce et sauce d'accompagnement à vérifier" },
+          { "name": "E6 - Nems poulet ou porc ou légumes (4 pcs)", "description": null, "price": 6.5, "status": "check", "reason": "À composer : légumes ; œuf dans la farce et sauce à vérifier" },
           { "name": "E7 - Beignets de crevettes (4 pcs)", "description": null, "price": 6.5, "status": "no", "reason": "Crevettes" },
           { "name": "E8 - Salade vermicelles maïs, soja aux légumes", "description": null, "price": 6.0, "status": "no", "reason": "Maïs et soja" },
           { "name": "E9 - Salade de champignons noirs", "description": null, "price": 6.5, "status": "check", "reason": "Assaisonnement souvent à la sauce soja : demander" },
@@ -92,20 +92,20 @@
         "items": [
           { "name": "V1 - Momos bœuf ravioles à la vapeur (8 pcs)", "description": null, "price": 12.8, "status": "no", "reason": "Bœuf" },
           { "name": "V2 - Momos porc ravioles à la vapeur (8 pcs)", "description": null, "price": 12.5, "status": "no", "reason": "Porc" },
-          { "name": "V3 - Momos légumes ravioles à la vapeur (8 pcs)", "description": null, "price": 12.1, "status": "adapt", "reason": "Prendre nature (soja exclu, pimentée souvent à la tomate) ; tofu dans la farce ?" },
+          { "name": "V3 - Momos légumes ravioles à la vapeur (8 pcs)", "description": null, "price": 12.1, "status": "check", "reason": "À composer : nature ; farce aux légumes à vérifier (tofu ?)" },
           { "name": "G1 - Momos bœuf grillés (15 pcs)", "description": null, "price": 17.8, "status": "no", "reason": "Bœuf" },
           { "name": "G2 - Momos porc grillés (15 pcs)", "description": null, "price": 17.5, "status": "no", "reason": "Porc" },
-          { "name": "G3 - Momos légumes grillés (15 pcs)", "description": null, "price": 17.1, "status": "adapt", "reason": "Prendre nature (soja exclu, pimentée souvent à la tomate) ; tofu dans la farce ?" },
+          { "name": "G3 - Momos légumes grillés (15 pcs)", "description": null, "price": 17.1, "status": "check", "reason": "À composer : nature ; farce aux légumes à vérifier (tofu ?)" },
           { "name": "M1 - Momos bœuf grillés (20 pcs)", "description": null, "price": 22.8, "status": "no", "reason": "Bœuf" },
           { "name": "M2 - Momos porc grillés (20 pcs)", "description": null, "price": 22.5, "status": "no", "reason": "Porc" },
-          { "name": "M3 - Momos légumes grillés (20 pcs)", "description": null, "price": 22.1, "status": "adapt", "reason": "Prendre nature (soja exclu, pimentée souvent à la tomate) ; tofu dans la farce ?" }
+          { "name": "M3 - Momos légumes grillés (20 pcs)", "description": null, "price": 22.1, "status": "check", "reason": "À composer : nature ; farce aux légumes à vérifier (tofu ?)" }
         ]
       },
       {
         "name": "Suppléments",
         "course": "accompagnement",
         "items": [
-          { "name": "SP1 - Bouillon de viande ou végétarien", "description": null, "price": 2.5, "status": "check", "reason": "Prendre le végétarien ; tomate ou sauce soja possibles" },
+          { "name": "SP1 - Bouillon de viande ou végétarien", "description": null, "price": 2.5, "status": "check", "reason": "À composer : végétarien ; tomate ou sauce soja possibles" },
           { "name": "SP3 - Riz nature", "description": null, "price": 2.0, "status": "ok", "reason": null },
           { "name": "SP4 - Nouilles nature (blé)", "description": null, "price": 2.0, "status": "check", "reason": "Nouilles de blé : demander si elles contiennent des œufs" },
           { "name": "SP5 - Oeuf dur", "description": null, "price": 1.5, "status": "no", "reason": "Œuf" }
@@ -113,6 +113,6 @@
       }
     ]
   },
-  "verdict": "3 plats principaux adaptables : les momos aux légumes (vapeur 8 pièces, grillés 15 ou 20 pièces), à prendre nature, sans sauce soja ni sauce pimentée, en demandant si la farce contient du tofu. Bouillon, nouilles et riz sautés végétariens à vérifier (sauce soja, œuf, tomate). HappyCow indique que les plats vegan sont signalés sur la carte papier.",
+  "verdict": "Aucun plat principal conforme ou adaptable. À vérifier : les momos aux légumes (vapeur 8 pièces, grillés 15 ou 20 pièces), à prendre nature (ni sauce soja ni sauce pimentée), en demandant si la farce contient du tofu ; bouillon, nouilles et riz sautés végétariens (sauce soja, œuf, tomate). HappyCow indique que les plats vegan sont signalés sur la carte papier.",
   "researched": "2026-12-04"
 }

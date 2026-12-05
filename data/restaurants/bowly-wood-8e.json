@@ -35,7 +35,7 @@
         "name": "Entrées",
         "course": "entrée",
         "items": [
-          { "name": "Frites Curry Sauce", "description": "Frites servies avec une sauce curry indienne", "price": 4.9, "status": "check", "reason": "Sauce curry non détaillée : demander les frites sans sauce" },
+          { "name": "Frites Curry Sauce", "description": "Frites servies avec une sauce curry indienne", "price": 4.9, "status": "check", "reason": "Sauce curry à vérifier (tomate, crème ?)" },
           { "name": "Samosa 2 pièces", "description": "Samosa végétarien, servis avec salade (indisponible le 04/12/2026)", "price": 4.9, "status": "check", "reason": "Végétarien : pâte (beurre ?) et salade (tomate, vinaigrette ?)" },
           { "name": "Rolls 2 pièces végétarien", "description": "Feuille croustillante maison (la description en ligne cite du poulet)", "price": 4.9, "status": "check", "reason": "Description incohérente (poulet) : composition à demander" },
           { "name": "Rolls 2 pièces poulet", "description": "Feuille croustillante maison, poulet épicé, herbes fraîches", "price": 4.9, "status": "no", "reason": "Poulet" },
@@ -51,7 +51,7 @@
         "course": "plat",
         "items": [
           { "name": "Butter masala", "description": "Sauce au beurre doux, cajou et amande", "price": 15.9, "status": "no", "reason": "Beurre, amande" },
-          { "name": "Curry madras spicy", "description": "Sauce du chef", "price": 15.9, "status": "check", "reason": "Sauce non détaillée (tomate, crème ?) et protéine au choix à demander" },
+          { "name": "Curry madras spicy", "description": "Sauce du chef", "price": 15.9, "status": "check", "reason": "À composer : sauce madras (tomate, crème ?) et protéine à vérifier" },
           { "name": "Bombay-vindaloo", "description": "Sauce base oignon, tomates et pommes de terre", "price": 15.9, "status": "no", "reason": "Tomates" },
           { "name": "Goa coco", "description": "Sauce korma, cajou et amande", "price": 15.9, "status": "no", "reason": "Amande ; korma souvent à la crème" },
           { "name": "Tikka masalaa", "description": "Sauce tomate, oignons, poivrons et coriandre", "price": 15.9, "status": "no", "reason": "Tomate, poivrons" }
@@ -62,7 +62,7 @@
         "course": "plat",
         "items": [
           { "name": "Butter masala", "description": "Sauce au beurre doux, cajou et amande", "price": 19.9, "status": "no", "reason": "Beurre, amande" },
-          { "name": "Curry madras spicy", "description": "Sauce du chef", "price": 19.9, "status": "check", "reason": "Sauce non détaillée (tomate, crème ?) et protéine au choix à demander" },
+          { "name": "Curry madras spicy", "description": "Sauce du chef", "price": 19.9, "status": "check", "reason": "À composer : sauce madras (tomate, crème ?) et protéine à vérifier" },
           { "name": "Bombay-vindaloo", "description": "Sauce base oignon, tomates et pommes de terre", "price": 19.9, "status": "no", "reason": "Tomates" },
           { "name": "Goa coco", "description": "Sauce korma, cajou et amande", "price": 19.9, "status": "no", "reason": "Amande ; korma souvent à la crème" },
           { "name": "Tikka masalaa", "description": "Sauce tomate, oignons, poivrons et coriandre", "price": 19.9, "status": "no", "reason": "Tomate, poivrons" }

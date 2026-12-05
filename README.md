@@ -11,12 +11,13 @@ Chaque carte de restaurant est lue plat par plat et chaque plat reçoit un statu
 |---|---|
 | Conforme | Rien d'exclu sur la carte, et la recette habituelle n'en contient pas. |
 | À vérifier | Rien d'exclu affiché, mais un élément en cache souvent (vinaigrette, sauce, dessert, lait végétal). |
-| Adaptable | Conforme en retirant un élément (garniture, topping, sauce à part). |
-| Non conforme | Un aliment exclu fait partie du plat. |
+| Adaptable | Conforme en retirant un seul petit élément accessoire (garniture ou décoration posée dessus, condiment servi à part). Jamais la base, la sauce, la protéine ni un ingrédient du nom. |
+| Non conforme | Un aliment exclu fait partie du plat, ou il faudrait retirer plus d'un élément ou un élément important. |
 
 Un restaurant entre dans la liste dès qu'il a un plat principal conforme ou adaptable.
-Périmètre : tous les restaurants vegan et végétariens recensés, plus une sélection de restaurants
-classiques bien notés qui ont plusieurs plats possibles.
+Périmètre : tous les restaurants vegan et végétariens recensés, les restaurants de poké, plus une sélection
+de restaurants classiques bien notés qui ont plusieurs plats possibles. Un bowl à composer compte comme
+conforme si l'on peut le composer uniquement avec des éléments conformes.
 
 JT et ER peuvent noter chaque restaurant (étoiles, statut, indications). Les avis sont publics ;
 l'écriture demande le code personnel de chacun.

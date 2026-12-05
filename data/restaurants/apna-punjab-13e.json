@@ -60,8 +60,8 @@
             "name": "Pakora 6 pièces",
             "description": "Beignets aux légumes ou fromage : aloo-palak (pomme de terre, épinards), gobhi (chou-fleur) ou paneer",
             "price": 5,
-            "status": "adapt",
-            "reason": "Choisir aloo-palak ou gobhi, pas paneer ; chutneys à vérifier"
+            "status": "check",
+            "reason": "À composer : aloo-palak ou gobhi ; chutneys à vérifier"
           },
           {
             "name": "Bread Pakora 2 pièces",
@@ -102,8 +102,8 @@
             "name": "Aloo Tikki",
             "description": "Galette de pomme de terre maison, yaourt, chutneys ; 5 € avec pois chiches",
             "price": 3.5,
-            "status": "adapt",
-            "reason": "Sans yaourt ; chutneys à vérifier"
+            "status": "no",
+            "reason": "Yaourt"
           }
         ]
       },
@@ -115,15 +115,15 @@
             "name": "Veggie Burger",
             "description": "Galette de légumes, laitue, oignons rouges, fromage, sauces ; 10 € en menu",
             "price": 8,
-            "status": "adapt",
-            "reason": "Sans fromage ni sauces ; galette et pain à vérifier (lait ?)"
+            "status": "no",
+            "reason": "Fromage et sauces"
           },
           {
             "name": "Burger Beyond Meat",
             "description": "Galette végétale, laitue, oignons rouges, cheddar, sauces ; 10 € en menu",
             "price": 8,
-            "status": "adapt",
-            "reason": "Sans cheddar ni sauces ; galette Beyond et pain à vérifier"
+            "status": "no",
+            "reason": "Cheddar et sauces"
           },
           {
             "name": "Wrap Paneer",
@@ -149,8 +149,8 @@
             "name": "Majha Thali",
             "description": "2 plats du jour, 1 yaourt, 1 accompagnement",
             "price": 12,
-            "status": "check",
-            "reason": "Selon les plats du jour ; sans yaourt, riz plutôt que naan"
+            "status": "no",
+            "reason": "Yaourt inclus ; plats du jour souvent tomate, paneer ou ghee"
           },
           {
             "name": "Malwa Thali",
@@ -371,7 +371,7 @@
             "description": "Pain à la farine de blé complète",
             "price": 2,
             "status": "check",
-            "reason": "Souvent badigeonné de ghee, demander sans"
+            "reason": "Souvent badigeonné de ghee, à vérifier"
           }
         ]
       },
@@ -549,6 +549,6 @@
       }
     ]
   },
-  "verdict": "Aucun curry conforme sûr : la plupart sont au paneer, au yaourt, à la tomate ou au ghee. Deux burgers sont adaptables (sans fromage ni sauces, pain et galette à vérifier). À demander : aloo gobi, aloo mattar, mix veg ou mattar mushroom sans tomate, sans ghee ni crème, avec riz ou chapatti sans ghee. Carte lue sur le PDF officiel de juillet 2024 (lien Linktree du restaurant) : elle a pu changer.",
+  "verdict": "Aucun plat principal conforme ou adaptable : curries au paneer, au yaourt, à la tomate ou au ghee, burgers au fromage et aux sauces, thalis avec yaourt. À vérifier : aloo gobi, aloo mattar, mix veg ou mattar mushroom (tomate, ghee ou crème fréquents), avec riz. Carte lue sur le PDF officiel de juillet 2024 (lien Linktree du restaurant) : elle a pu changer.",
   "researched": "2026-12-04"
 }

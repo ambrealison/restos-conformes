@@ -38,7 +38,7 @@
           { "name": "Rice Table", "description": "Gaufre de Patate Douce / Black Panther / Curry du Dragon / Taboulé de Riz / Mango Masala / Chotpoti / Dhal d'Épinards / Houmous de Betterave", "price": 29, "status": "no", "reason": "Assortiment imposé : tomate, avocat, soja, aubergine, ananas" },
           { "name": "Full Table", "description": "Rice Table + le dessert de votre choix", "price": 33, "status": "no", "reason": "Assortiment imposé : tomate, avocat, soja, aubergine, ananas" },
           { "name": "Menu Midi Entrée-Plat", "description": "Taboulé de Riz ou Chotpoti ; Curry du Dragon ou Gaufre de Patate Douce ou Dhal d'Épinards (en semaine)", "price": 21, "status": "no", "reason": "Les deux entrées contiennent de la tomate" },
-          { "name": "Menu Midi Plat-Dessert", "description": "Curry du Dragon ou Gaufre de Patate Douce ou Dhal d'Épinards ; Riz Riz au Lait ou Banana Bread (autre dessert +3 €)", "price": 21, "status": "adapt", "reason": "Dhal sans citron vert + Mango Sticky Rice (+3 €)" },
+          { "name": "Menu Midi Plat-Dessert", "description": "Curry du Dragon ou Gaufre de Patate Douce ou Dhal d'Épinards ; Riz Riz au Lait ou Banana Bread (autre dessert +3 €)", "price": 21, "status": "check", "reason": "À composer : dhal sans citron vert, mango sticky rice ; épices à vérifier" },
           { "name": "Menu Midi Entrée-Plat-Dessert", "description": "Taboulé de Riz ou Chotpoti ; Curry du Dragon ou Gaufre de Patate Douce ou Dhal d'Épinards ; Riz Riz au Lait ou Banana Bread", "price": 25, "status": "no", "reason": "Les deux entrées contiennent de la tomate" }
         ]
       },
@@ -74,9 +74,9 @@
         "items": [
           { "name": "Aubergine au Four (plat)", "description": "marinade sésame-cacahuètes, aubergine braisée, riz soufflé, piment doux, tahini, ail & citron, coriandre ; servi façon moussaka", "price": 17, "status": "no", "reason": "Aubergine, cacahuètes, citron" },
           { "name": "Curry du Dragon", "description": "curry légèrement relevé de courgettes & aubergines, lait de coco, riz jasmin parfumé, noix de cajou torréfiées", "price": 16.5, "status": "no", "reason": "Aubergines dans le curry" },
-          { "name": "Gaufre de Patate Douce", "description": "patate douce, lait de coco & curcuma sur lit de roquette & feuilles de chêne, guacamole frais, graines de grenade, vinaigrette maison", "price": 16.5, "status": "adapt", "reason": "Sans guacamole ; vinaigrette maison à part (citron, moutarde ?)" },
+          { "name": "Gaufre de Patate Douce", "description": "patate douce, lait de coco & curcuma sur lit de roquette & feuilles de chêne, guacamole frais, graines de grenade, vinaigrette maison", "price": 16.5, "status": "no", "reason": "Guacamole (avocat) ; vinaigrette maison (citron ?)" },
           { "name": "Black Panther", "description": "buddha bol tiède d'edamame, tofu 5 parfums, carottes grillées à la marocaine, tranche d'avocat, riz noir interdit, sauce sésame-soja gingembre", "price": 18, "status": "no", "reason": "Edamame, tofu, sauce soja, avocat" },
-          { "name": "Dhal d'Epinards", "description": "ragoût de lentilles corail aux 9 épices, épinards, sésame, ail & oignon, servi avec un duo de riz yin + yang & une tranche de citron vert", "price": 17, "status": "adapt", "reason": "Sans la tranche de citron vert ; demander si moutarde dans les 9 épices" },
+          { "name": "Dhal d'Epinards", "description": "ragoût de lentilles corail aux 9 épices, épinards, sésame, ail & oignon, servi avec un duo de riz yin + yang & une tranche de citron vert", "price": 17, "status": "check", "reason": "Sans la tranche de citron vert ; 9 épices à vérifier (moutarde ?)" },
           { "name": "Mango Masala", "description": "curry jaune & doux de mangues, courgettes & ananas avec tomates, poivrons rouges, ail & oignon, sur lit de riz jasmin parfumé", "price": 17, "status": "no", "reason": "Ananas, tomates, poivrons" }
         ]
       },
@@ -95,6 +95,6 @@
       }
     ]
   },
-  "verdict": "2 plats principaux adaptables : Dhal d'épinards sans citron vert (demander les 9 épices) et Gaufre de patate douce sans guacamole, vinaigrette à part. Dessert conforme : Mango Sticky Rice.",
+  "verdict": "Aucun plat principal conforme ni adaptable tel quel. À vérifier : Dhal d'épinards sans la tranche de citron vert (demander si les 9 épices contiennent de la moutarde), seul ou en menu midi avec le Mango Sticky Rice (+3 €). La gaufre de patate douce est servie avec du guacamole. Dessert conforme : Mango Sticky Rice.",
   "researched": "2026-12-04"
 }

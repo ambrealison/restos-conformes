@@ -61,7 +61,7 @@
           { "name": "Cheesecakes", "description": "Sans gluten", "price": 5.5, "status": "check", "reason": "Base souvent cajou et citron" },
           { "name": "Cinnamon rolls", "description": null, "price": 5, "status": "check", "reason": "Lait végétal non précisé (soja, avoine ?)" },
           { "name": "Granola Bowl", "description": "Yaourt coco, granola maison, fruits frais, graines de chanvre, cacao nibs", "price": 8.5, "status": "no", "reason": "Granola (avoine, fruits à coque habituels)" },
-          { "name": "Açaï Bowl", "description": "Pulpe d'açaï, granola maison, fruits frais, graines de chanvre, cacao nibs", "price": 10.5, "status": "check", "reason": "Sans granola ; base açaï souvent mixée avec de la banane" }
+          { "name": "Açaï Bowl", "description": "Pulpe d'açaï, granola maison, fruits frais, graines de chanvre, cacao nibs", "price": 10.5, "status": "no", "reason": "Granola maison (avoine) ; base açaï souvent à la banane" }
         ]
       }
     ]

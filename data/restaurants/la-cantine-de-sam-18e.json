@@ -59,15 +59,15 @@
             "name": "Tonic",
             "description": "Houmous, patates douces, salade, tomate et oignons rouges, riz, raisin et noix de cajou - sans gluten et vegan",
             "price": 15,
-            "status": "adapt",
-            "reason": "Sans houmous (citron) ni tomate ; assaisonnement à vérifier"
+            "status": "no",
+            "reason": "Houmous (citron) et tomate"
           },
           {
             "name": "Vitality",
             "description": "Caviar d'aubergine, choux et carottes, falafels, salades de jeunes pouces, patates et romarin - sans gluten et vegan",
             "price": 15,
-            "status": "adapt",
-            "reason": "Sans caviar d'aubergine ; falafels et chou-carotte : citron possible"
+            "status": "no",
+            "reason": "Caviar d'aubergine"
           },
           {
             "name": "Energy",
@@ -80,8 +80,8 @@
             "name": "Healthy",
             "description": "Caviar d'aubergine, pâtes vapeurs aux fines herbes, courges rôties et légumes grillés - végan",
             "price": 15,
-            "status": "adapt",
-            "reason": "Sans caviar d'aubergine ; légumes grillés (poivron, aubergine ?) à vérifier"
+            "status": "no",
+            "reason": "Caviar d'aubergine ; légumes grillés (poivron ?)"
           },
           {
             "name": "Dynamic",
@@ -94,8 +94,8 @@
             "name": "Quinoa",
             "description": "Quinoa, cranberries & feta, salade, guacamole, banane plantain, choux et carotte",
             "price": 15,
-            "status": "adapt",
-            "reason": "Sans feta, guacamole (avocat) ni banane plantain"
+            "status": "no",
+            "reason": "Feta, guacamole (avocat) et banane plantain"
           }
         ]
       },
@@ -114,8 +114,8 @@
             "name": "Légumes entiers rôtis",
             "description": "Choux fleur rôti accompagné de labneh Zaartar , grenade et légumes grillés.",
             "price": 10,
-            "status": "adapt",
-            "reason": "Sans labneh (laitage) ; légumes grillés (poivron, aubergine ?) à vérifier"
+            "status": "no",
+            "reason": "Labneh (laitage) ; légumes grillés (poivron ?)"
           },
           {
             "name": "Involtini d'aubergines",
@@ -162,8 +162,8 @@
             "name": "Falafels",
             "description": "Pain pita, falafels, salade, légumes rôtis, pickles, piment maison et tahiné - vegan",
             "price": 12.5,
-            "status": "adapt",
-            "reason": "Sans tahiné (citron fréquent) ; légumes rôtis et piment à vérifier"
+            "status": "check",
+            "reason": "Sauce tahiné (citron ?), légumes rôtis et piment maison à vérifier"
           },
           {
             "name": "Haïfa",
@@ -183,8 +183,8 @@
             "name": "Vegan",
             "description": "Pain pita, salade, légumes rôtis, patates aux romarins, piment maison et crème d'ail",
             "price": 12.5,
-            "status": "adapt",
-            "reason": "Sans crème d'ail (toum : citron) ; légumes rôtis et piment à vérifier"
+            "status": "no",
+            "reason": "Crème d'ail (toum : citron) ; légumes rôtis et piment à vérifier"
           }
         ]
       },
@@ -196,8 +196,8 @@
             "name": "Vegan burger",
             "description": "Pain aux céréales, guacamole, crème d'ail, salade, steack vegan, pickles et yellow mustard",
             "price": 18,
-            "status": "adapt",
-            "reason": "Sans guacamole, moutarde ni crème d'ail ; steak et pain aux céréales à vérifier"
+            "status": "no",
+            "reason": "Guacamole, crème d'ail (citron) et moutarde"
           },
           {
             "name": "Halloumi burger",
@@ -431,22 +431,22 @@
             "name": "x2 Falafel (Sandwich)",
             "description": "Pain pita, falafels, salade, légumes rôtis, pickles, piment maison et tahiné - vegan",
             "price": 21.5,
-            "status": "adapt",
-            "reason": "Sans tahiné (citron fréquent) ; légumes rôtis et piment à vérifier"
+            "status": "check",
+            "reason": "Sauce tahiné (citron ?), légumes rôtis et piment maison à vérifier"
           },
           {
             "name": "x2 Vegan Burger",
             "description": "Pain aux céréales, guacamole, crème d'ail, salade, steack vegan, pickles et yellow mustard",
             "price": 33,
-            "status": "adapt",
-            "reason": "Sans guacamole, moutarde ni crème d'ail ; steak et pain à vérifier"
+            "status": "no",
+            "reason": "Guacamole, crème d'ail (citron) et moutarde"
           },
           {
             "name": "x2 Tonic (Bowl)",
             "description": "Houmous, patates douces, salade, tomate et oignons rouges, riz, raisin et noix de cajou - sans gluten et vegan",
             "price": 28,
-            "status": "adapt",
-            "reason": "Sans houmous (citron) ni tomate"
+            "status": "no",
+            "reason": "Houmous (citron) et tomate"
           },
           {
             "name": "x2 Halloumi (Spécialité)",
@@ -459,6 +459,6 @@
       }
     ]
   },
-  "verdict": "8 plats possibles en adaptant, aucun sans demande : bowls Tonic, Vitality, Healthy et Quinoa, chou-fleur rôti sans labneh, sandwichs Falafels et Vegan, Vegan burger. Retirer houmous, caviar d'aubergine, tomate, guacamole, moutarde et sauces (tahiné et crème d'ail souvent au citron) ; demander la composition du steak vegan, des légumes grillés et du piment maison. Carte lue sur Deliveroo.",
+  "verdict": "Aucun plat principal conforme ni adaptable. À vérifier : le sandwich Falafels (sauce tahiné souvent au citron, légumes rôtis, piment maison), aussi en offre de groupe, et la soupe de saison. Les autres bowls, sandwichs et le burger reposent sur houmous, caviar d'aubergine, tomate, guacamole ou crème d'ail au citron. En accompagnement : riz, patates, patates douces, courge rôtie, pâtes vapeur et pain pita conformes. Carte lue sur Deliveroo.",
   "researched": "2026-12-04"
 }

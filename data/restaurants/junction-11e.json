@@ -1,0 +1,42 @@
+{
+  "id": "junction-11e",
+  "name": "Junction",
+  "type": "vegetarien",
+  "cuisine": [
+    "Brunch"
+  ],
+  "address": "101 rue de Charonne, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": 48.854546,
+  "lng": 2.3842376,
+  "summary": "Coffee shop végétarien de quartier (selon Spinach) (ancien Grounded) près de Charonne : carte courte qui change, scones sucrés et salés, toasts, granola et pâtisseries maison, dont certaines vegan.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 113,
+      "url": "https://www.google.com/maps/search/Junction+101+Rue+de+Charonne+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Junction+101+Rue+de+Charonne+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://instagram.com/junctiiiiioncafe",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": null,
+  "verdict": "Carte introuvable en ligne (Instagram seulement). Offre salée légère (toasts, scones salés) et lait d'avoine courant : à vérifier sur place, peu de chances d'un vrai plat principal.",
+  "researched": "2026-12-04"
+}

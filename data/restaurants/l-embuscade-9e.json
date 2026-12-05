@@ -36,8 +36,8 @@
         "course": "entrée",
         "items": [
           { "name": "Acras de tofu et maïs, sauce « Embuscade »", "description": null, "price": 5, "status": "no", "reason": "Tofu (soja), maïs" },
-          { "name": "Petite salade de haricot niébé, menthe et plantain", "description": null, "price": 5, "status": "adapt", "reason": "Sans plantain (banane) ; assaisonnement à vérifier (citron ?)" },
-          { "name": "Bhaji de chou-fleur et oignon rouge, sauce BBQ épicée", "description": null, "price": 5, "status": "adapt", "reason": "Sauce BBQ à part (tomate probable)" }
+          { "name": "Petite salade de haricot niébé, menthe et plantain", "description": null, "price": 5, "status": "no", "reason": "Plantain (banane)" },
+          { "name": "Bhaji de chou-fleur et oignon rouge, sauce BBQ épicée", "description": null, "price": 5, "status": "no", "reason": "Sauce BBQ (tomate probable)" }
         ]
       },
       {
@@ -47,14 +47,14 @@
           { "name": "Libre, Attiéké", "description": "couscous de manioc, sauce yassa aux oignons et carottes, haricots niébé, coleslaw rouge et acras", "price": 10, "status": "no", "reason": "Sauce yassa (citron, moutarde) ; acras au tofu et maïs" },
           { "name": "Chérie, riz cassé au curcuma", "description": "portobello grillé laqué, sauce arachide, salade de carottes marinées et aloko", "price": 10, "status": "no", "reason": "Sauce arachide, aloko (banane plantain)" },
           { "name": "Chilli Avocado", "description": "haricots rouges mijotés au gingembre et tomate, riz cassé, pickles de concombre, aloko et avocat", "price": 10, "status": "no", "reason": "Tomate dans le mijoté, avocat, aloko" },
-          { "name": "Protein Pop Salad", "description": "patate douce, lentilles vertes, haricots rouges, tofu ferme, céleri, chou rouge, micropousses, graines de tournesol grillées, vinaigrette à l'arachide", "price": 10, "status": "adapt", "reason": "Sans tofu (soja) ni vinaigrette à l'arachide" }
+          { "name": "Protein Pop Salad", "description": "patate douce, lentilles vertes, haricots rouges, tofu ferme, céleri, chou rouge, micropousses, graines de tournesol grillées, vinaigrette à l'arachide", "price": 10, "status": "no", "reason": "Tofu (soja) et vinaigrette à l'arachide" }
         ]
       },
       {
         "name": "Burgers",
         "course": "plat",
         "items": [
-          { "name": "Sosoté", "description": "bun grillé, pleurote mariné, pané et frit, coleslaw, laitue, tomates, pickles d'oignon rouge, mayo spicy", "price": 10, "status": "adapt", "reason": "Sans tomate ; mayo, coleslaw et marinade à vérifier (moutarde, soja)" },
+          { "name": "Sosoté", "description": "bun grillé, pleurote mariné, pané et frit, coleslaw, laitue, tomates, pickles d'oignon rouge, mayo spicy", "price": 10, "status": "check", "reason": "Sans la tomate ; mayo, coleslaw et marinade à vérifier (moutarde, soja ?)" },
           { "name": "Malembe Smash", "description": "bun grillé, steak végétal smashed, sauce arachide, tomate, laitue, oignons rouges, aloko", "price": 10, "status": "no", "reason": "Sauce arachide, tomate, aloko (banane plantain)" },
           { "name": "Tumba Smash", "description": "bun grillé, steak végétal smashed, tomate, laitue, cornichons, oignons caramélisés, moutarde de Dijon, bacon végétal, sauce BBQ jerk maison", "price": 10, "status": "no", "reason": "Moutarde de Dijon, tomate, sauce BBQ ; steak et bacon (soja ?)" }
         ]
@@ -71,6 +71,6 @@
       }
     ]
   },
-  "verdict": "2 plats principaux adaptables : Protein Pop Salad sans tofu ni vinaigrette à l'arachide, burger Sosoté sans tomate (mayo et marinade à vérifier). Paprika potatoes conformes. Carte lue sur Deliveroo (« L'embuscade Café », même adresse) ; la carte sur place peut différer.",
+  "verdict": "Aucun plat principal conforme ni adaptable. À vérifier : le burger Sosoté sans la tomate (mayo spicy, coleslaw et marinade : moutarde, soja ?). Paprika potatoes conformes. Carte lue sur Deliveroo (« L'embuscade Café », même adresse) ; la carte sur place peut différer.",
   "researched": "2026-12-04"
 }

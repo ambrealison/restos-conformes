@@ -309,8 +309,8 @@
             "name": "Vermicelles de riz aux nêms - Bo Bun",
             "description": null,
             "price": 10,
-            "status": "adapt",
-            "reason": "Sans cacahuètes ni sauce au citron vert ; nems à vérifier"
+            "status": "no",
+            "reason": "Cacahuètes et sauce au citron vert"
           },
           {
             "name": "Pâtes de riz sautées thaïlandaise",
@@ -406,7 +406,7 @@
             "description": null,
             "price": 6,
             "status": "check",
-            "reason": "Simili non précisé ; sauce soja à part"
+            "reason": "Sans la sauce soja ; « saumon » végétal à vérifier"
           },
           {
             "name": "California roll",
@@ -474,15 +474,15 @@
             "name": "Beignet (banane, pomme ou ananas)",
             "description": null,
             "price": 4.5,
-            "status": "adapt",
-            "reason": "Choisir pomme ; pâte à beignet à vérifier (œuf ?)"
+            "status": "check",
+            "reason": "À composer : pomme ; pâte à beignet à vérifier (œuf ?)"
           },
           {
             "name": "Beignet (banane, pomme ou ananas) caramélisé",
             "description": null,
             "price": 7.5,
-            "status": "adapt",
-            "reason": "Choisir pomme ; pâte à beignet à vérifier (œuf ?)"
+            "status": "check",
+            "reason": "À composer : pomme ; pâte à beignet et caramel à vérifier (œuf, beurre ?)"
           },
           {
             "name": "Boulettes de riz gluant",
@@ -544,6 +544,6 @@
       }
     ]
   },
-  "verdict": "1 plat principal adaptable (bo bun sans cacahuètes ni sauce au citron vert) ; les plats au simili-poulet ou simili-bœuf sont à vérifier (soja dans les simili et la sauce soja). Tofu dans beaucoup d'autres plats. Carte du site ancienne (avis de fermeture daté de 2021) : prix à confirmer.",
+  "verdict": "Aucun plat principal conforme ni adaptable : le bo bun a cacahuètes et sauce au citron vert, tofu dans beaucoup de plats ; les plats au simili-poulet ou simili-bœuf sont à vérifier (soja dans les simili et la sauce soja). Carte du site ancienne (avis de fermeture daté de 2021) : prix à confirmer.",
   "researched": "2026-12-04"
 }

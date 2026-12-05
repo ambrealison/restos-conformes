@@ -1,0 +1,332 @@
+{
+  "id": "loomi-levallois",
+  "name": "LOOMI",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise"
+  ],
+  "address": "34 rue Carnot, 92300 Levallois-Perret",
+  "postcode": "92300",
+  "city": "Levallois-Perret",
+  "lat": 48.8908372,
+  "lng": 2.2876051,
+  "summary": "Restaurant libanais moderne, cuisine maison préparée minute : mezze, shawarmas, plats du jour et formule midi. Le site annonce des options végétaliennes, et le trio de la formule existe en version vegan.",
+  "tags": [
+    "réservation",
+    "à emporter",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 2453,
+      "url": "https://www.google.com/maps/place/LOOMI/@48.8908372,2.2876051,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66f845ae86161:0x17c839a719860bfd!8m2!3d48.8908372!4d2.2876051",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "TheFork",
+      "score": 9.7,
+      "scale": 10,
+      "count": 149,
+      "url": "https://www.thefork.fr/restaurant/loomi-gastronomie-libanaise-r835439",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://loomi-paris.fr/",
+    "menu": "https://loomi-paris.fr/fr/menu/menu-a-la-carte",
+    "google_maps": "https://www.google.com/maps/place/LOOMI/@48.8908372,2.2876051,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66f845ae86161:0x17c839a719860bfd!8m2!3d48.8908372!4d2.2876051",
+    "thefork": "https://www.thefork.fr/restaurant/loomi-gastronomie-libanaise-r835439",
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://www.thefork.fr/restaurant/loomi-gastronomie-libanaise-r835439"
+  },
+  "hours": "Lun-mer 11h45-14h15 et 19h-21h30, jeu-ven 11h45-14h15 et 19h-22h, sam 12h-14h15 et 19h-22h, fermé le dimanche (Google)",
+  "menu": {
+    "source": "https://loomi-paris.fr/fr/menu/menu-a-la-carte",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Choux Fleurs Rôtis",
+            "description": "Choux-fleurs rôtis, tzatziki, oignons rouges pickles, chips de pita zaatar (végétarien)",
+            "price": 12,
+            "status": "no",
+            "reason": "Tzatziki (yaourt), sauce du plat"
+          },
+          {
+            "name": "Halloumi Sticks Dorés",
+            "description": "Bâtonnets de halloumi dorés, salade orientale à la menthe, pesto aux herbes",
+            "price": 12,
+            "status": "no",
+            "reason": "Halloumi"
+          },
+          {
+            "name": "Falafels Croustillants",
+            "description": "Falafels croustillants, tahina, salade d'herbes croquante et grenade (végétarien)",
+            "price": 12,
+            "status": "check",
+            "reason": "Tahina (citron ?) et assaisonnement de la salade d'herbes à vérifier"
+          },
+          {
+            "name": "Gambas Croustillants",
+            "description": "Caviar d'Aubergines Paprika Fumé, Amandes Torréfiées et Grenades",
+            "price": 12,
+            "status": "no",
+            "reason": "Gambas, aubergine, amande"
+          },
+          {
+            "name": "Tartare de Thon",
+            "description": "Tartare de Thon Rouge, Kiwi Jaune, Menthe Fraîche, Grenade, Zaatar",
+            "price": 12,
+            "status": "no",
+            "reason": "Thon, kiwi"
+          }
+        ]
+      },
+      {
+        "name": "Les Grands Classiques",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Tzatziki Maison",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Chanklich",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Batatas Sautées",
+            "description": null,
+            "price": 12,
+            "status": "check",
+            "reason": "Batata harra souvent arrosée de citron"
+          },
+          {
+            "name": "Cigares Signatures",
+            "description": null,
+            "price": 12,
+            "status": "check",
+            "reason": "Farce non précisée (souvent fromage ou viande)"
+          },
+          {
+            "name": "Caviar d'Aubergines",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Houmous",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Citron dans la recette"
+          },
+          {
+            "name": "Tabboulé Téffeh Signature",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Taboulé : citron dans la recette"
+          },
+          {
+            "name": "Lentilles Moujaddara",
+            "description": null,
+            "price": 12,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Velouté de Saison",
+            "description": null,
+            "price": 12,
+            "status": "check",
+            "reason": "Recette non précisée (crème ou beurre possibles)"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Assiette Végétarienne",
+            "description": "Assiette végétarienne de 8 hors-d'œuvre minutes, froids et chauds (végétarien)",
+            "price": 25,
+            "status": "check",
+            "reason": "Composition non précisée ; houmous, taboulé, moutabal souvent inclus"
+          },
+          {
+            "name": "Shawarma de Poulet",
+            "description": "Shawarma de poulet servi avec houmous, fattoush et moutabbal",
+            "price": 25,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Shawarma de Viande",
+            "description": "Shawarma de viande, servi avec houmous, fattoush et batatas sautées",
+            "price": 25,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Shawarma de Lieu",
+            "description": "Servi avec Chimichuri, Aubergine Confite, Tomate et Sauce Tahina",
+            "price": 25,
+            "status": "no",
+            "reason": "Poisson, aubergine, tomate"
+          },
+          {
+            "name": "Boulettes de Kefta Angus",
+            "description": "Boulettes de Boeuf Angus Grillées, Tzatziki, Salade du jour, Batata Croustillantes",
+            "price": 25,
+            "status": "no",
+            "reason": "Bœuf"
+          }
+        ]
+      },
+      {
+        "name": "Les Plats du Jour",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Kefta & Batata",
+            "description": "Boulettes de Viande Angus, Pommes de terre à la Tomate et Riz à la Vermicelle",
+            "price": 25,
+            "status": "no",
+            "reason": "Bœuf, tomate"
+          },
+          {
+            "name": "Kébbé Bil Furn",
+            "description": "Tourte de Boeuf Angus Lentement Rôtie au Four, Accompagné de ses Garnitures de Saison",
+            "price": 25,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Poulet Grillé Basse T°",
+            "description": "Suprême De Poulet Grillé, Cuisson Basse Température Accompagné de ses Garnitures de Saison",
+            "price": 25,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Siyadieh (Vendredi)",
+            "description": "Lieu Nacré, Crevette Croustillante, Riz Caramélisé au Fumet de Poisson",
+            "price": 25,
+            "status": "no",
+            "reason": "Poisson, crevette"
+          }
+        ]
+      },
+      {
+        "name": "Formule midi « Beyrouth à table »",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Entrée + plat",
+            "description": "Entrée : assortiment minute d'hors-d'œuvre chauds et froids, ou velouté ; plat : trio signature (shawarma poulet, halloumi, falafels) en option végétarienne ou vegan, ou plat du jour",
+            "price": 25,
+            "status": "check",
+            "reason": "Trio en option vegan : accompagnements du jour et hors-d'œuvre à vérifier"
+          },
+          {
+            "name": "Entrée + dessert",
+            "description": null,
+            "price": 25,
+            "status": "no",
+            "reason": "Desserts : yaourt grec ou mouhallabia (lait)"
+          },
+          {
+            "name": "Entrée + plat + dessert",
+            "description": null,
+            "price": 30,
+            "status": "no",
+            "reason": "Desserts : yaourt grec ou mouhallabia (lait)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Baklawa Maison",
+            "description": "Baklawa maison à la noix de cajou",
+            "price": 12,
+            "status": "no",
+            "reason": "Beurre ou ghee (recette classique)"
+          },
+          {
+            "name": "Nid de Cheveux d'Ange",
+            "description": "Nid de cheveux d'ange géant, crème à la fleur d'oranger, éclats de pistaches",
+            "price": 12,
+            "status": "no",
+            "reason": "Crème, pistache"
+          },
+          {
+            "name": "Yaourt Grec Halva",
+            "description": "Halva, yaourt grec à la fleur d'oranger, éclats de pistaches",
+            "price": 12,
+            "status": "no",
+            "reason": "Yaourt, pistache"
+          },
+          {
+            "name": "Café Gourmand",
+            "description": "Café ou Thé, une Mini Mouhallabia, un Baklawa",
+            "price": 12,
+            "status": "no",
+            "reason": "Mouhallabia (lait), baklawa"
+          },
+          {
+            "name": "Assortiment",
+            "description": "Nid de Cheveux d'Ange, une Mini Mouhallabia, un Baklawa",
+            "price": 12,
+            "status": "no",
+            "reason": "Crème, lait, pistache"
+          },
+          {
+            "name": "Guanaja & Kadaif",
+            "description": "Chocolat Guanaja 70% , Kadaif Croustillants, Épines-Vinettes, Fleur d'Oranger",
+            "price": 12,
+            "status": "check",
+            "reason": "Kadaif souvent au beurre ; fleur d'oranger"
+          }
+        ]
+      },
+      {
+        "name": "Menu enfants",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Tenders de Poulet",
+            "description": "Tenders de Poulet Croustillants, Pommes de Terre Croustillantes, Salade, Cigare au Nutella, Boisson",
+            "price": 14,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Pas de plat principal vegan affiché. Repas de mezze possible : moujaddara conforme ; falafels (tahina, salade d'herbes) et batatas (citron) à vérifier. Chou-fleur rôti exclu (tzatziki). Le midi, le trio de la formule existe en version vegan : demander le détail sans citron.",
+  "researched": "2026-12-04"
+}

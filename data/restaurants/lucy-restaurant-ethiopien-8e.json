@@ -1,0 +1,255 @@
+{
+  "id": "lucy-restaurant-ethiopien-8e",
+  "name": "Lucy Restaurant Éthiopien",
+  "type": "classique",
+  "cuisine": [
+    "Éthiopienne"
+  ],
+  "address": "49 rue de Laborde, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant éthiopien près de Saint-Lazare : plats servis sur injera, surtout à base de bœuf et d'agneau, avec une série de plats végétariens (lentilles, pois chiches, pois cassés, épinards, haricots verts).",
+  "tags": [],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 131,
+      "url": "https://www.google.com/maps/search/Lucy+restaurant+49+rue+de+Laborde+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://lucy-restaurant-ethiopien-paris.fr",
+    "menu": "https://lucy-restaurant-ethiopien-paris.fr/#menu",
+    "google_maps": "https://www.google.com/maps/search/Lucy+restaurant+49+rue+de+Laborde+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "12h-15h et 18h-23h (jours non précisés sur le site)",
+  "menu": {
+    "source": "https://lucy-restaurant-ethiopien-paris.fr",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Carte : samoussas et entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Samoussa Yetsom",
+            "description": "Samoussa aux légumes",
+            "price": 7,
+            "status": "check",
+            "reason": "Pâte et farce non détaillées (beurre ?)"
+          },
+          {
+            "name": "Samoussa Lentille",
+            "description": null,
+            "price": 7,
+            "status": "check",
+            "reason": "Pâte non détaillée (beurre ?)"
+          },
+          {
+            "name": "Samoussa Yefish",
+            "description": "Samoussa à la viande",
+            "price": 7,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Aziffa",
+            "description": "Purée de lentilles aux épices",
+            "price": 7,
+            "status": "no",
+            "reason": "Azifa : citron et souvent moutarde dans la recette"
+          },
+          {
+            "name": "Avocado Salatta",
+            "description": "Salade Ethiopienne à l'avocat",
+            "price": 8,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Kategna",
+            "description": "Injera avec beurre épicé",
+            "price": 8,
+            "status": "no",
+            "reason": "Beurre épicé"
+          },
+          {
+            "name": "Salade Lucy",
+            "description": null,
+            "price": 12,
+            "status": "check",
+            "reason": "Composition non précisée (tomate, citron ?)"
+          }
+        ]
+      },
+      {
+        "name": "Carte : plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Beyayenetou",
+            "description": "Assortiment de plats tipiques",
+            "price": 20,
+            "status": "no",
+            "reason": "Assortiment avec viande (version végétarienne à part)"
+          },
+          {
+            "name": "Yebere Teb",
+            "description": "Sauté de boeuf",
+            "price": 17,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Yebeg Tebs",
+            "description": "Sauté d'agneau",
+            "price": 18,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Awazè Yebere Tebs",
+            "description": "Sauté de boeuf épicé",
+            "price": 17,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Kefto",
+            "description": "Tartare relevé à l'éthiopienne épicé",
+            "price": 18,
+            "status": "no",
+            "reason": "Bœuf cru"
+          },
+          {
+            "name": "Spécial Kefto",
+            "description": "Tartare au fromage doux et épinard épicé",
+            "price": 20,
+            "status": "no",
+            "reason": "Bœuf, fromage"
+          },
+          {
+            "name": "Tikula Kefto Special C",
+            "description": "Tartare cuit au fromage doux et épinard épicée",
+            "price": 20,
+            "status": "no",
+            "reason": "Bœuf, fromage"
+          },
+          {
+            "name": "Dorowot",
+            "description": "Ragoût poulet cuisine et releve a l'ethiopienne",
+            "price": 20,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Yebere Key wot",
+            "description": "Ragout de boeuf à l'Éthiopienne relevée",
+            "price": 18,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Yebere Alletcha",
+            "description": "Ragout de boeuf à l'Éthiopienne doux",
+            "price": 17,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Mintchet Abesh",
+            "description": "Boeuf haché à l'Éthiopienne",
+            "price": 18,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Boulettes de viande",
+            "description": "Sauce à l'Éthiopienne",
+            "price": 17,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Yeasa tebs",
+            "description": "Sauce à l'Éthiopienne",
+            "price": 17,
+            "status": "no",
+            "reason": "Poisson (asa)"
+          },
+          {
+            "name": "Gomen Besega",
+            "description": "Feuilles d'épinard avec de l'agneau",
+            "price": 20,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Gored Gored",
+            "description": "Boeuf légèrement poelé, épicé et clarifié",
+            "price": 20,
+            "status": "no",
+            "reason": "Bœuf, beurre clarifié"
+          },
+          {
+            "name": "Yestome Beyayentu",
+            "description": "Assortiment de plats Éthiopien végétarien",
+            "price": 18,
+            "status": "check",
+            "reason": "Lentilles souvent à la tomate ; demander si cuit à l'huile"
+          },
+          {
+            "name": "Meser wot",
+            "description": "Lentilles en sauce",
+            "price": 15,
+            "status": "check",
+            "reason": "Misir wot souvent au concentré de tomate"
+          },
+          {
+            "name": "Shiro",
+            "description": "Pois chiche",
+            "price": 15,
+            "status": "check",
+            "reason": "Shiro souvent à la tomate"
+          },
+          {
+            "name": "Gomen",
+            "description": "Épinard aux épices",
+            "price": 14,
+            "status": "check",
+            "reason": "Parfois au beurre épicé : demander à l'huile"
+          },
+          {
+            "name": "Yeater KIK",
+            "description": "Pois cassés",
+            "price": 14,
+            "status": "check",
+            "reason": "Parfois au beurre épicé : demander à l'huile"
+          },
+          {
+            "name": "Fosselia carot",
+            "description": "Haricots vert et carottes",
+            "price": 14,
+            "status": "check",
+            "reason": "Fasolia souvent cuisinée avec tomate"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat sûr. 6 plats végétariens à vérifier (Yestome Beyayentu, Meser wot, Shiro, Gomen, Yeater Kik, Fosselia) : demander s'ils sont cuits à l'huile et sans tomate. Pas de dessert sur la carte en ligne.",
+  "researched": "2026-12-04"
+}

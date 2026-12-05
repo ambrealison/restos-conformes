@@ -1,0 +1,40 @@
+{
+  "id": "addis-abeba-9e",
+  "name": "Addis Abeba",
+  "type": "classique",
+  "cuisine": [
+    "Éthiopienne"
+  ],
+  "address": "56 rue Notre-Dame-de-Lorette, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit restaurant éthiopien de quartier (spécialités à manger avec les doigts, d'après Google), ouvert le 04/12/2026.",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 371,
+      "url": "https://www.google.com/maps/search/Restaurant+Addis+Abeba+56+rue+Notre-Dame-de-Lorette+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Restaurant+Addis+Abeba+56+rue+Notre-Dame-de-Lorette+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": null,
+  "verdict": "Carte introuvable : le site affiché sur Google (addisabebarestaurant.fr) est un site éditorial sans lien avec le restaurant, la fiche TheFork n'est plus disponible et la page Uber Eats est fermée depuis le 16/10/2026. À traiter comme les autres éthiopiens : demander un plat ou un assortiment végétarien cuit à l'huile, sans tomate ni salade, et sans azifa (citron).",
+  "researched": "2026-12-04"
+}

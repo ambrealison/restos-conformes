@@ -1,0 +1,194 @@
+{
+  "id": "binie-9e",
+  "name": "Binie",
+  "type": "vegetarien",
+  "cuisine": [
+    "Cantine healthy",
+    "Brunch"
+  ],
+  "address": "57 rue Condorcet, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Café-traiteur végétarien : cantine du midi du mardi au vendredi (salades, sandwichs, plats chauds l'hiver), brunch le week-end. Carte qui change chaque semaine, avec œufs et fromage.",
+  "tags": [
+    "brunch",
+    "midi seulement",
+    "ouvert le dimanche"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 5.0,
+      "scale": 5,
+      "count": 142,
+      "url": "https://www.google.com/maps/search/Binie+Caf%C3%A9+Traiteur+57+rue+Condorcet+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://binie.fr",
+    "menu": "https://binie.fr/cantine",
+    "google_maps": "https://www.google.com/maps/search/Binie+Caf%C3%A9+Traiteur+57+rue+Condorcet+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Mar-ven 9h-15h30 (cantine), sam-dim 10h-16h (brunch), fermé le lundi",
+  "menu": {
+    "source": "https://binie.fr/cantine",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "La formule salade",
+            "description": "1 salade + 1 dessert, boisson ou accompagnement",
+            "price": 14,
+            "status": "no",
+            "reason": "Les deux salades sont exclues (avocat, halloumi, amandes, œuf)"
+          },
+          {
+            "name": "La formule sandwich",
+            "description": "1 sandwich + 1 dessert, boisson ou accompagnement",
+            "price": 12,
+            "status": "check",
+            "reason": "À composer : sandwich pita ; liant des boulettes et sauce à vérifier"
+          },
+          {
+            "name": "La formule plat chaud",
+            "description": "1 plat chaud + 1 dessert, boisson ou accompagnement",
+            "price": 15,
+            "status": "check",
+            "reason": "Plats chauds d'hiver non détaillés en ligne"
+          },
+          {
+            "name": "La formule petit-déjeuner",
+            "description": "1 egg bun ou 1 bol de granola + 1 boisson",
+            "price": 8,
+            "status": "no",
+            "reason": "Œuf ou granola (avoine)"
+          }
+        ]
+      },
+      {
+        "name": "Salades",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Chou kale crispy, patate douce & pois chiches",
+            "description": "grenade, graines de courge, avocat, halloumi, sauce tahini",
+            "price": 11,
+            "status": "no",
+            "reason": "Avocat et halloumi ; sauce tahini (citron ?)"
+          },
+          {
+            "name": "Lentilles, pousses d'épinard, oignons au sumac",
+            "description": "dattes, amandes, œuf mollet",
+            "price": 11,
+            "status": "no",
+            "reason": "Amandes et œuf mollet"
+          }
+        ]
+      },
+      {
+        "name": "Sandwichs",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Grilled cheese",
+            "description": "oignons, champignons, cheddar",
+            "price": 9,
+            "status": "no",
+            "reason": "Cheddar"
+          },
+          {
+            "name": "Hallah maison, aubergines rôties, sauce tahini",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Hallah (œuf), aubergines"
+          },
+          {
+            "name": "Pita, boulettes de patate douce, oignons au sumac",
+            "description": null,
+            "price": 9,
+            "status": "check",
+            "reason": "Liant des boulettes et sauce non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Soupe ou gaspacho du moment",
+            "description": null,
+            "price": 4,
+            "status": "check",
+            "reason": "Selon le jour (gaspacho : tomate)"
+          },
+          {
+            "name": "Tarte du moment",
+            "description": null,
+            "price": 4,
+            "status": "check",
+            "reason": "Pâte et garniture souvent au beurre, œuf ou fromage"
+          }
+        ]
+      },
+      {
+        "name": "Desserts (à partir de 3,50 €)",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Cookie tahini chocolat",
+            "description": null,
+            "price": 3.5,
+            "status": "check",
+            "reason": "Beurre et œuf probables"
+          },
+          {
+            "name": "Cake framboises pistaches",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Pistaches"
+          },
+          {
+            "name": "Cheesecake basque",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, œufs"
+          },
+          {
+            "name": "Tropézienne",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Brioche, crème"
+          },
+          {
+            "name": "Salade de fruits",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte de la semaine lue le 04/12 : aucun plat principal conforme ni adaptable (salades avec avocat et halloumi, ou amandes et œuf). À vérifier : le sandwich pita aux boulettes de patate douce (liant et sauce), seul ou en formule. La carte change chaque semaine : demander. Plats chauds d'hiver non détaillés en ligne.",
+  "researched": "2026-12-04"
+}

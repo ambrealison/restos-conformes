@@ -122,8 +122,8 @@
             "name": "Phở nấm",
             "description": "Soupe tonkinoise végane",
             "price": null,
-            "status": "check",
-            "reason": "Tofu, sauce hoisin (soja) et citron vert souvent servis : demander sans"
+            "status": "no",
+            "reason": "Tofu, sauce hoisin (soja) et citron vert habituels"
           },
           {
             "name": "Bún bò Huế",
@@ -137,7 +137,7 @@
             "description": "Soupe saïgonnaise",
             "price": null,
             "status": "check",
-            "reason": "Garniture souvent au tofu ; citron vert servi à part"
+            "reason": "Sans le citron vert ; garniture à vérifier (tofu ?)"
           },
           {
             "name": "Soupe Bepviet au curry & lait de coco",
@@ -351,6 +351,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal conforme sans vérification : tofu et protéines de soja sont partout. À demander : phở, hủ tiếu, curry champignons-patate douce, légumes sautés au wok ou bánh xèo, sans tofu, sans citron vert, sans sauce soja (nuoc cham, hoisin). Plusieurs desserts au lait de coco conviennent. Prix non publiés sur le site officiel.",
+  "verdict": "Aucun plat principal conforme ou adaptable : tofu et protéines de soja sont partout. À vérifier : hủ tiếu sans le citron vert, bún bò Huế, curry champignons-patate douce, légumes sautés au wok, bánh xèo ; demander s'ils contiennent tofu, sauce soja ou nuoc cham (citron vert). Plusieurs desserts au lait de coco conviennent. Prix non publiés sur le site officiel.",
   "researched": "2026-12-04"
 }

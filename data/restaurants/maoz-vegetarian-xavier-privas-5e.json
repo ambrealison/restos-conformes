@@ -53,15 +53,15 @@
             "name": "Pita falafel + Salade",
             "description": null,
             "price": 8,
-            "status": "adapt",
-            "reason": "Garnir sans houmous, aubergine, tomate, poivron ni sauce au citron"
+            "status": "check",
+            "reason": "Bar à salades en libre-service non détaillé ; pita et falafels conformes"
           },
           {
             "name": "Maoz Falafel",
             "description": null,
             "price": null,
-            "status": "adapt",
-            "reason": "Garnir sans houmous, aubergine, tomate, poivron ni sauce au citron"
+            "status": "check",
+            "reason": "Bar à salades en libre-service non détaillé ; pita et falafels conformes"
           },
           {
             "name": "Maoz Falafel Humus",
@@ -88,8 +88,8 @@
             "name": "Salade Barquette",
             "description": "Salad Tray",
             "price": null,
-            "status": "adapt",
-            "reason": "Composer sans houmous, aubergine, tomate, poivron ni sauce au citron"
+            "status": "check",
+            "reason": "Bar à salades en libre-service non détaillé"
           },
           {
             "name": "Petit format",
@@ -108,8 +108,8 @@
             "name": "Falafel houmous + Salade bar + Frites + Boisson 33cl",
             "description": "Pita blanche ou complète",
             "price": 13.5,
-            "status": "adapt",
-            "reason": "Falafel sans houmous ; frites sans mayonnaise ni ketchup"
+            "status": "no",
+            "reason": "Houmous (citron), cité dans le nom"
           }
         ]
       },
@@ -148,7 +148,7 @@
             "description": "Mayonnaise / ketchup",
             "price": 3.5,
             "status": "adapt",
-            "reason": "Sans mayonnaise ni ketchup"
+            "reason": "Sans la sauce (mayonnaise ou ketchup)"
           },
           {
             "name": "Boulettes de Falafel",
@@ -174,6 +174,6 @@
       }
     ]
   },
-  "verdict": "3 plats principaux adaptables (pita falafel, Maoz Falafel, barquette), à garnir soi-même, plus la formule. Éviter houmous, aubergine, tomate, poivron et sauces (tahini au citron) ; couscous à vérifier (tomate ?). Carte lue sur Spinach, pas de site officiel actif.",
+  "verdict": "Aucun plat principal conforme ni adaptable. À vérifier : pita falafel, Maoz Falafel et barquette, à garnir soi-même au bar à salades dont le contenu n'est pas publié (éviter houmous, aubergine, tomate, poivron et sauces au citron). La formule impose le falafel houmous. Couscous à vérifier (tomate ?). Boulettes de falafel seules conformes, frites sans sauce. Carte lue sur Spinach, pas de site officiel actif.",
   "researched": "2026-12-04"
 }

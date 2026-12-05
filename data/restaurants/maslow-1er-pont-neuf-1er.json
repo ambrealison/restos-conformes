@@ -76,8 +76,8 @@
             "name": "FRIED CAULIFLOWER WING",
             "description": "Choux-fleurs frits à la coréenne, sauce aigre douce piquante, coriandre, citron (vegan)",
             "price": 10,
-            "status": "adapt",
-            "reason": "Sans citron ; sauce coréenne souvent au gochujang (soja)"
+            "status": "no",
+            "reason": "Sauce coréenne aigre-douce (gochujang : soja) et citron"
           },
           {
             "name": "SOCCA PICKLES",
@@ -172,8 +172,8 @@
             "name": "Maslow Dej’ (plat + chou à la crème + café)",
             "description": "Plats et formule uniquement disponible jusqu’à 14h30 en semaine (hors jours fériés)",
             "price": 19,
-            "status": "adapt",
-            "reason": "Chou à la crème non vegan : prendre le plat seul (Donburi, sauce à vérifier)"
+            "status": "no",
+            "reason": "Chou à la crème (non vegan) imposé dans la formule"
           }
         ]
       },
@@ -214,7 +214,7 @@
             "description": "Riz au lait coco, pistache, verjus, nougatine de graines de courge (vegan, sans gluten)",
             "price": 8,
             "status": "adapt",
-            "reason": "Sans pistache"
+            "reason": "Sans les pistaches"
           }
         ]
       },
@@ -227,7 +227,7 @@
             "description": null,
             "price": 29,
             "status": "check",
-            "reason": "Choisir 3 assiettes compatibles ; lait des boissons chaudes à préciser"
+            "reason": "À composer : chou rave, céleri, riz au lait sans pistache ; sauces à vérifier"
           },
           {
             "name": "Brunch Sunday 2 (3 assiettes + 1 boisson chaude + spritz ou Royal Bergamote)",
@@ -258,13 +258,6 @@
             "reason": "Noisette"
           },
           {
-            "name": "RIZ AU LAIT",
-            "description": "Riz au lait coco, pistache, verjus, nougatine de graines de courge (vegan, sans gluten)",
-            "price": null,
-            "status": "adapt",
-            "reason": "Sans pistache"
-          },
-          {
             "name": "ROCHER PRALINÉ CACAHUÈTE",
             "description": "Financier cacahuète, coulant praliné cacahuète, caramel beurre salé, chocolat au lait",
             "price": null,
@@ -289,8 +282,8 @@
             "name": "FRIED CAULIFLOWER WING",
             "description": "Choux-fleurs frits à la coréenne, sauce aigre douce piquante, coriandre, citron (vegan)",
             "price": null,
-            "status": "adapt",
-            "reason": "Sans citron ; sauce coréenne souvent au gochujang (soja)"
+            "status": "no",
+            "reason": "Sauce coréenne aigre-douce (gochujang : soja) et citron"
           },
           {
             "name": "CÉLERI TONNATO",
@@ -331,8 +324,8 @@
             "name": "SOCCA ARTICHAUT",
             "description": "Galette de pois chiche, artichaut, vegannaise aux herbes, huile à l'olive noire, ciboulette, cerfeuil (vegan, sans gluten)",
             "price": null,
-            "status": "adapt",
-            "reason": "Sans vegannaise (moutarde, citron ou soja fréquents)"
+            "status": "no",
+            "reason": "Vegannaise aux herbes (moutarde, citron fréquents)"
           },
           {
             "name": "PORTOBELLO KATSU",
@@ -342,9 +335,22 @@
             "reason": "Sauce Shibuya non détaillée (soja probable)"
           }
         ]
+      },
+      {
+        "name": "Brunch du dimanche : douceur",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "RIZ AU LAIT",
+            "description": "Riz au lait coco, pistache, verjus, nougatine de graines de courge (vegan, sans gluten)",
+            "price": null,
+            "status": "adapt",
+            "reason": "Sans les pistaches"
+          }
+        ]
       }
     ]
   },
-  "verdict": "Aucun plat sûr sans demande. 1 assiette adaptable (chou-fleur frit sans citron, sauce coréenne souvent au soja) et 6 plats vegan à vérifier : socca pickles, carpaccio de chou rave, céleri tonnato, poireau tom kha, portobello katsu et donburi du midi (sauce Shibuya probablement au soja). Riz au lait coco sans pistache en dessert ; au brunch, socca artichaut sans vegannaise.",
+  "verdict": "Un seul plat adaptable : le riz au lait coco sans les pistaches (dessert, aussi au brunch du dimanche). Aucun plat salé sûr : 6 plats vegan à vérifier (socca pickles, carpaccio de chou rave, céleri tonnato, poireau tom kha, portobello katsu, donburi du midi à la sauce Shibuya probablement au soja). Chou-fleur frit exclu (sauce coréenne au gochujang, citron), comme la socca artichaut (vegannaise) ; la formule du midi impose un chou à la crème : prendre le donburi seul.",
   "researched": "2026-12-04"
 }

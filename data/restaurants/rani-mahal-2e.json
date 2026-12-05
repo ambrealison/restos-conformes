@@ -35,9 +35,9 @@
         "name": "Formules",
         "course": "formule",
         "items": [
-          { "name": "Formule Midi 13€ Thali (lundi au vendredi)", "description": "Poulet Tikka ou Caviar d'aubergine ou Mix veg ; un nan et riz basmati (nan fromage +1 €) ; raita et épinards", "price": 13, "status": "adapt", "reason": "Mix veg sans raita ni nan ; curry et épinards : tomate, ghee à vérifier" },
+          { "name": "Formule Midi 13€ Thali (lundi au vendredi)", "description": "Poulet Tikka ou Caviar d'aubergine ou Mix veg ; un nan et riz basmati (nan fromage +1 €) ; raita et épinards", "price": 13, "status": "no", "reason": "Raita (yaourt) et nan ; curry et épinards à vérifier" },
           { "name": "Formule Midi 14.50€ Thali (lundi au vendredi)", "description": "raita et épinards ; Butter Chicken ou Poulet Korma ou Veg Korma ; un nan et riz basmati", "price": 14.5, "status": "no", "reason": "Veg Korma au beurre ; raita" },
-          { "name": "Formules Midi Rani (lundi au samedi)", "description": "entrée au choix avec nan (Poulet Tandoori, Beignets de légumes, Beignets d'oignon, Raita) ; plat au choix avec riz (Poulet curry, Crevettes curry, Légumes curry, Epinard curry, Agneau Keema Matar) ; dessert Sorbet ou Halwa", "price": 17, "status": "adapt", "reason": "Beignets, légumes curry, sorbet, sans nan ; curry : tomate, ghee ?" },
+          { "name": "Formules Midi Rani (lundi au samedi)", "description": "entrée au choix avec nan (Poulet Tandoori, Beignets de légumes, Beignets d'oignon, Raita) ; plat au choix avec riz (Poulet curry, Crevettes curry, Légumes curry, Epinard curry, Agneau Keema Matar) ; dessert Sorbet ou Halwa", "price": 17, "status": "no", "reason": "Nan imposé avec l'entrée (yaourt) ; curry de légumes à vérifier" },
           { "name": "Formules du Soir Jaipur", "description": "entrée (Poulet Tandoori, Poisson Tikka, Agneau Seekh Kabab, Samosa) ; plat (Poulet Korma, Agneau Kofta, Fish Tikka Masala, Crevettes Madras) ; dessert", "price": 25, "status": "no", "reason": "Aucun plat végétal" },
           { "name": "Formules du Soir", "description": "entrée (Agneau Tikka, Baingan Bartha, Poulet Tikka, Crevettes Pakora) ; plat (Agneau Korma, Gambas Masala, Poulet Tikka Masala, Lazeez Saumon, Vegetable Korma) ; dessert", "price": 28, "status": "no", "reason": "Seul plat végétal : Vegetable Korma au beurre" }
         ]
@@ -76,7 +76,7 @@
         "name": "Thali",
         "course": "plat",
         "items": [
-          { "name": "Thali Végétarien", "description": "plateau composé d'épinards, lentilles jaunes, panaché de légumes, raïta, riz et nan", "price": 18.5, "status": "adapt", "reason": "Sans raïta ni nan ; épinards, dal, légumes : crème, ghee, tomate ?" }
+          { "name": "Thali Végétarien", "description": "plateau composé d'épinards, lentilles jaunes, panaché de légumes, raïta, riz et nan", "price": 18.5, "status": "no", "reason": "Raïta (yaourt) et nan ; épinards, dal et légumes à vérifier" }
         ]
       },
       {
@@ -107,13 +107,13 @@
           { "name": "Kulfi", "description": "glace à la cardamome, pistaches et amandes", "price": 5.5, "status": "no", "reason": "Lait, pistaches, amandes" },
           { "name": "Glace à la mangue", "description": "glace à la vanille nappée d'un coulis de mangue", "price": 5.5, "status": "no", "reason": "Glace au lait" },
           { "name": "Rani Halwa", "description": "pâtisserie de semoule avec coco et amandes", "price": 4.5, "status": "no", "reason": "Amandes" },
-          { "name": "Sorbet", "description": "au choix mangue, passion, citron, vanille, chocolat, coco", "price": 4.5, "status": "check", "reason": "Choisir mangue, passion ou coco ; jus de citron fréquent" },
+          { "name": "Sorbet", "description": "au choix mangue, passion, citron, vanille, chocolat, coco", "price": 4.5, "status": "check", "reason": "À composer : mangue, passion ou coco ; jus de citron fréquent" },
           { "name": "Gulab Jamun", "description": "boulettes de lait au sirop de rose", "price": 5, "status": "no", "reason": "Lait" },
           { "name": "Salade de fruits", "description": null, "price": 5.5, "status": "check", "reason": "Fruits non précisés (agrumes, ananas, banane ?)" }
         ]
       }
     ]
   },
-  "verdict": "Aucun plat principal sûr : thali végétarien et formules midi adaptables (sans raïta ni nan), et une demi-douzaine de currys de légumes à vérifier (tomate, ghee, crème, graines de moutarde). Demander quels currys sont cuits à l'huile et sans tomate. Carte en ligne incomplète : entrées, pains et rubriques agneau, poulet et poissons non affichées.",
+  "verdict": "Aucun plat principal conforme ni adaptable : thali et formules midi incluent raïta ou nan (yaourt). Une demi-douzaine de currys de légumes à vérifier (tomate, ghee, crème, graines de moutarde) : demander lesquels sont cuits à l'huile et sans tomate. Carte en ligne incomplète : entrées, pains et rubriques agneau, poulet et poissons non affichées.",
   "researched": "2026-12-04"
 }

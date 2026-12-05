@@ -1,0 +1,83 @@
+{
+  "id": "restaurant-ethiopia-11e",
+  "name": "Restaurant Ethiopia",
+  "type": "classique",
+  "cuisine": ["Éthiopienne"],
+  "address": "89 rue du Chemin Vert, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant éthiopien familial ouvert tous les jours, plats à partager sur injera. La carte a une section de plats végétariens dont un assortiment annoncé végétalien.",
+  "tags": ["réservation", "à emporter", "livraison", "ouvert le dimanche", "ouvert le lundi", "terrasse"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "HappyCow", "score": 4, "scale": 5, "count": 5, "url": "https://www.happycow.net/reviews/ethiopia-restaurant-paris-362221", "checked": "2026-12-05" }
+  ],
+  "links": {
+    "website": "https://restaurantethiopiaparis.com/",
+    "menu": "https://restaurantethiopiaparis.com/menu",
+    "google_maps": "https://www.google.com/maps?cid=17712483540203143397",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/ethiopia-restaurant-paris-362221",
+    "instagram": "https://www.instagram.com/restaurantethiopiaparis/",
+    "reservation": "https://restaurantethiopiaparis.com/reserver"
+  },
+  "hours": "Tous les jours, 11h-17h et 18h-minuit (site officiel)",
+  "menu": {
+    "source": "https://restaurantethiopiaparis.com/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "À partager",
+        "course": "plat",
+        "items": [
+          { "name": "Beyayennatou", "description": "poulet en sauce, ragoût de bœuf, viande hachée en sauce et légumes variés, salade éthiopienne, sur injera (1 pers. 20 €, 2 pers. 37 €, 3 pers. 54 €)", "price": 20, "status": "no", "reason": "Poulet, bœuf" }
+        ]
+      },
+      {
+        "name": "Viandes en sauce",
+        "course": "plat",
+        "items": [
+          { "name": "Poulet en sauce épicé ou non épicé", "description": "œufs durs marinés dans la sauce, légumes variés", "price": 15, "status": "no", "reason": "Poulet, œufs" },
+          { "name": "Ragoût de bœuf épicé", "description": null, "price": 15, "status": "no", "reason": "Bœuf" },
+          { "name": "Ragoût de bœuf non épicé", "description": "pommes de terre, carottes", "price": 14, "status": "no", "reason": "Bœuf" },
+          { "name": "Viande hachée en sauce", "description": "essentiellement du bœuf", "price": 14, "status": "no", "reason": "Bœuf" }
+        ]
+      },
+      {
+        "name": "Viandes en grillades",
+        "course": "plat",
+        "items": [
+          { "name": "Émincé de bœuf aux épices (cuit ou cru)", "description": null, "price": 15, "status": "no", "reason": "Bœuf" },
+          { "name": "Agneau grillé aux oignons", "description": "oignons marinés", "price": 16, "status": "no", "reason": "Agneau" },
+          { "name": "Bœuf mariné aux épices éthiopiennes", "description": "grillé, légumes croquants", "price": 15, "status": "no", "reason": "Bœuf" }
+        ]
+      },
+      {
+        "name": "Plats végétariens",
+        "course": "plat",
+        "items": [
+          { "name": "Assortiment de légumes", "description": "végétarien et végétalien : lentilles concassées en sauce, pois cassés en sauce, salade éthiopienne, choux aux épices, épinards", "price": 16, "status": "check", "reason": "Salade éthiopienne (tomate, citron ?) ; lentilles souvent à la tomate" },
+          { "name": "Pois cassés en sauce (non épicé)", "description": "végétarien, non piquant ; « végan : à confirmer » sur la carte", "price": 14, "status": "ok", "reason": null },
+          { "name": "Lentilles concassées en sauce", "description": "végétarien ; « végan : à confirmer » sur la carte", "price": 8, "status": "check", "reason": "Lentilles en sauce (misir) souvent à la tomate" },
+          { "name": "Choux aux épices (non épicé)", "description": "choux et carottes ; « végan : à confirmer » sur la carte", "price": 9, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Salade de fruits frais", "description": "fruits de saison et fruits exotiques, végétarien et végan", "price": 6, "status": "check", "reason": "Fruits exotiques : ananas, banane ou agrumes fréquents" },
+          { "name": "Gâteau au chocolat", "description": "fait maison, coulis de chocolat ; végan à confirmer", "price": 5, "status": "check", "reason": "Végan non confirmé (œufs, beurre ?)" },
+          { "name": "Baklava", "description": "gâteau au miel et aux noix", "price": 4.5, "status": "no", "reason": "Miel, noix" }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats principaux conformes : pois cassés en sauce (14 €) et choux aux épices (9 €), sur injera. La carte écrit « végan : à confirmer » sur ces plats seuls, mais l'assortiment de légumes qui les contient est annoncé végétalien : le confirmer en commandant. L'assortiment (16 €) est à vérifier à cause de la salade éthiopienne et des lentilles (tomate, citron). Composition de l'injera non précisée.",
+  "researched": "2026-12-05"
+}

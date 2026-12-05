@@ -75,8 +75,8 @@
             "name": "Assiette retour en enfance",
             "description": "croissant grilled cheese ou croissant avocado toast, patates douces au four, salade d'épinards, sauce tahini",
             "price": 14.5,
-            "status": "adapt",
-            "reason": "Grilled cheese sans tomate ; sauce tahini à part (citron ?)"
+            "status": "check",
+            "reason": "Croissant grilled cheese sans les tomates ; cheddar et sauce tahini à vérifier"
           }
         ]
       },
@@ -170,7 +170,7 @@
       },
       {
         "name": "Croissants fous",
-        "course": "brunch",
+        "course": "autre",
         "items": [
           {
             "name": "Croissant épeautre quinoa",
@@ -190,8 +190,8 @@
             "name": "Croissant grilled cheese",
             "description": "croissant épeautre quinoa fourré au cheddar vegan fondant, tomates et pickles d'oignons rouges",
             "price": 7.5,
-            "status": "adapt",
-            "reason": "Sans tomates ; cheddar vegan non précisé"
+            "status": "check",
+            "reason": "Sans les tomates ; cheddar vegan à vérifier"
           },
           {
             "name": "Croissant avocado toast",
@@ -279,13 +279,13 @@
             "name": "Formule brunch",
             "description": "1 plat + granola ou empanada + 1 boisson + 1 douceur",
             "price": 29,
-            "status": "adapt",
-            "reason": "Prendre l'assiette retour en enfance adaptée et l'empanada d'hiver"
+            "status": "check",
+            "reason": "À composer : assiette enfance, empanada d'hiver ; cheddar et douceur à vérifier"
           }
         ]
       }
     ]
   },
-  "verdict": "Un plat principal adaptable : l'assiette retour en enfance (14,50 €) avec le croissant grilled cheese sans tomate et la sauce tahini à part (cheddar vegan à vérifier). Empanada d'hiver, patates douces au four et falafels sont conformes ; la carte lue est celle de « novembre » publiée sur le site.",
+  "verdict": "Aucun plat principal conforme ou adaptable ; le croissant épeautre quinoa nature est conforme. À vérifier : l'assiette retour en enfance (14,50 €) avec le croissant grilled cheese sans les tomates (cheddar vegan et sauce tahini à demander). Empanada d'hiver, patates douces au four et falafels sont conformes ; la carte lue est celle de « novembre » publiée sur le site.",
   "researched": "2026-12-04"
 }

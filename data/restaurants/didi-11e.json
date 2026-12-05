@@ -46,11 +46,11 @@
         "name": "Plats",
         "course": "plat",
         "items": [
-          { "name": "Bò Bún NoPoulet citronnelle", "description": "Midi uniquement", "price": 15, "status": "check", "reason": "Simili (soja ?) ; sans cacahuètes, sauce nuoc mam (citron vert) à part" },
+          { "name": "Bò Bún NoPoulet citronnelle", "description": "Midi uniquement", "price": 15, "status": "no", "reason": "Cacahuètes et sauce nước mắm (citron vert) de la recette habituelle" },
           { "name": "Nouilles dandan", "description": "NoPorc haché, sauce sésame, pickles", "price": 15, "status": "no", "reason": "Haché végétal (soja probable) ; sauce dan dan souvent au soja" },
           { "name": "Marmite DiDi", "description": "NoBoeuf, riz, lotus frit, fromage gratiné", "price": 15, "status": "no", "reason": "Fromage" },
           { "name": "Peking NoDuck", "description": "Galettes, pickles, sauce hoisin BBQ", "price": 16, "status": "no", "reason": "Sauce hoisin (soja)" },
-          { "name": "Yellow curry", "description": "NoPoulet / légumes riz", "price": 15, "status": "check", "reason": "Prendre la version légumes ; pâte de curry (combava, soja ?) à vérifier" }
+          { "name": "Yellow curry", "description": "NoPoulet / légumes riz", "price": 15, "status": "check", "reason": "À composer : version légumes ; pâte de curry (combava, soja ?) à vérifier" }
         ]
       },
       {
@@ -63,6 +63,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal conforme sans vérification. À demander : le yellow curry aux légumes (composition de la pâte, tofu ?) et le bò bún du midi (base du NoPoulet, sans cacahuètes, sauce à part). Dandan, Peking NoDuck (hoisin) et marmite (fromage) exclus. Carte du site mise en ligne en mai 2024 : prix à confirmer.",
+  "verdict": "Aucun plat principal conforme sans vérification. À demander : le yellow curry version légumes (composition de la pâte, tofu ?). Bò bún (cacahuètes, nước mắm au citron vert), dandan, Peking NoDuck (hoisin) et marmite (fromage) exclus. Carte du site mise en ligne en mai 2024 : prix à confirmer.",
   "researched": "2026-12-04"
 }

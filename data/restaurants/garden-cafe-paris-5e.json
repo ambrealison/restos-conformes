@@ -1,0 +1,31 @@
+{
+  "id": "garden-cafe-paris-5e",
+  "name": "Garden Café Paris",
+  "type": "vegetarien",
+  "cuisine": ["Cantine healthy"],
+  "address": "220 rue Saint-Jacques, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Café-cantine végétarien du quartier latin, ouvert seulement le midi en semaine, avec un plat du jour et une carte qui change chaque semaine ; les avis citent des options vegan.",
+  "tags": ["réservation", "midi seulement"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 4.4, "scale": 5, "count": 88, "url": "https://www.google.com/maps/place/Garden+Caf%C3%A9+Paris/@48.8448826,2.3421594,17z/data=!3m1!4b1!4m6!3m5!1s0x47e671984ec23899:0x9575338530c43fd4!8m2!3d48.8448826!4d2.3421594!16s%2Fg%2F11s69cnjlt", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/place/Garden+Caf%C3%A9+Paris/@48.8448826,2.3421594,17z/data=!3m1!4b1!4m6!3m5!1s0x47e671984ec23899:0x9575338530c43fd4!8m2!3d48.8448826!4d2.3421594!16s%2Fg%2F11s69cnjlt",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/garden-cafe-paris-436442",
+    "instagram": null,
+    "reservation": "https://garden-cafe.bykomdab.com/?booking=true&ab=false"
+  },
+  "hours": "Mar, jeu, ven 10h-14h40 ; mer 12h-14h40 ; fermé du samedi au lundi",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : la page de réservation (bykomdab) ne montre aucun plat et la carte change chaque semaine. Végétarien avec des options vegan selon les avis ; demander le plat du jour vegan et sa composition (tomate, soja, citron).",
+  "researched": "2026-12-04"
+}

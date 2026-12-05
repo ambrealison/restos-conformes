@@ -101,8 +101,8 @@
             "name": "La salade charlotte",
             "description": "salade variée, pomme, raisins secs, graines de tournesol, choux blanc mariné, emmental râpé (fromage vegan +1 €), carottes râpées, olives",
             "price": 17,
-            "status": "adapt",
-            "reason": "Avec fromage vegan (+1 €, base ?) ; marinade du chou à vérifier"
+            "status": "check",
+            "reason": "À composer : fromage vegan (+1 €) ; sa base et l'assaisonnement à vérifier"
           },
           {
             "name": "La salade Auvergnate",
@@ -122,8 +122,8 @@
             "name": "Le véggies burger",
             "description": "steak de lentille, pommes sautées, pain vegan, fromage vegan goût cheddar, oignon rouge, tomate",
             "price": 18.9,
-            "status": "adapt",
-            "reason": "Sans tomate ; fromage vegan et steak de lentilles à vérifier"
+            "status": "check",
+            "reason": "Sans la tomate ; fromage vegan et steak de lentilles à vérifier"
           },
           {
             "name": "Le burger provençal",
@@ -232,8 +232,8 @@
             "name": "L'assiette complète",
             "description": "riz basmati, seitan, légumineuse, tofu, légumes du jour et crudités",
             "price": null,
-            "status": "adapt",
-            "reason": "Sans tofu ; seitan (marinade soja ?) à vérifier"
+            "status": "no",
+            "reason": "Tofu (soja)"
           }
         ]
       },
@@ -265,15 +265,15 @@
             "name": "La formule 19,50 €",
             "description": "midi en semaine (sauf jours fériés), entrée + plat ou plat + dessert, même choix que la formule à 29 € (sauf glaces)",
             "price": 19.5,
-            "status": "adapt",
-            "reason": "Assiette complète sans tofu ; entrée et desserts à vérifier"
+            "status": "no",
+            "reason": "Plats au choix : lasagnes à l'emmental ou assiette au tofu"
           },
           {
             "name": "La formule 29,00 €",
             "description": "7 j/7 midi et soir, entrée + plat + dessert + boisson",
             "price": 29,
-            "status": "adapt",
-            "reason": "Assiette complète sans tofu ; entrée et desserts à vérifier"
+            "status": "no",
+            "reason": "Plats au choix : lasagnes à l'emmental ou assiette au tofu"
           }
         ]
       },
@@ -328,12 +328,12 @@
             "description": "1 boule 3,50 €, 2 boules 6,50 €, 3 boules 9 € ; parfums dont citron basilic, cacahuète, noisette caramélisée",
             "price": 3.5,
             "status": "check",
-            "reason": "Choisir un sorbet sans lait (mangue, framboise, cassis) : à vérifier"
+            "reason": "À composer : sorbet sans lait (mangue, framboise, cassis ?) à vérifier"
           }
         ]
       }
     ]
   },
-  "verdict": "3 plats principaux adaptables : le véggies burger sans tomate, la salade charlotte au fromage vegan et l'assiette complète des formules sans tofu ; demander la base du fromage vegan et la marinade du seitan. Couscous et escalope de seitan à vérifier.",
+  "verdict": "Aucun plat principal conforme ni adaptable. À vérifier : le véggies burger sans la tomate (fromage vegan, steak de lentilles), la salade charlotte avec le fromage vegan (+1 €, base ?), l'escalope de seitan et le couscous (marinade du seitan, bouillon). Les formules n'offrent que des lasagnes à l'emmental ou une assiette au tofu.",
   "researched": "2026-12-04"
 }

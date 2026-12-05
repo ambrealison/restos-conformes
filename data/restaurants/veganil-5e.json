@@ -35,10 +35,10 @@
         "name": "Plats typiques",
         "course": "plat",
         "items": [
-          { "name": "Kochari", "description": "mélange de riz, pâtes, lentilles brunes, pois chiches, sauce tomate et oignons frits", "price": 12.9, "status": "adapt", "reason": "Sans sauce tomate (versée au service), à demander" },
+          { "name": "Kochari", "description": "mélange de riz, pâtes, lentilles brunes, pois chiches, sauce tomate et oignons frits", "price": 12.9, "status": "no", "reason": "Sauce tomate" },
           { "name": "Lasagne de lentilles", "description": "lasagne façon bolo aux lentilles", "price": 12.9, "status": "no", "reason": "Bolognaise : tomate" },
-          { "name": "Mahchi Mix", "description": "farcis de courgette, oignon, poivron, feuille de chou, feuille de vigne (farce de riz en sauce aux herbes) ; épuisé le 04/12", "price": null, "status": "check", "reason": "Poivron farci à retirer ; farce souvent à la tomate" },
-          { "name": "Mahchi DoubleMix", "description": "même assortiment, à partager ; épuisé le 04/12", "price": null, "status": "check", "reason": "Poivron farci à retirer ; farce souvent à la tomate" },
+          { "name": "Mahchi Mix", "description": "farcis de courgette, oignon, poivron, feuille de chou, feuille de vigne (farce de riz en sauce aux herbes) ; épuisé le 04/12", "price": null, "status": "no", "reason": "Poivron farci ; farce souvent à la tomate" },
+          { "name": "Mahchi DoubleMix", "description": "même assortiment, à partager ; épuisé le 04/12", "price": null, "status": "no", "reason": "Poivron farci ; farce souvent à la tomate" },
           { "name": "Mahchi feuille de chou par 8", "description": "feuille de chou, riz, sauce aux herbes ; épuisé le 04/12", "price": null, "status": "check", "reason": "Farce et sauce : tomate ou citron fréquents" },
           { "name": "Mahchi feuille de vigne par 4", "description": "feuille de vigne, riz, sauce aux herbes ; épuisé le 04/12", "price": null, "status": "check", "reason": "Farce et sauce : tomate ou citron fréquents" },
           { "name": "Mahchi feuille de vigne par 8", "description": "feuille de vigne, riz, sauce aux herbes ; épuisé le 04/12", "price": null, "status": "check", "reason": "Farce et sauce : tomate ou citron fréquents" },
@@ -50,11 +50,11 @@
         "name": "Burger",
         "course": "plat",
         "items": [
-          { "name": "Cheesy Falafurger", "description": "pain brioché vegan, steak de falafel fait maison, salade, tomate, 2 tranches de cheddar végétal, sauce maison", "price": 9.9, "status": "adapt", "reason": "Sans tomate ; cheddar végétal et sauce maison à vérifier" },
-          { "name": "Falafurger plus", "description": "comme le Cheesy Falafurger, avec 1 ingrédient au choix", "price": 12, "status": "adapt", "reason": "Sans tomate ; cheddar végétal et sauce maison à vérifier" },
-          { "name": "Hot shatta falafurger", "description": "pain brioché vegan, steak de falafel sauce aux 2 piments fait maison, salade, tomate, cheddar végétal, sauce maison", "price": 12, "status": "adapt", "reason": "Sans tomate ; shatta (citron ?) et sauce maison à vérifier" },
-          { "name": "Falafurger", "description": "pain brioché vegan, steak de falafel fait maison, salade, tomate, sauce maison ; épuisé le 04/12", "price": null, "status": "adapt", "reason": "Sans tomate ; sauce maison à vérifier" },
-          { "name": "VEGANUARY Falafurger", "description": "pain brioché vegan, steak de falafel, tomate, roquette, oignons frits, cheddar, mozzarella, sauce crème de tahina ail et herbes ; épuisé le 04/12", "price": null, "status": "adapt", "reason": "Sans tomate ; sauce tahina à part (citron ?) ; fromages végétaux ?" }
+          { "name": "Cheesy Falafurger", "description": "pain brioché vegan, steak de falafel fait maison, salade, tomate, 2 tranches de cheddar végétal, sauce maison", "price": 9.9, "status": "check", "reason": "Sans la tomate ; pain, cheddar végétal et sauce maison à vérifier" },
+          { "name": "Falafurger plus", "description": "comme le Cheesy Falafurger, avec 1 ingrédient au choix", "price": 12, "status": "check", "reason": "Sans la tomate ; pain, cheddar végétal et sauce maison à vérifier" },
+          { "name": "Hot shatta falafurger", "description": "pain brioché vegan, steak de falafel sauce aux 2 piments fait maison, salade, tomate, cheddar végétal, sauce maison", "price": 12, "status": "check", "reason": "Sans la tomate ; pain, shatta, cheddar et sauce maison à vérifier" },
+          { "name": "Falafurger", "description": "pain brioché vegan, steak de falafel fait maison, salade, tomate, sauce maison ; épuisé le 04/12", "price": null, "status": "check", "reason": "Sans la tomate ; pain brioché et sauce maison à vérifier" },
+          { "name": "VEGANUARY Falafurger", "description": "pain brioché vegan, steak de falafel, tomate, roquette, oignons frits, cheddar, mozzarella, sauce crème de tahina ail et herbes ; épuisé le 04/12", "price": null, "status": "no", "reason": "Tomate et sauce crème de tahina (citron)" }
         ]
       },
       {
@@ -70,8 +70,8 @@
         "name": "Rolls",
         "course": "plat",
         "items": [
-          { "name": "Rolls cheesy", "description": "pain wrap, salade, tomate, concombre, fromage végétal, sauce maison", "price": 7.5, "status": "adapt", "reason": "Sans tomate ; fromage végétal et sauce maison à vérifier" },
-          { "name": "Rolls falafel", "description": "pain wrap, salade, tomate, concombre, falafel, sauce maison", "price": 6.9, "status": "adapt", "reason": "Sans tomate ; sauce maison à vérifier" },
+          { "name": "Rolls cheesy", "description": "pain wrap, salade, tomate, concombre, fromage végétal, sauce maison", "price": 7.5, "status": "check", "reason": "Sans la tomate ; fromage végétal et sauce maison à vérifier" },
+          { "name": "Rolls falafel", "description": "pain wrap, salade, tomate, concombre, falafel, sauce maison", "price": 6.9, "status": "check", "reason": "Sans la tomate ; sauce maison à vérifier" },
           { "name": "Rolls foul", "description": "pain wrap, salade, tomate, concombre, préparation de fèves", "price": 6.9, "status": "no", "reason": "Foul (tomate, citron)" }
         ]
       },
@@ -79,9 +79,9 @@
         "name": "Salade",
         "course": "plat",
         "items": [
-          { "name": "Salade crudités", "description": "salade, tomate, concombre, carotte ; épuisé le 04/12", "price": null, "status": "adapt", "reason": "Sans tomate ; assaisonnement à vérifier" },
-          { "name": "Salade falafel", "description": "salade, tomate, concombre, falafel ; épuisé le 04/12", "price": null, "status": "adapt", "reason": "Sans tomate ; assaisonnement à vérifier" },
-          { "name": "Salade feta", "description": "salade, tomate, concombre, feta végétal ; épuisé le 04/12", "price": null, "status": "adapt", "reason": "Sans tomate ; feta végétale non précisée" }
+          { "name": "Salade crudités", "description": "salade, tomate, concombre, carotte ; épuisé le 04/12", "price": null, "status": "no", "reason": "Tomate" },
+          { "name": "Salade falafel", "description": "salade, tomate, concombre, falafel ; épuisé le 04/12", "price": null, "status": "no", "reason": "Tomate" },
+          { "name": "Salade feta", "description": "salade, tomate, concombre, feta végétal ; épuisé le 04/12", "price": null, "status": "no", "reason": "Tomate" }
         ]
       },
       {
@@ -101,15 +101,15 @@
         "name": "Formules",
         "course": "formule",
         "items": [
-          { "name": "Formule Cheesy Falafurger", "description": "Cheesy Falafurger, frites de panisse + boisson au choix", "price": 14, "status": "adapt", "reason": "Burger sans tomate ; cheddar et sauce à vérifier" },
-          { "name": "Formule Falafurger Plus", "description": "Falafurger plus, frites de panisse + boisson au choix", "price": 16, "status": "adapt", "reason": "Burger sans tomate ; cheddar et sauce à vérifier" },
-          { "name": "Formule Hot shatta Falafurger", "description": "Hot shatta falafurger, frites de panisse + boisson au choix", "price": 16, "status": "adapt", "reason": "Burger sans tomate ; shatta et sauce à vérifier" },
-          { "name": "Formule Falafurger Classique", "description": "Falafurger, frites de panisse + boisson au choix ; épuisée le 04/12", "price": null, "status": "adapt", "reason": "Burger sans tomate ; sauce à vérifier" },
+          { "name": "Formule Cheesy Falafurger", "description": "Cheesy Falafurger, frites de panisse + boisson au choix", "price": 14, "status": "check", "reason": "Sans la tomate ; pain, cheddar végétal et sauce maison à vérifier" },
+          { "name": "Formule Falafurger Plus", "description": "Falafurger plus, frites de panisse + boisson au choix", "price": 16, "status": "check", "reason": "Sans la tomate ; pain, cheddar végétal et sauce maison à vérifier" },
+          { "name": "Formule Hot shatta Falafurger", "description": "Hot shatta falafurger, frites de panisse + boisson au choix", "price": 16, "status": "check", "reason": "Sans la tomate ; pain, shatta, cheddar et sauce maison à vérifier" },
+          { "name": "Formule Falafurger Classique", "description": "Falafurger, frites de panisse + boisson au choix ; épuisée le 04/12", "price": null, "status": "check", "reason": "Sans la tomate ; pain brioché et sauce maison à vérifier" },
           { "name": "Formule Tacos Mega", "description": "Tacos mega + boisson au choix", "price": 13, "status": "no", "reason": "Préparation de fèves (foul), tomate" },
           { "name": "Formule Tacos Giga", "description": "Tacos giga + boisson au choix", "price": 15, "status": "no", "reason": "Préparation de fèves (foul), tomate" },
           { "name": "Formule Tacos Classique", "description": "Tacos + boisson au choix ; épuisée le 04/12", "price": null, "status": "no", "reason": "Préparation de fèves (foul), tomate" },
           { "name": "Formule Etudiant Tacos", "description": "tacos + boisson, sur carte étudiant", "price": 9, "status": "no", "reason": "Préparation de fèves (foul), tomate" },
-          { "name": "Study Falafurger", "description": "Falafurger avec cheddar + boisson, sur carte étudiant", "price": 9, "status": "adapt", "reason": "Burger sans tomate ; cheddar et sauce à vérifier" }
+          { "name": "Study Falafurger", "description": "Falafurger avec cheddar + boisson, sur carte étudiant", "price": 9, "status": "check", "reason": "Sans la tomate ; pain, cheddar végétal et sauce maison à vérifier" }
         ]
       },
       {
@@ -129,6 +129,6 @@
       }
     ]
   },
-  "verdict": "Une dizaine de plats adaptables en retirant la tomate : les burgers de falafel (9,90-12 €), les rolls falafel ou cheesy et les salades ; demander la sauce maison et le cheddar végétal. Kochari possible sans sauce tomate ; frites de panisse et falafels conformes.",
+  "verdict": "Aucun plat principal conforme ou adaptable. À vérifier, sans la tomate : les burgers de falafel (9,90-12 €) et leurs formules, les rolls falafel ou cheesy ; demander la sauce maison, le pain brioché et le cheddar végétal. Kochari (sauce tomate), salades (tomate) et tacos exclus. Frites de panisse et falasticks conformes.",
   "researched": "2026-12-04"
 }

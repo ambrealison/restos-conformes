@@ -1278,7 +1278,7 @@ function renderRules() {
           .join("")}</div>
       </div>
     </div>
-    <p class="note">Les plats sont classés d'après le texte des cartes publiées en ligne (site du restaurant, TheFork, plateformes de livraison). Une carte ne dit pas tout : les plats « À vérifier » demandent une question au serveur, et même un plat « Conforme » mérite un mot en commandant. Liste de restaurants : tous les vegan et végétariens recensés à Paris, Neuilly et Levallois, plus une sélection de restaurants classiques. Données du ${esc(
+    <p class="note">Les plats sont classés d'après le texte des cartes publiées en ligne (site du restaurant, TheFork, plateformes de livraison). Une carte ne dit pas tout : les plats « À vérifier » demandent une question au serveur, et même un plat « Conforme » mérite un mot en commandant. Un bowl ou une assiette « à composer » est conforme si l'on peut le composer uniquement avec des éléments conformes (la composition est indiquée). Liste de restaurants : tous les vegan et végétariens recensés à Paris, Neuilly et Levallois, les restaurants de poké, plus une sélection de restaurants classiques. Données du ${esc(
       new Date(state.generated).toLocaleDateString("fr-FR")
     )}.</p>`;
 }

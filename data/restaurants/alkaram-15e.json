@@ -41,7 +41,7 @@
           { "name": "Moutabal", "description": "purée d'aubergines, huile de sésame, citron", "price": 8, "status": "no", "reason": "Aubergine, citron" },
           { "name": "Taboulé", "description": "persil, tomate, menthe, huile d'olive, citron", "price": 8, "status": "no", "reason": "Tomate, citron" },
           { "name": "Fattouche", "description": "salade verte, concombre, tomate, menthe, radis, pain grillé, huile d'olive, citron", "price": 9.5, "status": "no", "reason": "Tomate, citron" },
-          { "name": "Salade Orientale", "description": "salade verte, tomate, concombre, radis, huile d'olive, citron", "price": 8, "status": "adapt", "reason": "Sans tomate, assaisonnée à l'huile d'olive seule (sans citron)" },
+          { "name": "Salade Orientale", "description": "salade verte, tomate, concombre, radis, huile d'olive, citron", "price": 8, "status": "no", "reason": "Tomate et citron" },
           { "name": "Salade de Moine", "description": "aubergine fumée, oignon, tomate, persil, huile d'olive, citron", "price": 10, "status": "no", "reason": "Aubergine, tomate, citron" },
           { "name": "Moussakka", "description": "aubergine, oignon, pois chiches, sauce tomate", "price": 9.5, "status": "no", "reason": "Aubergine, sauce tomate" },
           { "name": "Feuilles de vignes", "description": "farcies au riz, tomate, persil", "price": 8.5, "status": "no", "reason": "Tomate dans la farce" },
@@ -62,7 +62,7 @@
           { "name": "Fatayer", "description": "rissoles aux épinards (4 pièces)", "price": 8.4, "status": "no", "reason": "Farce aux épinards : citron dans la recette classique" },
           { "name": "Safiha", "description": "mini pizzas à la viande hachée (4 pièces)", "price": 8.4, "status": "no", "reason": "Viande" },
           { "name": "Manakiche", "description": "mini pizzas au thym (4 pièces)", "price": 8.4, "status": "check", "reason": "Pâte parfois au lait, à confirmer" },
-          { "name": "Falafel", "description": "boulettes de fèves et pois chiches, coriandre (4 pièces)", "price": 8.4, "status": "adapt", "reason": "Sauce tahini (citron) à part ou sans" },
+          { "name": "Falafel", "description": "boulettes de fèves et pois chiches, coriandre (4 pièces)", "price": 8.4, "status": "adapt", "reason": "Sans la sauce tahini (citron)" },
           { "name": "Hommos Viande", "description": "purée de pois chiches, agneau, pignons", "price": 10.5, "status": "no", "reason": "Agneau, citron" },
           { "name": "Hommos Pignons", "description": "purée de pois chiches, pignons", "price": 9.5, "status": "no", "reason": "Houmous : citron dans la recette" },
           { "name": "Hommos Balila", "description": "pois chiches entiers, ail, huile d'olive, citron, cumin", "price": 10, "status": "no", "reason": "Citron" },
@@ -113,7 +113,7 @@
         "name": "Nos formules",
         "course": "formule",
         "items": [
-          { "name": "Assiette Gourmande", "description": "sélection de mezzés froids et chauds du chef (option végétarienne)", "price": 23.5, "status": "check", "reason": "Sélection du chef : demander moujaddara, falafels, batata harra" },
+          { "name": "Assiette Gourmande", "description": "sélection de mezzés froids et chauds du chef (option végétarienne)", "price": 23.5, "status": "no", "reason": "Sélection du chef, pas au choix : mezzés froids presque tous exclus" },
           { "name": "Menu Alkaram", "description": "hommos, moutabbal, taboulé, fatayer, rikakat fromage, kebbé boulette, brochettes kafta et chiche taouk, salade orientale (option végétarienne)", "price": 36, "status": "no", "reason": "Houmous, moutabal, taboulé, fromage ; option végé non détaillée" }
         ]
       },
@@ -140,6 +140,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal hors mezzés. Repas de mezzés possible : moujaddara (conforme), falafels sans sauce tahini, salade orientale sans tomate ni citron, plus riz, boulgour ou frites ; batata harra à vérifier (citron). Demander l'assiette gourmande composée de ces mezzés.",
+  "verdict": "Aucun plat principal conforme ou adaptable. Repas de mezzés possible : moujaddara (conforme), falafels sans la sauce tahini, avec riz, boulgour ou frites ; batata harra à vérifier (citron).",
   "researched": "2026-12-04"
 }

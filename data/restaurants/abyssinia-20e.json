@@ -36,7 +36,7 @@
         "course": "entrée",
         "items": [
           { "name": "Tartare Avocat Tomate", "description": "avocat et tomate, oignons, piment vert et gingembre en dés, huile d'olive", "price": 7, "status": "no", "reason": "Avocat et tomate" },
-          { "name": "Salade Abyssinia", "description": "salade verte, tomate, piment vert, gingembre et oignons", "price": 7, "status": "adapt", "reason": "Sans tomate ; demander l'assaisonnement (citron ?)" },
+          { "name": "Salade Abyssinia", "description": "salade verte, tomate, piment vert, gingembre et oignons", "price": 7, "status": "no", "reason": "Tomate" },
           { "name": "Azifa", "description": "purée de pois chiche ou de lentilles", "price": 6, "status": "no", "reason": "Azifa : citron (et souvent moutarde) dans la recette" }
         ]
       },

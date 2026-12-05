@@ -36,12 +36,12 @@
         "name": "Burgers",
         "course": "plat",
         "items": [
-          { "name": "Arlette", "description": "steak Beyond, mayo pistou, tomates confites, ail confit, fromage frais", "price": 13.5, "status": "adapt", "reason": "Sans tomates ; steak Beyond, mayo et fromage frais végétal à vérifier" },
-          { "name": "Kimchi", "description": "steak Beyond, mayo gochujang, kimchi maison au piment d'Espelette, romaine, concombre frais", "price": 14, "status": "adapt", "reason": "Sans mayo gochujang (soja) ; steak Beyond et kimchi à vérifier" },
+          { "name": "Arlette", "description": "steak Beyond, mayo pistou, tomates confites, ail confit, fromage frais", "price": 13.5, "status": "no", "reason": "Tomates confites et mayo pistou (moutarde, citron)" },
+          { "name": "Kimchi", "description": "steak Beyond, mayo gochujang, kimchi maison au piment d'Espelette, romaine, concombre frais", "price": 14, "status": "no", "reason": "Mayo gochujang (soja)" },
           { "name": "Weon", "description": "seitan façon fried chicken, sauce cacahuète maison, oignons confits, aloko (banane plantain frite)", "price": 13.5, "status": "no", "reason": "Sauce cacahuète, aloko (banane plantain)" },
           { "name": "Tonton Katsu", "description": "tonkatsu de seitan pané, caviar d'aubergines aux épices du trappeur, mayo katsu ail noir et piment d'Espelette, salade mizuna et chou blanc à la crème de sésame", "price": 14.5, "status": "no", "reason": "Caviar d'aubergine (au yuzu et crème de sésame au miso selon Uber Eats)" },
-          { "name": "Cheese ou Smashed", "description": "steak Beyond, sauce secrète, cheddar coulant, oignons frais, pickles maison, tomates San Marzano, mayonnaise", "price": 13, "status": "adapt", "reason": "Sans tomate, sauce secrète ni mayo ; steak Beyond et cheddar à vérifier" },
-          { "name": "Cebolla dream", "description": "steak Beyond, oignons frais, frits et confits, pickles, cheddar coulant, tomates San Marzano, sauce secrète, mayo", "price": 14.5, "status": "adapt", "reason": "Sans tomate, sauce secrète ni mayo ; steak Beyond et cheddar à vérifier" },
+          { "name": "Cheese ou Smashed", "description": "steak Beyond, sauce secrète, cheddar coulant, oignons frais, pickles maison, tomates San Marzano, mayonnaise", "price": 13, "status": "no", "reason": "Tomates, sauce secrète et mayonnaise" },
+          { "name": "Cebolla dream", "description": "steak Beyond, oignons frais, frits et confits, pickles, cheddar coulant, tomates San Marzano, sauce secrète, mayo", "price": 14.5, "status": "no", "reason": "Tomates, sauce secrète et mayonnaise" },
           { "name": "Tricot Daddy", "description": "karaage de pleurotes, bacon, sauce gribiche, chou blanc, sauce ail confit, sirop d'érable, miso, moutarde", "price": 14.5, "status": "no", "reason": "Sauce au miso (soja) et à la moutarde ; gribiche (moutarde)" }
         ]
       },
@@ -51,7 +51,7 @@
         "items": [
           { "name": "Nuggets x6", "description": "nuggets de seitan dorés et croustillants", "price": 6, "status": "check", "reason": "Marinade et panure du seitan à vérifier (soja ?)" },
           { "name": "Légumes de saisons", "description": "aubergines indiennes fondantes, sauce cacahuète, coriandre, cacahuètes torréfiées", "price": 7, "status": "no", "reason": "Aubergine, sauce cacahuète" },
-          { "name": "Salade tonton", "description": "mizuna et chou blanc, crème de sésame, oignons frits", "price": 4.5, "status": "adapt", "reason": "Sans crème de sésame (au miso blanc selon Uber Eats)" },
+          { "name": "Salade tonton", "description": "mizuna et chou blanc, crème de sésame, oignons frits", "price": 4.5, "status": "no", "reason": "Crème de sésame au miso (soja), selon Uber Eats" },
           { "name": "Patatas bravas", "description": "frites double cuisson, sauce poivrons-tomates-oignons, piment, aïoli à l'origan, oignons frits", "price": 6.5, "status": "no", "reason": "Sauce poivrons et tomates ; aïoli" },
           { "name": "Gaspacho", "description": "tomates cerises confites, tomates cœur de bœuf, croustillants parmesan sésame", "price": 6.5, "status": "no", "reason": "Tomate" },
           { "name": "Frites nature", "description": null, "price": 4, "status": "ok", "reason": null },
@@ -99,6 +99,6 @@
       }
     ]
   },
-  "verdict": "4 burgers adaptables (Arlette, Kimchi, Cheese ou Smashed, Cebolla dream) en retirant tomate et sauces ; demander la liste d'ingrédients du steak Beyond, du cheddar et des mayos végétales. Frites et panisse conformes. Carte PDF de mars 2026 liée par le site, compositions recoupées sur Uber Eats.",
+  "verdict": "Aucun burger conforme ni adaptable : tomate, mayonnaise (moutarde, citron), sauce secrète, gochujang (soja), cacahuète ou aubergine dans chacun. Frites nature, frites aux herbes et frites de panisse conformes. Carte PDF de mars 2026 liée par le site, compositions recoupées sur Uber Eats.",
   "researched": "2026-12-04"
 }

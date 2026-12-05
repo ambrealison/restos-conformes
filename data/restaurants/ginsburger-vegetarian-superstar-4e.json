@@ -35,21 +35,21 @@
         "name": "Burgers",
         "course": "plat",
         "items": [
-          { "name": "Ginsburger", "description": "Steak Veggie, Pickles d'oignons, Salade, Pickles, Tomate, Sauce di casa", "price": 10.9, "status": "adapt", "reason": "Sans tomate, bun sans œuf ; steak et sauce di casa à vérifier" },
-          { "name": "Ginsburger Cheese", "description": "Steak Veggie, Cheddar Veggie, Pickles d'oignons, Salade, Pickles, Tomate, Sauce di casa", "price": 11.9, "status": "adapt", "reason": "Sans tomate ni cheddar (avoine), bun sans œuf ; sauce à vérifier" },
-          { "name": "Bacon Cheese", "description": "Steak Veggie, Bacon La Vie, Cheddar Veggie, Pickles d'oignons, Salade, Pickles, Tomate, Sauce di casa", "price": 12.9, "status": "adapt", "reason": "Sans tomate ni cheddar (avoine), bun sans œuf ; bacon La Vie ?" },
-          { "name": "Maqué Burger", "description": "Steak Veggie, Mozza Veggie, Tomates séchées, Roquette, Pesto di casa", "price": 12.9, "status": "adapt", "reason": "Sans tomates séchées ni pesto, bun sans œuf ; mozza (avoine ?)" },
-          { "name": "Holy Smoked", "description": "Steak Veggie, Fromage fumé Veggie, Salade, Tomate, Confiture d'oignons au bacon La Vie, Sauce barbecue au Jack Daniel's", "price": 12.9, "status": "adapt", "reason": "Sans tomate, sauce BBQ (tomate) ni fromage ; bun sans œuf" },
-          { "name": "Hot As Hell", "description": "Steak Veggie, Bacon La Vie, Cheddar Veggie, Jalapeño, Choux Chipotle, Tomate, Hot Sauce di Casa", "price": 13.5, "status": "adapt", "reason": "Sans tomate ni cheddar (avoine), bun sans œuf ; hot sauce ?" },
-          { "name": "Classy", "description": "Steak Veggie, Portobello slicées, Alfafa, Cheddar Veggie, Crème de truffes blanches", "price": 14, "status": "adapt", "reason": "Sans cheddar (avoine), bun sans œuf ; crème de truffe à vérifier" },
-          { "name": "Club Bacon + Fries", "description": "Pain Complet, Bacon La Vie, Laitue, Tomate, Mayo", "price": 16.5, "status": "adapt", "reason": "Sans tomate ni mayo (moutarde, citron ?) ; bacon La Vie à vérifier" }
+          { "name": "Ginsburger", "description": "Steak Veggie, Pickles d'oignons, Salade, Pickles, Tomate, Sauce di casa", "price": 10.9, "status": "no", "reason": "Bun doré à l'œuf et tomate" },
+          { "name": "Ginsburger Cheese", "description": "Steak Veggie, Cheddar Veggie, Pickles d'oignons, Salade, Pickles, Tomate, Sauce di casa", "price": 11.9, "status": "no", "reason": "Bun à l'œuf, cheddar veggie (avoine) et tomate" },
+          { "name": "Bacon Cheese", "description": "Steak Veggie, Bacon La Vie, Cheddar Veggie, Pickles d'oignons, Salade, Pickles, Tomate, Sauce di casa", "price": 12.9, "status": "no", "reason": "Bun à l'œuf, cheddar veggie (avoine) et tomate" },
+          { "name": "Maqué Burger", "description": "Steak Veggie, Mozza Veggie, Tomates séchées, Roquette, Pesto di casa", "price": 12.9, "status": "no", "reason": "Bun à l'œuf, tomates séchées et pesto" },
+          { "name": "Holy Smoked", "description": "Steak Veggie, Fromage fumé Veggie, Salade, Tomate, Confiture d'oignons au bacon La Vie, Sauce barbecue au Jack Daniel's", "price": 12.9, "status": "no", "reason": "Bun à l'œuf, tomate, sauce barbecue et fromage" },
+          { "name": "Hot As Hell", "description": "Steak Veggie, Bacon La Vie, Cheddar Veggie, Jalapeño, Choux Chipotle, Tomate, Hot Sauce di Casa", "price": 13.5, "status": "no", "reason": "Bun à l'œuf, cheddar veggie (avoine) et tomate" },
+          { "name": "Classy", "description": "Steak Veggie, Portobello slicées, Alfafa, Cheddar Veggie, Crème de truffes blanches", "price": 14, "status": "no", "reason": "Bun à l'œuf et cheddar veggie (avoine)" },
+          { "name": "Club Bacon + Fries", "description": "Pain Complet, Bacon La Vie, Laitue, Tomate, Mayo", "price": 16.5, "status": "no", "reason": "Tomate et mayo" }
         ]
       },
       {
         "name": "Salades et toasts",
         "course": "plat",
         "items": [
-          { "name": "Salade Cesar", "description": "Nuggets veggie, Salade, Tomates, Croutons, Sauce Cesar Veggie", "price": 16.9, "status": "adapt", "reason": "Sans tomates ni sauce César (citron, moutarde ?) ; nuggets ?" },
+          { "name": "Salade Cesar", "description": "Nuggets veggie, Salade, Tomates, Croutons, Sauce Cesar Veggie", "price": 16.9, "status": "no", "reason": "Tomates et sauce César (citron, moutarde ?)" },
           { "name": "Avocado Toast", "description": "Pain du Marais, Tehina au miso, Nigelle, Grenade, Coriandre fraiche", "price": 15.5, "status": "no", "reason": "Avocat, tehina au miso (soja)" },
           { "name": "Petite salade", "description": "le site reprend par erreur la description du Hot As Hell", "price": 3.9, "status": "check", "reason": "Composition non indiquée : demander" }
         ]
@@ -68,6 +68,6 @@
       }
     ]
   },
-  "verdict": "8 burgers et la salade César adaptables en retirant tomate, cheddar ou sauces, avec le bun sans œuf ; demander la base du steak veggie (soja ?) et de la sauce di casa. Le site ne liste ni desserts ni frites nature.",
+  "verdict": "Aucun plat principal conforme ni adaptable : buns dorés au jaune d'œuf (sans œuf seulement sur demande), tomate, cheddar veggie à l'avoine, sauces. Le site ne liste ni desserts ni frites nature.",
   "researched": "2026-12-04"
 }

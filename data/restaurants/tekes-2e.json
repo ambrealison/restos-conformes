@@ -89,7 +89,7 @@
         "name": "Déjeuner : Céréales & Ba'ktana",
         "course": "entrée",
         "items": [
-          { "name": "Laffa", "description": "tahini, zhug, salsa tomate, crème", "price": 9, "status": "adapt", "reason": "Sans salsa tomate ni crème ; tahini et zhug souvent au citron" }
+          { "name": "Laffa", "description": "tahini, zhug, salsa tomate, crème", "price": 9, "status": "no", "reason": "Salsa tomate et crème" }
         ]
       },
       {
@@ -137,6 +137,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal conforme ou adaptable : presque tout contient labneh, beurre, œuf, fromage, maïs ou tomate. Seule la salade d'automne du dîner (légume, crème de cajou, praliné pécan) est à vérifier ; le laffa du midi se prend sans salsa tomate ni crème.",
+  "verdict": "Aucun plat principal conforme ou adaptable : presque tout contient labneh, beurre, œuf, fromage, maïs ou tomate. Seule la salade d'automne du dîner (légume, crème de cajou, praliné pécan) est à vérifier ; le laffa du midi est exclu (salsa tomate et crème).",
   "researched": "2026-12-04"
 }

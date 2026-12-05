@@ -46,11 +46,11 @@
         "name": "Menu végétalien",
         "course": "plat",
         "items": [
-          { "name": "Yetsom Beyaynetu", "description": "Assortiment végétalien : ragoût de lentilles épicées, ragoût de pois cassés, haricots verts sautés, betteraves et pommes de terre, épinards aux oignons caramélisés, chou et carottes sautés ; sur injera", "price": 17, "status": "adapt", "reason": "Sans salade (tomate) ; demander si les lentilles contiennent de la tomate" },
+          { "name": "Yetsom Beyaynetu", "description": "Assortiment végétalien : ragoût de lentilles épicées, ragoût de pois cassés, haricots verts sautés, betteraves et pommes de terre, épinards aux oignons caramélisés, chou et carottes sautés ; sur injera", "price": 17, "status": "no", "reason": "Salade (tomate) ; lentilles souvent à la tomate" },
           { "name": "Misir Wot", "description": "Ragoût de lentilles rouges mijoté aux épices éthiopiennes ; injera, lentilles, pois cassés (ou épinards), salade", "price": 15, "status": "check", "reason": "Misir wot souvent au concentré de tomate ; salade servie avec (tomate)" },
           { "name": "Shiro", "description": "Ragoût onctueux de pois chiches mijoté aux épices et herbes aromatiques ; injera, lentilles, pois cassés (ou épinards), salade", "price": 16, "status": "check", "reason": "Shiro souvent à la tomate ; salade d'accompagnement (tomate)" },
-          { "name": "Ater Kik Wot", "description": "Pois cassés mijotés au curcuma et épices douces ; injera, lentilles, épinards, salade", "price": 15, "status": "adapt", "reason": "Sans salade (tomate) ; lentilles d'accompagnement : tomate ?" },
-          { "name": "Gomen", "description": "Épinards fondants revenus aux oignons caramélisés, ail et piments verts ; injera, lentilles, pois cassés, salade", "price": 15, "status": "adapt", "reason": "Sans salade (tomate) ; lentilles d'accompagnement : tomate ?" }
+          { "name": "Ater Kik Wot", "description": "Pois cassés mijotés au curcuma et épices douces ; injera, lentilles, épinards, salade", "price": 15, "status": "no", "reason": "Salade d'accompagnement (tomate)" },
+          { "name": "Gomen", "description": "Épinards fondants revenus aux oignons caramélisés, ail et piments verts ; injera, lentilles, pois cassés, salade", "price": 15, "status": "no", "reason": "Salade d'accompagnement (tomate)" }
         ]
       },
       {
@@ -96,6 +96,6 @@
       }
     ]
   },
-  "verdict": "3 plats principaux adaptables (Yetsom Beyaynetu, Ater Kik Wot, Gomen) et 2 à vérifier (Misir Wot, Shiro). Demander sans la salade d'accompagnement (tomate) et si les lentilles et le shiro sont cuisinés à la tomate. Dessert possible : mangue à la cannelle.",
+  "verdict": "Aucun plat principal conforme ou adaptable : les plats du menu végétalien sont servis avec une salade (tomate) et des lentilles souvent à la tomate. À vérifier : Misir Wot et Shiro (tomate dans le ragoût et la salade) ; demander la composition de la salade et des ragoûts. Dessert possible : mangue à la cannelle.",
   "researched": "2026-12-04"
 }

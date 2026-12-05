@@ -35,16 +35,16 @@
         "name": "Notre plat",
         "course": "plat",
         "items": [
-          { "name": "Le Kochari", "description": "riz, lentilles, pâtes, pois chiches, sauce tomate maison, oignons frits, shatta (piment) et dakka (ail)", "price": 9, "status": "adapt", "reason": "Sans sauce tomate ; dakka (ail) et shatta parfois au citron" },
+          { "name": "Le Kochari", "description": "riz, lentilles, pâtes, pois chiches, sauce tomate maison, oignons frits, shatta (piment) et dakka (ail)", "price": 9, "status": "no", "reason": "Sauce tomate maison" },
           { "name": "Le Green Kocha", "description": "version froide et estivale : riz, lentilles, pois chiches, tomate et concombre frais, oignons frits, dakka", "price": 9, "status": "no", "reason": "Tomate fraîche dans la base" },
-          { "name": "Kochari XXL", "description": "kochari pour 3 personnes, portions doublées", "price": 25, "status": "adapt", "reason": "Sans sauce tomate ; dakka (ail) et shatta parfois au citron" }
+          { "name": "Kochari XXL", "description": "kochari pour 3 personnes, portions doublées", "price": 25, "status": "no", "reason": "Sauce tomate maison (comme le kochari)" }
         ]
       },
       {
         "name": "Options",
         "course": "autre",
         "items": [
-          { "name": "Le Kochari responsable", "description": "le même kochari si l'on apporte son contenant", "price": 8.5, "status": "adapt", "reason": "Comme le kochari : sans sauce tomate" },
+          { "name": "Le Kochari responsable", "description": "le même kochari si l'on apporte son contenant", "price": 8.5, "status": "no", "reason": "Sauce tomate maison (comme le kochari)" },
           { "name": "Extra oignons frits", "description": null, "price": 2, "status": "ok", "reason": null }
         ]
       },
@@ -68,12 +68,12 @@
         "name": "Formule",
         "course": "formule",
         "items": [
-          { "name": "Formule Kocha", "description": "kochari, dessert au choix et boisson", "price": 14, "status": "adapt", "reason": "Kochari sans sauce tomate ; dessert du jour à vérifier (pas le riz au lait)" },
+          { "name": "Formule Kocha", "description": "kochari, dessert au choix et boisson", "price": 14, "status": "no", "reason": "Kochari à la sauce tomate maison" },
           { "name": "Le Pique-nique Égyptien", "description": "petit kochari, bissara, salade baladi", "price": 13, "status": "no", "reason": "Salade baladi (tomate, citron) incluse" }
         ]
       }
     ]
   },
-  "verdict": "1 plat principal adaptable : le kochari (ou sa version XXL) sans sauce tomate ; demander si la dakka et la shatta contiennent du citron. Éviter le Green Kocha (tomate), la salade baladi et le riz au lait.",
+  "verdict": "Aucun plat principal conforme ou adaptable : le kochari est servi avec sa sauce tomate maison, le Green Kocha et la salade baladi contiennent de la tomate. Seulement des petites choses : extra oignons frits, bissara (demander si elle est au citron), dessert du jour à demander. Éviter le riz au lait.",
   "researched": "2026-12-04"
 }

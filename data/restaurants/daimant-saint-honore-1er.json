@@ -70,7 +70,7 @@
             "description": "Sel aux herbes, sauce cocktail.",
             "price": 9,
             "status": "adapt",
-            "reason": "Sans sauce cocktail (ketchup : tomate)"
+            "reason": "Sans la sauce cocktail"
           },
           {
             "name": "Les croquettes cochonnes (2 pièces)",
@@ -104,7 +104,7 @@
             "description": "Coussin de feuilletage croustillant, compotée d'oignons, chou rouge, épinard, condiment aux piquillos.",
             "price": 12,
             "status": "adapt",
-            "reason": "Sans condiment aux piquillos (poivron)"
+            "reason": "Sans le condiment aux piquillos"
           },
           {
             "name": "Cappuccino de champignons",
@@ -272,6 +272,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal confirmé conforme. À la carte, le poireau grillé (sauce citronnelle) et la tourte à l'ancienne (jus corsé, frisée) sont à vérifier ; les plats du menu déjeuner sont tous exclus (soja, tomate, maïs, moutarde). Entrées possibles : soupe à l'oignon, cappuccino de champignons, velouté butternut (déjeuner), époustouflant sans piquillos, churros sans sauce cocktail.",
+  "verdict": "Aucun plat principal confirmé conforme. À la carte, le poireau grillé (sauce citronnelle) et la tourte à l'ancienne (jus corsé, frisée) sont à vérifier ; les plats du menu déjeuner sont tous exclus (soja, tomate, maïs, moutarde). Entrées possibles : soupe à l'oignon, cappuccino de champignons, velouté butternut (déjeuner), époustouflant sans le condiment aux piquillos, churros sans la sauce cocktail.",
   "researched": "2026-12-04"
 }

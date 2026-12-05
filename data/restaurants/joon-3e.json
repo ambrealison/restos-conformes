@@ -2,17 +2,30 @@
   "id": "joon-3e",
   "name": "Joon",
   "type": "classique",
-  "cuisine": ["Népalaise"],
+  "cuisine": [
+    "Népalaise"
+  ],
   "address": "13 rue Commines, 75003 Paris",
   "postcode": "75003",
   "city": "Paris",
   "lat": 48.86209,
   "lng": 2.365829,
   "summary": "Népalais du Haut-Marais ouvert fin 2021 : momos, thukpa, dal bhat et sautés au riz, en portions généreuses. Une option de momo végétarienne ou vegane, mais beaucoup de soja (tofu, edamame) et de cacahuète.",
-  "tags": ["réservation", "ouvert le dimanche", "ouvert le lundi"],
+  "tags": [
+    "réservation",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
   "price_level": "€€",
   "ratings": [
-    { "platform": "Google", "score": 4.8, "scale": 5, "count": 1238, "url": "https://www.google.com/maps/search/?api=1&query=Joon+Paris&query_place_id=ChIJMerciHZv5kcRqR9sjSRR00s", "checked": "2026-12-04" }
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 1238,
+      "url": "https://www.google.com/maps/search/?api=1&query=Joon+Paris&query_place_id=ChIJMerciHZv5kcRqR9sjSRR00s",
+      "checked": "2026-12-04"
+    }
   ],
   "links": {
     "website": "https://restaurantjoon.com",
@@ -35,72 +48,306 @@
         "name": "Khana Riz",
         "course": "plat",
         "items": [
-          { "name": "Menu du Chef", "description": "purée de patate douce, poulet grillé aux épices népalaises, salade et légumes sautés", "price": 18, "status": "no", "reason": "Poulet" },
-          { "name": "Salade mille saveurs", "description": "4p mixte momo, crudités choux rouge/blanc, concombres, carottes, pousse de soja, edamame, cacahouète, tomate cerise, menthe et coriandre", "price": 17, "status": "no", "reason": "Momos à la viande, edamame (soja), cacahouète, tomate" },
-          { "name": "Riz sauté au poulet", "description": "riz sauté au poulet ou végétarien", "price": 15, "status": "adapt", "reason": "Version végétarienne ; sauce soja et œuf fréquents" },
-          { "name": "Dal Bhat", "description": "soupe de lentilles, riz, crudités, champignons poêlés à l'ail, poulet mariné, chou-fleur, petits pois, pommes de terre sautées, épinards au cumin, papadum", "price": 25, "status": "adapt", "reason": "Sans poulet ; dal et légumes : ghee ou tomate à vérifier" },
-          { "name": "Bol de riz", "description": "riz nature", "price": 5, "status": "ok", "reason": null },
-          { "name": "Boeuf sauté", "description": "bœuf sauté aux légumes accompagné de riz", "price": 17, "status": "no", "reason": "Bœuf" },
-          { "name": "Poulet au coco curry", "description": "accompagné de riz", "price": 15.5, "status": "no", "reason": "Poulet" },
-          { "name": "Tofu sauté aux légumes", "description": "accompagné de riz", "price": 15.5, "status": "no", "reason": "Tofu (soja)" },
-          { "name": "Porc curry", "description": "accompagné de riz", "price": 14.5, "status": "no", "reason": "Porc" }
+          {
+            "name": "Menu du Chef",
+            "description": "purée de patate douce, poulet grillé aux épices népalaises, salade et légumes sautés",
+            "price": 18,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Salade mille saveurs",
+            "description": "4p mixte momo, crudités choux rouge/blanc, concombres, carottes, pousse de soja, edamame, cacahouète, tomate cerise, menthe et coriandre",
+            "price": 17,
+            "status": "no",
+            "reason": "Momos à la viande, edamame (soja), cacahouète, tomate"
+          },
+          {
+            "name": "Riz sauté au poulet",
+            "description": "riz sauté au poulet ou végétarien",
+            "price": 15,
+            "status": "check",
+            "reason": "À composer : végétarien ; sauce soja et œuf fréquents"
+          },
+          {
+            "name": "Dal Bhat",
+            "description": "soupe de lentilles, riz, crudités, champignons poêlés à l'ail, poulet mariné, chou-fleur, petits pois, pommes de terre sautées, épinards au cumin, papadum",
+            "price": 25,
+            "status": "no",
+            "reason": "Poulet mariné (protéine du plat)"
+          },
+          {
+            "name": "Boeuf sauté",
+            "description": "bœuf sauté aux légumes accompagné de riz",
+            "price": 17,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Poulet au coco curry",
+            "description": "accompagné de riz",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tofu sauté aux légumes",
+            "description": "accompagné de riz",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Porc curry",
+            "description": "accompagné de riz",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Porc"
+          }
+        ]
+      },
+      {
+        "name": "Riz nature",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Bol de riz",
+            "description": "riz nature",
+            "price": 5,
+            "status": "ok",
+            "reason": null
+          }
         ]
       },
       {
         "name": "MOMO « Raviolis »",
         "course": "plat",
         "items": [
-          { "name": "Poulet jhol Momo", "description": "raviolis au poulet dans un bouillon fait maison", "price": 13.9, "status": "no", "reason": "Poulet" },
-          { "name": "Boeuf Kothey MoMo", "description": "raviolis au bœuf avec la sauce maison", "price": 15, "status": "no", "reason": "Bœuf" },
-          { "name": "Mixte C Mo:Mo", "description": "8 raviolis mixtes préparés avec des épices, poivron rouge/vert et oignon", "price": 16, "status": "no", "reason": "Viande, poivron" },
-          { "name": "Végétarien momo", "description": "raviolis végétariens vapeur ou bouillon", "price": 12.9, "status": "check", "reason": "Farce à demander (tofu ?) ; sauce et bouillon souvent à la tomate" },
-          { "name": "Porc Momo", "description": "vapeur ou bouillon", "price": 12.9, "status": "no", "reason": "Porc" },
-          { "name": "Poulet momo", "description": "vapeur ou bouillon", "price": 12.9, "status": "no", "reason": "Poulet" },
-          { "name": "Boeuf Momo", "description": "vapeur ou bouillon", "price": 13.9, "status": "no", "reason": "Bœuf" },
-          { "name": "MOMO Mixte", "description": "boulettes farcies maison avec légumes et viande accompagnées de sauce tomate", "price": 17.5, "status": "no", "reason": "Viande, sauce tomate" },
-          { "name": "Khumbu Jhol Momo", "description": "raviolis au porc dans un bouillon avec œuf et légumes", "price": 13.5, "status": "no", "reason": "Porc, œuf" }
+          {
+            "name": "Poulet jhol Momo",
+            "description": "raviolis au poulet dans un bouillon fait maison",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Boeuf Kothey MoMo",
+            "description": "raviolis au bœuf avec la sauce maison",
+            "price": 15,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Mixte C Mo:Mo",
+            "description": "8 raviolis mixtes préparés avec des épices, poivron rouge/vert et oignon",
+            "price": 16,
+            "status": "no",
+            "reason": "Viande, poivron"
+          },
+          {
+            "name": "Végétarien momo",
+            "description": "raviolis végétariens vapeur ou bouillon",
+            "price": 12.9,
+            "status": "check",
+            "reason": "Farce à demander (tofu ?) ; sauce et bouillon souvent à la tomate"
+          },
+          {
+            "name": "Porc Momo",
+            "description": "vapeur ou bouillon",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Poulet momo",
+            "description": "vapeur ou bouillon",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Boeuf Momo",
+            "description": "vapeur ou bouillon",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "MOMO Mixte",
+            "description": "boulettes farcies maison avec légumes et viande accompagnées de sauce tomate",
+            "price": 17.5,
+            "status": "no",
+            "reason": "Viande, sauce tomate"
+          },
+          {
+            "name": "Khumbu Jhol Momo",
+            "description": "raviolis au porc dans un bouillon avec œuf et légumes",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Porc, œuf"
+          }
         ]
       },
       {
         "name": "Thukpa « Nouilles »",
         "course": "plat",
         "items": [
-          { "name": "Nouilles sautées", "description": "nouilles sautées au poulet/vég", "price": 15, "status": "adapt", "reason": "Version végétarienne ; sauce soja et œuf fréquents" },
-          { "name": "Mixe Thukpa avec Momo", "description": "nouilles dans un bouillon maison à base de légumes et de raviolis", "price": 17, "status": "no", "reason": "Momos mixtes (viande)" },
-          { "name": "Thukpa au Boeuf sukuti", "description": "bœuf séché aux épices et nouilles dans un bouillon de légumes", "price": 15.5, "status": "no", "reason": "Bœuf" },
-          { "name": "Porc Sukuti Thukpa", "description": "porc séché aux épices et nouilles dans un bouillon de légumes", "price": 15, "status": "no", "reason": "Porc" },
-          { "name": "Thukpa au poulet", "description": "poulet pané aux épices et nouilles dans un bouillon de légumes", "price": 14.5, "status": "no", "reason": "Poulet" },
-          { "name": "Thukpa végétarien", "description": "nouilles dans un bouillon fait maison à base de légumes", "price": 13.9, "status": "check", "reason": "Bouillon : sauce soja ou tomate fréquentes ; nouilles aux œufs ?" }
+          {
+            "name": "Nouilles sautées",
+            "description": "nouilles sautées au poulet/vég",
+            "price": 15,
+            "status": "check",
+            "reason": "À composer : végétarien ; sauce soja et œuf fréquents"
+          },
+          {
+            "name": "Mixe Thukpa avec Momo",
+            "description": "nouilles dans un bouillon maison à base de légumes et de raviolis",
+            "price": 17,
+            "status": "no",
+            "reason": "Momos mixtes (viande)"
+          },
+          {
+            "name": "Thukpa au Boeuf sukuti",
+            "description": "bœuf séché aux épices et nouilles dans un bouillon de légumes",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Porc Sukuti Thukpa",
+            "description": "porc séché aux épices et nouilles dans un bouillon de légumes",
+            "price": 15,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Thukpa au poulet",
+            "description": "poulet pané aux épices et nouilles dans un bouillon de légumes",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Thukpa végétarien",
+            "description": "nouilles dans un bouillon fait maison à base de légumes",
+            "price": 13.9,
+            "status": "check",
+            "reason": "Bouillon : sauce soja ou tomate fréquentes ; nouilles aux œufs ?"
+          }
         ]
       },
       {
         "name": "Entrées",
         "course": "entrée",
         "items": [
-          { "name": "Salade mille saveurs", "description": "crudités navets, betteraves, choux rouge, concombres, carottes, cacahouète, tomate cerise", "price": 8, "status": "adapt", "reason": "Sans cacahouète ni tomate cerise ; assaisonnement à vérifier" },
-          { "name": "Hariyo Bhatmass", "description": "jeunes fèves de soja « Edamame »", "price": 4.5, "status": "no", "reason": "Soja" },
-          { "name": "Poulet frit", "description": null, "price": 6.9, "status": "no", "reason": "Poulet" },
-          { "name": "Poulet sauté aux légumes", "description": null, "price": 8.8, "status": "no", "reason": "Poulet" },
-          { "name": "Porc Sukuti", "description": "porc séché et sauté aux épices népalaises", "price": 9, "status": "no", "reason": "Porc" },
-          { "name": "Boeuf Sukuti", "description": "bœuf séché et sauté aux épices népalaises", "price": 11, "status": "no", "reason": "Bœuf" },
-          { "name": "Boeuf sauté aux légumes", "description": null, "price": 11, "status": "no", "reason": "Bœuf" },
-          { "name": "Tofu Tarkari", "description": "tofu sauté aux légumes", "price": 13.5, "status": "no", "reason": "Tofu (soja)" },
-          { "name": "Momo 5p mixte", "description": "5 momos vapeur poulet, bœuf, porc et végétarien", "price": 7.5, "status": "no", "reason": "Viande" }
+          {
+            "name": "Salade mille saveurs",
+            "description": "crudités navets, betteraves, choux rouge, concombres, carottes, cacahouète, tomate cerise",
+            "price": 8,
+            "status": "no",
+            "reason": "Cacahouète et tomate cerise"
+          },
+          {
+            "name": "Hariyo Bhatmass",
+            "description": "jeunes fèves de soja « Edamame »",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Poulet frit",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet sauté aux légumes",
+            "description": null,
+            "price": 8.8,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Porc Sukuti",
+            "description": "porc séché et sauté aux épices népalaises",
+            "price": 9,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Boeuf Sukuti",
+            "description": "bœuf séché et sauté aux épices népalaises",
+            "price": 11,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Boeuf sauté aux légumes",
+            "description": null,
+            "price": 11,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Tofu Tarkari",
+            "description": "tofu sauté aux légumes",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Momo 5p mixte",
+            "description": "5 momos vapeur poulet, bœuf, porc et végétarien",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Viande"
+          }
         ]
       },
       {
         "name": "Desserts",
         "course": "dessert",
         "items": [
-          { "name": "Cheese cake", "description": "cheese cake au citron vert, fait maison", "price": 7.5, "status": "no", "reason": "Fromage, citron vert" },
-          { "name": "Blanc-manger coco-mangue", "description": "fait maison", "price": 7, "status": "check", "reason": "Gélatine ou crème possibles" },
-          { "name": "Crème brulée au mathca", "description": "thé vert", "price": 7, "status": "no", "reason": "Œufs, crème" },
-          { "name": "Glace au sésame noire", "description": null, "price": 6, "status": "check", "reason": "Glace : lait ou crème fréquents" },
-          { "name": "Glace au thé vert", "description": null, "price": 6, "status": "check", "reason": "Glace : lait ou crème fréquents" }
+          {
+            "name": "Cheese cake",
+            "description": "cheese cake au citron vert, fait maison",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Fromage, citron vert"
+          },
+          {
+            "name": "Blanc-manger coco-mangue",
+            "description": "fait maison",
+            "price": 7,
+            "status": "check",
+            "reason": "Gélatine ou crème possibles"
+          },
+          {
+            "name": "Crème brulée au mathca",
+            "description": "thé vert",
+            "price": 7,
+            "status": "no",
+            "reason": "Œufs, crème"
+          },
+          {
+            "name": "Glace au sésame noire",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Glace : lait ou crème fréquents"
+          },
+          {
+            "name": "Glace au thé vert",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Glace : lait ou crème fréquents"
+          }
         ]
       }
     ]
   },
-  "verdict": "3 plats principaux adaptables : dal bhat sans poulet, riz sauté et nouilles sautées en version végétarienne, en demandant sans sauce soja ni œuf. Momos et thukpa végétariens à vérifier (farce, tomate, soja). Spinach conseille de préciser « vegan » à la commande. Page /menu du site en erreur : carte lue sur la page d'accueil.",
+  "verdict": "Aucun plat principal conforme ou adaptable ; seul le bol de riz nature (accompagnement) est conforme. À vérifier : riz sauté et nouilles sautées en version végétarienne (sauce soja et œuf fréquents), momos et thukpa végétariens (farce, tomate, soja). Le dal bhat contient du poulet. Spinach conseille de préciser « vegan » à la commande. Page /menu du site en erreur : carte lue sur la page d'accueil.",
   "researched": "2026-12-04"
 }

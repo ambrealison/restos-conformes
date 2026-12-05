@@ -35,7 +35,7 @@
         "name": "Breakfast (jusqu'à 11h)",
         "course": "brunch",
         "items": [
-          { "name": "Tartines", "description": "Pain aux graines toasté, accompagnement au choix : almond butter ou confiture et beurre bio", "price": 7, "status": "adapt", "reason": "Confiture sans beurre ; parfum de la confiture et pain aux graines à vérifier" },
+          { "name": "Tartines", "description": "Pain aux graines toasté, accompagnement au choix : almond butter ou confiture et beurre bio", "price": 7, "status": "check", "reason": "Sans le beurre (option confiture) ; confiture et pain aux graines à vérifier" },
           { "name": "Scrambled Eggs", "description": "Trois œufs brouillés, pain aux graines, pickles de fenouil mariné aux agrumes, pistou de persil et herbes fraîches, zaatar", "price": 14, "status": "no", "reason": "Œufs, agrumes" },
           { "name": "Banana Oat Pancakes", "description": "Pancakes, pommes rôties à la cannelle, noix de pécan, sirop d'érable et yaourt de coco", "price": 14, "status": "no", "reason": "Banane, avoine" },
           { "name": "Matcha Chia Pudding", "description": "Lait de coco, lait d'amande, banane, graines de sésame grillées et noix de coco", "price": 9, "status": "no", "reason": "Lait d'amande, banane" },
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal possible sur la carte d'automne 2026 (miso, edamame, tofu, tomate, agrumes, fromage). Au mieux une tartine à la confiture sans beurre et la soupe du jour, à vérifier sur place.",
+  "verdict": "Aucun plat principal conforme ni adaptable sur la carte d'automne 2026 (miso, edamame, tofu, tomate, agrumes, fromage). À vérifier : la tartine à la confiture, sans le beurre (parfum de la confiture, pain aux graines), et la soupe du jour.",
   "researched": "2026-12-04"
 }

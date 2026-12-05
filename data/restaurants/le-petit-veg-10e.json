@@ -89,8 +89,8 @@
             "name": "Idly set",
             "description": "3 idly servis avec sambar, chutney et 1 vada",
             "price": 10,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutney (tomate, graines de moutarde fréquentes)"
+            "status": "no",
+            "reason": "Sambar et chutney (tomate, graines de moutarde)"
           },
           {
             "name": "Baingan Badji",
@@ -212,8 +212,8 @@
             "name": "Mushroom Briyanis",
             "description": "riz aux épices et champignons, servi avec un curry d'aubergine",
             "price": 15,
-            "status": "check",
-            "reason": "Curry d'aubergine à retirer ; base souvent à la tomate"
+            "status": "no",
+            "reason": "Curry d'aubergine"
           },
           {
             "name": "Vegan Fried rice",
@@ -246,15 +246,15 @@
             "name": "Massala dosai",
             "description": "crêpe riz et lentille, farce de pomme de terre au curry, chutney maison et sambar",
             "price": 10,
-            "status": "check",
-            "reason": "Farce souvent aux graines de moutarde ; sambar et chutney à part"
+            "status": "no",
+            "reason": "Sambar et chutney ; farce souvent aux graines de moutarde"
           },
           {
             "name": "Oignon Dosai",
             "description": "oignon mariné dans une crêpe riz et lentille, chutney maison et sambar",
             "price": 9.5,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutney ; marinade de l'oignon à vérifier"
+            "status": "no",
+            "reason": "Sambar et chutney (tomate, graines de moutarde)"
           },
           {
             "name": "Allo Mushroom Dosai",
@@ -273,15 +273,15 @@
             "name": "Thali vegan",
             "description": "riz basmati, papadam, vadai, sambar, dal et 3 sauces de légumes du jour",
             "price": 14,
-            "status": "check",
-            "reason": "Sambar (tomate) à laisser ; dal et sauces du jour à vérifier"
+            "status": "no",
+            "reason": "Sambar (tomate) ; dal et sauces du jour à vérifier"
           },
           {
             "name": "Thali Coco",
             "description": "riz coco, papadam, vadai, sambar, dal et 3 sauces de légumes du jour",
             "price": 16,
-            "status": "check",
-            "reason": "Sambar (tomate) à laisser ; dal et sauces du jour à vérifier"
+            "status": "no",
+            "reason": "Sambar (tomate) ; dal et sauces du jour à vérifier"
           }
         ]
       },
@@ -327,6 +327,6 @@
       }
     ]
   },
-  "verdict": "1 plat principal adaptable (oignon dosai sans sambar ni chutney) ; dosai, thalis et currys à vérifier, car tomate et graines de moutarde sont courantes en cuisine d'Inde du Sud. Entrées sûres : vadai, potato et oignon badji. Prix Deliveroo.",
+  "verdict": "Aucun plat principal conforme ou adaptable : dosai et thalis sont servis avec sambar et chutney (tomate, graines de moutarde) ; dal, kourouma, vindaloo et dosai sans sambar à vérifier. Entrées sûres : vadai, potato et oignon badji. Prix Deliveroo.",
   "researched": "2026-12-04"
 }

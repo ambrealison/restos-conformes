@@ -60,8 +60,8 @@
             "name": "Medhu vada",
             "description": "2 crispy lentil doughnut served with chutney sambar.",
             "price": 7.5,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutney (tomate, moutarde fréquents)"
+            "status": "no",
+            "reason": "Sambar et chutney (tomate, moutarde)"
           },
           {
             "name": "Curd vada",
@@ -122,8 +122,8 @@
             "name": "Plain dosa",
             "description": "Crêpe fine et croustillante de riz et de lentilles, servie avec du sambar et 3 variétés de chutney.",
             "price": 9,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutneys (tomate, moutarde) ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutneys (tomate, moutarde) et ghee"
           },
           {
             "name": "Masala dosa",
@@ -164,8 +164,8 @@
             "name": "Paper roast",
             "description": "Crêpe de riz et de lentilles très fine et croustillante, servie avec du sambar et 3 types de chutney.",
             "price": 11.5,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutneys (tomate, moutarde) ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutneys (tomate, moutarde) et ghee"
           },
           {
             "name": "Paper roast masala",
@@ -178,8 +178,8 @@
             "name": "Onion dosa",
             "description": "Crêpe fine et croustillante de riz et de lentilles parsemée d'oignons, servie avec du sambar et chutney.",
             "price": 11,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutneys (tomate, moutarde) ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutneys (tomate, moutarde) et ghee"
           },
           {
             "name": "Onion masala dosa",
@@ -192,43 +192,43 @@
             "name": "Rava dosa",
             "description": "Crêpe fine et croustillante à la semoule et au riz, légèrement épicée et garnie.",
             "price": 11,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutneys (tomate, moutarde) ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutneys (tomate, moutarde) et ghee"
           },
           {
             "name": "Onion rava dosa",
             "description": "Crêpe fine de semoule et de riz parsemée d'oignons, servie avec accompagnements.",
             "price": 11.5,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutneys (tomate, moutarde) ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutneys (tomate, moutarde) et ghee"
           },
           {
             "name": "Chappathi",
             "description": "Pain fin à base de farine de blé complet, servi avec une purée de pommes de terre et du curry (2 pièces).",
             "price": 7.5,
-            "status": "adapt",
-            "reason": "Sans masala de pommes de terre ni curry ; chapati parfois au ghee"
+            "status": "no",
+            "reason": "Masala de pommes de terre et curry (moutarde, tomate) ; ghee"
           },
           {
             "name": "Poori",
             "description": "Pain de blé complet frit et gonflé, servi avec un masala de pommes de terre et du curry (2 pièces).",
             "price": 8.5,
-            "status": "adapt",
-            "reason": "Sans masala de pommes de terre ni curry ; huile de friture à vérifier"
+            "status": "no",
+            "reason": "Masala de pommes de terre et curry (moutarde, tomate)"
           },
           {
             "name": "Parotta",
             "description": "Pain feuilleté et moelleux du Sud de l'Inde, servi avec un masala de pommes de terre et du curry (2 pièces).",
             "price": 7.5,
-            "status": "adapt",
-            "reason": "Sans masala ni curry ; pâte souvent au ghee ou au lait"
+            "status": "no",
+            "reason": "Masala et curry (moutarde, tomate) ; pâte au ghee ou au lait"
           },
           {
             "name": "Idly",
             "description": "Galettes de riz et de lentilles cuites à la vapeur (2 pièces), servies avec une variété de chutneys et du sambar.",
             "price": 8.5,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutneys (tomate, moutarde fréquents)"
+            "status": "no",
+            "reason": "Sambar et chutneys (tomate, moutarde)"
           },
           {
             "name": "Mini ghee sambar idly",
@@ -241,8 +241,8 @@
             "name": "Idly vada sambar",
             "description": "Galette de riz cuite à la vapeur et beignet de lentilles en forme de donut, servis avec du sambar.",
             "price": 7.5,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutney (tomate, moutarde fréquents)"
+            "status": "no",
+            "reason": "Sambar (tomate, moutarde) cité dans le nom"
           },
           {
             "name": "Rava masala dosa",
@@ -269,8 +269,8 @@
             "name": "Milagaipodi dosa",
             "description": "Crêpe de riz et de lentilles enrobée d'un mélange d'épices sèches moulues (poudre de piment).",
             "price": 10.5,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutneys (tomate, moutarde) ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutneys (tomate, moutarde) et ghee"
           },
           {
             "name": "Milagaipodi masala dosa",
@@ -349,13 +349,6 @@
             "reason": "Paneer (fromage)"
           },
           {
-            "name": "Plain basmathi rice",
-            "description": "Riz basmati nature cuit à la vapeur.",
-            "price": 4.5,
-            "status": "ok",
-            "reason": null
-          },
-          {
             "name": "Vegetable pulao",
             "description": "Riz basmati léger et parfumé cuit avec des légumes et des épices douces indiennes.",
             "price": 14,
@@ -431,6 +424,19 @@
             "price": 14,
             "status": "check",
             "reason": "Riz souvent cuit au ghee : demander à l'huile"
+          }
+        ]
+      },
+      {
+        "name": "Riz nature",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Plain basmathi rice",
+            "description": "Riz basmati nature cuit à la vapeur.",
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
           }
         ]
       },
@@ -698,6 +704,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat sûr sans demande. 11 plats adaptables : dosas nature (plain, paper roast, onion, rava, onion rava, milagaipodi), idly, idly vada, chappathi, poori, parotta, en demandant sans ghee et sans sambar, chutneys ni masala de pommes de terre (tomate, graines de moutarde). Currys, naans et riz indo-chinois contiennent presque tous un exclu (laitage, tomate, soja, poivron).",
+  "verdict": "Aucun plat principal conforme ou adaptable ; seul le riz basmati nature (accompagnement) est conforme. Dosas, idlis, pooris, chappathis et parottas ne sont pas adaptables : servis avec sambar, chutneys ou masala (tomate, graines de moutarde), souvent au ghee. À vérifier : les pulaos (demander s'ils sont cuits au ghee). Currys, naans et riz indo-chinois contiennent presque tous un exclu (laitage, tomate, soja, poivron).",
   "researched": "2026-12-04"
 }

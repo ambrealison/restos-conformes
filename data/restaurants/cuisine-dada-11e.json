@@ -1,0 +1,43 @@
+{
+  "id": "cuisine-dada-11e",
+  "name": "Cuisine Dada",
+  "type": "vegetarien",
+  "cuisine": [
+    "Française",
+    "Cantine healthy"
+  ],
+  "address": "11 rue Boulle, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": 48.8569216,
+  "lng": 2.3725734,
+  "summary": "Snack bio près de Bastille (salades, plat chaud, soupes, quiches et tartes de saison) qui devient bar à vin nature le soir. Classé végétarien par Spinach et HappyCow ; les avis citent fromage, chèvre et noisettes.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 55,
+      "url": "https://www.google.com/maps/search/Cuisine+Dada+11+Rue+Boulle+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Cuisine+Dada+11+Rue+Boulle+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/cuisine-dada-ile-de-paris-486057",
+    "instagram": "https://instagram.com/cuisinedada.bio/",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": null,
+  "verdict": "Carte introuvable (site en construction, Instagram seulement). Spinach (d'après HappyCow) cite un couscous et un dahl de butternut vegan, non vérifiés : demander le plat chaud du jour (tomate, citron et fromage fréquents dans les salades et tartes).",
+  "researched": "2026-12-04"
+}

@@ -36,10 +36,10 @@
         "course": "plat",
         "items": [
           { "name": "L'amour de la famille", "description": "aubergine, courgette, chou-fleur, pomme de terre, pois chiches, mélasse de grenade, persil, cumin, amandes grillées, yaourt, crème de sésame, citron, pain grillé", "price": 16.9, "status": "no", "reason": "Aubergine, amandes, citron" },
-          { "name": "Composez votre fateh", "description": "pain grillé, yaourt, crème de sésame, pois chiches, deux garnitures au choix (aubergine, courgette, pomme de terre, chou-fleur)", "price": 15.9, "status": "check", "reason": "Sans aubergine ; yaourt végétal (soja ?) et citron dans la sauce ?" },
+          { "name": "Composez votre fateh", "description": "pain grillé, yaourt, crème de sésame, pois chiches, deux garnitures au choix (aubergine, courgette, pomme de terre, chou-fleur)", "price": 15.9, "status": "check", "reason": "À composer : courgette, chou-fleur ; yaourt végétal et citron à vérifier" },
           { "name": "Grandpa eggplant", "description": "aubergine rôtie à la sauce tomate, oignons cuits, mélasse de grenade, persil, amandes grillées, yaourt, crème de sésame, citron, pain grillé", "price": 14.9, "status": "no", "reason": "Aubergine, sauce tomate" },
-          { "name": "Grandma chickpea", "description": "pois chiches, cumin, mélasse de grenade, persil, amandes grillées, yaourt, crème de sésame, citron, pain grillé, huile d'olive", "price": 14.9, "status": "adapt", "reason": "Sans amandes ni citron (vérifier la sauce) ; yaourt végétal ?" },
-          { "name": "Mrs falafel", "description": "falafels, mélasse de grenade, sumac, yaourt, crème de sésame, citron, pain grillé", "price": 14.9, "status": "adapt", "reason": "Sans citron (vérifier la sauce) ; yaourt végétal ?" },
+          { "name": "Grandma chickpea", "description": "pois chiches, cumin, mélasse de grenade, persil, amandes grillées, yaourt, crème de sésame, citron, pain grillé, huile d'olive", "price": 14.9, "status": "no", "reason": "Citron et amandes grillées" },
+          { "name": "Mrs falafel", "description": "falafels, mélasse de grenade, sumac, yaourt, crème de sésame, citron, pain grillé", "price": 14.9, "status": "no", "reason": "Citron (sauce yaourt-sésame)" },
           { "name": "Mr Fava beans", "description": "fèves, pois chiches, tomate, persil, citron, ail, cumin, huile d'olive, avec ou sans yaourt", "price": 12.9, "status": "no", "reason": "Tomate et citron dans le foul" }
         ]
       },
@@ -53,7 +53,7 @@
           { "name": "Son Makdous salad", "description": "caviar d'aubergines, légumes, mélasse de grenade, noix, huile d'olive", "price": 8, "status": "no", "reason": "Aubergine, noix" },
           { "name": "Daughter Labneh", "description": "yaourt grec, menthe, thym, nigelle, huile d'olive", "price": 8, "status": "check", "reason": "Version vegan sur demande : base du yaourt non précisée" },
           { "name": "Sister Halloumi", "description": "halloumi (lait de chèvre et de brebis), tomate, concombre, nigelle, huile d'olive", "price": 8, "status": "no", "reason": "Halloumi, tomate" },
-          { "name": "Brother Potato", "description": "pommes de terre sautées aux épices, sauce blanche", "price": 8, "status": "adapt", "reason": "Sauce blanche à part (yaourt, citron ?)" },
+          { "name": "Brother Potato", "description": "pommes de terre sautées aux épices, sauce blanche", "price": 8, "status": "no", "reason": "Sauce blanche (citron probable)" },
           { "name": "Nephew Mouhamara", "description": "boulgour, oignon, noix, crème de sésame, mélasse de grenade, cumin, huile d'olive", "price": 8, "status": "no", "reason": "Noix" }
         ]
       },
@@ -67,6 +67,6 @@
       }
     ]
   },
-  "verdict": "2 plats principaux adaptables (Grandma chickpea et Mrs falafel, 14,90 €) et le fateh à composer (courgette, pomme de terre ou chou-fleur) à vérifier. Demander la version vegan, sans amandes, et si le citron est dans la sauce yaourt-sésame.",
+  "verdict": "Aucun plat principal conforme ou adaptable : Grandma chickpea et Mrs falafel ont du citron dans la recette (et des amandes pour le premier). À vérifier : le fateh à composer (courgette, pomme de terre ou chou-fleur) en version vegan ; demander la base du yaourt végétal et si le citron est dans la sauce yaourt-sésame.",
   "researched": "2026-12-04"
 }

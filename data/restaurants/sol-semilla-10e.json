@@ -81,8 +81,8 @@
             "name": "L'assiette crue",
             "description": "ingrédients crus de saison, crèmes végétales et superaliments ; cette semaine (Deliveroo) : duo de choux, patates douces au lait de coco, poivrons à la provençale ; 18 € le soir",
             "price": 15,
-            "status": "adapt",
-            "reason": "Sans poivrons (cette semaine) ; assaisonnement à vérifier"
+            "status": "no",
+            "reason": "Poivrons à la provençale (cette semaine)"
           },
           {
             "name": "Le Superbowl",
@@ -164,7 +164,7 @@
             "description": "pâte de datte, cacao cru, sésame, cajou, coco OU pâte de datte, beurre de cacahuètes, chanvre ; 4,50 € les deux",
             "price": 2.5,
             "status": "check",
-            "reason": "Version cacahuète à éviter ; Deliveroo indique noisettes et amandes"
+            "reason": "À composer : version cacao, cajou ; Deliveroo signale noisettes et amandes"
           },
           {
             "name": "Café gourmand",
@@ -218,6 +218,6 @@
       }
     ]
   },
-  "verdict": "1 plat principal adaptable (assiette crue sans poivrons cette semaine) et 3 à vérifier (assiette du jour, Superbowl, soupe complète). Demander la composition du jour et les crèmes végétales. Le brunch contient du soja.",
+  "verdict": "Aucun plat principal conforme ou adaptable cette semaine (l'assiette crue contient des poivrons) ; 3 à vérifier : assiette du jour, Superbowl, soupe complète. Demander la composition du jour et les crèmes végétales. Le brunch contient du soja.",
   "researched": "2026-12-04"
 }

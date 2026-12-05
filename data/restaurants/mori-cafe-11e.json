@@ -50,7 +50,7 @@
           { "name": "Chili tofu", "description": "Tofu soyeux, sauce soja sans gluten, sauce crispy chili, sésame", "price": 8, "status": "no", "reason": "Tofu, sauce soja" },
           { "name": "Edamame", "description": "Au sel et poivre sansho", "price": 4, "status": "no", "reason": "Soja" },
           { "name": "Bol de riz", "description": null, "price": 3.5, "status": "ok", "reason": null },
-          { "name": "Senmaizuke", "description": "Tsukemono de radis blanc daikon, shichimi", "price": 4, "status": "adapt", "reason": "Sans shichimi (contient souvent du zeste d'orange)" }
+          { "name": "Senmaizuke", "description": "Tsukemono de radis blanc daikon, shichimi", "price": 4, "status": "adapt", "reason": "Sans le shichimi (zeste d'orange fréquent)" }
         ]
       },
       {
@@ -63,11 +63,11 @@
           { "name": "Cookie matcha", "description": null, "price": 4.1, "status": "no", "reason": "Soja, fruits à coque (allergènes indiqués)" },
           { "name": "Dango mochi au kinako", "description": "5 boules de mochi au kinako, crème fouettée, anko", "price": 5.5, "status": "no", "reason": "Kinako (farine de soja)" },
           { "name": "Café gourmand", "description": "Café, mini cookie, dango mochi, glace", "price": 9, "status": "no", "reason": "Cookie et dango (soja), glace (avoine)" },
-          { "name": "Glace Mont-Blanc", "description": "Glace yaourt, framboise, purée et crème de marron, mini cookie matcha, biscuit totoro", "price": 7, "status": "check", "reason": "Glace au yaourt végétal non précisé ; mini cookie matcha (soja) à retirer" }
+          { "name": "Glace Mont-Blanc", "description": "Glace yaourt, framboise, purée et crème de marron, mini cookie matcha, biscuit totoro", "price": 7, "status": "check", "reason": "Sans le cookie matcha ; glace au yaourt et biscuit à vérifier (soja, avoine ?)" }
         ]
       }
     ]
   },
-  "verdict": "Aucun plat principal possible : soja (miso, tofu, sauce soja, teriyaki) dans tous les plats. Seuls le bol de riz nature et le senmaizuke sans shichimi passent.",
+  "verdict": "Aucun plat principal possible : soja (miso, tofu, sauce soja, teriyaki) dans tous les plats. Seuls le bol de riz nature et le senmaizuke sans le shichimi passent.",
   "researched": "2026-12-04"
 }

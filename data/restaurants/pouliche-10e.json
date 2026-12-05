@@ -38,12 +38,12 @@
           { "name": "Menu au galop", "description": "Déjeuner, lun-ven : entrée + plat (viande, poisson ou veggie), ou plat + fromage ou dessert", "price": 28, "status": "check", "reason": "Plat veggie du mois non détaillé (végétarien : laitages, œufs ?)" },
           { "name": "Menu au pas", "description": "Déjeuner, lun-sam (36 € le samedi) : entrées à partager + plat (viande, poisson ou veggie) + dessert", "price": 34, "status": "check", "reason": "Plat veggie et entrées à partager non détaillés" },
           { "name": "Le poulet du dimanche", "description": "Entrées à partager + le poulet du moment (ou option veggie) + dessert", "price": 36, "status": "check", "reason": "Option veggie non détaillée" },
-          { "name": "Menu du soir", "description": "Dîner, lun-sam : mises en selle + entrées à partager + plat (viande, poisson ou veggie) + fromage + dessert", "price": 65, "status": "check", "reason": "Option veggie non détaillée ; fromage et dessert à remplacer ?" },
+          { "name": "Menu du soir", "description": "Dîner, lun-sam : mises en selle + entrées à partager + plat (viande, poisson ou veggie) + fromage + dessert", "price": 65, "status": "no", "reason": "Fromage au menu ; plat veggie et dessert non détaillés" },
           { "name": "Mercredi veggie", "description": "Menu unique 100 % végétarien, midi et soir", "price": null, "status": "check", "reason": "Végétarien, pas végétalien : à signaler à la réservation" }
         ]
       }
     ]
   },
-  "verdict": "Carte du mois non publiée : seulement des menus avec un plat veggie (végétarien). Rien n'est annoncé végétalien ; prévenir à la réservation et demander une version végétale sans les exclus, de préférence le mercredi.",
+  "verdict": "Carte du mois non publiée : seulement des menus avec un plat veggie (végétarien), et le menu du soir impose un fromage. Rien n'est annoncé végétalien ; prévenir à la réservation et demander une version végétale sans les exclus, de préférence le mercredi.",
   "researched": "2026-12-04"
 }

@@ -49,7 +49,7 @@
         "course": "plat",
         "items": [
           { "name": "Mezzé", "description": "carotte au cumin, salade aravi (concombre, tomate), lebaneh, houmous, aubergine rôtie et tahini, persil ; avec une pita", "price": 14.5, "status": "no", "reason": "Aubergine, tomate, lebaneh (yaourt), houmous" },
-          { "name": "Patate douce rôtie", "description": "patate douce rôtie sauce tahini, salade aravi, houmous et lebaneh ; avec une pita", "price": 14.5, "status": "adapt", "reason": "Sans tahini, aravi, houmous ni lebaneh (citron, tomate, yaourt)" },
+          { "name": "Patate douce rôtie", "description": "patate douce rôtie sauce tahini, salade aravi, houmous et lebaneh ; avec une pita", "price": 14.5, "status": "no", "reason": "Houmous, salade aravi (tomate), lebaneh et sauce tahini" },
           { "name": "Sabich authentique", "description": "smash falafel, houmous, aubergine rôtie, patates douces rôties, choux mariné, salade aravi (concombre, tomates, citron), œufs, zaatar ; avec une pita", "price": 14.5, "status": "no", "reason": "Aubergine, œufs, houmous, tomate, citron" },
           { "name": "Lebaneh", "description": "base yaourt grec, pulpe de tomates, huile d'olive, grenade, zaatar, sumac, cébette, persil ; avec une pita", "price": 12.5, "status": "no", "reason": "Yaourt, tomate" },
           { "name": "Aubergine rôtie", "description": "aubergine rôtie sauce tahini, salade aravi, houmous et lebaneh ; avec une pita", "price": 14.5, "status": "no", "reason": "Aubergine" },
@@ -75,6 +75,6 @@
       }
     ]
   },
-  "verdict": "1 plat adaptable de justesse : l'assiette patate douce rôtie sans tahini, aravi, houmous ni lebaneh (reste patate douce et pita). Demander à remplacer par carottes au cumin ou pommes de terre et vérifier leur assaisonnement (citron ?). Prix Uber Eats, peut-être plus bas sur place.",
+  "verdict": "Aucun plat principal conforme ni adaptable : pitas et assiettes reposent sur l'aubergine, la tomate, le houmous, le lebaneh ou l'œuf. Sides à vérifier : carottes au cumin, salade de pomme de terre (citron ?). Prix Uber Eats, peut-être plus bas sur place.",
   "researched": "2026-12-04"
 }

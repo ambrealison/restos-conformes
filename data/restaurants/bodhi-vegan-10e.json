@@ -39,7 +39,7 @@
           { "name": "28. Rouleau de printemps", "description": "vermicelles de riz, bi végétarien, tofu, germes de soja, menthe et salade", "price": 7, "status": "no", "reason": "Tofu (soja)" },
           { "name": "05. Mini pancakes vietnamiens", "description": "farine de riz, lait de coco et graines de haricot vert", "price": 8, "status": "check", "reason": "Sauce d'accompagnement non précisée (soja, citron vert ?)" },
           { "name": "33. Tempura", "description": "6 beignets aux « crevettes », mayo vegan maison", "price": 9, "status": "no", "reason": "Simili-crevette (protéines de soja selon le site)" },
-          { "name": "34. Salade à la mangue", "description": "mangue, chou blanc, poivron, carotte, échalote", "price": 10, "status": "adapt", "reason": "Sans poivron ; sauce à vérifier (citron vert, soja ?)" },
+          { "name": "34. Salade à la mangue", "description": "mangue, chou blanc, poivron, carotte, échalote", "price": 10, "status": "no", "reason": "Poivron ; sauce souvent au citron vert" },
           { "name": "07. Samoussa", "description": "2 pièces, pomme de terre, poivron, haricot et carotte", "price": 7, "status": "no", "reason": "Poivron dans la farce" },
           { "name": "25. Nems", "description": "4 pièces, taro, vermicelles de soja, carotte et protéines de soja", "price": 7, "status": "no", "reason": "Protéines de soja" },
           { "name": "31. Raviolis frits", "description": "4 pièces, saveur « viande » hachée, champignons parfumés et carottes, sauce séparée", "price": 7, "status": "no", "reason": "Simili-viande (protéines de soja)" },
@@ -104,7 +104,7 @@
           { "name": "D2. Brioches à la purée de graines de lotus", "description": "2 pièces à la vapeur", "price": 5.5, "status": "ok", "reason": null },
           { "name": "D4. Boules de coco", "description": "pâte de riz fourrée à l'arachide et noix de coco râpée, 2 pièces", "price": 6, "status": "no", "reason": "Arachide" },
           { "name": "D6. Nougat chinois", "description": "contient du sésame", "price": 5, "status": "check", "reason": "Nougat chinois souvent aux cacahuètes" },
-          { "name": "D9. Riz gluant au taro", "description": "lait de coco et cacahuètes", "price": 7, "status": "adapt", "reason": "Sans cacahuètes" }
+          { "name": "D9. Riz gluant au taro", "description": "lait de coco et cacahuètes", "price": 7, "status": "adapt", "reason": "Sans les cacahuètes" }
         ]
       }
     ]

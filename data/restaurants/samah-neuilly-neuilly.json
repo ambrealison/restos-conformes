@@ -1,0 +1,514 @@
+{
+  "id": "samah-neuilly-neuilly",
+  "name": "Samah Neuilly",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise"
+  ],
+  "address": "203 avenue Charles de Gaulle, 92200 Neuilly-sur-Seine",
+  "postcode": "92200",
+  "city": "Neuilly-sur-Seine",
+  "lat": null,
+  "lng": null,
+  "summary": "Traiteur et restaurant libanais (depuis 2004) : sandwichs, mezzés froids et chauds, assiettes de grillades. Les plats végétariens reposent presque tous sur houmous, tabbouli, aubergine ou fromage.",
+  "tags": [],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 477,
+      "url": "https://www.google.com/maps/search/SAMAH+NEUILLY+203+avenue+Charles+de+Gaulle",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://samahtraiteur.com/",
+    "menu": "https://samahtraiteur.com/wp-content/uploads/2025/03/Menu-BD4-Neuilly.pdf",
+    "google_maps": "https://www.google.com/maps/search/SAMAH+NEUILLY+203+avenue+Charles+de+Gaulle",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://samahtraiteur.com/wp-content/uploads/2025/03/Menu-BD4-Neuilly.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Sandwichs",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Chawarma Poulet",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Chawarma Bœuf",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Chich Taouk",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Kafta",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Sojok",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Saucisse"
+          },
+          {
+            "name": "Makanek",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Saucisse"
+          },
+          {
+            "name": "Foies de volaille",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Volaille"
+          },
+          {
+            "name": "Poulet poivrons",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Poulet, poivrons"
+          },
+          {
+            "name": "Chawarma Mixte",
+            "description": null,
+            "price": 8,
+            "status": "no",
+            "reason": "Bœuf, poulet"
+          }
+        ]
+      },
+      {
+        "name": "Sandwichs Végétariens",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Falafel",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Sauce tahini (citron) et tomate"
+          },
+          {
+            "name": "Halloum",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Halloumi"
+          },
+          {
+            "name": "Halloum pesto",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Halloumi, pesto"
+          },
+          {
+            "name": "Labneh",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Labneh (yaourt)"
+          },
+          {
+            "name": "Makdous",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Makdous : aubergines farcies aux noix"
+          }
+        ]
+      },
+      {
+        "name": "Menus (uniquement le midi)",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu Samah",
+            "description": "Sandwich au choix (mixte sup. 1,00) + 3 feuilletés + Boisson",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Aucun sandwich conforme (falafel : sauce tahini et tomate)"
+          },
+          {
+            "name": "Menu Le Beyrouth",
+            "description": "Sandwich au choix (mixte sup. 1,00) + Mezzé froid + Boisson",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Aucun sandwich ni mezzé froid conforme"
+          }
+        ]
+      },
+      {
+        "name": "Dégustation : Mezzés Signature",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Mezzés 2 personnes",
+            "description": "8 plats variés, sélectionnés par le Chef",
+            "price": 48,
+            "status": "no",
+            "reason": "Assortiment imposé (houmous, viande, fromage)"
+          },
+          {
+            "name": "Mezzés 3 personnes",
+            "description": "12 plats variés",
+            "price": 72,
+            "status": "no",
+            "reason": "Assortiment imposé"
+          },
+          {
+            "name": "Mezzés 4 personnes",
+            "description": "16 plats variés",
+            "price": 96,
+            "status": "no",
+            "reason": "Assortiment imposé"
+          },
+          {
+            "name": "Mezzés Royal (à partir de 4 personnes)",
+            "description": "16 plats variés + plateau de grillades",
+            "price": 124,
+            "status": "no",
+            "reason": "Grillades de viande"
+          }
+        ]
+      },
+      {
+        "name": "Mezzés Froids",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Moutabal",
+            "description": "Caviar d'aubergine",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Tabbouli",
+            "description": "Tomate, blé concassé, persil, menthe, citron, huile d'olive et oignon",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Tomate, citron"
+          },
+          {
+            "name": "Houmous",
+            "description": "Purée de pois chiches",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Loubié bel zeit",
+            "description": "Haricots verts à l'huile d'olive et tomate fraîche",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Fromage Halloum",
+            "description": "Fromage au lait de vache, de brebis et de chèvre",
+            "price": 8,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Feuilles de vigne",
+            "description": "Riz, tomate, persil, menthe, huile d'olive",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Samaké Harra",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Poisson épicé (ligne ambiguë sur la carte, exclu de toute façon)"
+          },
+          {
+            "name": "Fattouche",
+            "description": "Salade de crudités fraîches avec du pain grillé",
+            "price": 12,
+            "status": "no",
+            "reason": "Fattouche : tomate et citron dans la recette"
+          },
+          {
+            "name": "Façuliya bel zeit",
+            "description": "Haricots blancs géants, huile d'olive et tomate fraîche",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Moussaka",
+            "description": "Aubergines frits, tomates fraîches et pois chiches",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Aubergine, tomate"
+          },
+          {
+            "name": "Chankliche",
+            "description": "Fromage de brebis avec thym, tomate et oignon",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Fromage, tomate"
+          },
+          {
+            "name": "Labneh",
+            "description": "Fromage blanc à la menthe sèche",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Houmous de betterave",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Houmous Beiruti (épicé)",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Crème d'ail",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Toum : citron dans la recette"
+          }
+        ]
+      },
+      {
+        "name": "Mezzés Chauds",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Sojok",
+            "description": "Saucisses épicées nappées au citron",
+            "price": 8,
+            "status": "no",
+            "reason": "Saucisse, citron"
+          },
+          {
+            "name": "Makanek",
+            "description": null,
+            "price": 8,
+            "status": "no",
+            "reason": "Saucisse"
+          },
+          {
+            "name": "Foies de volailles",
+            "description": "Flambés au citron et à l'ail avec oignons et tomates",
+            "price": 8,
+            "status": "no",
+            "reason": "Volaille, citron, tomate"
+          },
+          {
+            "name": "Houmous lahmé",
+            "description": "Purée de pois chiches, viande émincée",
+            "price": 9,
+            "status": "no",
+            "reason": "Viande, houmous"
+          },
+          {
+            "name": "Fatayers",
+            "description": "(3 pcs) Rissoles aux épinards",
+            "price": 6,
+            "status": "check",
+            "reason": "Farce aux épinards souvent citronnée"
+          },
+          {
+            "name": "Samboussik viande",
+            "description": "(3 pcs) Rissoles à la viande",
+            "price": 6,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Samboussik fromage",
+            "description": "(3 pcs) Rissoles au fromage",
+            "price": 6,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Kebbé boulette",
+            "description": "(3 pcs) Boulettes de blé concassé farcies au bœuf",
+            "price": 6,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Rikakat fromage",
+            "description": "(3 pcs) Feuilletés farcis au fromage",
+            "price": 6,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Falafel",
+            "description": "(3 pcs) Boulettes de fève, pois chiche, crème de sésame",
+            "price": 6,
+            "status": "adapt",
+            "reason": "Sans la crème de sésame (citron probable)"
+          },
+          {
+            "name": "Mezzés chauds à partager",
+            "description": "2 rikakat, 2 samboussik viande, 2 samboussik fromage et 2 falafel",
+            "price": 14,
+            "status": "no",
+            "reason": "Viande, fromage"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Riz vermicelles",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Souvent revenu au beurre"
+          },
+          {
+            "name": "Blé",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Cuisson non précisée (beurre, bouillon ?)"
+          },
+          {
+            "name": "Pommes de terre sautées",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (citron ?)"
+          }
+        ]
+      },
+      {
+        "name": "Assiettes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Hors d'œuvre",
+            "description": "Assortiment de 8 variétés : Houmous, moutabal, tabbouli, loubié bel zeit, Kebbé boulettes, samboussik viande, fatayers et falafel",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Viande, houmous, tomate"
+          },
+          {
+            "name": "Végétarienne",
+            "description": "Assortiment de 8 variétés : Houmous, moutabal, tabbouli, loubié bel zeit, feuilles de vigne, fatayers, falafel et samboussik fromage",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Houmous, tabbouli, moutabal, fromage"
+          },
+          {
+            "name": "Kafta grillé",
+            "description": "Viande hachée avec oignon et persil, accompagnée de houmous, moutabal, tabouli et pommes de terre sautées",
+            "price": 18.5,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Chich Taouk",
+            "description": "Brochettes de poulet marinées au citron et à l'ail, accompagnées de houmous, moutabal, tabouli et pommes de terre sautées",
+            "price": 19.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Chawarma Bœuf",
+            "description": "Émincé de bœuf mariné, accompagné de houmous, moutabal, tabouli et pommes de terre sautées",
+            "price": 18.5,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Chawarma Poulet",
+            "description": "Émincé de poulet mariné au citron et à l'ail, accompagné de houmous, moutabal, tabouli et pommes de terre sautées",
+            "price": 18.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Chawarma Mixte",
+            "description": "Émincé de bœuf et de poulet, accompagné de houmous, moutabal, tabouli et pommes de terre sautées",
+            "price": 19.5,
+            "status": "no",
+            "reason": "Bœuf, poulet"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Baklawa libanaise du jour",
+            "description": "Sélection de 3 pièces",
+            "price": 6,
+            "status": "no",
+            "reason": "Fruits à coque (pistache, noix)"
+          },
+          {
+            "name": "Mouhallabieh",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Knafa",
+            "description": "Dessert chaud à base de semoule sucrée",
+            "price": 7,
+            "status": "no",
+            "reason": "Knafa : fromage ou crème et beurre"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal possible : assiettes et mezzés reposent sur houmous, tabbouli, moutabal ou viande, et le sandwich falafel a sauce tahini et tomate. Seuls des petits plats : falafels en mezzé sans la crème de sésame, à compléter par fatayers aux épinards, riz vermicelles, blé ou pommes de terre sautées, à vérifier (citron, beurre).",
+  "researched": "2026-12-04"
+}

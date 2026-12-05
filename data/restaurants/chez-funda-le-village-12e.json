@@ -215,8 +215,8 @@
             "name": "Salade de falafels - Végan",
             "description": "Houmous et taboulé",
             "price": 15,
-            "status": "adapt",
-            "reason": "Sans houmous ni taboulé (citron, tomate) ; vinaigrette à vérifier"
+            "status": "no",
+            "reason": "Houmous et taboulé (citron, tomate)"
           },
           {
             "name": "Salade aux trois beignets",
@@ -385,8 +385,8 @@
             "name": "Formule du midi - Entrée + plat",
             "description": "Lundi au vendredi",
             "price": 18.5,
-            "status": "adapt",
-            "reason": "Entrée : 2 falafels ; plat : salade de falafels sans houmous ni taboulé"
+            "status": "no",
+            "reason": "Aucun plat conforme : salade de falafels avec houmous et taboulé"
           },
           {
             "name": "Formule du midi - Plat + Dessert",
@@ -413,6 +413,6 @@
       }
     ]
   },
-  "verdict": "1 plat principal adaptable : salade de falafels sans houmous ni taboulé (demander l'assaisonnement, citron ?), aussi en formule du midi avec des falafels en entrée. Aucun mezzé froid ni dessert possible.",
+  "verdict": "Aucun plat principal conforme ou adaptable : la salade de falafels est servie avec houmous et taboulé (citron, tomate). Seuls conformes : les falafels en entrée chaude et le supplément quinoa ou lentilles. Aucun mezzé froid ni dessert possible.",
   "researched": "2026-12-04"
 }

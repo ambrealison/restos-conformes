@@ -1,0 +1,75 @@
+{
+  "id": "les-saveurs-d-abyssinie-5e",
+  "name": "Les Saveurs d'Abyssinie",
+  "type": "classique",
+  "cuisine": ["Éthiopienne"],
+  "address": "1 rue de l'Arbalète, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit restaurant éthiopien près de la rue Mouffetard : ragoûts servis sur injera, viandes et poisson, et une rubrique de plats végétariens (shiro, lentilles, pois cassés, chou-carottes). Les plats végétariens ne sont pas signalés vegan.",
+  "tags": ["réservation", "livraison", "ouvert le dimanche"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 620, "url": "https://www.google.com/maps/search/?api=1&query=Les%20Saveurs%20d'Abyssinie+Paris&query_place_id=ChIJt9e1Iuxx5kcRxEfFhTcQu7Q", "checked": "2026-12-04" },
+    { "platform": "TheFork", "score": 9.5, "scale": 10, "count": 718, "url": "https://www.thefork.fr/restaurant/les-saveurs-d-abyssinie-r76673", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/paris/paris-5eme-jardin-des-plantes-monge/les-saveurs-dabyssinie-1-rue-de-larbalete",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Les%20Saveurs%20d'Abyssinie+Paris&query_place_id=ChIJt9e1Iuxx5kcRxEfFhTcQu7Q",
+    "thefork": "https://www.thefork.fr/restaurant/les-saveurs-d-abyssinie-r76673",
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/les-saveurs-dabyssinie-paris-395362",
+    "instagram": null,
+    "reservation": "https://www.thefork.fr/restaurant/les-saveurs-d-abyssinie-r76673"
+  },
+  "hours": "Mar-jeu 12h-14h et 19h-23h ; ven 12h-14h et 19h-23h30 ; sam 12h-15h et 19h-23h30 ; dim 12h-15h et 19h-23h ; fermé le lundi (Spinach)",
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/paris/paris-5eme-jardin-des-plantes-monge/les-saveurs-dabyssinie-1-rue-de-larbalete",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Assortiment de samossas aux épices", "description": "feuilletés aux légumes et au bœuf", "price": 9, "status": "no", "reason": "Bœuf dans l'assortiment" },
+          { "name": "Azifa", "description": "écrasé de lentilles gingembre", "price": 9, "status": "no", "reason": "Azifa : citron et souvent moutarde dans la recette" },
+          { "name": "Salade d'avocats (à l'éthiopienne)", "description": "avocats, oignons, ail, piment vert et citron", "price": 9, "status": "no", "reason": "Avocat et citron" },
+          { "name": "Kintche", "description": "blé concassé aux épices non pimentées", "price": 8.5, "status": "check", "reason": "Kintche souvent cuit au beurre épicé (niter kibbeh)" }
+        ]
+      },
+      {
+        "name": "Viandes et poissons (avec galette éthiopienne)",
+        "course": "plat",
+        "items": [
+          { "name": "Yefisig beyaynetou", "description": "assortiment de 4 plats traditionnels", "price": 23.75, "status": "no", "reason": "Assortiment de viandes" },
+          { "name": "Bere tibs", "description": "sauté de bœuf à l'oignon et au romarin", "price": 22.5, "status": "no", "reason": "Bœuf" },
+          { "name": "Doro wot", "description": "poulet en sauce d'épices éthiopiennes", "price": 22.5, "status": "no", "reason": "Poulet" },
+          { "name": "Doro wot alitcha", "description": "poulet en sauce non pimentée (selon dispo)", "price": 21.25, "status": "no", "reason": "Poulet" },
+          { "name": "Bere key wot", "description": "mijoté de bœuf aux épices éthiopiennes", "price": 22.5, "status": "no", "reason": "Bœuf" },
+          { "name": "Bere alitcha", "description": "mijoté de bœuf non pimenté", "price": 21.25, "status": "no", "reason": "Bœuf" },
+          { "name": "Key minchet abish", "description": "hachis de bœuf aux épices et beurre éthiopien", "price": 22.5, "status": "no", "reason": "Bœuf, beurre" },
+          { "name": "Beg tibs", "description": "sauté d'agneau à l'oignon et au romarin", "price": 23.5, "status": "no", "reason": "Agneau" },
+          { "name": "Assa tibs", "description": "filets de cabillaud à l'oignon et au romarin", "price": 21.25, "status": "no", "reason": "Poisson" }
+        ]
+      },
+      {
+        "name": "Plats végétariens (avec galette éthiopienne)",
+        "course": "plat",
+        "items": [
+          { "name": "Shiro", "description": "ragoût de pois chiches", "price": 18.75, "status": "check", "reason": "Shiro souvent à la tomate ; beurre épicé possible, à demander" },
+          { "name": "Yetsom beyaynetou", "description": "assortiment de légumes", "price": 20.75, "status": "check", "reason": "Composition à demander : tomate, beurre épicé ou citron possibles" },
+          { "name": "Yemissir wot", "description": "lentilles à la sauce pimentée", "price": 18.75, "status": "check", "reason": "Misir wot : tomate fréquente ; beurre épicé possible" },
+          { "name": "Tikil gomenen carrot", "description": "choux et carottes sautés", "price": 17, "status": "check", "reason": "Non dit vegan : cuisson à l'huile ou au beurre épicé, à vérifier" },
+          { "name": "Ater kik", "description": "ragoût de pois cassés non relevé", "price": 17, "status": "check", "reason": "Non dit vegan : cuisson à l'huile ou au beurre épicé, à vérifier" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal confirmé : 5 plats végétariens à vérifier. Le chou-carottes (tikil gomen) et les pois cassés (ater kik) sont les plus sûrs s'ils sont cuits à l'huile, sans beurre épicé ni tomate ; demander aussi la composition de l'injera. Carte lue sur Deliveroo (prix de livraison, desserts absents) ; TheFork ne montre qu'un extrait de 2020.",
+  "researched": "2026-12-04"
+}

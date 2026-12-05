@@ -83,8 +83,8 @@
             "name": "TEMPURA DE PLEUROTE",
             "description": "Pleurote frite, mayo citronnée (vegan)",
             "price": 9.5,
-            "status": "adapt",
-            "reason": "Sans mayo citronnée ; pâte à tempura parfois à la fécule de maïs"
+            "status": "no",
+            "reason": "Mayo citronnée"
           },
           {
             "name": "CARPACCIO DE BETTERAVE",
@@ -104,8 +104,8 @@
             "name": "SALADE CHOUSAR",
             "description": "Chou blanc émincé, sauce césar vegan, tomme de brebis, croûton de pain (veganisable)",
             "price": 9,
-            "status": "adapt",
-            "reason": "Sans tomme de brebis ; sauce césar souvent citron et moutarde"
+            "status": "no",
+            "reason": "Tomme de brebis ; sauce césar (citron, moutarde)"
           },
           {
             "name": "FREGOLA À LA CRÈME DE COMTÉ, OEUF COULANT",
@@ -152,15 +152,15 @@
             "name": "KARAAGE DE PLEUROTE",
             "description": "Tempura de pleurote, mayo citronnée, shirashi de betterave, sauce shibuya, riz (vegan)",
             "price": 16,
-            "status": "adapt",
-            "reason": "Sans mayo citronnée ; sauce shibuya à vérifier (soja probable)"
+            "status": "no",
+            "reason": "Mayo citronnée ; sauce shibuya (soja probable)"
           },
           {
             "name": "BIG SALAD CHOUSAR",
             "description": "Chou blanc émincé, œufs parfaits, sauce césar vegan, tomme de brebis, croûtons de pain (veganisable)",
             "price": 16,
-            "status": "adapt",
-            "reason": "Sans œufs ni tomme ; sauce césar souvent citron et moutarde"
+            "status": "no",
+            "reason": "Œufs, tomme de brebis ; sauce césar (citron, moutarde)"
           },
           {
             "name": "PLAT DU JOUR",
@@ -220,8 +220,8 @@
             "name": "Maslow Dej’ (plat + chou ou sorbet + café)",
             "description": "Uniquement disponible jusqu’à 14h30 en semaine (hors jours fériés)",
             "price": 19,
-            "status": "adapt",
-            "reason": "Chou non vegan, sorbet non précisé ; plat : karaage sans mayo"
+            "status": "check",
+            "reason": "À composer : plat du mercredi (sauce poivre ?), sorbet (parfum ?), café"
           }
         ]
       },
@@ -275,14 +275,14 @@
             "description": null,
             "price": 29,
             "status": "check",
-            "reason": "Boissons au lait d'avoine par défaut : demander café ou thé sans lait"
+            "reason": "À composer : crêpe, köfte, carpaccio (sauces à vérifier) ; café ou thé noir"
           },
           {
             "name": "BRUNCH 2 (3 assiettes + 1 boisson chaude + spritz ou Saint-Germain spritz)",
             "description": null,
             "price": 35,
             "status": "check",
-            "reason": "Boissons au lait d'avoine par défaut : demander café ou thé sans lait"
+            "reason": "À composer : crêpe, köfte, carpaccio (sauces à vérifier) ; café ou thé noir"
           },
           {
             "name": "CRÊPE MILLE-TROUS",
@@ -372,8 +372,8 @@
             "name": "SALADE CHOUSAR",
             "description": "Chou blanc émincé, sauce césar vegan, tomme de brebis, croûton de pain (veganisable)",
             "price": null,
-            "status": "adapt",
-            "reason": "Sans tomme de brebis ; sauce césar souvent citron et moutarde"
+            "status": "no",
+            "reason": "Tomme de brebis ; sauce césar (citron, moutarde)"
           },
           {
             "name": "FREGOLA À LA CRÈME DE COMTÉ, OEUF COULANT",
@@ -400,6 +400,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat sûr sans demande. 4 plats adaptables : tempura de pleurote et karaage du midi sans mayo citronnée (sauce shibuya à vérifier), salade Chousar et Big Salad Chousar sans tomme ni œufs (sauce césar souvent citron et moutarde). 2 assiettes vegan à vérifier : köfte et carpaccio de betterave. Crêpe mille-trous conforme au brunch ; boissons chaudes au lait d'avoine par défaut.",
+  "verdict": "1 plat principal conforme : la crêpe mille-trous du brunch. Plus aucun plat adaptable : tempura et karaage de pleurote (mayo citronnée), salade Chousar (tomme, sauce césar). À vérifier : köfte et carpaccio de betterave (sauces), plat du jour du mercredi (sauce poivre), brunch composé autour de la crêpe. Boissons chaudes au lait d'avoine par défaut : demander café ou thé noir.",
   "researched": "2026-12-04"
 }

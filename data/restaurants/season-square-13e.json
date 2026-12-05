@@ -53,22 +53,22 @@
             "name": "Season",
             "description": "Steak végétal maison grillé, fromage végétal, mayonnaise à l'ancienne, oignon, tomate, salade",
             "price": 9,
-            "status": "adapt",
-            "reason": "Sans tomate ni mayo (moutarde) ; steak et fromage végétal à vérifier"
+            "status": "no",
+            "reason": "Tomate et mayonnaise à l'ancienne (moutarde)"
           },
           {
             "name": "BBQ",
             "description": "Steak végétal maison grillé, oignons caramélisés, sauce barbecue, carottes râpées, salade",
             "price": 9,
-            "status": "adapt",
-            "reason": "Sans sauce barbecue (tomate) ; steak maison à vérifier (soja ?)"
+            "status": "no",
+            "reason": "Sauce barbecue (tomate), citée dans le nom"
           },
           {
             "name": "Aïoli",
             "description": "Steak végétal maison grillé, mayonnaise aïoli, champignon rôti, salade",
             "price": 9,
-            "status": "adapt",
-            "reason": "Sans aïoli (mayo souvent soja, citron) ; steak maison à vérifier"
+            "status": "check",
+            "reason": "Aïoli (soja, citron ?) et steak maison à vérifier"
           },
           {
             "name": "Crispy Teriyaki",
@@ -81,8 +81,8 @@
             "name": "Spicy",
             "description": "Steak végétal grillé, mayonnaise épicée, salade, cornichons, bacon végétal",
             "price": 9,
-            "status": "adapt",
-            "reason": "Sans bacon végétal ni mayo épicée ; steak à vérifier (soja ?)"
+            "status": "check",
+            "reason": "Bacon végétal, mayo épicée et steak à vérifier (soja ?)"
           },
           {
             "name": "Option sans gluten",
@@ -101,8 +101,8 @@
             "name": "Kebab",
             "description": "Émincé végétal grillé, mayonnaise persillée, oignon, tomate, salade",
             "price": 9,
-            "status": "adapt",
-            "reason": "Sans tomate ni mayo ; émincé végétal souvent au soja, à vérifier"
+            "status": "check",
+            "reason": "Sans la tomate ; émincé végétal (soja ?) et mayo persillée à vérifier"
           }
         ]
       },
@@ -155,7 +155,7 @@
             "description": "Sauce au choix : ketchup, mayo épicée, aïoli, moutarde, BBQ",
             "price": 3.5,
             "status": "adapt",
-            "reason": "Sans sauce : ketchup, moutarde, BBQ exclus ; mayos à vérifier"
+            "reason": "Sans la sauce au choix (ketchup, moutarde, BBQ exclus)"
           },
           {
             "name": "Petite salade",
@@ -244,6 +244,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal conforme tel quel. Quatre burgers et le wrap kebab sont adaptables (sans tomate, sans sauce, sans bacon végétal) à condition que le steak végétal maison et l'émincé ne contiennent pas de soja : à demander. Éviter l'option sans gluten (steak Heüra, au soja), les trois bowls et les nuggets Heüra. Frites possibles sans sauce.",
+  "verdict": "Aucun plat principal conforme ni adaptable. À vérifier : burgers Aïoli et Spicy (sauce, bacon et steak végétal maison : soja ?) et wrap Kebab sans la tomate (émincé souvent au soja, mayo persillée). Les burgers Season et BBQ sont exclus (moutarde, sauce barbecue). Éviter l'option sans gluten (steak Heüra, au soja), les trois bowls et les nuggets Heüra. Frites possibles sans sauce.",
   "researched": "2026-12-04"
 }

@@ -1,0 +1,426 @@
+{
+  "id": "poke-planet-14e",
+  "name": "Poké Planet",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "1 rue Léopold Robert, 75014 Paris",
+  "postcode": "75014",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de Vavin, ouvert en semaine : pokés signature, poké sur mesure en trois tailles et quelques plats chauds.",
+  "tags": [
+    "à emporter",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 165,
+      "url": "https://www.google.com/maps/search/Pok%C3%A9+Planet+1+Rue+L%C3%A9opold+Robert+75014+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://www.pokeplanet.fr/",
+    "menu": "https://www.pokeplanet.fr/menu/",
+    "google_maps": "https://www.google.com/maps/search/Pok%C3%A9+Planet+1+Rue+L%C3%A9opold+Robert+75014+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://www.pokeplanet.fr/ne-manquez-rien/#reservation"
+  },
+  "hours": "Lun-ven 12h-15h et 18h-21h, fermé le week-end",
+  "menu": {
+    "source": "https://www.pokeplanet.fr/menu/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poké sur mesure",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké sur mesure (S / M / L)",
+            "description": "Base, protéine, 4 à 6 accompagnements, 2 sauces, 2 toppings ; 11,90 € S, 14,90 € M, 16,90 € L",
+            "price": 11.9,
+            "status": "ok",
+            "reason": "À composer : riz, concombre vinaigré, carotte, radis vinaigré, chou rouge, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Mars",
+            "description": "Saumon, sauce sésame sucrée, radis blanc, mangue, salade d'algues, pousses de soja ; S / M / L",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Saumon, sauce sésame sucrée"
+          },
+          {
+            "name": "Pluton",
+            "description": "Poulet, edamame, concombre, ananas, pousses de soja ; S / M / L",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Poulet, edamame, ananas"
+          },
+          {
+            "name": "Uranus",
+            "description": "Crevette, edamame, salade d'algues, chou rouge, pousses de soja ; S / M / L",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Crevette, edamame"
+          },
+          {
+            "name": "Terre",
+            "description": "Saumon sauce soja salée, edamame, concombre, avocat, pousses de soja ; S / M / L",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Saumon, sauce soja, avocat"
+          },
+          {
+            "name": "Chirashi",
+            "description": "Saumon, avocat",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Plats chauds",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poulet curry",
+            "description": "Poulet frit au curry et riz",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet teriyaki",
+            "description": "Poulet teriyaki et riz",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poulet, teriyaki (soja)"
+          },
+          {
+            "name": "Œuf à la tomate",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Œuf, tomate"
+          },
+          {
+            "name": "Onigiri",
+            "description": "La pièce",
+            "price": 3.9,
+            "status": "check",
+            "reason": "Garniture non précisée"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz complet",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon (nature, sésame sucrée, soja salée ou spicy mayo)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poulet (nature, teriyaki ou thaï sweet chili)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tofu (nature, soja salée ou sucrée)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Crevette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevette"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Concombre vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pousses de soja épicées",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (sauce soja ?)"
+          },
+          {
+            "name": "Carotte râpée",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade d'algues",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Tomate cerise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Radis blanc vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Mangue (+1,50 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Avocat (+1,50 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Grenade (+1,50 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          }
+        ]
+      },
+      {
+        "name": "Sauces (2 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Thaï sweet chili",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce industrielle : fécule ou acide citrique fréquents"
+          },
+          {
+            "name": "Soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Spicy mayo (vegan)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Mayo vegan souvent au soja, à la moutarde ou au citron"
+          },
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Vinaigrette",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Vinaigrette souvent citron ou moutarde"
+          },
+          {
+            "name": "Teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Wasabi et citron vert",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron vert"
+          }
+        ]
+      },
+      {
+        "name": "Toppings (2 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Gingembre mariné",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de lin",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon frit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Algues wakamé séchées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Daifuku",
+            "description": "Mochi fourré à la crème au lait de soja",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Lait de soja"
+          },
+          {
+            "name": "Dorayaki",
+            "description": "Pâtisserie japonaise",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Pâte aux œufs (recette classique)"
+          },
+          {
+            "name": "Salade de fruits",
+            "description": "Selon la saison",
+            "price": 5.5,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké possible : sur mesure avec riz blanc ou complet (ou salade), concombre vinaigré, carotte, radis blanc vinaigré, chou rouge, mangue ou grenade, huile d'olive, sésame, graines de lin, oignon frit, sans protéine. Toutes les signatures contiennent soja, poisson ou volaille.",
+  "researched": "2026-12-05"
+}

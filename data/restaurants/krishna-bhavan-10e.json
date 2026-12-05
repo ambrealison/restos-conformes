@@ -156,15 +156,15 @@
             "name": "Thaali du nord",
             "description": "chappati, riz, raita, légumes, achar, papadam, gulab jamoun",
             "price": 16,
-            "status": "check",
-            "reason": "Raita et gulab jamun (lait) à laisser ; légumes et achar à vérifier"
+            "status": "no",
+            "reason": "Raita et gulab jamun (lait) ; légumes et achar à vérifier"
           },
           {
             "name": "Thaali",
             "description": "riz, légumes, payasam, raita, papadam",
             "price": 14,
-            "status": "check",
-            "reason": "Raita et payasam (lait) à laisser ; légumes à vérifier"
+            "status": "no",
+            "reason": "Raita et payasam (lait) ; légumes à vérifier"
           }
         ]
       },
@@ -260,8 +260,8 @@
             "name": "3 Idli",
             "description": "gâteaux de riz salés, sauce sambar et chutney",
             "price": 8,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutney (tomate, moutarde fréquentes)"
+            "status": "no",
+            "reason": "Sambar et chutney (tomate, moutarde fréquentes)"
           }
         ]
       },
@@ -287,15 +287,15 @@
             "name": "Dosa nature",
             "description": "crêpe de farines de riz et de lentilles, sauce sambar, chutney de noix de coco et coulis de tomates fraîches",
             "price": 8.5,
-            "status": "adapt",
-            "reason": "Sans sambar, coulis de tomate ni chutney ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutney et coulis de tomate ; ghee possible"
           },
           {
             "name": "Dosa champignons",
             "description": "crêpe de farines de riz et de lentilles, sauce sambar, chutney de noix de coco et coulis de tomates fraîches, champignons au curry",
             "price": 9.5,
-            "status": "check",
-            "reason": "Curry de champignons à vérifier (tomate ?) ; accompagnements à part"
+            "status": "no",
+            "reason": "Sambar, chutney et coulis de tomate ; curry à vérifier"
           },
           {
             "name": "Gobi dosa",
@@ -315,8 +315,8 @@
             "name": "Podi dosa",
             "description": "crêpe de farines de riz et de lentilles, sauce sambar, chutney de noix de coco et coulis de tomates fraîches, lentilles, piment rouge et cumin",
             "price": 9.5,
-            "status": "adapt",
-            "reason": "Sans sambar, coulis de tomate ni chutney ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutney et coulis de tomate ; ghee possible"
           },
           {
             "name": "Oignon dosa",
@@ -336,8 +336,8 @@
             "name": "Rava dosa",
             "description": "crêpe de farines de riz et de lentilles, sauce sambar, chutney de noix de coco et coulis de tomates fraîches, semoule de blé, farine de blé et de lentilles",
             "price": 9,
-            "status": "adapt",
-            "reason": "Sans sambar, coulis de tomate ni chutney ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutney et coulis de tomate ; ghee possible"
           },
           {
             "name": "Tomate uttapum",
@@ -412,8 +412,8 @@
             "name": "Poori chola",
             "description": "pois chiches, chutney de tomates fraîches et oignons",
             "price": 10.5,
-            "status": "check",
-            "reason": "Chutney de tomates à laisser ; chole souvent à la tomate"
+            "status": "no",
+            "reason": "Chutney de tomates ; chole souvent à la tomate"
           },
           {
             "name": "Poori nature",
@@ -625,6 +625,6 @@
       }
     ]
   },
-  "verdict": "3 dosas adaptables (nature, podi, rava) en demandant sans ghee, sans sambar, sans coulis de tomate ni chutney ; idli, vadas et bajjis possibles en entrée. Currys et thalis : laitages, tomate et ghee fréquents, à vérifier un par un.",
+  "verdict": "Aucun plat principal conforme ni adaptable : dosas et idlis sont servis avec sambar, chutney et coulis de tomate, les thalis avec raita et dessert lacté. À vérifier : dal palak, aloo gobi, aloo mutter, uttapums, adai, riz coco ou carottes (tomate, ghee, graines de moutarde). En entrée : bajjis aux oignons ou aux pommes de terre, vada ulundu et vada lentilles conformes.",
   "researched": "2026-12-04"
 }

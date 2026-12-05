@@ -1,0 +1,352 @@
+{
+  "id": "levantine-10e",
+  "name": "Levantine",
+  "type": "vegetarien",
+  "cuisine": [
+    "Moyen-Orient",
+    "Israélienne"
+  ],
+  "address": "36 rue Bichat, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant méditerranéen 100 % végétarien et fait maison près du canal Saint-Martin : houmous, petites bouchées, légumes rôtis, pitas et plats. Beaucoup de houmous, halloumi, labneh et yaourt.",
+  "tags": [
+    "réservation",
+    "terrasse",
+    "brunch",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 1730,
+      "url": "https://www.google.com/maps/search/Levantine+36+rue+Bichat+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Spinach",
+      "score": 4.3,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/levantine-2758/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://levantine.paris",
+    "menu": "https://levantine.paris/carte",
+    "google_maps": "https://www.google.com/maps/search/Levantine+36+rue+Bichat+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-jeu 12h-14h30 et 19h-23h, ven 12h-14h30 et 19h-23h30, sam 12h-23h30, dim 12h-23h ; brunch sam-dim 12h-17h",
+  "menu": {
+    "source": "https://levantine.paris/carte",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Formule dégustation (pour 2 personnes)",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule dégustation",
+            "description": "26 € par personne : 2 incontournables, 2 petites bouchées, 1 légume rôti, 1 salade, 2 pitas chaudes",
+            "price": 26,
+            "status": "no",
+            "reason": "2 incontournables imposés (houmous ou labneh)"
+          }
+        ]
+      },
+      {
+        "name": "Les incontournables",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Le Houmous de Levantine",
+            "description": "Purée de pois chiches accompagnée de tehina",
+            "price": 8,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Houmous foul",
+            "description": "Notre houmous aux fèves et au cumin, servi chaud",
+            "price": 9,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Labneh aux oignons caramélisés et à la grenade",
+            "description": "Crème de yaourt épaisse, oignons caramélisés, noix, grenade, ail, huile d'olive",
+            "price": 9,
+            "status": "no",
+            "reason": "Yaourt, noix"
+          }
+        ]
+      },
+      {
+        "name": "Pour accompagner",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Manouché",
+            "description": "Pain au za'atar et à l'huile d'olive",
+            "price": 6,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pita chaude et moelleuse",
+            "description": "Pain traditionnel",
+            "price": 1.5,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Les petites bouchées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Frites de halloumi",
+            "description": "Quatre bâtonnets dorés, yaourt grec",
+            "price": 10,
+            "status": "no",
+            "reason": "Halloumi, yaourt"
+          },
+          {
+            "name": "Falafels croustillants",
+            "description": "Quatre boulettes de pois chiches, sauce tehina aux herbes",
+            "price": 8,
+            "status": "no",
+            "reason": "Sauce tehina (citron dans la recette)"
+          },
+          {
+            "name": "Latkes de patates douces",
+            "description": "Trois petites galettes dorées façon röstis, sauce yaourt-menthe",
+            "price": 8,
+            "status": "no",
+            "reason": "Sauce yaourt-menthe ; latkes souvent liés à l'œuf"
+          }
+        ]
+      },
+      {
+        "name": "Les légumes rôtis",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Chou-fleur rôti",
+            "description": "Accompagné de labneh au za'atar et huile d'olive",
+            "price": 10,
+            "status": "no",
+            "reason": "Labneh (yaourt)"
+          },
+          {
+            "name": "Carottes rôties",
+            "description": "Accompagnées d'un pesto de fanes et pistaches",
+            "price": 10,
+            "status": "no",
+            "reason": "Pesto de fanes et pistaches"
+          },
+          {
+            "name": "Patate douce entière rôtie",
+            "description": "Accompagnée de tehina, grenade et noisette",
+            "price": 9,
+            "status": "no",
+            "reason": "Noisette et tehina (citron)"
+          }
+        ]
+      },
+      {
+        "name": "Les salades et soupe",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Salade shawarma aux pleurotes rôties",
+            "description": "Pleurotes shawarma tièdes, roquette, oignons rouges au sumac, chou rouge, herbes fraîches, sauce toum",
+            "price": 12,
+            "status": "no",
+            "reason": "Sauce toum (citron)"
+          },
+          {
+            "name": "Taboulé rouge au halloumi",
+            "description": "Herbes fraîches, grenade et citron",
+            "price": 8,
+            "status": "no",
+            "reason": "Halloumi, citron"
+          },
+          {
+            "name": "Soupe potiron et pois chiches",
+            "description": "Pois-chiches grillés au zaatar, herbes fraîches",
+            "price": 8,
+            "status": "check",
+            "reason": "Base de la soupe non précisée (crème, bouillon ?)"
+          }
+        ]
+      },
+      {
+        "name": "Les plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Shakshuka levantine à la féta",
+            "description": "Tomates et poivrons mijotés, deux œufs pochés, persil, féta",
+            "price": 17,
+            "status": "no",
+            "reason": "Tomates, poivrons, œufs, féta"
+          },
+          {
+            "name": "Moussaka libanaise et riz mujaddara",
+            "description": "Aubergine, pois chiches mijotés à la sauce tomate, riz aux lentilles et aux oignons caramélisés",
+            "price": 17,
+            "status": "no",
+            "reason": "Aubergine, tomate"
+          },
+          {
+            "name": "Halloumi Burger & patates douces rôties",
+            "description": "Bun MaMi Deli, halloumi grillé, tomates, pickles, aubergine, oignon rouge, yaourt-menthe",
+            "price": 16,
+            "status": "no",
+            "reason": "Halloumi, tomates, aubergine"
+          },
+          {
+            "name": "Shawarma de pleurotes & potatoes",
+            "description": "Manouché maison, pleurotes rôtis aux épices, crudités, sauce toum (l'aïoli libanais)",
+            "price": 17,
+            "status": "no",
+            "reason": "Sauce toum (citron) ; crudités souvent à la tomate"
+          }
+        ]
+      },
+      {
+        "name": "Les sandwichs pita",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pita falafels & potatoes",
+            "description": "Falafels, aubergines fondantes, houmous, salade levantine, pickles, harissa, tehina",
+            "price": 13,
+            "status": "no",
+            "reason": "Aubergines, houmous"
+          },
+          {
+            "name": "Pita sabich & patates douces",
+            "description": "Œuf, aubergines fondantes, houmous, salade levantine, pickles, harissa, sauce amba",
+            "price": 13,
+            "status": "no",
+            "reason": "Œuf, aubergines, houmous"
+          }
+        ]
+      },
+      {
+        "name": "Les desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Shakshookie (pour deux)",
+            "description": "Big cookie mi-cuit chocolat tehina et pécan, poêlé minute, boule de glace à la vanille",
+            "price": 14,
+            "status": "no",
+            "reason": "Glace à la vanille (lait)"
+          },
+          {
+            "name": "Babka perdue (feat. MaMi Deli)",
+            "description": "Brioche tressée au chocolat et noix de pécan façon pain perdu, yaourt grec",
+            "price": 9,
+            "status": "no",
+            "reason": "Brioche, yaourt"
+          },
+          {
+            "name": "Le Cheesecake de Mamie Lotti",
+            "description": "Gâteau au fromage, coulis de rose ou de datte, pistaches",
+            "price": 7,
+            "status": "no",
+            "reason": "Fromage, pistaches"
+          },
+          {
+            "name": "Malabi à la pistache",
+            "description": "Pannacotta à la fleur d'oranger, façon crème brûlée, pistaches concassées",
+            "price": 6,
+            "status": "no",
+            "reason": "Lait, pistaches"
+          }
+        ]
+      },
+      {
+        "name": "Le midi (lun-ven, formules avec boisson et pain hallah)",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule bol & boisson : Bol Batata",
+            "description": "Houmous nature, patate douce rôtie, salade de quinoa avocat féta cranberry",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Houmous, avocat, féta"
+          },
+          {
+            "name": "Formule bol & boisson : Bol Chouchou",
+            "description": "Chou-fleur rôti, labneh au zaatar, taboulé rouge au halloumi",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Labneh, halloumi"
+          },
+          {
+            "name": "Formule bol & boisson : Bol Sabich",
+            "description": "Houmous nature, aubergines frites, œuf, potatoes, salade levantine, chou rouge",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Houmous, aubergines, œuf"
+          },
+          {
+            "name": "Formule bol & boisson : Bol de soupe",
+            "description": "Soupe potiron et pois chiches, labneh gourmand",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Labneh (yaourt) et pain hallah (œuf)"
+          },
+          {
+            "name": "Formule pita & boisson",
+            "description": "Pita falafels et potatoes ou pita sabich et patates douces",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Houmous, aubergines"
+          },
+          {
+            "name": "Formule plat & boisson",
+            "description": "Shakshuka, moussaka, halloumi burger ou shawarma de pleurotes & potatoes",
+            "price": 18.5,
+            "status": "no",
+            "reason": "Plats au choix tous exclus (tomate, halloumi, toum) ; pain hallah (œuf)"
+          }
+        ]
+      },
+      {
+        "name": "Le brunch (sam-dim, 12h-17h)",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Brunch",
+            "description": "Une assiette salée au choix (bagel façon avocado toast, assiette Levantine, shakshuka) et une assiette sucrée au choix (shakshookie, babka perdue, granola maison)",
+            "price": 28,
+            "status": "no",
+            "reason": "Aucune assiette salée possible (avocat, houmous, halloumi, œufs)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Végétarien, pas végétalien. Aucun plat principal conforme ou adaptable : les légumes rôtis et les plats sont servis avec une sauce exclue (toum au citron, labneh, pesto aux pistaches, tehina) ou contiennent tomate, aubergine, houmous ou halloumi. À vérifier : la soupe potiron et pois chiches (base). Manouché et pita conformes. Le midi, refuser le pain hallah (œuf).",
+  "researched": "2026-12-04"
+}

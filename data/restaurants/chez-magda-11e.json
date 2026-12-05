@@ -1,0 +1,117 @@
+{
+  "id": "chez-magda-11e",
+  "name": "Chez Magda",
+  "type": "classique",
+  "cuisine": ["Autre"],
+  "address": "115 boulevard Voltaire, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": 48.857353,
+  "lng": 2.381434,
+  "summary": "Restaurant géorgien familial de la cheffe Magda Gegenava, installé boulevard Voltaire (l'ancienne adresse avenue Jean Jaurès, 19e, ne fait plus partie de l'établissement). Quelques plats marqués vegan, mais les noix, l'aubergine, la tomate et le fromage sont partout.",
+  "tags": ["réservation", "à emporter", "terrasse"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 382, "url": "https://www.google.com/maps/search/Chez+Magda+115+Bd+Voltaire+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://chez-magda.com/",
+    "menu": "https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=4277af5c-549c-4629-9a61-a7cd4461ef3f",
+    "google_maps": "https://www.google.com/maps/search/Chez+Magda+115+Bd+Voltaire+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/chezmagda_restaurant/",
+    "reservation": "https://wiicmenu-qrcode.com/app/reservation_client.php?resto=1721"
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.foodbooking.com/ordering/restaurant/menu?restaurant_uid=4277af5c-549c-4629-9a61-a7cd4461ef3f",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Khinkalis au Fromage", "description": "Ravioli géorgien au fromage dans sa sauce chkmeruli et à la coriandre", "price": 10, "status": "no", "reason": "Fromage" },
+          { "name": "Khinkalis au Boeuf", "description": "Raviolis géorgiens dans leur sauce chmeruli et à la coriandre, boeuf haché", "price": 10, "status": "no", "reason": "Bœuf" },
+          { "name": "Salade Aubergine", "description": "Aubergine farcie à la crème de noix, feuilles de salade, chou, carottes, grenades et vinaigrette maison (vegan)", "price": 12, "status": "no", "reason": "Aubergine, crème de noix" },
+          { "name": "Salade Mixte", "description": "Feuilles de salade, chou, carottes, grenades et vinaigrette maison (vegan)", "price": 7, "status": "check", "reason": "Vinaigrette maison à vérifier (citron, moutarde ?)" },
+          { "name": "Salade au Poulet", "description": "Poulet, feuilles de salade, chou, carottes, grenades, vinaigrette maison et sauce maison à l'ail", "price": 14, "status": "no", "reason": "Poulet" },
+          { "name": "Salade de Bœuf Estragon", "description": "Bœuf effiloché, feuilles de salade, chou, carottes, grenades, vinaigrette maison et sauce maison à l'estragon", "price": 15, "status": "no", "reason": "Bœuf" },
+          { "name": "Salade Géorgienne", "description": "Tomate, concombre, persil, oignon rouge et épices géorgiennes", "price": 15, "status": "no", "reason": "Tomate" },
+          { "name": "Salade d'avocat", "description": "Avocat, œuf dur, feuilles de salade, chou, carottes, grenades et vinaigrette maison", "price": 13, "status": "no", "reason": "Avocat, œuf" },
+          { "name": "Pkhali", "description": "Mezzé d'épinards ou haricots au choix mixés aux noix, épices et tartare de légumes, grenades, servi avec du pain pita (vegan)", "price": 8, "status": "no", "reason": "Noix" },
+          { "name": "Pommes de Terre Mitraille", "description": "Pommes de terre grillées, sauce à l'ail (végétarien)", "price": 7, "status": "no", "reason": "Sauce à l'ail végétarienne (non vegan, souvent laitière)" },
+          { "name": "Aubergine", "description": "Entrée traditionnelle, aubergines farcies à la crème de noix", "price": 15, "status": "no", "reason": "Aubergine, noix" },
+          { "name": "Pelmeni au Bœuf", "description": "10 pièces de mini raviolis au bœuf, servis avec sauce maison froide", "price": 15, "status": "no", "reason": "Bœuf" },
+          { "name": "Vareniki aux Champignons", "description": "6 pièces, pomme de terre et champignons, servis avec sauce maison froide à l'estragon", "price": 15, "status": "check", "reason": "Pâte (œuf ?) et sauce froide (crème ?) à vérifier" },
+          { "name": "Gebjalia", "description": "Fromage frais au pesto géorgien (menthe, coriandre, ail, poivre vert) dans une sauce crémeuse", "price": 14, "status": "no", "reason": "Fromage, crème" }
+        ]
+      },
+      {
+        "name": "Soupes",
+        "course": "entrée",
+        "items": [
+          { "name": "Green Gaspacho", "description": "Soupe froide de concombre et avocat, menthe, coriandre, citron", "price": 11, "status": "no", "reason": "Avocat, citron" },
+          { "name": "Mjauna", "description": "Velouté d'épinard, oseille, poireau, épices géorgiennes (végétarien)", "price": 12, "status": "check", "reason": "Végétarien : crème ou beurre possibles" },
+          { "name": "OSPI", "description": "Soupe de lentilles corail, poivrons rouges, ail, crème, épices fumées", "price": 12, "status": "no", "reason": "Poivron, crème" }
+        ]
+      },
+      {
+        "name": "À partager",
+        "course": "plat",
+        "items": [
+          { "name": "Khachapuri", "description": "Galette traditionnelle géorgienne au fromage (mozzarella et feta)", "price": 9, "status": "no", "reason": "Fromage" },
+          { "name": "Atchari", "description": "Galette géorgienne farcie de fromage, garnie d'un œuf", "price": 17, "status": "no", "reason": "Fromage, œuf" },
+          { "name": "Atchma", "description": "Feuilles de pâte maison avec fromage et beurre, rôties au four", "price": 18, "status": "no", "reason": "Fromage, beurre" },
+          { "name": "Mini Planche", "description": "Badrijani, pkhali, pain (2 à 3 personnes)", "price": 23, "status": "no", "reason": "Aubergine, noix" },
+          { "name": "Planche Végétarienne", "description": "Pommes de terre grillées, salade, pkhali, aubergines, adjapsandali, lobio, soko et sazapkhulo (2 à 3 personnes)", "price": 45, "status": "no", "reason": "Pkhali (noix), aubergine, tomate" },
+          { "name": "Planche avec du Poulet", "description": "Filet de poulet, pommes de terre, salade, pkhali, aubergines, adjapsandali, lobio et soko", "price": 50, "status": "no", "reason": "Poulet" },
+          { "name": "Planche Viande", "description": "Assortiment de viandes rôties, pommes de terre, sauces, salade et légumes marinés", "price": 85, "status": "no", "reason": "Viande" }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Wrap Poulet", "description": "Filet de poulet, légumes et sauce à l'ail", "price": 11, "status": "no", "reason": "Poulet" },
+          { "name": "Wrap Végétarien", "description": "Champignons marinés cuits au four, légumes, sauce à l'ail (végétarien)", "price": 10, "status": "check", "reason": "Sauce à l'ail végétarienne (laitière ?) et marinade à vérifier" },
+          { "name": "Lobio", "description": "Haricots rouges mijotés aux herbes aromatiques et épices géorgiennes (vegan)", "price": 14, "status": "check", "reason": "Recette géorgienne parfois aux noix ou à la sauce tkemali (prune)" },
+          { "name": "Adjapsandali", "description": "Aubergines mijotées à la sauce tomate avec pommes de terre et herbes (vegan)", "price": 15, "status": "no", "reason": "Aubergine, sauce tomate" },
+          { "name": "Soko", "description": "Champignons marinés dans la sauce du chef rôtis au four, pommes de terre et sauce maison à l'ail (végétarien)", "price": 15, "status": "no", "reason": "Sauce à l'ail végétarienne (non vegan) ; sauce du chef inconnue" },
+          { "name": "Soko Ketse", "description": "Champignons farcis au fromage et aux épices géorgiennes (4 pièces)", "price": 14, "status": "no", "reason": "Fromage" },
+          { "name": "Chekmeruli", "description": "Poulet rôti au four avec sauce à l'ail, pommes de terre", "price": 16, "status": "no", "reason": "Poulet" },
+          { "name": "Chashushuli", "description": "Veau mijoté dans sa sauce tomate, herbes et épices", "price": 17, "status": "no", "reason": "Veau, tomate" },
+          { "name": "Kuchmachi", "description": "Abats de poulet mijotés au vin géorgien et épices", "price": 15, "status": "no", "reason": "Abats de poulet" },
+          { "name": "Tolma", "description": "Poivrons farcis végétariens (vegan)", "price": 17, "status": "no", "reason": "Poivron" },
+          { "name": "Bratsula", "description": "Chou-fleur rôti au four avec pommes de terre, servi avec salade fraîche", "price": 15, "status": "check", "reason": "Assaisonnement de la salade (citron, moutarde ?) et cuisson à vérifier" },
+          { "name": "Kharcho", "description": "Poulet rôti servi avec sauce aux noix, épices et herbes", "price": 18, "status": "no", "reason": "Poulet, noix" },
+          { "name": "Gege", "description": "Bœuf haché, champignons et pommes de terre, sauce à l'estragon", "price": 15, "status": "no", "reason": "Bœuf" },
+          { "name": "Mtsvadi", "description": "Travers de porc marinés, rôtis, pommes de terre et sauce maison", "price": 20, "status": "no", "reason": "Porc" },
+          { "name": "Tolma Viandes", "description": "Poivrons farcis", "price": 18, "status": "no", "reason": "Viande, poivron" },
+          { "name": "Lula", "description": "Bœuf et porc hachés aux épices, pommes de terre et salade", "price": 24, "status": "no", "reason": "Bœuf, porc" },
+          { "name": "Chakapuli", "description": "Ragoût d'agneau au vin blanc, estragon, coriandre, ail et persil", "price": 20, "status": "no", "reason": "Agneau" },
+          { "name": "Tsitsila", "description": "Poulet tendre accompagné d'une sauce aux baies", "price": 25, "status": "no", "reason": "Poulet" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Qada", "description": "citron, vanille", "price": 4.5, "status": "no", "reason": "Citron" },
+          { "name": "Pakhalava", "description": "noix, raisin, vanille", "price": 4.5, "status": "no", "reason": "Noix" },
+          { "name": "Medoki", "description": "Gâteau au miel, crème fraîche et lait concentré", "price": 8, "status": "no", "reason": "Miel, crème, lait" },
+          { "name": "Napoléon", "description": "Gâteau feuilleté à la crème pâtissière sans œufs, parfumé au rhum", "price": 8, "status": "no", "reason": "Crème pâtissière (lait)" },
+          { "name": "Mini Torti", "description": "Petits gâteaux chocolat et vanille, crème pâtissière sans œufs, confiture de fruits rouges", "price": 10, "status": "no", "reason": "Crème pâtissière (lait)" },
+          { "name": "Tiramisu", "description": "Tiramisu crémeux", "price": 10, "status": "no", "reason": "Mascarpone, œufs" },
+          { "name": "Grand Chou", "description": "Grand chou garni de crème pâtissière sans œufs", "price": 8, "status": "no", "reason": "Pâte à choux (œufs, beurre), crème" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal sûr. Lobio, Bratsula et Wrap végétarien sont à vérifier sur place (noix ou prune dans le lobio, assaisonnement de la salade de la bratsula, sauce à l'ail du wrap souvent laitière). Soko et pommes de terre mitraille exclus : leur sauce à l'ail est marquée végétarienne, pas vegan. Salade mixte possible en entrée, vinaigrette maison à vérifier.",
+  "researched": "2026-12-04"
+}

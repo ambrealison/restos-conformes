@@ -1,0 +1,48 @@
+{
+  "id": "terre-terre-9e",
+  "name": "Terre-Terre",
+  "type": "vegetarien",
+  "cuisine": [
+    "Française"
+  ],
+  "address": "35 boulevard Haussmann (Galeries Lafayette Le Gourmet, 1er étage), 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant végétarien du chef Merouan Bounekraf au 1er étage des Galeries Lafayette Le Gourmet : plats salés midi et soir, salon de thé l'après-midi. Spinach indique que la plupart des plats peuvent être adaptés en vegan sur demande.",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.4,
+      "scale": 5,
+      "count": 170,
+      "url": "https://www.google.com/maps/search/Terre-Terre+35+boulevard+Haussmann+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Spinach",
+      "score": 4.7,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/terre-terre-260583/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Terre-Terre+35+boulevard+Haussmann+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://instagram.com/terreterre_paris",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": null,
+  "verdict": "Carte introuvable en ligne (Instagram seulement, aucune carte sur le site des Galeries Lafayette ni sur Spinach). Restaurant végétarien qui dit adapter la plupart des plats en vegan : demander sur place. Horaires contradictoires selon les sources.",
+  "researched": "2026-12-04"
+}

@@ -39,7 +39,7 @@
           { "name": "Tapenade d'olives noires", "description": "olives noires, câpres, ail, herbes, huile d'olive", "price": 6, "status": "ok", "reason": null },
           { "name": "Terrine de champignon", "description": "terrine de champignons, confiture d'oignon", "price": 6.5, "status": "check", "reason": "Non étiquetée végétalienne ici : liant à vérifier" },
           { "name": "Caviar d'aubergine", "description": null, "price": 6, "status": "no", "reason": "Aubergine" },
-          { "name": "Beignet de légumes façon Pakora", "description": "5 beignets à la farine de pois chiche (carotte, oignon, pleurote, courgette, aubergine), chutney aux raisins", "price": 7, "status": "adapt", "reason": "Sans le beignet d'aubergine ; chutney aux raisins à vérifier" },
+          { "name": "Beignet de légumes façon Pakora", "description": "5 beignets à la farine de pois chiche (carotte, oignon, pleurote, courgette, aubergine), chutney aux raisins", "price": 7, "status": "no", "reason": "Aubergine parmi les légumes des beignets" },
           { "name": "Curry Rolls", "description": "oignon, pomme de terre, petits pois, carotte, sauce sucrée légèrement épicée (2 pièces)", "price": 7, "status": "no", "reason": "Moutarde signalée (farce ou sauce)" },
           { "name": "Camembert Rôti au miel", "description": "camembert, miel, salade, noix, vinaigrette", "price": 10, "status": "no", "reason": "Camembert, miel, noix" },
           { "name": "Assiette Vegethalles", "description": "tapenade, houmous, caviar d'aubergine, tofu poêlé, terrine de champignons, confiture d'oignon, chutney", "price": 13, "status": "no", "reason": "Houmous (citron), caviar d'aubergine, tofu" },
@@ -59,7 +59,7 @@
         "name": "Les Pâtes",
         "course": "plat",
         "items": [
-          { "name": "Linguini pesto Forrestier", "description": "pesto maison, champignons poêlés à l'ail et coriandre, steak de seitan pané", "price": 16, "status": "adapt", "reason": "Sans steak de seitan pané (soja) ; pesto à vérifier (citron ?)" },
+          { "name": "Linguini pesto Forrestier", "description": "pesto maison, champignons poêlés à l'ail et coriandre, steak de seitan pané", "price": 16, "status": "no", "reason": "Steak de seitan pané (soja signalé)" },
           { "name": "Linguini à la Basquaise", "description": "tomate, ail, poivron, oignon, olive, herbes de Provence, steak de seitan pané", "price": 15, "status": "no", "reason": "Tomate, poivron" }
         ]
       },
@@ -68,8 +68,8 @@
         "course": "plat",
         "items": [
           { "name": "Poke bowl Chirachi", "description": "riz, graines, avocat, tomates, concombre, saumon vegan (konjac, tapioca), wakame, chou, betterave, gingembre mariné, vinaigrette sésame", "price": 16, "status": "no", "reason": "Avocat, tomates, vinaigrette sésame (soja)" },
-          { "name": "Poke bowl Forrestier", "description": "salade, légumineuse du jour, tomate, concombre, betterave, avocat, champignons à l'ail et coriandre, seitan pané, vinaigrette sésame", "price": 16, "status": "adapt", "reason": "Sans tomate, avocat, seitan ni vinaigrette sésame (soja signalé)" },
-          { "name": "Poke bowl Kimchi", "description": "riz, graines, kimchi, chou, concombre, pousses de soja, épinard, carotte, seitan pané, vinaigrette sésame", "price": 15, "status": "adapt", "reason": "Sans seitan pané ni vinaigrette sésame (soja signalé) ; graines à vérifier" }
+          { "name": "Poke bowl Forrestier", "description": "salade, légumineuse du jour, tomate, concombre, betterave, avocat, champignons à l'ail et coriandre, seitan pané, vinaigrette sésame", "price": 16, "status": "no", "reason": "Tomate, avocat, seitan et vinaigrette sésame (soja)" },
+          { "name": "Poke bowl Kimchi", "description": "riz, graines, kimchi, chou, concombre, pousses de soja, épinard, carotte, seitan pané, vinaigrette sésame", "price": 15, "status": "no", "reason": "Seitan pané et vinaigrette sésame (soja signalé)" }
         ]
       },
       {
@@ -86,7 +86,7 @@
         "course": "plat",
         "items": [
           { "name": "Assiette Composée", "description": "crudités, tofu poêlé, terrine de champignon, confiture d'oignons, houmous, tapenade, caviar d'aubergine, chutney, légumineuse du jour", "price": 16, "status": "no", "reason": "Tofu, houmous (citron), caviar d'aubergine" },
-          { "name": "Légumes Vapeur Minute", "description": "légumes vapeur, sauce vegannaise, céréales et légumineuses du jour", "price": 15, "status": "adapt", "reason": "Sans sauce vegannaise (moutarde) ; céréales du jour à vérifier" },
+          { "name": "Légumes Vapeur Minute", "description": "légumes vapeur, sauce vegannaise, céréales et légumineuses du jour", "price": 15, "status": "no", "reason": "Sauce vegannaise (moutarde)" },
           { "name": "Aubergine basilic au lait de coco vegan", "description": "aubergine, basilic, lait de coco, soja croustillant, céréales et légumineuses du jour", "price": 17, "status": "no", "reason": "Aubergine, soja croustillant" },
           { "name": "Curry aux légumes", "description": "carotte, oignon, poivron, pomme de terre, courgette au lait de coco, steak de seitan pané, céréale du jour", "price": 16, "status": "no", "reason": "Poivron mijoté dans le curry ; seitan (soja)" },
           { "name": "Poulet Vegan sauce aigre douce", "description": "poulet végétal (protéine de soja), sauce aigre-douce, ananas, oignon, poivron, carotte, courgette", "price": 16, "status": "no", "reason": "Protéine de soja, ananas, poivron" },
@@ -137,6 +137,6 @@
       }
     ]
   },
-  "verdict": "4 plats principaux adaptables : légumes vapeur minute sans vegannaise (moutarde), linguini pesto forestier et pokés Forrestier ou Kimchi sans le seitan pané ni la vinaigrette sésame (soja signalé). Rôti de champignons à vérifier (soja).",
+  "verdict": "Aucun plat principal conforme ni adaptable : soja signalé (seitan, vinaigrette sésame), moutarde (vegannaise), tomate, avocat ou aubergine dans tous les plats. À vérifier : rôti de champignons (soja signalé, rôti ou sauce ?) et plat du jour du midi. Tapenade d'olives conforme en entrée.",
   "researched": "2026-12-04"
 }

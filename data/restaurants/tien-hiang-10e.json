@@ -36,8 +36,8 @@
         "course": "entrée",
         "items": [
           { "name": "24. Nopoulet frit", "description": "protéine de soja, sauce barbecue chinoise", "price": 9, "status": "no", "reason": "Protéine de soja" },
-          { "name": "33. Nocrevette tempura", "description": "konjac, citron, sauce aigre-douce", "price": 9, "status": "adapt", "reason": "Sans citron ni sauce aigre-douce (tomate ?) ; pâte à tempura (œuf ?)" },
-          { "name": "20. Beignets de shiitake", "description": "shiitake, sauce barbecue chinoise", "price": 8, "status": "adapt", "reason": "Sans sauce barbecue chinoise (soja) ; pâte à beignet à vérifier" },
+          { "name": "33. Nocrevette tempura", "description": "konjac, citron, sauce aigre-douce", "price": 9, "status": "no", "reason": "Citron et sauce aigre-douce (tomate ?)" },
+          { "name": "20. Beignets de shiitake", "description": "shiitake, sauce barbecue chinoise", "price": 8, "status": "check", "reason": "Sans la sauce barbecue chinoise ; pâte à beignet à vérifier" },
           { "name": "29. Ha kao : raviolis vapeur", "description": "konjac, carotte, champignons", "price": 8, "status": "check", "reason": "Farce et sauce d'accompagnement : sauce soja possible" },
           { "name": "25. Nems", "description": "protéine de soja, vermicelle de soja, carotte, chou blanc, pomme de terre, sauce nước mắm végétale", "price": 8, "status": "no", "reason": "Protéine de soja" },
           { "name": "30. Guo tie : raviolis grillés", "description": "protéine de soja, chou blanc, chou chinois, shiitaké, sauce barbecue chinoise", "price": 8, "status": "no", "reason": "Protéine de soja" },
@@ -102,6 +102,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal conforme : protéine de soja ou tofu presque partout. Seul le Nocanard laqué (seitan) est à vérifier pour la laque et la sauce brune. Possibles : riz blanc, riz gluant, tang yuan ; à demander : chop suey, beignets de shiitake sans sauce. Menu « provisoire » d'octobre 2026.",
+  "verdict": "Aucun plat principal conforme ni adaptable : protéine de soja ou tofu presque partout. Seul le Nocanard laqué (seitan) est à vérifier pour la laque et la sauce brune. Possibles : riz blanc, riz gluant, tang yuan ; à vérifier : chop suey, beignets de shiitake sans la sauce barbecue. Menu « provisoire » d'octobre 2026.",
   "researched": "2026-12-04"
 }

@@ -39,7 +39,7 @@
         "items": [
           { "name": "Kumpir", "description": "Pomme de terre chaude préparée avec une sélection de 5 mezzés, servie avec une salade de feta.", "price": 16, "status": "no", "reason": "Feta" },
           { "name": "Börek", "description": "Feuilleté au fromage, servi avec une salade de feta.", "price": 11, "status": "no", "reason": "Fromage, feta" },
-          { "name": "Corba", "description": "Soupe de lentilles et de légumes.", "price": 9, "status": "check", "reason": "Souvent beurre et concentré de tomate ou de poivron ; citron à part" },
+          { "name": "Corba", "description": "Soupe de lentilles et de légumes.", "price": 9, "status": "check", "reason": "Sans le citron servi à part ; beurre, tomate ou poivron à vérifier" },
           { "name": "Kumpir vegan", "description": "Pomme de terre chaude préparée avec une sélection de 5 mezzés vegan, servie avec une salade et une feuille de vigne.", "price": 16, "status": "check", "reason": "Mezzés imposés (houmous, çiğ köfte aux noix ?) : demander lesquels" }
         ]
       },

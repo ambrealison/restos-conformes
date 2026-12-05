@@ -62,71 +62,71 @@
             "name": "Green hook",
             "description": "Pain buns, galette céréales «green hook», emmental, laitue, Tomates, oignons rouges, pickles et veganaise",
             "price": 12.9,
-            "status": "adapt",
-            "reason": "Sans tomates ni veganaise ; galette céréales et emmental vegan à vérifier"
+            "status": "no",
+            "reason": "Tomates et véganaise"
           },
           {
             "name": "Green smash",
             "description": "Pain buns, double steak beyond meat smashé, cheddar Végétal, oignons rouges, laitue, tomates, sauce rose",
             "price": 12.9,
-            "status": "adapt",
-            "reason": "Sans tomates ni sauce rose ; steak Beyond (citron ?) et cheddar à vérifier"
+            "status": "no",
+            "reason": "Tomates et sauce rose"
           },
           {
             "name": "Green bacon",
             "description": "Pain buns, steak “beyond meat”, bacon, cheddar, laitue, Oignons rouges, pickles, sauce bbq",
             "price": 13.9,
-            "status": "adapt",
-            "reason": "Sans sauce BBQ (tomate) ; bacon (soja fréquent), steak, cheddar à vérifier"
+            "status": "no",
+            "reason": "Sauce BBQ (tomate)"
           },
           {
             "name": "Green smash bacon",
             "description": "Pain buns, steak “beyond meat”, double bacon, cheddar, Laitue, oignons rouges, pickles, sauce bbq",
             "price": 13.9,
-            "status": "adapt",
-            "reason": "Sans sauce BBQ (tomate) ; bacon (soja fréquent), steak, cheddar à vérifier"
+            "status": "no",
+            "reason": "Sauce BBQ (tomate)"
           },
           {
             "name": "Green fish",
             "description": "Pain buns, filet de “poisson” vegan, cheddar, pickles, oignons Rouges, laitue et sauce tartare vegan",
             "price": 13.9,
-            "status": "adapt",
-            "reason": "Sans sauce tartare (moutarde, citron) ; « poisson » vegan à vérifier (soja ?)"
+            "status": "no",
+            "reason": "Sauce tartare (moutarde, citron)"
           },
           {
             "name": "Smash truffe",
             "description": "Pain buns, double steak beyond meat smashé, cheddar végétal, Oignons confits, laitue, sauce truffe",
             "price": 14.9,
-            "status": "adapt",
-            "reason": "Sans sauce truffe (véganaise) ; steak Beyond (citron ?) et cheddar à vérifier"
+            "status": "no",
+            "reason": "Sauce truffe à la véganaise (moutarde, citron fréquents)"
           },
           {
             "name": "Green chicken",
             "description": "Pain buns, “poulet pané” vegan, emmental, avocat, oignons Rouges , tomates, laitue et sauce rose épicée green farmer",
             "price": 13.9,
-            "status": "adapt",
-            "reason": "Sans avocat, tomates ni sauce rose ; « poulet » et emmental vegan à vérifier"
+            "status": "no",
+            "reason": "Avocat, tomates et sauce rose"
           },
           {
             "name": "Triple smash",
             "description": "Pain buns, galette céréales «green hook», emmental, laitue, Tomates, oignons rouges, pickles et veganaise",
             "price": 15.9,
-            "status": "adapt",
-            "reason": "Sans tomates ni veganaise ; description TheFork à confirmer sur place"
+            "status": "no",
+            "reason": "Tomates et véganaise"
           },
           {
             "name": "Triple smash bacon",
             "description": "Pain buns, 3 steak beyond meat smashed , cheddar végétal, Oignons rouges, laitue, tomates et sauce relevée green farmer",
             "price": 16.9,
-            "status": "adapt",
-            "reason": "Sans tomates ni sauce relevée ; steak Beyond (citron ?) et cheddar à vérifier"
+            "status": "no",
+            "reason": "Tomates et sauce relevée"
           },
           {
             "name": "Green smash cheese",
             "description": "Pain buns, steak «beyond meat» smashé, cheddar végétal, Oignons rouges, pickles, tomates, ketchup, moutarde",
             "price": 9.9,
-            "status": "adapt",
-            "reason": "Sans tomates, ketchup ni moutarde ; steak et cheddar à vérifier"
+            "status": "no",
+            "reason": "Tomates, ketchup et moutarde"
           }
         ]
       },
@@ -138,8 +138,8 @@
             "name": "Hot dog + frites",
             "description": "Pain moelleux, saucisse végan XL, oignons frits, sauce ketchup/moutarde, frites fraîches maison (site officiel ; la fiche TheFork reprend par erreur le Green hook)",
             "price": 10.9,
-            "status": "adapt",
-            "reason": "Sans ketchup ni moutarde ; saucisse vegan à vérifier (soja ?)"
+            "status": "no",
+            "reason": "Ketchup et moutarde"
           },
           {
             "name": "Chili sin carne",
@@ -166,8 +166,8 @@
             "name": "Fish’n chips",
             "description": "Filet de “poisson pané l’anglaise” vegan et sa sauce tartare Maison vegan accompagnée de frites fraîches maison.",
             "price": 12.9,
-            "status": "adapt",
-            "reason": "Sans sauce tartare (moutarde, citron) ; « poisson » pané à vérifier"
+            "status": "check",
+            "reason": "Sans la sauce tartare ; « poisson » pané à vérifier (soja ?)"
           }
         ]
       },
@@ -179,22 +179,22 @@
             "name": "Salade grecque",
             "description": "Salade iceberg, concombres, tomates, poivrons, oignons rouges, féta vegan, olives grecques, origan, huile d’olive",
             "price": 10.9,
-            "status": "adapt",
-            "reason": "Sans tomates ni poivrons ; féta vegan à vérifier"
+            "status": "no",
+            "reason": "Tomates et poivrons"
           },
           {
             "name": "Salade césar",
             "description": "Poulet croustillant, salade romaine, tomates cerises, copeaux de parmesan, croûtons et sa sauce farmers",
             "price": 10.9,
-            "status": "adapt",
-            "reason": "Sans tomates cerises ; sauce, « poulet » et parmesan végétal à vérifier"
+            "status": "no",
+            "reason": "Tomates cerises"
           },
           {
             "name": "Falafel bowl",
             "description": "Falafel , quinoa , ananas , edamame, grenades, radis, avocat, carottes, choux rouge, oignons frits, graines de sésame",
             "price": 12.9,
-            "status": "adapt",
-            "reason": "Sans ananas, edamame (soja) ni avocat"
+            "status": "no",
+            "reason": "Ananas, edamame (soja) et avocat"
           },
           {
             "name": "Bowl tofu",
@@ -213,8 +213,8 @@
             "name": "Vegan nuggets",
             "description": "6 nuggets de «poulet» vegan «les nouveaux fermiers» avec Leurs sauce rose green farmer’s",
             "price": 5.9,
-            "status": "adapt",
-            "reason": "Sans sauce rose ; nuggets industriels à vérifier (soja ?)"
+            "status": "check",
+            "reason": "Sans la sauce rose ; nuggets à vérifier (soja ?)"
           },
           {
             "name": "Frites fraîches",
@@ -241,8 +241,8 @@
             "name": "Oignon rings",
             "description": "Anneaux d’oignons frits et sa sauce rose green farmer’s",
             "price": 4.9,
-            "status": "adapt",
-            "reason": "Sans sauce rose ; panure parfois à la farine de maïs"
+            "status": "check",
+            "reason": "Sans la sauce rose ; panure à vérifier (maïs ?)"
           }
         ]
       },
@@ -268,8 +268,8 @@
             "name": "Panna cotta",
             "description": "Crème vanille accompagné de son coulis de fruit rouge et noisette caramélisées",
             "price": 5,
-            "status": "adapt",
-            "reason": "Sans noisettes caramélisées ; crème végétale non précisée (soja ?)"
+            "status": "check",
+            "reason": "Sans les noisettes caramélisées ; crème végétale à vérifier (soja ?)"
           },
           {
             "name": "Cookie vegan au chocolat",
@@ -282,6 +282,6 @@
       }
     ]
   },
-  "verdict": "15 plats adaptables et une soupe de légumes conforme, mais rien de sûr sans vérification : retirer tomates, avocat et sauces (rose, BBQ, tartare, véganaise : moutarde, citron ou tomate fréquents), puis demander la composition des steaks Beyond Meat (jus de citron possible), fromages et simili-viandes. Le Falafel bowl sans ananas, edamame ni avocat est l'option la plus directe.",
+  "verdict": "1 plat conforme : la soupe de légumes. Aucun plat adaptable : burgers, bowls et salades ont tomates, avocat ou sauces exclues (rose, BBQ, tartare, véganaise). À vérifier : fish'n chips sans la sauce tartare (« poisson » pané au soja ?).",
   "researched": "2026-12-04"
 }

@@ -1,0 +1,83 @@
+{
+  "id": "mure-saint-marc-2e",
+  "name": "Mûre Saint-Marc",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "6 rue Saint-Marc, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine bio de la petite chaîne Mûre, cuisinée avec les légumes de sa ferme (Presles-en-Brie) : salade, soupe, focaccia, pizza ou quiche et plat du jour, en petite ou grande portion. La carte change chaque jour, propose aussi des plats avec viande et n'indique pas de plat vegan.",
+  "tags": [
+    "à emporter",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 637,
+      "url": "https://www.google.com/maps/search/M%C3%BBre+6+rue+Saint-Marc+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.mure.family",
+    "menu": "https://www.mure.family/menu-rue-saint-marc",
+    "google_maps": "https://www.google.com/maps/search/M%C3%BBre+6+rue+Saint-Marc+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/mure_restaurant/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 9h-15h ; pas de réservation",
+  "menu": {
+    "source": "https://yam.mure.family/public/menu/saint-marc?embedded=true",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Au choix (menu du jour)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Petite portion",
+            "description": "au choix : salade, soupe, focaccia, pizza ou quiche, plat du jour",
+            "price": 5.6,
+            "status": "check",
+            "reason": "Plats du jour non publiés ; végétarien, laitages et œufs fréquents"
+          },
+          {
+            "name": "Grande portion (ou 2 petites)",
+            "description": "au choix : salade, soupe, focaccia, pizza ou quiche, plat du jour",
+            "price": 10.5,
+            "status": "check",
+            "reason": "Plats du jour non publiés ; végétarien, laitages et œufs fréquents"
+          }
+        ]
+      },
+      {
+        "name": "Formule",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule",
+            "description": "grande portion (ou 2 petites) + petite portion ou dessert",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Plats du jour non publiés ; quiche (œufs) et desserts souvent exclus"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat confirmé : la carte du jour n'était pas affichée lors de la lecture (samedi, jour de fermeture) et aucun plat n'est signalé vegan. Demander chaque jour la soupe, la salade et le plat du jour sans laitage ni œuf ; éviter la quiche. Les trois autres cantines Mûre du 9e ne sont pas listées : aucun plat vegan signalé.",
+  "researched": "2026-12-04"
+}

@@ -36,8 +36,8 @@
         "name": "Mo:Mo traditionnel (8 pièces, légumes, poulet ou bœuf)",
         "course": "plat",
         "items": [
-          { "name": "A La Vapeur / Steam", "description": "Veg ou poulet ou bœuf", "price": 14.9, "status": "adapt", "reason": "Version légumes, sans achar (souvent tomate) ; farce à vérifier (soja ?)" },
-          { "name": "Kothey / Stir Fried", "description": "Veg ou poulet ou bœuf", "price": 17.9, "status": "adapt", "reason": "Version légumes, sans achar (souvent tomate) ; farce à vérifier (soja ?)" },
+          { "name": "A La Vapeur / Steam", "description": "Veg ou poulet ou bœuf", "price": 14.9, "status": "check", "reason": "Version légumes, sans l'achar (tomate ?) ; farce à vérifier (soja ?)" },
+          { "name": "Kothey / Stir Fried", "description": "Veg ou poulet ou bœuf", "price": 17.9, "status": "check", "reason": "Version légumes, sans l'achar (tomate ?) ; farce à vérifier (soja ?)" },
           { "name": "Crazy spicy Momo", "description": "Très épicé, épices des montagnes du Népal ; poulet/bœuf ou veg", "price": 19.9, "status": "check", "reason": "Sauce épicée non détaillée (souvent tomate)" },
           { "name": "Sizzling C Hot", "description": "Veg ou poulet ou bœuf", "price": 18.9, "status": "check", "reason": "Chili momo : sauce souvent au poivron, à la tomate et au soja" },
           { "name": "Soup / Jhol", "description": "Veg ou poulet ou bœuf", "price": 18.9, "status": "no", "reason": "Jhol : bouillon à base de tomate et sésame (recette classique)" }
@@ -80,6 +80,6 @@
       }
     ]
   },
-  "verdict": "2 plats principaux adaptables : momos aux légumes à la vapeur ou sautés (kothey), sans la sauce achar souvent à la tomate ; demander si la farce contient tofu, paneer ou sauce soja. Prix lus sur Deliveroo (retrait).",
+  "verdict": "Aucun plat principal conforme ni adaptable. À vérifier : momos aux légumes à la vapeur ou sautés (kothey), sans la sauce achar souvent à la tomate, en demandant si la farce contient tofu, paneer ou sauce soja. Prix lus sur Deliveroo (retrait).",
   "researched": "2026-12-04"
 }

@@ -213,15 +213,15 @@
             "name": "Assortiments d'entrées, 1 personne",
             "description": "6 entrées, choix du chef",
             "price": 18,
-            "status": "check",
-            "reason": "Choix du chef : demander seulement les entrées sans exclu"
+            "status": "no",
+            "reason": "Choix du chef parmi des entrées surtout au yaourt, houmous ou tomate"
           },
           {
             "name": "Assortiments d'entrées, 2 personnes",
             "description": "8 entrées, choix du chef",
             "price": 27,
-            "status": "check",
-            "reason": "Choix du chef : demander seulement les entrées sans exclu"
+            "status": "no",
+            "reason": "Choix du chef parmi des entrées surtout au yaourt, houmous ou tomate"
           }
         ]
       },
@@ -233,8 +233,8 @@
             "name": "Salade avocat V*",
             "description": "Salade, chou rouge, avocat, noix, figue ou abricot sec, persil, menthe",
             "price": 15.5,
-            "status": "adapt",
-            "reason": "Sans avocat ni noix ; assaisonnement (citron ?) à vérifier"
+            "status": "no",
+            "reason": "Avocat et noix"
           },
           {
             "name": "Salade végé",
@@ -247,8 +247,8 @@
             "name": "Salade lentilles V*",
             "description": "Salade, chou rouge, lentilles, noix, abricot ou figue sec, persil, menthe",
             "price": 15.5,
-            "status": "adapt",
-            "reason": "Sans noix ; assaisonnement (citron ?) à vérifier"
+            "status": "check",
+            "reason": "Sans les noix ; assaisonnement à vérifier (citron ?)"
           },
           {
             "name": "Salade mixte",
@@ -296,8 +296,8 @@
             "name": "Falafel houmous, salade composée V*",
             "description": null,
             "price": 18,
-            "status": "adapt",
-            "reason": "Sans houmous (citron) ; assaisonnement de la salade à vérifier"
+            "status": "no",
+            "reason": "Houmous (citron)"
           },
           {
             "name": "Poivron farçi au riz épicé, sauce tomate, salade composée végé ou V*",
@@ -351,8 +351,8 @@
             "name": "Abricots secs, figues et noix V*",
             "description": null,
             "price": 5,
-            "status": "adapt",
-            "reason": "Sans noix"
+            "status": "no",
+            "reason": "Noix"
           },
           {
             "name": "Yaourt miel noix",
@@ -386,6 +386,6 @@
       }
     ]
   },
-  "verdict": "Trois plats principaux adaptables : salade lentilles (sans noix), salade avocat (sans avocat ni noix) et falafel houmous sans houmous, assaisonnement à vérifier pour les trois. En entrée, demander gombo, artichaut, haricots blancs, pois chiches, olives ou soupe de lentilles (citron et tomate à vérifier). Le tchi köfte maison contient des noix, et le burger marqué V* contient miel et feta.",
+  "verdict": "Aucun plat principal conforme ou adaptable. À vérifier : la salade lentilles sans les noix (assaisonnement, citron ?). En entrée, demander gombo, artichaut, haricots blancs, pois chiches ou soupe de lentilles (citron et tomate à vérifier) ; olives conformes. Le tchi köfte maison contient des noix, et le burger marqué V* contient miel et feta.",
   "researched": "2026-12-04"
 }

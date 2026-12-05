@@ -85,7 +85,7 @@
         "name": "Amis végétariens & vegans",
         "course": "plat",
         "items": [
-          { "name": "Assiette 1 curry", "description": "un curry au choix dans la liste végétarienne/vegan", "price": 14, "status": "check", "reason": "Seul curry candidat : korma vegan (fruits à coque à vérifier)" },
+          { "name": "Assiette 1 curry", "description": "un curry au choix dans la liste végétarienne/vegan", "price": 14, "status": "check", "reason": "À composer : korma vegan (fruits à coque à vérifier)" },
           { "name": "Assiette 2 curry", "description": "deux curries au choix dans la liste végétarienne/vegan", "price": 20, "status": "no", "reason": "Pas deux curries compatibles (seul le korma vegan est candidat)" },
           { "name": "Dhal masala", "description": "lentilles jaunes et poivrons, sauce épaisse épicée", "price": null, "status": "no", "reason": "Poivron ; moutarde (allergène déclaré)" },
           { "name": "Dhal palak", "description": "lentilles jaunes et épinards", "price": null, "status": "no", "reason": "Moutarde (allergène déclaré sur Uber Eats)" },
@@ -94,7 +94,7 @@
           { "name": "Katerika colombo", "description": "aubergines frites puis recuites dans une sauce au lait de coco et épices", "price": null, "status": "no", "reason": "Aubergine, moutarde" },
           { "name": "Soya kadala colombo", "description": "pois chiches, boulettes de soja, pommes de terre, feuilles de curry", "price": null, "status": "no", "reason": "Boulettes de soja" },
           { "name": "Korma végétarien (vegan)", "description": "légumes, sauce au lait de coco ; listé sur Uber Eats (10 €), absent du PDF", "price": null, "status": "check", "reason": "Fruits à coque déclarés : amande ou cajou ? Demander" },
-          { "name": "Biryani végétarien", "description": "riz au safran et épices sauté aux légumes variés, raisins blonds, noix de cajou ; avec raïta", "price": 14.5, "status": "adapt", "reason": "Sans raïta ; lait déclaré, vérifier ghee ou beurre" }
+          { "name": "Biryani végétarien", "description": "riz au safran et épices sauté aux légumes variés, raisins blonds, noix de cajou ; avec raïta", "price": 14.5, "status": "no", "reason": "Raïta (yaourt) ; lait déclaré" }
         ]
       },
       {
@@ -131,6 +131,6 @@
       }
     ]
   },
-  "verdict": "1 plat principal adaptable (biryani végétarien sans raïta, vérifier ghee ou beurre) et 1 à vérifier (korma vegan : amande ou cajou ?). Les autres curries vegan ont moutarde, poivron, aubergine ou soja. Côtés sûrs : vadai, idli, riz, roti, allo masala. PDF daté de décembre 2025.",
+  "verdict": "Aucun plat principal conforme ni adaptable : le biryani végétarien est servi avec raïta (yaourt). 1 à vérifier : korma vegan (amande ou cajou ?), seul ou en assiette 1 curry. Les autres curries vegan ont moutarde, poivron, aubergine ou soja. Côtés sûrs : vadai, idli, riz, roti, allo masala. PDF daté de décembre 2025.",
   "researched": "2026-12-04"
 }

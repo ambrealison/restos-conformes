@@ -1,0 +1,86 @@
+{
+  "id": "imagine-cafe-18e",
+  "name": "Imagine café",
+  "type": "vegan",
+  "cuisine": ["Cantine healthy", "Brunch"],
+  "address": "16 rue Bachelet, 75018 Paris",
+  "postcode": "75018",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Café 100 % végétal, bio et sans gluten près de Montmartre (carte « Vegan & healthy, dairy free, sugar free, gluten free ») : bowls, toasts, pâtes de courgette, falafels, gâteaux crus. Statut incertain : Spinach le dit fermé définitivement, Google affiche encore des horaires le week-end.",
+  "tags": ["sans gluten possible", "ouvert le dimanche"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.4, "scale": 5, "count": 304, "url": "https://www.google.com/maps/search/Imagine+caf%C3%A9+16+rue+Bachelet+Paris", "checked": "2026-12-04" },
+    { "platform": "Spinach", "score": 4.2, "scale": 5, "count": null, "url": "https://spinach.guide/venues/imagine-2775/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://imaginecafeparis75.netlify.app",
+    "menu": "https://imaginecafeparis75.netlify.app/static/media/menuImagine.d497e49ab9bc46bcb404.png",
+    "google_maps": "https://www.google.com/maps/search/Imagine+caf%C3%A9+16+rue+Bachelet+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/imagine-paris-136020",
+    "instagram": "https://www.instagram.com/imaginecafeparis/",
+    "reservation": null
+  },
+  "hours": "Sam 10h30-19h, dim 10h-17h selon Google ; le site (2024) indique lun-ven 9h-16h, sam-dim 9h-19h et l'adresse 105 rue Caulaincourt",
+  "menu": {
+    "source": "https://imaginecafeparis75.netlify.app/static/media/menuImagine.d497e49ab9bc46bcb404.png",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Menu",
+        "course": "plat",
+        "items": [
+          { "name": "Season Bowl", "description": "Quinoa ou riz 3 couleurs, assortiment de légumes selon arrivage, falafels, crudités, feta Jay&Joy, herbes, sauce Imagine", "price": 15, "status": "no", "reason": "Sauce Imagine (citron)" },
+          { "name": "Avocado Toast", "description": "Pain au levain de la boulangerie Sain, avocat, tomate, grenade, huile d'olive, graines germées, coriandre (en option)", "price": 14, "status": "no", "reason": "Avocat et tomate" },
+          { "name": "La Pasta di Zucchini", "description": "Spaghetti de courgettes, légumes du marché et sa crème au choix", "price": 14, "status": "check", "reason": "À composer : pesto de cajou (citron ?) ; légumes du marché à vérifier" },
+          { "name": "La Pasta di Zucchini Cecci", "description": "Tagliatelles de pois chiches et de courgettes, légumes du marché et sa crème au choix", "price": 16, "status": "check", "reason": "À composer : pesto de cajou (citron ?) ; légumes du marché à vérifier" },
+          { "name": "Tête de chou", "description": "Chou-fleur rôti aux épices et sa crème à l'ail", "price": 9, "status": "no", "reason": "Crème à l'ail aux tomates séchées" },
+          { "name": "Frites de panisse", "description": "Spécialité de pois chiches", "price": 12, "status": "ok", "reason": null },
+          { "name": "Assiette de falafels", "description": "9 pièces de falafels, menthe, coriandre, crème de sésame", "price": 12, "status": "no", "reason": "Crème de sésame au citron (sauce maison)" },
+          { "name": "Plateau de fromages végétaux de Jay&Joy", "description": "Assortiment de fromages végétaux, pain de la boulangerie Sain ou crackers maison sans gluten", "price": 15, "status": "check", "reason": "Fromages végétaux : base cajou ou amande ?" }
+        ]
+      },
+      {
+        "name": "Soupes",
+        "course": "entrée",
+        "items": [
+          { "name": "Bouillon miso ou soupe du jour", "description": "Miso de riz, wakame, champignons, persil (6 € ou 8 €)", "price": null, "status": "check", "reason": "Miso de riz souvent fait avec du soja ; soupe du jour non détaillée" }
+        ]
+      },
+      {
+        "name": "Crèmes au choix (pour les pâtes)",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Sauce Imagine", "description": "Sésame, huile d'olive, citron", "price": null, "status": "no", "reason": "Citron" },
+          { "name": "Pesto de noix de cajou", "description": null, "price": null, "status": "check", "reason": "Pesto souvent au citron, à demander" },
+          { "name": "Crème d'ail, cajou et tomates séchées", "description": null, "price": null, "status": "no", "reason": "Tomates séchées" },
+          { "name": "Crème au bleu Jay&Joy", "description": null, "price": null, "status": "check", "reason": "Fromage végétal : base cajou ou amande ?" }
+        ]
+      },
+      {
+        "name": "Nos gâteaux",
+        "course": "dessert",
+        "items": [
+          { "name": "Cacao Island", "description": "Cacao, noisettes torréfiées, noix de cajou, dattes, fleur de sel, huile de coco", "price": 6.5, "status": "no", "reason": "Noisettes" },
+          { "name": "Pistachio Matcha Island", "description": "Pistaches, noix de cajou, dattes, fleur de sel, matcha, huile de coco", "price": 7, "status": "no", "reason": "Pistaches" },
+          { "name": "Sesame Island", "description": "Crème de sésame, pistaches, noix de cajou, vanille, graines de sésame, dattes, huile de coco", "price": 6, "status": "no", "reason": "Pistaches" },
+          { "name": "Brownie", "description": "Cerneaux de noix, amandes, cacao, dattes", "price": 7.5, "status": "no", "reason": "Noix et amandes" },
+          { "name": "Carrot Island", "description": "Cerneaux de noix, carottes, dattes, graines de cumin, curcuma, purée d'amandes", "price": 8, "status": "no", "reason": "Noix et amandes" },
+          { "name": "Snickers Bar", "description": "Cacahuètes grillées, salées et concassées, purée de cacahuètes, cacao cru, dattes", "price": 6, "status": "no", "reason": "Cacahuètes" },
+          { "name": "Delidate", "description": "Datte fourrée à la pistache, cacao, huile de coco", "price": 2.5, "status": "no", "reason": "Pistache" },
+          { "name": "Energy Balls", "description": "Noix de cajou, amandes, dattes, huile de coco, noix de coco râpée", "price": 3.5, "status": "no", "reason": "Amandes" },
+          { "name": "Power Cookie", "description": "Noix de cajou, dattes, huile de coco, éclats de fèves de cacao", "price": 4.5, "status": "ok", "reason": null },
+          { "name": "Banana Platano Bread", "description": "Banane plantain, flocons d'avoine, cannelle, accompagné de grains de grenade et de fines tranches de banane", "price": 6.5, "status": "no", "reason": "Banane plantain, banane, avoine" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Si le café est ouvert : 1 plat principal conforme (frites de panisse). À vérifier : pâtes de courgette au pesto de cajou (citron ?, légumes du marché). Season Bowl, assiette de falafels et tête de chou sont exclus par leur sauce (citron, tomates séchées). Seul dessert possible : le Power Cookie. Carte lue sur le site de 2024 et ouverture à confirmer par téléphone (09 83 67 74 80).",
+  "researched": "2026-12-04"
+}

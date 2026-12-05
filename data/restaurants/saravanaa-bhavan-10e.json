@@ -1,0 +1,172 @@
+{
+  "id": "saravanaa-bhavan-10e",
+  "name": "Saravanaa Bhavan",
+  "type": "vegetarien",
+  "cuisine": [
+    "Indienne"
+  ],
+  "address": "166 rue du Faubourg Saint-Denis, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant indien « pure vegetarian » de la chaîne Saravanaa Bhavan : dosas, idlis, vadas, thalis du sud et quelques plats du nord et indo-chinois.",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 3.9,
+      "scale": 5,
+      "count": 331,
+      "url": "https://www.google.com/maps/search/Saravanaa+Bhavan+166+rue+du+Faubourg+Saint-Denis+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Spinach",
+      "score": 4.5,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/saravanaa-bhavan-paris-france-2697/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "http://www.saravanaabhavanparis.com/",
+    "menu": "http://www.saravanaabhavanparis.com/",
+    "google_maps": "https://www.google.com/maps/search/Saravanaa+Bhavan+166+rue+du+Faubourg+Saint-Denis+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "http://www.saravanaabhavanparis.com/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Vegetarian South Indian Dishes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Idly",
+            "description": "Steamed rice cakes, soft & fluffy, served with sambar & chutney",
+            "price": null,
+            "status": "check",
+            "reason": "Sambar (tomate ?) et chutney (graines de moutarde ?)"
+          },
+          {
+            "name": "Masala Dosa",
+            "description": "Crisp rice crepe filled with spiced potato",
+            "price": null,
+            "status": "check",
+            "reason": "Masala de pommes de terre souvent aux graines de moutarde"
+          },
+          {
+            "name": "Poori",
+            "description": "Deep-fried puffed bread, served with potato masala",
+            "price": null,
+            "status": "check",
+            "reason": "Masala de pommes de terre souvent aux graines de moutarde"
+          },
+          {
+            "name": "Medhu Vada",
+            "description": "Crispy lentil donuts, golden and crunchy",
+            "price": null,
+            "status": "check",
+            "reason": "Vada conforme ; sambar et chutneys servis avec à vérifier"
+          },
+          {
+            "name": "Briyani",
+            "description": "Fragrant basmati rice cooked with fresh vegetables and aromatic spices",
+            "price": null,
+            "status": "check",
+            "reason": "Biryani souvent au yaourt, ghee ou tomate"
+          },
+          {
+            "name": "Pongal",
+            "description": "Comforting rice & lentil porridge, mildly spiced",
+            "price": null,
+            "status": "no",
+            "reason": "Pongal : ghee dans la recette habituelle"
+          },
+          {
+            "name": "South Thali",
+            "description": "Traditional South Indian meal served with rice, sambar, rasam & curries",
+            "price": null,
+            "status": "check",
+            "reason": "Sambar et rasam : tomate et graines de moutarde fréquentes"
+          }
+        ]
+      },
+      {
+        "name": "Vegetarian North Indian Dishes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Veg Noodles",
+            "description": "Stir-fried noodles with fresh vegetables and soy sauce",
+            "price": null,
+            "status": "no",
+            "reason": "Sauce soja"
+          },
+          {
+            "name": "Gobi Manchurian",
+            "description": "Crispy cauliflower tossed in a spicy Indo-Chinese sauce",
+            "price": null,
+            "status": "no",
+            "reason": "Sauce manchurian : soja, souvent fécule de maïs"
+          },
+          {
+            "name": "Panner Tikkai",
+            "description": "Grilled cottage cheese cubes marinated in Indian spices",
+            "price": null,
+            "status": "no",
+            "reason": "Paneer"
+          },
+          {
+            "name": "North Thali",
+            "description": "A complete platter with curries, dal, roti, rice, and accompaniments",
+            "price": null,
+            "status": "check",
+            "reason": "Currys et dal souvent tomate, crème ou ghee"
+          },
+          {
+            "name": "Gobi 65",
+            "description": "Deep-fried cauliflower florets spiced with South Indian flavors",
+            "price": null,
+            "status": "check",
+            "reason": "Pâte souvent au yaourt ou à la fécule de maïs"
+          },
+          {
+            "name": "Fried rice",
+            "description": "Stir-fried basmati rice with mixed vegetables and light spices",
+            "price": null,
+            "status": "check",
+            "reason": "Fried rice souvent à la sauce soja"
+          },
+          {
+            "name": "Tandoori Roti",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Parfois badigeonné de beurre"
+          },
+          {
+            "name": "Naan",
+            "description": "Soft, leavened flatbread cooked in a tandoor",
+            "price": null,
+            "status": "check",
+            "reason": "Pâte souvent au lait ou au yaourt"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Végétarien sud-indien, carte en ligne sans prix. Aucun plat sûr : dosa, idly, vada et thali du sud à vérifier (graines de moutarde dans les masalas et chutneys, tomate dans le sambar et le rasam). Note Google basse (3,9).",
+  "researched": "2026-12-04"
+}

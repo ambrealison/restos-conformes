@@ -37,7 +37,7 @@
         "items": [
           { "name": "Ye Mesir Azifa", "description": "mousse de lentilles", "price": 8.5, "status": "no", "reason": "Azifa : citron et moutarde dans la recette classique" },
           { "name": "Ye Avocato Selata", "description": "salade d'avocats", "price": 7, "status": "no", "reason": "Avocat" },
-          { "name": "Keyet Selata", "description": "salade, tomate, piments à la demande", "price": 6, "status": "adapt", "reason": "Sans tomate ; assaisonnement à vérifier (citron ?)" },
+          { "name": "Keyet Selata", "description": "salade, tomate, piments à la demande", "price": 6, "status": "no", "reason": "Tomate (légume principal de la salade)" },
           { "name": "Ye Sende Kentche", "description": "préparation de blé concassé", "price": 8, "status": "check", "reason": "Kinche souvent cuit au beurre épicé (niter kibbeh)" },
           { "name": "Ye Ater Azifa", "description": "mousse de pois chiches", "price": 8.5, "status": "check", "reason": "Azifa : citron et moutarde fréquents" }
         ]
@@ -47,8 +47,8 @@
         "course": "formule",
         "items": [
           { "name": "Ye Feseg", "description": "composition 4 plats traditionnels", "price": 17, "status": "no", "reason": "Plats de viande" },
-          { "name": "Ye Tsom", "description": "composition végétarienne variée", "price": 15, "status": "adapt", "reason": "Sans le plat de poisson ; beurre, tomate, citron à vérifier" },
-          { "name": "Messa", "description": "formule midi, assortiment 2 plats", "price": 13, "status": "check", "reason": "Choisir 2 plats végétariens ; beurre et tomate à vérifier" }
+          { "name": "Ye Tsom", "description": "composition végétarienne variée", "price": 15, "status": "no", "reason": "Assortiment imposé : plat de poisson possible, beurre et tomate fréquents" },
+          { "name": "Messa", "description": "formule midi, assortiment 2 plats", "price": 13, "status": "check", "reason": "2 plats non précisés : demander lentilles ou pois cassés ; beurre à vérifier" }
         ]
       },
       {
@@ -85,14 +85,14 @@
         "name": "Desserts",
         "course": "dessert",
         "items": [
-          { "name": "Mangue Ananas Papaye... frais découpés", "description": null, "price": 7, "status": "adapt", "reason": "Sans ananas ; autres fruits à préciser" },
+          { "name": "Mangue Ananas Papaye... frais découpés", "description": null, "price": 7, "status": "no", "reason": "Ananas (dans le nom du plat)" },
           { "name": "Salade de fruits maison", "description": null, "price": 7, "status": "check", "reason": "Fruits non précisés (agrumes, banane ?)" },
-          { "name": "Glaces et sorbets", "description": null, "price": 6, "status": "check", "reason": "Glaces au lait ; sorbets sans agrumes à choisir" },
+          { "name": "Glaces et sorbets", "description": null, "price": 6, "status": "check", "reason": "Glaces au lait ; parfums des sorbets non précisés (agrumes ?)" },
           { "name": "Gâteau aux épices traditionnelles", "description": null, "price": 7, "status": "no", "reason": "Œufs et beurre dans la recette classique" }
         ]
       }
     ]
   },
-  "verdict": "Aucun plat principal confirmé : 7 plats végétariens à vérifier (beurre épicé niter kibbeh, tomate) et l'assortiment Ye Tsom adaptable sans le plat de poisson, classé à tort parmi les végétariens. Demander une cuisson à l'huile. Carte lue sur des photos d'eat-list.fr de date inconnue (site officiel hors service) : prix à confirmer.",
+  "verdict": "Aucun plat principal confirmé : 7 plats végétariens à vérifier (beurre épicé niter kibbeh, tomate), à demander cuits à l'huile ; la formule Messa (2 plats) peut se prendre parmi eux. L'assortiment Ye Tsom est exclu tel quel : il peut inclure le plat de poisson, classé à tort parmi les végétariens. Carte lue sur des photos d'eat-list.fr de date inconnue (site officiel hors service) : prix à confirmer.",
   "researched": "2026-12-04"
 }

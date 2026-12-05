@@ -1,0 +1,613 @@
+{
+  "id": "mange2bout-6e",
+  "name": "Mange2bout",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "20 rue d'Assas, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine de déjeuner à emporter : salades signatures, salade à composer, pâtes, wraps, soupes et desserts. Carte surtout carnée, mais la salade à composer offre falafels et légumes crus.",
+  "tags": [
+    "à emporter",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 154,
+      "url": "https://www.google.com/maps/search/Mange2bout+20+Rue+d'Assas+75006+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://mange2bout.fr",
+    "menu": "https://mange2bout.fr/produit/composez-votre-salade/",
+    "google_maps": "https://www.google.com/maps/search/Mange2bout+20+Rue+d'Assas+75006+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 9h-16h (site officiel)",
+  "menu": {
+    "source": "https://mange2bout.fr/produit/composez-votre-salade/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Salades",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Composez votre salade",
+            "description": "1 base, 1 protéine, jusqu'à 4 accompagnements, 1 topping, 1 sauce (voir les listes)",
+            "price": 10.8,
+            "status": "ok",
+            "reason": "À composer : salade et quinoa, falafel, concombre, betterave, carotte, radis, sésame, sans sauce"
+          },
+          {
+            "name": "L'Italienne",
+            "description": "fusilli, jambon cru, tomates, billes de mozzarella, copeaux de grana padano",
+            "price": 9,
+            "status": "no",
+            "reason": "Jambon, fromage, tomate"
+          },
+          {
+            "name": "La Louisiane",
+            "description": "salade, poulet pané, fusilli, tomates, avocat",
+            "price": 9,
+            "status": "no",
+            "reason": "Poulet, tomate, avocat"
+          },
+          {
+            "name": "La Provençale",
+            "description": "salade, duo de quinoa, œuf, légumes grillés marinés (aubergine, courgette, poivron), tomates séchées",
+            "price": 9,
+            "status": "no",
+            "reason": "Œuf, aubergine, poivron, tomate"
+          },
+          {
+            "name": "L'Athénienne",
+            "description": "salade, tomate, concombre, olives noires, feta, origan",
+            "price": 9,
+            "status": "no",
+            "reason": "Feta, tomate"
+          },
+          {
+            "name": "L'Américaine",
+            "description": "fusilli, salade, lardons, tomates, poulet tex-mex, cheddar, avocat",
+            "price": 9,
+            "status": "no",
+            "reason": "Lardons, poulet, fromage"
+          },
+          {
+            "name": "La Viking",
+            "description": "salade, pousses d'épinard, saumon fumé, thon, feta, avocat, tomate, graines",
+            "price": 9,
+            "status": "no",
+            "reason": "Saumon, thon, feta, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Wraps",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Wrap Louisianne",
+            "description": "tortilla, poulet pané, oignons frits, salade, tomate, sauce blanche",
+            "price": 6.8,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Wrap Végétarien",
+            "description": "tortilla, houmous, aubergine, courgette et poivron grillés marinés, tomates séchées, salade, graines",
+            "price": 6.8,
+            "status": "no",
+            "reason": "Houmous (citron), aubergine, poivron, tomate"
+          },
+          {
+            "name": "Wrap Norvégien",
+            "description": "tortilla, saumon fumé, avocat, tomate, salade, fromage frais",
+            "price": 6.8,
+            "status": "no",
+            "reason": "Saumon, avocat, fromage"
+          },
+          {
+            "name": "Wrap Mexicain",
+            "description": "tortilla, poulet rôti, salade, tomates, sauce tex-mex",
+            "price": 6.8,
+            "status": "no",
+            "reason": "Poulet, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Pâtes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pâtes bolognaise, saumon fumé, 4 fromages, carbonara, arrabiata, pesto",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Viande, poisson, fromage ou tomate selon la recette"
+          },
+          {
+            "name": "Pâtes fraîches farcies (ricotta et épinards, bolognaise, fromage, cèpes)",
+            "description": null,
+            "price": 10.8,
+            "status": "no",
+            "reason": "Pâtes fraîches farcies au fromage ou à la viande"
+          }
+        ]
+      },
+      {
+        "name": "Plats chauds",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Aubergines farcies au bœuf",
+            "description": "aubergine, bœuf, tomate, oignon, riz",
+            "price": 10.8,
+            "status": "no",
+            "reason": "Bœuf, aubergine, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Soupes et petites salades",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Soupe de lentilles corail",
+            "description": null,
+            "price": 5.5,
+            "status": "check",
+            "reason": "Recette non détaillée (tomate, crème ?)"
+          },
+          {
+            "name": "Salade de lentilles",
+            "description": null,
+            "price": 6.8,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (moutarde, citron ?)"
+          },
+          {
+            "name": "Taboulé de boulgour",
+            "description": null,
+            "price": 6.8,
+            "status": "no",
+            "reason": "Citron dans la recette du taboulé"
+          },
+          {
+            "name": "Taboulé aux agrumes",
+            "description": null,
+            "price": 6.8,
+            "status": "no",
+            "reason": "Agrumes"
+          },
+          {
+            "name": "Taboulé de quinoa houmous",
+            "description": null,
+            "price": 6.8,
+            "status": "no",
+            "reason": "Houmous (citron)"
+          },
+          {
+            "name": "Taboulé de quinoa tzatziki",
+            "description": null,
+            "price": 6.8,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Salade estivale",
+            "description": null,
+            "price": 6.8,
+            "status": "check",
+            "reason": "Composition non détaillée"
+          },
+          {
+            "name": "Salade orzo",
+            "description": null,
+            "price": 6.8,
+            "status": "check",
+            "reason": "Composition non détaillée"
+          },
+          {
+            "name": "Salade de quinoa méditerranéenne",
+            "description": null,
+            "price": 6.8,
+            "status": "check",
+            "reason": "Composition non détaillée"
+          },
+          {
+            "name": "Salade de boulgour au saumon",
+            "description": null,
+            "price": 6.8,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Salade de betteraves au thon",
+            "description": null,
+            "price": 6.8,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Salade d'edamame au poulet",
+            "description": null,
+            "price": 6.8,
+            "status": "no",
+            "reason": "Soja, poulet"
+          }
+        ]
+      },
+      {
+        "name": "Bases (salade à composer)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Salade mélangée",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade + Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade + Pâtes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Pâtes : œufs possibles"
+          },
+          {
+            "name": "Pâtes + Quinoa",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Pâtes : œufs possibles"
+          },
+          {
+            "name": "Pâtes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Pâtes : œufs possibles"
+          }
+        ]
+      },
+      {
+        "name": "Protéines (salade à composer)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Falafel",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Saumon fumé, saumon cuit, thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Jambon sec, jambon blanc, lardons",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Poulet rôti, poulet tex-mex, poulet pané",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Œuf dur",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements (jusqu'à 4)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Betteraves",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Roquette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pousse d'épinard",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pomme",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Courgettes grillées marinées",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Grana padano, mozzarella, cheddar, fêta",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Tomate, tomate cerise, tomate séchée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Aubergine grillée marinée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Poivron grillé mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Grains de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Raisins secs",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Persil, ciboulette, menthe, coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon frit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines salées de légumes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Mélange non précisé"
+          },
+          {
+            "name": "Noix",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Noix"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Jus citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Balsamique + moutarde + huile d'olive et colza",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde"
+          },
+          {
+            "name": "Citron + moutarde + huile d'olive et colza",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron, moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Compote de pommes",
+            "description": null,
+            "price": 3.8,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pomme",
+            "description": null,
+            "price": 1,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Melon frais",
+            "description": null,
+            "price": 3.8,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade de fruits frais",
+            "description": null,
+            "price": 3.8,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          },
+          {
+            "name": "Ananas frais",
+            "description": null,
+            "price": 3.8,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Graines de chia (fruits rouges ou mangue)",
+            "description": "lait demi-écrémé, lait de coco, chia, coulis",
+            "price": 3.8,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Fromages blancs, mousse au chocolat, panna cotta, tiramisu, crème brownie",
+            "description": null,
+            "price": 3.8,
+            "status": "no",
+            "reason": "Lait, œufs"
+          },
+          {
+            "name": "Cookies, muffins, crumble",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Beurre, œufs (recettes classiques)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat possible : la salade à composer (base salade et quinoa, falafel, crudités, sésame) sans sauce, car les trois sauces contiennent du citron ou de la moutarde. Éviter les bases aux pâtes (œufs possibles). Tout le reste contient un exclu.",
+  "researched": "2026-12-05"
+}

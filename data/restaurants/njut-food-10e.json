@@ -1,0 +1,353 @@
+{
+  "id": "njut-food-10e",
+  "name": "Njut Food - Salad Bar",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "42 rue Louis Blanc, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit bar à salades du midi : une salade à composer (base, trois ingrédients, sauce maison, topping) servie en formule avec boisson et dessert.",
+  "tags": [
+    "midi seulement",
+    "à emporter",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 65,
+      "url": "https://www.google.com/maps/place/Njut+Food+-+Salad+Bar/@48.8818094,2.3642455,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66e76ba7b3c2b:0x47fd83e36dda0df0!8m2!3d48.8818094!4d2.3642455!16s%2Fg%2F11hbbq1lt7",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://njutfood-saladbar.tastycloud.menu/b8beaf71050d7168a3c5dd6670a0d15b0523e640c434f6eecfd88034224357a0/menu/0",
+    "menu": "https://njutfood-saladbar.tastycloud.menu/b8beaf71050d7168a3c5dd6670a0d15b0523e640c434f6eecfd88034224357a0/menu/0",
+    "google_maps": "https://www.google.com/maps/place/Njut+Food+-+Salad+Bar/@48.8818094,2.3642455,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66e76ba7b3c2b:0x47fd83e36dda0df0!8m2!3d48.8818094!4d2.3642455!16s%2Fg%2F11hbbq1lt7",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 12h-14h (click and collect)",
+  "menu": {
+    "source": "https://njutfood-saladbar.tastycloud.menu/b8beaf71050d7168a3c5dd6670a0d15b0523e640c434f6eecfd88034224357a0/menu/0",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Formule",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Salade à composer + boisson + dessert",
+            "description": "1 base, 3 ingrédients (1,70 € l'ingrédient en plus), 1 sauce maison, toppings ; dessert : cookie chocolat noir sel",
+            "price": 14,
+            "status": "ok",
+            "reason": "À composer : quinoa, patate douce, carottes au cumin, haricots verts, huile d'olive pure"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Pousses d'épinards",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Roquette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mâche",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles dans les pâtes"
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Champignons crus",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes râpées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons au four",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Courgettes au four",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Patates douces",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes au four au cumin",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Haricots verts",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges marinés",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Aubergines au four",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Edamame (fèves japonaises)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Fromage bleu, parmesan, mozzarella, emmental, féta, fromage de chèvre",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Œuf mollet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Jambon blanc, jambon de pays",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poulet mariné, poulet croustillant",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Sauces maison",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Huile d'olive pure",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pesto",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, fruits à coque possibles"
+          },
+          {
+            "name": "Fromage blanc citron ciboulette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage blanc, citron"
+          },
+          {
+            "name": "Balsamique miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel"
+          },
+          {
+            "name": "Huile d'olive citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Soja miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja, miel"
+          },
+          {
+            "name": "Moutarde balsamique",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Ciboulette, basilic, coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Raisins secs",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Olives",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Croûtons",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Beurre possible"
+          },
+          {
+            "name": "Mélanges de graines",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Mélange non précisé"
+          },
+          {
+            "name": "Cacahuètes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          }
+        ]
+      },
+      {
+        "name": "Dessert de la formule",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Cookie chocolat noir sel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Beurre, œufs (recette classique)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat possible : la salade à composer, par exemple quinoa ou lentilles, patate douce, carottes au cumin, haricots verts, champignons, avec l'huile d'olive pure (toutes les autres sauces ont un exclu). Le cookie de la formule n'est pas sûr.",
+  "researched": "2026-12-05"
+}

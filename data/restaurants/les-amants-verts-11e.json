@@ -41,7 +41,7 @@
           { "name": "Som tam", "description": "Salade de papaye verte épicée au citron vert", "price": 12, "status": "no", "reason": "Citron vert" },
           { "name": "Yam makheux", "description": "Salade d'aubergine grillée à la thaï", "price": 12, "status": "no", "reason": "Aubergine" },
           { "name": "Satay tofu yang takhai", "description": "Brochette de bœuf végé à la citronnelle", "price": 12, "status": "no", "reason": "Tofu (soja) ; satay souvent sauce cacahuète" },
-          { "name": "Satay hed eryngii", "description": "Brochette de champignons eryngii grillés, sauce cacahuète, concombre", "price": 12, "status": "check", "reason": "Sans sauce cacahuète ; marinade satay souvent à la sauce soja" },
+          { "name": "Satay hed eryngii", "description": "Brochette de champignons eryngii grillés, sauce cacahuète, concombre", "price": 12, "status": "no", "reason": "Sauce cacahuète" },
           { "name": "Hed énoki tod", "description": "Beignet de champignons enoki, sauce sésame", "price": 12, "status": "check", "reason": "Sauce sésame souvent au soja ; pâte à beignet non précisée" },
           { "name": "Pheuxk tod", "description": "Beignet au taro", "price": 12, "status": "check", "reason": "Pâte (œuf ?) et sauce d'accompagnement non précisées" },
           { "name": "Po piak", "description": "Rouleaux thaï végétariens", "price": 10, "status": "check", "reason": "Farce non précisée (souvent tofu, sauce soja)" },
@@ -54,7 +54,7 @@
         "items": [
           { "name": "Phad med mameung", "description": "Wok de crevettes végétariennes aux noix de cajou", "price": 16, "status": "check", "reason": "Crevettes végétales (soja ?) ; sauce de wok souvent au soja" },
           { "name": "Phad kra phaow", "description": "Wok de soja haché au basilic", "price": 16, "status": "no", "reason": "Soja haché" },
-          { "name": "Phad khi mao", "description": "Wok de légumes et champignons façon Phuket, galanga, feuilles de combava, poivre frais", "price": 16, "status": "check", "reason": "Feuilles de combava (agrume) ; sauce de wok souvent au soja" },
+          { "name": "Phad khi mao", "description": "Wok de légumes et champignons façon Phuket, galanga, feuilles de combava, poivre frais", "price": 16, "status": "no", "reason": "Feuilles de combava (agrume) cuites dans le plat" },
           { "name": "Phad khing", "description": "Wok de légumes et champignons au gingembre", "price": 16, "status": "check", "reason": "Sauce de wok souvent à la sauce soja" },
           { "name": "Pha rad prik", "description": "Filet de poisson végé façon thaï (protéine de soja enveloppée d'algue frite), sauce trois saveurs", "price": 23, "status": "no", "reason": "Protéine de soja" },
           { "name": "Ped makham", "description": "Filet de canard végé, sauce tamarin", "price": 18, "status": "check", "reason": "Canard végétal (soja ou blé ?) ; sauce tamarin souvent au soja" },
@@ -94,6 +94,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal conforme sans vérification. À demander : phad khing (légumes au gingembre) avec une sauce sans soja, ou phad khi mao sans combava, avec du riz. Currys (tofu, combava, cacahuète, tomate) et pad thaï (œuf) exclus. Desserts possibles : riz gluant à la mangue, perles de tapioca à la mangue.",
+  "verdict": "Aucun plat principal conforme sans vérification. À vérifier : phad khing (légumes au gingembre, sauce de wok souvent au soja), avec du riz. Currys (tofu, combava, cacahuète, tomate) et pad thaï (œuf) exclus ; le phad khi mao a des feuilles de combava (agrume). Desserts possibles : riz gluant à la mangue, perles de tapioca à la mangue.",
   "researched": "2026-12-04"
 }

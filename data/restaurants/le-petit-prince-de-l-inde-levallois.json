@@ -1,0 +1,655 @@
+{
+  "id": "le-petit-prince-de-l-inde-levallois",
+  "name": "Le Petit Prince de l'Inde",
+  "type": "classique",
+  "cuisine": [
+    "Indienne"
+  ],
+  "address": "16 rue Edouard Vaillant, 92300 Levallois-Perret",
+  "postcode": "92300",
+  "city": "Levallois-Perret",
+  "lat": 48.892574,
+  "lng": 2.2922112,
+  "summary": "Restaurant indien du nord (spécialités moghols, grillades au tandoor) avec une section de plats de légumes. Aucun plat n'est indiqué vegan.",
+  "tags": [
+    "réservation"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 143,
+      "url": "https://www.google.com/maps/search/Le+Petit+Prince+de+l'Inde+16+rue+Edouard+Vaillant+92300+Levallois-Perret",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "TheFork",
+      "score": 9.5,
+      "scale": 10,
+      "count": 63,
+      "url": "https://www.thefork.fr/restaurant/le-petit-prince-de-l-inde-r865446",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.thefork.fr/restaurant/le-petit-prince-de-l-inde-r865446/menu",
+    "google_maps": "https://www.google.com/maps/search/Le+Petit+Prince+de+l'Inde+16+rue+Edouard+Vaillant+92300+Levallois-Perret",
+    "thefork": "https://www.thefork.fr/restaurant/le-petit-prince-de-l-inde-r865446",
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://www.thefork.fr/restaurant/le-petit-prince-de-l-inde-r865446"
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.thefork.fr/restaurant/le-petit-prince-de-l-inde-r865446/menu",
+    "source_kind": "TheFork",
+    "as_of": "2026-06-27",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Les entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Prawan chatt",
+            "description": "Crevettes marinées au citron vert, accompagnées d'une salade composée de tomates, concombres, poivrons et oignons, assaisonnée d'herbes fraîches",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Crevettes, citron vert, tomate, poivron"
+          },
+          {
+            "name": "Raita",
+            "description": "Yaourt aux crudités & épices",
+            "price": 5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Rasam",
+            "description": "Soupe de lentilles aux carottes et céléris",
+            "price": 7,
+            "status": "check",
+            "reason": "Rasam : souvent tamarin, tomate et graines de moutarde"
+          },
+          {
+            "name": "Palak paneer",
+            "description": "Épinards cuisinés avec du fromage, dans une sauce riche en épices et en herbes",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Baigan bharta",
+            "description": "Aubergines grillées au tandoor, préparées avec des oignons et des herbes indiennes",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Samosa vegetable",
+            "description": "Chausson de légumes garni de pommes de terre et de petits pois",
+            "price": 6,
+            "status": "check",
+            "reason": "Pâte parfois au ghee"
+          },
+          {
+            "name": "Onion bhaji",
+            "description": "Beignet d'oignons à l'indienne",
+            "price": 5.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Poulet pakora",
+            "description": "Beignets de poulet à la farine de pois chiches parfumés aux épices indiennes",
+            "price": 8,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Aloo pakora",
+            "description": "Beignets de pomme de terre à la farine de pois chiches parfumés aux épices indiennes",
+            "price": 6,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Crevettes pakora (7 pièces)",
+            "description": "Beignets de crevettes à la farine de pois chiches parfumés aux épices indiennes",
+            "price": 8.5,
+            "status": "no",
+            "reason": "Crevettes"
+          }
+        ]
+      },
+      {
+        "name": "Entrées kabab bahar - grillades",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Chicken tandoori",
+            "description": "Cuisses de poulets grillées aux herbes fraîches",
+            "price": 7,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet tikka grillade",
+            "description": null,
+            "price": 8.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Agneau tikka grillade",
+            "description": "Brochettes d'agneau macéré dans du yaourt, de l'ail, du gingembre et du piment",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Agneau, yaourt"
+          },
+          {
+            "name": "Fish tikka grillade",
+            "description": "Poisson aux herbes fraîches, grillé au tandoor",
+            "price": 8.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Seekh kabab grillade",
+            "description": null,
+            "price": 8,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Gambas tandoori",
+            "description": "Gambas grillées aux herbes fraîches",
+            "price": 16,
+            "status": "no",
+            "reason": "Gambas"
+          },
+          {
+            "name": "Mixed grill (2 pers.)",
+            "description": null,
+            "price": 22,
+            "status": "no",
+            "reason": "Viandes, poisson"
+          }
+        ]
+      },
+      {
+        "name": "Naans & co - pains tandoori",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Cheese naan",
+            "description": "Pain au fromage",
+            "price": 4,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Garlic naan",
+            "description": "Pain à l'ail",
+            "price": 5,
+            "status": "check",
+            "reason": "Naan : souvent lait, yaourt ou beurre"
+          },
+          {
+            "name": "Naan nature",
+            "description": "Pain à la farine de blé",
+            "price": 3.5,
+            "status": "check",
+            "reason": "Naan : souvent lait, yaourt ou beurre"
+          },
+          {
+            "name": "Masala kulcha",
+            "description": "Pain aromatisé aux légumes, pomme de terre et petit pois",
+            "price": 5,
+            "status": "check",
+            "reason": "Pâte souvent au lait ou au beurre"
+          },
+          {
+            "name": "Keema naan",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Viande hachée (keema)"
+          },
+          {
+            "name": "Tandoori parantha",
+            "description": "Galette à base de farine de froment",
+            "price": 4,
+            "status": "check",
+            "reason": "Paratha souvent au ghee ou au beurre"
+          },
+          {
+            "name": "Chapatti",
+            "description": "Galette à la farine de froment",
+            "price": 3,
+            "status": "check",
+            "reason": "Parfois badigeonnée de ghee"
+          },
+          {
+            "name": "Pechoori naan",
+            "description": "Pain fourré aux pistaches, raisins secs et noix de cajou, façon nord de l'ind",
+            "price": 6,
+            "status": "no",
+            "reason": "Pistache"
+          },
+          {
+            "name": "Cheese naan epicé",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Les plats - spécialités moghols de volaille (poulet curry)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Butter chicken",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet tikka masala",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Poulet, poivron"
+          },
+          {
+            "name": "Poulet shai korma",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, amande, crème"
+          },
+          {
+            "name": "Poulet saagh",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, fromage"
+          },
+          {
+            "name": "Poulet vindallo",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet masala",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Poulet, poivron"
+          },
+          {
+            "name": "Poulet moghol",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, tomate, œufs"
+          },
+          {
+            "name": "Poulet pistache",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poulet, pistache"
+          },
+          {
+            "name": "Poulet bharta",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, aubergine"
+          }
+        ]
+      },
+      {
+        "name": "Les plats - spécialités moghols d'agneau (agneau curry)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Agneau petit prince",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Agneau, amande"
+          },
+          {
+            "name": "Agneau tikka masala",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau shai korma",
+            "description": null,
+            "price": 13,
+            "status": "no",
+            "reason": "Agneau, amande, crème"
+          },
+          {
+            "name": "Agneau saagh",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Agneau, fromage"
+          },
+          {
+            "name": "Agneau vindallo",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau rada khumbe",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Keema mattar",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau bharta",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Agneau, aubergine"
+          }
+        ]
+      },
+      {
+        "name": "Poissons & crustacés",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Mashli masala",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Poisson, tomate"
+          },
+          {
+            "name": "Mashli malabari",
+            "description": null,
+            "price": 11.5,
+            "status": "no",
+            "reason": "Poisson, fromage"
+          },
+          {
+            "name": "Crevettes madras",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes masala",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Gambas korma",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Gambas"
+          }
+        ]
+      },
+      {
+        "name": "Biryani",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Biryani agneau",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Biryani poulet",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Biryani crevettes",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Vegetable biryani",
+            "description": null,
+            "price": 12,
+            "status": "check",
+            "reason": "Biryani souvent au ghee ou au yaourt"
+          },
+          {
+            "name": "Mixed biryani",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Viande, poisson"
+          }
+        ]
+      },
+      {
+        "name": "Les plats légumes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Khumbi bhaji",
+            "description": "Champignons frais préparés aux oignons et coriandre fraîche",
+            "price": 7,
+            "status": "check",
+            "reason": "Ghee ou tomate possibles"
+          },
+          {
+            "name": "Vegetable korma",
+            "description": "Légumes variés à la crème de cajou, crème fraîche, ail, gingembre et amandes",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Crème fraîche, amandes"
+          },
+          {
+            "name": "Vegetable curry",
+            "description": "Curry de légumes variés mijotés dans une sauce parfumée aux épices",
+            "price": 7,
+            "status": "check",
+            "reason": "Sauce souvent à la tomate ; légumes non précisés"
+          },
+          {
+            "name": "Dal tarka",
+            "description": "Lentilles accommodées aux herbes et aux aromates de l'inde",
+            "price": 7,
+            "status": "check",
+            "reason": "Tarka souvent au ghee, parfois tomate ou moutarde"
+          },
+          {
+            "name": "Palak paneer",
+            "description": "Epinards préparés avec du fromage maison et une sauce riche en épice et en herbe",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Aloo gobhi",
+            "description": "Plat traditionnel de pommes de terre et chou-fleur sautés avec des épices douces",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Souvent cuisiné avec tomate ou ghee"
+          },
+          {
+            "name": "Paneer korma",
+            "description": "Fromage maison aux poivrons, raisins secs et crème fraîche",
+            "price": 8,
+            "status": "no",
+            "reason": "Fromage, poivron, crème"
+          },
+          {
+            "name": "Dum aloo",
+            "description": "Pommes de terre entières mijotées lentement dans une sauce aux épices",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Sauce souvent à la tomate ou au yaourt"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Riz nature",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz pulao",
+            "description": "Riz parfumé au safran et à la cardamome",
+            "price": 4,
+            "status": "check",
+            "reason": "Pulao souvent cuit au ghee"
+          },
+          {
+            "name": "Kasmhiri pulao",
+            "description": "Riz aromatisé aux graines de cumin et aux fruits secs raisin et noix du cajou",
+            "price": 5,
+            "status": "check",
+            "reason": "Pulao souvent cuit au ghee"
+          },
+          {
+            "name": "Green peas pulao",
+            "description": "Riz aux petits pois et coriandre fraîche",
+            "price": 5.5,
+            "status": "check",
+            "reason": "Pulao souvent cuit au ghee"
+          },
+          {
+            "name": "Pommes de terre sautées",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Matière grasse non précisée"
+          },
+          {
+            "name": "Mixed raita",
+            "description": "Yaourt aux carottes, concombre, tomates, coriandre et menthe",
+            "price": 5,
+            "status": "no",
+            "reason": "Yaourt, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Les desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Halwa",
+            "description": "Gâteau de semoule, à la cardamome, pistache et noix de coco",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Pistache ; ghee et lait (recette classique)"
+          },
+          {
+            "name": "Mango ice cream",
+            "description": "Boule de glace vanille avec coulis de mangue fraîche",
+            "price": 5,
+            "status": "no",
+            "reason": "Glace vanille (lait)"
+          },
+          {
+            "name": "Kulfi pistache",
+            "description": "Glace maison parfumée à la cardamome, amandes et pistaches",
+            "price": 7,
+            "status": "no",
+            "reason": "Lait, amande, pistache"
+          },
+          {
+            "name": "Kulfi mangue",
+            "description": "Glace maison parfumée à la mangue fraîche",
+            "price": 7,
+            "status": "no",
+            "reason": "Lait (kulfi)"
+          },
+          {
+            "name": "Colonel",
+            "description": "Boule de sorbet citron à la vodka",
+            "price": 7,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Sorbet exotique",
+            "description": "2 Boules au choix. Parfums : noix de coco / ananas / mangue / vanille / pistache / chocolat / citron",
+            "price": 6,
+            "status": "check",
+            "reason": "À composer : mangue, coco ; lait ou citron possibles"
+          },
+          {
+            "name": "Salade de fruits exotiques",
+            "description": "Salade de fruits composée de mangues, ananas & pêches",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Ananas, pêche"
+          },
+          {
+            "name": "Custard",
+            "description": "Flan indien fait maison, parfumé à la rose",
+            "price": 5,
+            "status": "no",
+            "reason": "Lait (flan)"
+          }
+        ]
+      },
+      {
+        "name": "Menu enfant",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu enfant",
+            "description": "Chicken tikka ou fish tikka ou agneau tikka, servis avec pommes de terres sautées, riz basmati & salade",
+            "price": 12,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable, aucun plat marqué vegan. Plats de légumes à vérifier : khumbi bhaji, aloo gobhi, dal tarka, vegetable curry, dum aloo, biryani de légumes, avec riz nature ; en entrée onion bhaji et aloo pakora. Demander s'ils contiennent ghee, crème, yaourt ou tomate.",
+  "researched": "2026-12-04"
+}

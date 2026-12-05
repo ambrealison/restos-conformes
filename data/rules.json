@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "diet": "Végétalien strict (aucun produit animal) + exclusions personnelles ci-dessous.",
   "notes": [
     "Les traces sont ignorées.",
@@ -152,11 +152,11 @@
     },
     "adapt": {
       "label": "Adaptable",
-      "help": "Conforme en retirant un élément (garniture, topping, sauce à part)."
+      "help": "Conforme en retirant un seul petit élément accessoire : garniture ou décoration posée dessus (citron, rondelle de tomate, graines), ou condiment servi à part. Jamais la base, la sauce, la protéine ni un ingrédient du nom."
     },
     "no": {
       "label": "Non conforme",
-      "help": "Un aliment exclu fait partie du plat."
+      "help": "Un aliment exclu fait partie du plat, ou il faudrait retirer plus d'un élément ou un élément important."
     }
   }
 }

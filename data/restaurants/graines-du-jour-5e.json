@@ -43,7 +43,7 @@
         "course": "dessert",
         "items": [
           { "name": "Fleur de tofu", "description": "tofu soyeux dans une sauce sucrée, haricots azuki, perles de tapioca, cacahuètes moelleuses, chaud ou glacé", "price": 9, "status": "no", "reason": "Tofu soyeux (soja), cacahuètes" },
-          { "name": "Ai-yu", "description": "gelée de graines de figue de Taïwan, fruit de la passion, boule de sorbet parfumé au zeste de citron", "price": 9, "status": "adapt", "reason": "Sans sorbet au citron ; sirop de la gelée à vérifier (citron fréquent)" },
+          { "name": "Ai-yu", "description": "gelée de graines de figue de Taïwan, fruit de la passion, boule de sorbet parfumé au zeste de citron", "price": 9, "status": "no", "reason": "Boule de sorbet au zeste de citron" },
           { "name": "Duo : ai-yu + fleur de tofu", "description": "sorbet au zeste de citron, perles de tapioca, tranche de citron", "price": 9, "status": "no", "reason": "Tofu (soja), citron" },
           { "name": "Coupe glacée Matcha", "description": "crème glacée au lait de soja maison, fraises fraîches, haricots azuki, perles de tapioca, bonbons japonais", "price": 11, "status": "no", "reason": "Glace au lait de soja" },
           { "name": "Coupe glacée Sésame noir", "description": "crème glacée au lait de soja maison, cerises fraîches, cacahuètes moelleuses, riz soufflé, pistaches concassées", "price": 11, "status": "no", "reason": "Lait de soja, cerises, cacahuètes, pistaches" }
@@ -70,11 +70,11 @@
         "course": "formule",
         "items": [
           { "name": "Menu goûter", "description": "une pâtisserie + une boisson au choix, remise de 0,50 €", "price": null, "status": "no", "reason": "Pâtisseries au soja ou à l'amande" },
-          { "name": "Menu découverte", "description": "une fleur de tofu, une glace ou un ai-yu + une boisson au choix, remise de 1 €", "price": null, "status": "adapt", "reason": "Avec l'ai-yu sans sorbet au citron et un thé" }
+          { "name": "Menu découverte", "description": "une fleur de tofu, une glace ou un ai-yu + une boisson au choix, remise de 1 €", "price": null, "status": "no", "reason": "Au choix : fleur de tofu (soja), glace au lait de soja ou ai-yu au citron" }
         ]
       }
     ]
   },
-  "verdict": "Aucun plat principal possible : le déjeuner unique est construit autour du tofu (soja) et toutes les pâtisseries contiennent soja ou amande. Seul l'ai-yu sans sorbet au citron peut convenir (demander si le sirop contient du citron). Carte PDF de juillet 2024, prix sur place.",
+  "verdict": "Aucun plat principal conforme ou adaptable : le déjeuner unique est construit autour du tofu (soja), les pâtisseries et les glaces contiennent soja ou amande, et l'ai-yu est servi avec un sorbet au citron. Carte PDF de juillet 2024, prix sur place.",
   "researched": "2026-12-04"
 }

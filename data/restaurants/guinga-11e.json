@@ -1,0 +1,65 @@
+{
+  "id": "guinga-11e",
+  "name": "Guinga",
+  "type": "vegan",
+  "cuisine": ["Japonaise", "Cantine healthy"],
+  "address": "8 rue Rochebrune, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petite cantine japonaise macrobiotique avec épicerie, ouverte au déjeuner : bento du jour au riz complet et légumes bio, makis de tofu, desserts végétaux. La cuisine repose sur le miso et le tamari.",
+  "tags": ["midi seulement", "à emporter"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 42, "url": "https://www.google.com/maps/search/Guinga+8+Rue+Rochebrune+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://guinga.fr/",
+    "menu": "https://guinga.fr/categorie-produit/cantine-guinga/plats/",
+    "google_maps": "https://www.google.com/maps/search/Guinga+8+Rue+Rochebrune+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://instagram.com/guinga_paris",
+    "reservation": null
+  },
+  "hours": "Mar-sam, 11h30-15h",
+  "menu": {
+    "source": "https://guinga.fr/categorie-produit/cantine-guinga/plats/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Bento du jour taille moyen à emporter", "description": "Riz complet et légumes bio du jour cuisinés à la japonaise avec miso artisanal, tamari sans gluten, sel de Guérande", "price": 10.5, "status": "no", "reason": "Miso et tamari (soja)" },
+          { "name": "Bento du jour taille grand à emporter", "description": "Même composition que le bento moyen", "price": 14.5, "status": "no", "reason": "Miso et tamari (soja)" },
+          { "name": "Petit maki de tofu", "description": null, "price": 2.5, "status": "no", "reason": "Tofu (soja)" },
+          { "name": "Grand maki de tofu", "description": null, "price": 4.5, "status": "no", "reason": "Tofu (soja)" },
+          { "name": "Tarte du jour", "description": null, "price": 5, "status": "check", "reason": "Non détaillée : demander la garniture (tofu, miso ?)" }
+        ]
+      },
+      {
+        "name": "Accompagnement",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Riz complet", "description": null, "price": 4.5, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Douceurs",
+        "course": "dessert",
+        "items": [
+          { "name": "Flan de sésame noir", "description": "À base de plantes, sans sucre blanc ni produits laitiers, sans gluten", "price": 6, "status": "check", "reason": "Lait végétal non précisé (soja, avoine ou amande ?)" },
+          { "name": "Cheese cake à la japonaise", "description": null, "price": 7, "status": "check", "reason": "Base végétale non précisée (tofu, fruits à coque, citron ?)" },
+          { "name": "Rose & Fruit de saison", "description": null, "price": 4.5, "status": "check", "reason": "Fruit de saison non précisé" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal possible : le bento du jour est cuisiné au miso et au tamari, les makis sont au tofu. Seul le riz complet est sûr ; la tarte du jour est à vérifier.",
+  "researched": "2026-12-04"
+}

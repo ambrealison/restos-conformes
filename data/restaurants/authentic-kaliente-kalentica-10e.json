@@ -1,0 +1,42 @@
+{
+  "id": "authentic-kaliente-kalentica-10e",
+  "name": "Authentic Kaliente Kalentica",
+  "type": "vegetarien",
+  "cuisine": [
+    "Street food"
+  ],
+  "address": "49 boulevard de la Chapelle, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petite boutique de calentica (karantika, flan de farine de pois chiches au cumin, servi avec harissa), en barquette ou en sandwich baguette, d'après les avis Google. Étiquetée « restaurant végétarien » sur Google.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 68,
+      "url": "https://www.google.com/maps/search/Authentic+Kaliente+Kalentica+49+boulevard+de+la+Chapelle+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Authentic+Kaliente+Kalentica+49+boulevard+de+la+Chapelle+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": null,
+  "verdict": "Carte introuvable (ni site ni page de livraison). Selon des avis Google d'octobre 2026, la calentica se vend en barquette (2,50 €) ou en sandwich. Base pois chiche compatible, mais la recette est souvent dorée au jaune d'œuf et la harissa contient parfois tomate ou poivron : demander une part sans dorure à l'œuf et sans harissa.",
+  "researched": "2026-12-04"
+}

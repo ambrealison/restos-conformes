@@ -62,7 +62,7 @@
         "name": "À partager",
         "course": "entrée",
         "items": [
-          { "name": "Assiette de fromages", "description": "Trois spécialités végétales affinées, fruit de saison, confiture, noix", "price": 14, "status": "check", "reason": "Base des fromages non précisée (cajou ?) ; demander sans noix" },
+          { "name": "Assiette de fromages", "description": "Trois spécialités végétales affinées, fruit de saison, confiture, noix", "price": 14, "status": "check", "reason": "Sans les noix ; fromages, fruit et confiture à vérifier" },
           { "name": "Crackers de graines maison", "description": null, "price": 3.5, "status": "ok", "reason": null }
         ]
       },
@@ -70,13 +70,13 @@
         "name": "Menus",
         "course": "formule",
         "items": [
-          { "name": "Menu découverte en 6 services", "description": "Amuse-bouche, deux entrées, un plat, un fromage, un dessert ; sur réservation ou à la demande", "price": 59, "status": "check", "reason": "Composé à partir de la carte : signaler les exclusions à la réservation" },
+          { "name": "Menu découverte en 6 services", "description": "Amuse-bouche, deux entrées, un plat, un fromage, un dessert ; sur réservation ou à la demande", "price": 59, "status": "no", "reason": "Composé à partir de la carte, dont les trois plats sont exclus" },
           { "name": "Formule déjeuner plat & thé/café ou eau gazeuse", "description": "Mercredi au vendredi midi", "price": 21, "status": "no", "reason": "Les trois plats de la carte contiennent des exclus" },
           { "name": "Formule déjeuner entrée/plat ou plat/dessert", "description": "Mercredi au vendredi midi", "price": 27, "status": "no", "reason": "Les trois plats de la carte contiennent des exclus" }
         ]
       }
     ]
   },
-  "verdict": "Aucun plat principal possible sur la carte d'automne 2026 (maïs, soja, noix, moutarde, citron). À vérifier : betteraves confites, desserts aux laits végétaux. Le menu en 6 services peut être demandé en prévenant à la réservation.",
+  "verdict": "Aucun plat principal possible sur la carte d'automne 2026 (maïs, soja, noix, moutarde, citron). À vérifier : betteraves confites, assiette de fromages sans les noix, desserts aux laits végétaux. Le menu en 6 services reprend la carte : une adaptation ne peut se demander qu'à la réservation.",
   "researched": "2026-12-04"
 }

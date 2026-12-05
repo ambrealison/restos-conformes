@@ -155,8 +155,8 @@
             "name": "Panna cotta coco, marmelade de citron jaune",
             "description": null,
             "price": 8,
-            "status": "adapt",
-            "reason": "Sans marmelade de citron (dessert marqué vegan)"
+            "status": "no",
+            "reason": "Marmelade de citron (citée dans le nom)"
           },
           {
             "name": "Rocher glacé, pralin amande",
@@ -210,6 +210,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal possible : les pâtes vegan ou veganisables sont à la tomate (Ragû, Harissa) ou au citron et à l'amande (Citron). Seul dessert possible : panna cotta coco sans la marmelade de citron.",
+  "verdict": "Aucun plat principal possible : les pâtes vegan ou veganisables sont à la tomate (Ragû, Harissa) ou au citron et à l'amande (Citron). Aucun dessert possible non plus : la panna cotta coco est servie avec une marmelade de citron.",
   "researched": "2026-12-04"
 }

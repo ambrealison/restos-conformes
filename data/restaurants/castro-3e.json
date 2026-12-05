@@ -38,7 +38,7 @@
           { "name": "Fava", "description": "falafel de fève, caponata (aubergine frite, tomates, oignons, céleri, olives), cornichons, houmous, tahina", "price": null, "status": "no", "reason": "Caponata (aubergine, tomate), houmous (citron)" },
           { "name": "Patata", "description": "galette pomme de terre-oignon, méchouia (poivron grillé, tomate), citron confit, olives, concombre, houmous, tahina, harissa", "price": null, "status": "no", "reason": "Méchouia (poivron, tomate), citron confit, houmous" },
           { "name": "Cavolfiore", "description": "chou-fleur doré, tahina, sauce za'atar, grenade, aneth", "price": null, "status": "check", "reason": "Tahina et sauce za'atar souvent au citron, à demander" },
-          { "name": "Spinacha", "description": "pkaïla (épinards frits, haricots blancs, oignons, coriandre, menthe), salade de navet au pamplemousse et harissa, concombre, menthe", "price": null, "status": "adapt", "reason": "Sans la salade de navet au pamplemousse et harissa" }
+          { "name": "Spinacha", "description": "pkaïla (épinards frits, haricots blancs, oignons, coriandre, menthe), salade de navet au pamplemousse et harissa, concombre, menthe", "price": null, "status": "no", "reason": "Salade de navet au pamplemousse et harissa" }
         ]
       },
       {
@@ -50,6 +50,6 @@
       }
     ]
   },
-  "verdict": "1 pita adaptable : Spinacha sans la salade de navet au pamplemousse. Cavolfiore à vérifier (tahina et sauce za'atar souvent au citron). Carte relevée par Spinach sur une photo, prix des pitas non trouvés.",
+  "verdict": "Aucun plat principal conforme ou adaptable. Cavolfiore à vérifier (tahina et sauce za'atar souvent au citron). La Spinacha contient une salade de navet au pamplemousse et harissa. Carte relevée par Spinach sur une photo, prix des pitas non trouvés.",
   "researched": "2026-12-04"
 }

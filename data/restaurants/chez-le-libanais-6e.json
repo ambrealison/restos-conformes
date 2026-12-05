@@ -35,19 +35,19 @@
         "name": "Manakiches végétariennes & vegan",
         "course": "plat",
         "items": [
-          { "name": "Le Falafel O'Saj", "description": "pois chiches et fèves décortiquées hachés aux épices, tartinés sur le pain, salade, tomate, menthe, cornichons, persil-oignons, taratore (vegan)", "price": 7.7, "status": "adapt", "reason": "Sans tomate ni taratore (citron)" },
+          { "name": "Le Falafel O'Saj", "description": "pois chiches et fèves décortiquées hachés aux épices, tartinés sur le pain, salade, tomate, menthe, cornichons, persil-oignons, taratore (vegan)", "price": 7.7, "status": "no", "reason": "Tomate et taratore (citron)" },
           { "name": "Foul moudamas", "description": "fèves et pois chiches écrasés, citron, ail, huile d'olive, cumin, coriandre, garnis de tomates et de menthe (vegan)", "price": 7.7, "status": "no", "reason": "Citron dans la purée de fèves" },
-          { "name": "Le Falafel", "description": "boulettes de pois chiches et de fèves aux épices, salade, tomates, menthe, cornichons, persil-oignons, taratore (vegan)", "price": 7.4, "status": "adapt", "reason": "Sans tomates ni taratore (citron)" },
+          { "name": "Le Falafel", "description": "boulettes de pois chiches et de fèves aux épices, salade, tomates, menthe, cornichons, persil-oignons, taratore (vegan)", "price": 7.4, "status": "no", "reason": "Tomates et taratore (citron)" },
           { "name": "Halloum", "description": "fromage libanais légèrement salé, olives vertes, tomates, menthe fraîche", "price": 7.7, "status": "no", "reason": "Halloumi (fromage)" },
-          { "name": "Makali", "description": "chou-fleur, aubergines et courgettes frits, garnis de tomates, cornichons, salade et taratore (vegan)", "price": 7.7, "status": "adapt", "reason": "Sans aubergines, tomates ni taratore (citron)" },
+          { "name": "Makali", "description": "chou-fleur, aubergines et courgettes frits, garnis de tomates, cornichons, salade et taratore (vegan)", "price": 7.7, "status": "no", "reason": "Aubergines, tomates et taratore (citron)" },
           { "name": "Mouhamara", "description": "sauce tomate, épices, noix, poivrons grillés, huile d'olive, mélasse de grenade, ail", "price": 7.7, "status": "no", "reason": "Tomate, noix, poivron" },
           { "name": "Jebné", "description": "mélange de 2 fromages (halloum, emmental), tomates, menthe fraîche, olives", "price": 7, "status": "no", "reason": "Fromage" },
-          { "name": "Le Battata", "description": "pommes de terre cuites au four à la coriandre fraîche, sauce à l'ail, tomates, salade et cornichons (vegan)", "price": 7, "status": "adapt", "reason": "Sans tomates ni sauce à l'ail (citron fréquent)" },
+          { "name": "Le Battata", "description": "pommes de terre cuites au four à la coriandre fraîche, sauce à l'ail, tomates, salade et cornichons (vegan)", "price": 7, "status": "no", "reason": "Tomates et sauce à l'ail (citron fréquent)" },
           { "name": "Le Sabbanegh", "description": "épinards hachés marinés au citron et à l'huile d'olive, pignons de pin, oignons (vegan)", "price": 7, "status": "no", "reason": "Épinards marinés au citron" },
           { "name": "Le Hommos", "description": "purée de pois chiches garnie de tomates, persil, oignons et cornichons (vegan)", "price": 7, "status": "no", "reason": "Houmous : citron dans la recette" },
           { "name": "Le Moutabal", "description": "caviar d'aubergines garni de cornichons et de menthe fraîche (vegan)", "price": 7, "status": "no", "reason": "Aubergine" },
           { "name": "Le Labné", "description": "yaourt séché et fermenté, tomates, menthe fraîche, olives", "price": 6, "status": "no", "reason": "Yaourt" },
-          { "name": "Le Zaatar", "description": "thym libanais mélangé à l'huile d'olive et au sésame, garni de tomates, d'olives vertes et de menthe fraîche (vegan)", "price": 6, "status": "adapt", "reason": "Sans tomates" }
+          { "name": "Le Zaatar", "description": "thym libanais mélangé à l'huile d'olive et au sésame, garni de tomates, d'olives vertes et de menthe fraîche (vegan)", "price": 6, "status": "adapt", "reason": "Sans les tomates" }
         ]
       },
       {
@@ -90,8 +90,8 @@
           { "name": "Plateau Shawarma poulet ou Chiche Taouk", "description": "poulet mariné cuit au four, hommos, crème à l'ail, crudités, pain bio ; 1 beignet, 1 pâtisserie et 1 boisson", "price": 17, "status": "no", "reason": "Poulet" },
           { "name": "Plateau Foie de volaille", "description": "foie de volaille, hommos, crème à l'ail, crudités, pain bio ; 1 beignet, 1 pâtisserie et 1 boisson", "price": 17, "status": "no", "reason": "Foie de volaille" },
           { "name": "Plateau Végétarien varié", "description": "hommos, taboulé, moutabal, pain bio ; 1 beignet, 1 pâtisserie et 1 boisson", "price": 15, "status": "no", "reason": "Houmous, taboulé, moutabal : tous exclus" },
-          { "name": "Plateau Falafel", "description": "4 pièces de falafel, hommos, sauce taratore, taboulé, crudités, pain bio ; 1 pâtisserie et 1 boisson", "price": 15, "status": "adapt", "reason": "Sans hommos, taratore ni taboulé ; pâtisseries exclues" },
-          { "name": "Assiette Battata", "description": "pommes de terre, hommos, moutabal, crudités, crème à l'ail, pain bio ; 1 beignet, 1 pâtisserie et 1 boisson", "price": 15, "status": "adapt", "reason": "Sans hommos, moutabal ni crème à l'ail ; prendre un falafel en beignet" }
+          { "name": "Plateau Falafel", "description": "4 pièces de falafel, hommos, sauce taratore, taboulé, crudités, pain bio ; 1 pâtisserie et 1 boisson", "price": 15, "status": "no", "reason": "Houmous, taratore et taboulé (citron, tomate)" },
+          { "name": "Assiette Battata", "description": "pommes de terre, hommos, moutabal, crudités, crème à l'ail, pain bio ; 1 beignet, 1 pâtisserie et 1 boisson", "price": 15, "status": "no", "reason": "Houmous, moutabal (aubergine) et crème à l'ail" }
         ]
       },
       {
@@ -144,11 +144,11 @@
           { "name": "Bourma", "description": "cheveux d'ange à la pistache", "price": 2.5, "status": "no", "reason": "Pistache" },
           { "name": "Nammoura", "description": "semoule à la fleur d'oranger et à l'amande", "price": 2.5, "status": "no", "reason": "Amande" },
           { "name": "Baklawa", "description": "pâte feuilletée, noix de cajou et pistaches", "price": 2.2, "status": "no", "reason": "Pistaches" },
-          { "name": "Loukoum", "description": "plusieurs parfums au choix", "price": 2.1, "status": "check", "reason": "Fruits à coque signalés (allergènes) : choisir le parfum" }
+          { "name": "Loukoum", "description": "plusieurs parfums au choix", "price": 2.1, "status": "check", "reason": "À composer : parfum sans fruit à coque ; amidon souvent de maïs" }
         ]
       }
     ]
   },
-  "verdict": "Une demi-douzaine de manakiches et plateaux adaptables : falafel ou falafel O'Saj sans tomate ni taratore, makali sans aubergines, battata sans tomates ni sauce à l'ail, zaatar sans tomates, plateau falafel sans hommos, taratore ni taboulé. La taratore et les sauces à l'ail contiennent souvent du citron : bien demander sans. Prix « à partir de », pain maison bio.",
+  "verdict": "1 plat principal adaptable : la manakiche Zaatar, sans les tomates. Les autres manakiches vegan ont tomate, taratore ou sauce à l'ail (citron), aubergine ou houmous, comme les plateaux. Le falafel à la pièce (beignet) est conforme. Prix « à partir de », pain maison bio.",
   "researched": "2026-12-04"
 }

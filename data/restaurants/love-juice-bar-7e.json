@@ -1,0 +1,246 @@
+{
+  "id": "love-juice-bar-7e",
+  "name": "Love Juice Bar",
+  "type": "vegan",
+  "cuisine": [
+    "Cantine healthy",
+    "Brunch"
+  ],
+  "address": "176 rue de Grenelle, 75007 Paris",
+  "postcode": "75007",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à jus 100 % végétal et sans gluten près du Champ-de-Mars : bowls d'açaï, smoothies, jus pressés, toasts et un chili végétal. Peu de salé, et l'avocat, la banane et l'arachide reviennent partout.",
+  "tags": [
+    "à emporter",
+    "sans gluten possible",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.2,
+      "scale": 5,
+      "count": 670,
+      "url": "https://www.google.com/maps/search/Love+Juice+Bar+176+rue+de+Grenelle+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://spinach.guide/venues/love-juice-bar-grenelle-2940/",
+    "google_maps": "https://www.google.com/maps/search/Love+Juice+Bar+176+rue+de+Grenelle+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/lovejuicebarparis/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 8h-18h30 ; sam-dim 9h-19h30",
+  "menu": {
+    "source": "https://spinach.guide/venues/love-juice-bar-grenelle-2940/",
+    "source_kind": "autre",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Toasts, plats et sandwich",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Avo Toast",
+            "description": "avocat écrasé, huile d'olive, mélange d'épices",
+            "price": null,
+            "status": "no",
+            "reason": "Avocat (base)"
+          },
+          {
+            "name": "Vegan Tuna Toast",
+            "description": "« thon » de pois chiche, mayonnaise végane, pickles, céleri, aneth",
+            "price": null,
+            "status": "check",
+            "reason": "Mayonnaise végane : soja, moutarde ou citron fréquents"
+          },
+          {
+            "name": "Toast Trio",
+            "description": "avo toast, vegan tuna toast et PB toast",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Avocat, beurre de cacahuète et banane"
+          },
+          {
+            "name": "Vegan chili",
+            "description": "légumes, haricots rouges et riz, guacamole",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Chili : tomate dans la recette ; guacamole (avocat)"
+          },
+          {
+            "name": "Sandwich",
+            "description": "vegan et sans gluten",
+            "price": 12.9,
+            "status": "check",
+            "reason": "Garniture non précisée"
+          }
+        ]
+      },
+      {
+        "name": "Bowls et toast sucré",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Açaí",
+            "description": "açaï, banane, baies de saison, coco, chia, goji",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Raspberry",
+            "description": "framboise, banane, baies de saison, coco, chia, goji",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Strawberry",
+            "description": "fraise, banane, baies de saison, coco, chia, goji",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Black Forest",
+            "description": "fruits rouges, banane, baies de saison, coco, chia, goji",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Mango",
+            "description": "mangue, banane, baies de saison, coco, chia, goji",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Blue Magic",
+            "description": "ananas, spiruline bleue, banane, baies de saison, coco, chia, goji",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Ananas et banane"
+          },
+          {
+            "name": "Matcha",
+            "description": "matcha, banane, baies de saison, coco, chia, goji",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Choco",
+            "description": "cacao, banane, mûres blanches, coco, chia, goji",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "PB",
+            "description": "beurre de cacahuète, banane, mûres blanches, coco, chia, goji",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Arachide et banane"
+          },
+          {
+            "name": "Salted Caramel",
+            "description": "dattes, sel rose, banane, noix de pécan, coco, chia, goji, sirop d'érable",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Berry Açaí",
+            "description": "açaï, mangue, fruits rouges, baies de saison, coco, chia, goji",
+            "price": 15.9,
+            "status": "check",
+            "reason": "Base açaï souvent mixée à la banane ; granola (avoine) parfois ajouté"
+          },
+          {
+            "name": "Exotic Açaí",
+            "description": "açaï, mangue, ananas, baies de saison, coco, chia, goji",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Protein Bowl",
+            "description": "avocat, banane, myrtilles, beurre d'amande, protéine végétale, baies de saison, coco, chia, goji",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Avocat, banane, amande"
+          },
+          {
+            "name": "PB Toast",
+            "description": "beurre de cacahuète, banane, noix de pécan, mûres blanches, chia, goji, sirop d'érable",
+            "price": 11,
+            "status": "no",
+            "reason": "Arachide et banane"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Banana Bread",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Cookie",
+            "description": null,
+            "price": 5.5,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Vegan Snickers",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Snickers : arachide dans la recette"
+          },
+          {
+            "name": "Chia Pudding",
+            "description": "classique, fruits rouges ou mangue",
+            "price": 6.9,
+            "status": "check",
+            "reason": "Lait végétal non précisé (soja, avoine ou amande ?)"
+          },
+          {
+            "name": "Stuffed Medjool Dates",
+            "description": "dattes Medjool fourrées",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Garniture non précisée (souvent purée d'oléagineux)"
+          },
+          {
+            "name": "Carrot Cake",
+            "description": null,
+            "price": 5.9,
+            "status": "check",
+            "reason": "Carrot cake : noix et orange fréquentes"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat salé conforme sûr. À vérifier : le Vegan Tuna Toast (demander la composition de la mayonnaise) et le sandwich du jour (garniture non précisée). Avocat, banane, arachide ou tomate dans tout le reste. Carte lue sur Spinach (photo de la carte relevée le 27 septembre), prix des toasts simples non affichés.",
+  "researched": "2026-12-04"
+}

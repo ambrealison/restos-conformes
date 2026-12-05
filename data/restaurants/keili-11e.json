@@ -1,0 +1,79 @@
+{
+  "id": "keili-11e",
+  "name": "Keïli",
+  "type": "vegetarien",
+  "cuisine": ["Cantine healthy", "Brunch"],
+  "address": "106 rue Amelot, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant et traiteur végétarien sans gluten près du Cirque d'Hiver : curry, bowls et burger en semaine, brunch le week-end. Œuf, yaourt grec et bacon végétal reviennent souvent, mais deux plats ont une version vegan.",
+  "tags": ["brunch", "sans gluten possible", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 199, "url": "https://www.google.com/maps/search/Ke%C3%AFli+106+Rue+Amelot+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.keili.fr/restaurant",
+    "menu": "https://www.keili.fr/_files/ugd/3f8d08_e9110b20d3cc42bdbde3ab5569dddc49.pdf",
+    "google_maps": "https://www.google.com/maps/search/Ke%C3%AFli+106+Rue+Amelot+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 12h-15h (déjeuner), sam-dim 11h-16h (brunch)",
+  "menu": {
+    "source": "https://www.keili.fr/_files/ugd/3f8d08_e9110b20d3cc42bdbde3ab5569dddc49.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Plats (semaine)",
+        "course": "plat",
+        "items": [
+          { "name": "Curry coco", "description": "Version vegan disponible. Curry rouge au bouillon maison, champignons, carottes, pommes de terre, échalotes, œuf mollet, riz basmati, yaourt grec, pois chiches rôtis, oignons rouges marinés, noix de cajou, coriandre", "price": 15, "status": "check", "reason": "Version vegan ; pâte de curry rouge à vérifier (combava, citron vert ?)" },
+          { "name": "Veggie BBQ Burger", "description": "Émincé végétal mariné, sauce barbecue, coleslaw maison, cheddar fondu, cornichons, chou kale, salade et sauce yaourt grec aux câpres", "price": 15, "status": "no", "reason": "Cheddar, yaourt, sauce barbecue (tomate)" },
+          { "name": "Garden Bowl", "description": "Version vegan disponible. Œuf mariné, butternut rôti, crumble de bacon végétal, chou kale, salade, sauce yaourt grec aux câpres, quinoa, pois chiches rôtis, crackers au sésame, grenade, ciboulette", "price": 15, "status": "check", "reason": "Version vegan ; bacon végétal (soja ?) et sauce à vérifier" },
+          { "name": "Plat du jour", "description": "L'assiette Keïli qui change tous les jours (voir ardoise)", "price": 15, "status": "check", "reason": "Non détaillé : demander la composition" }
+        ]
+      },
+      {
+        "name": "Brunch (samedi et dimanche)",
+        "course": "brunch",
+        "items": [
+          { "name": "Garden Bowl", "description": "Version vegan disponible, même composition qu'en semaine", "price": 16, "status": "check", "reason": "Version vegan ; bacon végétal (soja ?) et sauce à vérifier" },
+          { "name": "Avocado Toast", "description": "Avocat, œuf au plat, zaatar, pickles d'oignons rouges, fromage frais à la ciboulette, citron, cébettes, pain au levain, patates douces au beurre miso, salade", "price": 17, "status": "no", "reason": "Avocat, œuf, fromage, citron, miso" },
+          { "name": "Savory Waffle", "description": "Gaufre à la farine de châtaigne, fromage frais au citron, œuf au plat, bacon végétal, potimarron rôti, salade, pickles d'oignons rouges", "price": 17, "status": "no", "reason": "Fromage, œuf, citron" },
+          { "name": "Œuf à la coque", "description": "Mouillettes, comté, pain toasté, beurre demi-sel, confiture, salade", "price": 10, "status": "no", "reason": "Œuf, comté, beurre" },
+          { "name": "Granola Bowl", "description": "Granola maison, yaourt grec, fruits de saison, sirop d'érable", "price": 8, "status": "no", "reason": "Yaourt grec ; granola (avoine, fruits à coque ?)" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Brownie", "description": "Chocolat noir et fleur de sel", "price": 4, "status": "check", "reason": "Œufs et beurre probables" },
+          { "name": "Banana bread", "description": "Farine de châtaigne et poudre d'amandes", "price": 4, "status": "no", "reason": "Banane, amandes" },
+          { "name": "Carrot cake", "description": "Pointe d'épices et glaçage maison", "price": 4, "status": "check", "reason": "Glaçage (fromage frais ?), œufs et noix fréquents" },
+          { "name": "Cookie", "description": "Chocolat noir, tahini, noisettes et amandes", "price": 4, "status": "no", "reason": "Noisettes, amandes" },
+          { "name": "Tarte au chocolat vegan", "description": "Chocolat noir 70 %, coco, base pâte de dattes, figues ou abricots secs, noix, cajou, sésame", "price": 4, "status": "no", "reason": "Noix" },
+          { "name": "Energy ball vegan", "description": "Pâte de dattes, figues ou abricots secs, noix, cajou, coco, sésame", "price": 2, "status": "no", "reason": "Noix" }
+        ]
+      },
+      {
+        "name": "Formules (semaine)",
+        "course": "formule",
+        "items": [
+          { "name": "Formule plat + dessert ou plat + boisson", "description": "Boisson : thé glacé ou citronnade", "price": 18.5, "status": "check", "reason": "Selon le plat ; la citronnade contient du citron" },
+          { "name": "Formule plat + dessert + boisson", "description": null, "price": 20, "status": "check", "reason": "Selon le plat ; la citronnade contient du citron" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ni adaptable. À vérifier en semaine : le curry coco en version vegan (pâte de curry rouge : combava, citron vert ?) et le Garden Bowl vegan (bacon végétal souvent au soja, sauce) ; le week-end, seul le Garden Bowl. Plat du jour à demander.",
+  "researched": "2026-12-04"
+}

@@ -37,7 +37,7 @@
         "items": [
           { "name": "Tselpak", "description": "Tempura de légumes, sauce kathmandu (végétarien)", "price": 8, "status": "check", "reason": "Pâte à tempura (œuf ?) et sauce kathmandu non détaillée" },
           { "name": "Chura balls", "description": "Boulettes croustillantes de fromage fondu", "price": 7, "status": "no", "reason": "Fromage" },
-          { "name": "Tibetan Rolls", "description": "Rouleaux crispy, champignons et vermicelles, sauce soja légèrement spicy (végétarien)", "price": 8, "status": "adapt", "reason": "Sans la sauce soja ; feuille et farce à vérifier (œuf, soja ?)" }
+          { "name": "Tibetan Rolls", "description": "Rouleaux crispy, champignons et vermicelles, sauce soja légèrement spicy (végétarien)", "price": 8, "status": "check", "reason": "Sans la sauce soja ; feuille et farce à vérifier (œuf, soja ?)" }
         ]
       },
       {
@@ -69,7 +69,7 @@
           { "name": "Bol de riz", "description": "Blanc au jasmin", "price": 2.5, "status": "ok", "reason": null },
           { "name": "Fried rice", "description": "Riz sauté aux œufs et légumes", "price": 5, "status": "no", "reason": "Œufs" },
           { "name": "Chou pointu", "description": "Choux verts parfumés assaisonnés et sautés au wok", "price": 6, "status": "check", "reason": "Assaisonnement au wok souvent à la sauce soja" },
-          { "name": "Salade chayotte pastèque", "description": "Chayotte croquante, pastèque et feta", "price": 8, "status": "adapt", "reason": "Sans feta ; assaisonnement à vérifier (citron ?)" },
+          { "name": "Salade chayotte pastèque", "description": "Chayotte croquante, pastèque et feta", "price": 8, "status": "no", "reason": "Feta" },
           { "name": "Tingmo", "description": "Pain brioché cuit à la vapeur", "price": 3, "status": "check", "reason": "« Brioché » : lait, beurre ou œuf possibles" },
           { "name": "Dharamsala rôti", "description": "Pain maison cuit au four", "price": 3.5, "status": "check", "reason": "Pain maison : lait ou beurre possibles" }
         ]
@@ -86,6 +86,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal conforme ou adaptable sûr : momos Heavenly Vegan, Tselrile et Noodle Tugnoe sont à vérifier (soja, œuf, crème, sauce des momos). Passent sans doute : bol de riz et salade chayotte sans feta.",
+  "verdict": "Aucun plat principal conforme ou adaptable sûr : momos Heavenly Vegan, Tselrile et Noodle Tugnoe sont à vérifier (soja, œuf, crème, sauce des momos). Passe sans doute : le bol de riz.",
   "researched": "2026-12-04"
 }

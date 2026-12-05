@@ -1,0 +1,148 @@
+{
+  "id": "cafe-studio-10e",
+  "name": "Café Studio",
+  "type": "vegan",
+  "cuisine": [
+    "Brunch",
+    "Cantine healthy"
+  ],
+  "address": "4 rue de Sambre-et-Meuse, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Café, déjeuner et brunch vegan avec ateliers créatifs et boutique, près de Belleville. Petite carte salée qui change chaque jour (toast, tartine, bol).",
+  "tags": [
+    "brunch",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 288,
+      "url": "https://www.google.com/maps/search/Caf%C3%A9+Studio+4+rue+de+Sambre-et-Meuse+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Spinach",
+      "score": 4.8,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/cafe-studio-3215/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.cafestudio-paris.com/",
+    "menu": "https://www.cafestudio-paris.com/miam",
+    "google_maps": "https://www.google.com/maps/search/Caf%C3%A9+Studio+4+rue+de+Sambre-et-Meuse+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours, 8h30-19h",
+  "menu": {
+    "source": "https://www.cafestudio-paris.com/miam",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Salé",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Toast houmous",
+            "description": "carottes marinées, \"feta\"",
+            "price": 12,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Toast du jour",
+            "description": "12 à 14 €",
+            "price": null,
+            "status": "check",
+            "reason": "Composition du jour à demander"
+          },
+          {
+            "name": "Tartine salée du jour",
+            "description": null,
+            "price": 7,
+            "status": "check",
+            "reason": "Composition du jour à demander"
+          },
+          {
+            "name": "Bol salé du jour",
+            "description": null,
+            "price": 14,
+            "status": "check",
+            "reason": "Composition du jour à demander"
+          }
+        ]
+      },
+      {
+        "name": "Brunch (le week-end)",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Brunch",
+            "description": "Jus + Café ou thé, Bol salé + Tartine salée, Granola + Gâteau",
+            "price": 27,
+            "status": "check",
+            "reason": "Bol et tartine du jour à vérifier ; granola (avoine probable)"
+          }
+        ]
+      },
+      {
+        "name": "Sucré",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Granola",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Granola : avoine dans la recette habituelle"
+          },
+          {
+            "name": "Cookie",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Composition non précisée (fruits à coque ?)"
+          },
+          {
+            "name": "Gâteau (très) choco",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Composition non précisée (poudre d'amande ?)"
+          },
+          {
+            "name": "Carrot cake",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Souvent noix ou noisettes"
+          },
+          {
+            "name": "Cake",
+            "description": null,
+            "price": 5.5,
+            "status": "check",
+            "reason": "Parfum non précisé"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat fixe sûr : le toast houmous est exclu (citron). Le bol salé du jour (14 €), le toast et la tartine du jour sont à vérifier sur place. Toutes les boissons lactées sont au lait d'avoine (à éviter).",
+  "researched": "2026-12-04"
+}

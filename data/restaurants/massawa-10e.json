@@ -1,0 +1,160 @@
+{
+  "id": "massawa-10e",
+  "name": "Massawa",
+  "type": "classique",
+  "cuisine": [
+    "Éthiopienne",
+    "Africaine"
+  ],
+  "address": "22 rue du Château Landon, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant érythréen près des gares du Nord et de l'Est : plats à partager sur injera, avec des assortiments végétariens à côté des plats de viande.",
+  "tags": [
+    "réservation"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 941,
+      "url": "https://www.google.com/maps/search/Massawa+22+rue+du+Ch%C3%A2teau+Landon+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "TheFork",
+      "score": 9.5,
+      "scale": 10,
+      "count": 1902,
+      "url": "https://www.thefork.fr/restaurant/massawa-r24703",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.thefork.fr/restaurant/massawa-r24703/menu",
+    "google_maps": "https://www.google.com/maps/search/Massawa+22+rue+du+Ch%C3%A2teau+Landon+Paris",
+    "thefork": "https://www.thefork.fr/restaurant/massawa-r24703",
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://www.thefork.fr/restaurant/massawa-r24703"
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.thefork.fr/restaurant/massawa-r24703/menu",
+    "source_kind": "TheFork",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Entrée",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Azifa : salade de lentilles",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Azifa : citron dans la recette"
+          },
+          {
+            "name": "Salade aux samboussa",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Farce des samboussas et assaisonnement non précisés"
+          },
+          {
+            "name": "Salade et tomates",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Tomates"
+          }
+        ]
+      },
+      {
+        "name": "Plat",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Naitsom : assortiment de plats végétariens",
+            "description": null,
+            "price": 11,
+            "status": "check",
+            "reason": "Lentilles souvent à la tomate ; salade d'accompagnement ?"
+          },
+          {
+            "name": "Gigot d'agneau pôelé au beurre épicé",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Agneau, beurre"
+          },
+          {
+            "name": "Formule d'assortiment : plat cuisiné à base de viande et légumes variés",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Naï Tsom Bebeaynetu",
+            "description": "Plat végétarien à base de légumes variés (épinards, choux aux carottes, haricots verts, pois cassés, lentilles, salade)",
+            "price": 12,
+            "status": "no",
+            "reason": "Salade (tomate, citron habituels) ; lentilles souvent à la tomate"
+          },
+          {
+            "name": "Kifto",
+            "description": "Tartare de boeuf au beurre épicé",
+            "price": 13,
+            "status": "no",
+            "reason": "Bœuf, beurre"
+          },
+          {
+            "name": "Bebeaynetu",
+            "description": null,
+            "price": 14,
+            "status": "no",
+            "reason": "Assortiment avec viande (version végétarienne à part)"
+          }
+        ]
+      },
+      {
+        "name": "Dessert",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Salade de fruits maison",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Fruits non précisés (agrumes, banane, ananas ?)"
+          },
+          {
+            "name": "Glace sorbet",
+            "description": null,
+            "price": 5,
+            "status": "check",
+            "reason": "Parfum non précisé"
+          },
+          {
+            "name": "Tranches de mangue",
+            "description": null,
+            "price": 6,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable. À vérifier : Naitsom (lentilles souvent à la tomate, salade d'accompagnement ?) ; demander si les lentilles sont à la tomate et la cuisson à l'huile. Dessert conforme : tranches de mangue. Carte TheFork mise à jour le 28 mars 2023, à confirmer sur place.",
+  "researched": "2026-12-04"
+}

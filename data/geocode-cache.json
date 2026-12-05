@@ -628,5 +628,269 @@
   "lng": 2.341762,
   "score": 0.9700781818181817,
   "label": "3 Rue Dancourt 75018 Paris"
+ },
+ "189 rue saint-maur, 75010 paris": {
+  "lat": 48.871423,
+  "lng": 2.372144,
+  "score": 0.97283,
+  "label": "189 Rue Saint-Maur 75010 Paris"
+ },
+ "56 rue notre-dame-de-lorette, 75009 paris": {
+  "lat": 48.879894,
+  "lng": 2.335881,
+  "score": 0.9725063636363637,
+  "label": "56 Rue Notre-Dame de Lorette 75009 Paris"
+ },
+ "52 rue blanche, 75009 paris": {
+  "lat": 48.88025,
+  "lng": 2.331491,
+  "score": 0.9745463636363635,
+  "label": "52 Rue Blanche 75009 Paris"
+ },
+ "10 rue pache, 75011 paris": {
+  "lat": 48.858782,
+  "lng": 2.382546,
+  "score": 0.9717372727272726,
+  "label": "10 Rue Pache 75011 Paris"
+ },
+ "49 boulevard de la chapelle, 75010 paris": {
+  "lat": 48.883614,
+  "lng": 2.350586,
+  "score": 0.9716581818181818,
+  "label": "49 Boulevard de la Chapelle 75010 Paris"
+ },
+ "30 rue debelleyme, 75003 paris": {
+  "lat": 48.862032,
+  "lng": 2.363569,
+  "score": 0.9680427272727273,
+  "label": "30 Rue Debelleyme 75003 Paris"
+ },
+ "57 rue condorcet, 75009 paris": {
+  "lat": 48.880223,
+  "lng": 2.342197,
+  "score": 0.9735199999999999,
+  "label": "57 Rue Condorcet 75009 Paris"
+ },
+ "4 rue de sambre-et-meuse, 75010 paris": {
+  "lat": 48.875205,
+  "lng": 2.369821,
+  "score": 0.9727254545454544,
+  "label": "4 Rue de Sambre-Et-Meuse 75010 Paris"
+ },
+ "14 rue sophie germain, 75014 paris": {
+  "lat": 48.831018,
+  "lng": 2.330494,
+  "score": 0.97072,
+  "label": "14 Rue Sophie Germain 75014 Paris"
+ },
+ "220 rue saint-jacques, 75005 paris": {
+  "lat": 48.844917,
+  "lng": 2.342179,
+  "score": 0.9776063636363636,
+  "label": "220 Rue Saint-Jacques 75005 Paris"
+ },
+ "8 rue rochebrune, 75011 paris": {
+  "lat": 48.860886,
+  "lng": 2.379094,
+  "score": 0.9723445454545454,
+  "label": "8 Rue Rochebrune 75011 Paris"
+ },
+ "36 rue de chabrol, 75010 paris": {
+  "lat": 48.877045,
+  "lng": 2.352257,
+  "score": 0.9748754545454544,
+  "label": "36 Rue de Chabrol 75010 Paris"
+ },
+ "16 rue bachelet, 75018 paris": {
+  "lat": 48.888748,
+  "lng": 2.344908,
+  "score": 0.97416,
+  "label": "16 Rue Bachelet 75018 Paris"
+ },
+ "106 rue amelot, 75011 paris": {
+  "lat": 48.862864,
+  "lng": 2.367349,
+  "score": 0.9812427272727272,
+  "label": "106 Rue Amelot 75011 Paris"
+ },
+ "197 rue saint-martin, 75003 paris": {
+  "lat": 48.86323,
+  "lng": 2.352369,
+  "score": 0.9735381818181817,
+  "label": "197 Rue Saint-Martin 75003 Paris"
+ },
+ "2 rue pierre lescot, 75001 paris": {
+  "lat": 48.861169,
+  "lng": 2.347945,
+  "score": 0.9631463636363635,
+  "label": "2 Rue Pierre Lescot 75001 Paris"
+ },
+ "2 rue de turenne, 75004 paris": {
+  "lat": 48.854735,
+  "lng": 2.363166,
+  "score": 0.9655145454545453,
+  "label": "2 Rue de Turenne 75004 Paris"
+ },
+ "1 rue de l'arbalète, 75005 paris": {
+  "lat": 48.840427,
+  "lng": 2.350374,
+  "score": 0.9703845454545453,
+  "label": "1 Rue de l'Arbalète 75005 Paris"
+ },
+ "36 rue bichat, 75010 paris": {
+  "lat": 48.871529,
+  "lng": 2.368148,
+  "score": 0.975490909090909,
+  "label": "36 Rue Bichat 75010 Paris"
+ },
+ "176 rue de grenelle, 75007 paris": {
+  "lat": 48.857955,
+  "lng": 2.307029,
+  "score": 0.9774636363636363,
+  "label": "176 Rue de Grenelle 75007 Paris"
+ },
+ "49 rue de laborde, 75008 paris": {
+  "lat": 48.875465,
+  "lng": 2.317569,
+  "score": 0.9697445454545454,
+  "label": "49 Rue de Laborde 75008 Paris"
+ },
+ "22 rue du château landon, 75010 paris": {
+  "lat": 48.881395,
+  "lng": 2.362914,
+  "score": 0.973501818181818,
+  "label": "22 Rue du Château Landon 75010 Paris"
+ },
+ "6 rue saint-marc, 75002 paris": {
+  "lat": 48.870325,
+  "lng": 2.342084,
+  "score": 0.9659590909090907,
+  "label": "6 Rue Saint-Marc 75002 Paris"
+ },
+ "3 rue guy môquet, 75017 paris": {
+  "lat": 48.891426,
+  "lng": 2.319611,
+  "score": 0.9780445454545454,
+  "label": "3 Rue Guy Môquet 75017 Paris"
+ },
+ "66 rue d'hauteville, 75010 paris": {
+  "lat": 48.875098,
+  "lng": 2.350941,
+  "score": 0.9764236363636363,
+  "label": "66 Rue d'Hauteville 75010 Paris"
+ },
+ "7 rue du château, 92200 neuilly-sur-seine": {
+  "lat": 48.885753,
+  "lng": 2.260929,
+  "score": 0.9699654545454545,
+  "label": "7 Rue du Château 92200 Neuilly-sur-Seine"
+ },
+ "203 avenue charles de gaulle, 92200 neuilly-sur-seine": {
+  "lat": 48.884589,
+  "lng": 2.259902,
+  "score": 0.9782672727272725,
+  "label": "203 Avenue Charles de Gaulle 92200 Neuilly-sur-Seine"
+ },
+ "166 rue du faubourg saint-denis, 75010 paris": {
+  "lat": 48.879638,
+  "lng": 2.357391,
+  "score": 0.9804454545454544,
+  "label": "166 Rue du Faubourg Saint-Denis 75010 Paris"
+ },
+ "17 rue voltaire, 92300 levallois-perret": {
+  "lat": 48.890994,
+  "lng": 2.281538,
+  "score": 0.9744263636363635,
+  "label": "17 Rue Voltaire 92300 Levallois-Perret"
+ },
+ "35 boulevard haussmann (galeries lafayette le gourmet, 1er étage), 75009 paris": {
+  "lat": 48.873198,
+  "lng": 2.330253,
+  "score": 0.43397846824408465,
+  "label": "35 Boulevard Haussmann 75009 Paris"
+ },
+ "14 rue du moulin des prés, 75013 paris": {
+  "lat": 48.829195,
+  "lng": 2.352715,
+  "score": 0.97988,
+  "label": "14 Rue du Moulin des Prés 75013 Paris"
+ },
+ "55 rue charlot, 75003 paris": {
+  "lat": 48.863394,
+  "lng": 2.363083,
+  "score": 0.9714154545454544,
+  "label": "55 Rue Charlot 75003 Paris"
+ },
+ "23 rue pierre demours, 75017 paris": {
+  "lat": 48.881045,
+  "lng": 2.293961,
+  "score": 0.97879,
+  "label": "23 Rue Pierre Demours 75017 Paris"
+ },
+ "36 rue du faubourg saint-martin, 75010 paris": {
+  "lat": 48.870304,
+  "lng": 2.356471,
+  "score": 0.9808172727272727,
+  "label": "36 Rue du Faubourg Saint-Martin 75010 Paris"
+ },
+ "54 rue d'amsterdam, 75009 paris": {
+  "lat": 48.879354,
+  "lng": 2.327098,
+  "score": 0.9713963636363635,
+  "label": "54 Rue d'Amsterdam 75009 Paris"
+ },
+ "60 boulevard de picpus, 75012 paris": {
+  "lat": 48.8446,
+  "lng": 2.40245,
+  "score": 0.9795781818181818,
+  "label": "60 Boulevard de Picpus 75012 Paris"
+ },
+ "93 rue saint-charles, 75015 paris": {
+  "lat": 48.846212,
+  "lng": 2.285278,
+  "score": 0.9848481818181818,
+  "label": "93 Rue Saint-Charles 75015 Paris"
+ },
+ "20 rue d'assas, 75006 paris": {
+  "lat": 48.848606,
+  "lng": 2.328889,
+  "score": 0.9743981818181818,
+  "label": "20 Rue d'Assas 75006 Paris"
+ },
+ "42 rue louis blanc, 75010 paris": {
+  "lat": 48.881777,
+  "lng": 2.364156,
+  "score": 0.9755481818181817,
+  "label": "42 Rue Louis Blanc 75010 Paris"
+ },
+ "16 boulevard beaumarchais, 75011 paris": {
+  "lat": 48.855136,
+  "lng": 2.368911,
+  "score": 0.9758581818181818,
+  "label": "16 Boulevard Beaumarchais 75011 Paris"
+ },
+ "1 rue léopold robert, 75014 paris": {
+  "lat": 48.841136,
+  "lng": 2.331201,
+  "score": 0.9691363636363635,
+  "label": "1 Rue Léopold Robert 75014 Paris"
+ },
+ "89 rue du chemin vert, 75011 paris": {
+  "lat": 48.860801,
+  "lng": 2.379979,
+  "score": 0.9811072727272726,
+  "label": "89 Rue du Chemin Vert 75011 Paris"
+ },
+ "24 rue saint-denis, 75001 paris": {
+  "lat": 48.859846,
+  "lng": 2.348189,
+  "score": 0.9697872727272727,
+  "label": "24 Rue Saint-Denis 75001 Paris"
+ },
+ "115 boulevard voltaire, 75011 paris": {
+  "lat": 48.857277,
+  "lng": 2.381326,
+  "score": 0.9838999999999999,
+  "label": "115 Boulevard Voltaire 75011 Paris"
  }
 }

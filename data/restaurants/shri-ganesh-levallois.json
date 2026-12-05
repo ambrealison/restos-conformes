@@ -1,0 +1,873 @@
+{
+  "id": "shri-ganesh-levallois",
+  "name": "Shri Ganesh",
+  "type": "classique",
+  "cuisine": [
+    "Indienne"
+  ],
+  "address": "17 rue Voltaire, 92300 Levallois-Perret",
+  "postcode": "92300",
+  "city": "Levallois-Perret",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant indien du nord dans un cadre traditionnel, grande carte (113 plats) avec une section de légumes et de lentilles. Aucun plat n'est indiqué vegan.",
+  "tags": [
+    "réservation",
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.4,
+      "scale": 5,
+      "count": 368,
+      "url": "https://www.google.com/maps/search/Shri+Ganesh+17+rue+Voltaire+Levallois-Perret",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "TheFork",
+      "score": 9.7,
+      "scale": 10,
+      "count": 2479,
+      "url": "https://www.thefork.fr/restaurant/shri-ganesh-r67761",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.shriganesh.fr/",
+    "menu": "https://www.shriganesh.fr/#/menu",
+    "google_maps": "https://www.google.com/maps/search/Shri+Ganesh+17+rue+Voltaire+Levallois-Perret",
+    "thefork": "https://www.thefork.fr/restaurant/shri-ganesh-r67761",
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://www.shriganesh.fr/#/reservation"
+  },
+  "hours": "Lun-sam 12h-14h15 et 19h-22h45, fermé le dimanche (site officiel)",
+  "menu": {
+    "source": "https://www.shriganesh.fr/#/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Bowl (click & collect)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bowl Curry",
+            "description": "Choisissez votre curry. Servi avec du riz basmati",
+            "price": 12,
+            "status": "check",
+            "reason": "À composer : riz, mixte dal ou dal palak ; ghee et tomate à vérifier"
+          },
+          {
+            "name": "Bowl Agneau",
+            "description": "Choisissez votre curry. Servi avec du riz basmati",
+            "price": 13,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Bowl Poulet",
+            "description": "Choisissez votre curry. Servi avec du riz basmati",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Menu",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu Shri Ganesh",
+            "description": "Un repas complet aux saveurs de l'Inde. Choisissez votre entrée et votre plat. Servi avec du riz basmati",
+            "price": 15,
+            "status": "check",
+            "reason": "À composer : aloo pakoda, mixte dal, riz ; ghee et tomate du dal à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Entrées : beignets et salades",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Aloo Pakoda",
+            "description": "Beignets de pommes de terre",
+            "price": 6,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Raïta",
+            "description": "Yaourt avec concombre, tomates, parfumé au cumin",
+            "price": 6,
+            "status": "no",
+            "reason": "Yaourt, tomate"
+          },
+          {
+            "name": "Oignons Bhajiya",
+            "description": "Beignets d'oignons",
+            "price": 6.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Baingan Pakoda",
+            "description": "Beignets d'aubergines",
+            "price": 7,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Dal Soupe",
+            "description": "Potage de lentilles indiennes",
+            "price": 7,
+            "status": "check",
+            "reason": "Tomate ou ghee possibles"
+          },
+          {
+            "name": "Salade Maison",
+            "description": "Salade verte à la façon indienne",
+            "price": 7,
+            "status": "check",
+            "reason": "Assaisonnement souvent au citron"
+          },
+          {
+            "name": "Chicken Pakoda",
+            "description": "Beignets de poulet",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Légumes Samossa",
+            "description": "Chaussons de légumes",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Pâte parfois au ghee ; légumes non précisés"
+          },
+          {
+            "name": "Mixed Pakoda",
+            "description": "Beignets de différents légumes",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Légumes non précisés (aubergine, poivron ?)"
+          },
+          {
+            "name": "Poulet Soupe",
+            "description": "Potage de poulet façon indienne",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Agneau Samossa",
+            "description": "Chaussons de viande",
+            "price": 8,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Crevettes Pakoda",
+            "description": "Beignets de crevettes façon indienne",
+            "price": 8,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Panir Pakoda",
+            "description": "Beignets de fromage maison",
+            "price": 8,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Mixte Entrée Shri Ganesh (2 pers)",
+            "description": "Assortiment de beignets pour 2 personnes",
+            "price": 19,
+            "status": "check",
+            "reason": "Assortiment non précisé (poulet ou fromage possibles)"
+          }
+        ]
+      },
+      {
+        "name": "Entrées : tandoori",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Poulet Tandoori",
+            "description": "Poulet mariné aux épices et grillé au tandoor",
+            "price": 8.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Tikka",
+            "description": "Dés de poulet marinés aux épices parfumées et grillés au tandoor",
+            "price": 9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Seekh Kebab",
+            "description": "Brochettes d'agneau haché aux épices parfumées et grillées au tandoor",
+            "price": 9,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Tikka",
+            "description": "Brochettes d'agneau marinées aux épices parfumées et grillées au tandoor",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Bara Kebab",
+            "description": "Jarret d'agneau cuit dans le tandoor",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Saumon Tikka",
+            "description": "Brochettes de saumon aux épices parfumées",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Mixte Grill Shri Ganesh (1 pers)",
+            "description": "Gambas, brochettes de poulet, agneau et saumon marinées aux épices et grillées au tandoor",
+            "price": 19.5,
+            "status": "no",
+            "reason": "Viandes, poisson"
+          },
+          {
+            "name": "Gambas Tandoori",
+            "description": "Gambas marinées aux épices parfumées",
+            "price": 22,
+            "status": "no",
+            "reason": "Gambas"
+          },
+          {
+            "name": "Mixte Grill Shri Ganesh (2 pers)",
+            "description": "Gambas, brochettes de poulet, agneau et saumon marinées aux épices et grillées au tandoor",
+            "price": 32,
+            "status": "no",
+            "reason": "Viandes, poisson"
+          }
+        ]
+      },
+      {
+        "name": "Pains",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Naan Nature",
+            "description": "Pâte de farine blanche",
+            "price": 3,
+            "status": "check",
+            "reason": "Naan : souvent lait, yaourt ou beurre"
+          },
+          {
+            "name": "Roti",
+            "description": "Pâte de farine complète levée",
+            "price": 3,
+            "status": "check",
+            "reason": "Parfois badigeonné de beurre ou de ghee"
+          },
+          {
+            "name": "Paratha",
+            "description": "Pâte de farine complète au beurre, non levée",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Garlic Naan",
+            "description": "Pain parfumé à l'ail",
+            "price": 4,
+            "status": "check",
+            "reason": "Naan : souvent lait, yaourt ou beurre"
+          },
+          {
+            "name": "Naan Fromage",
+            "description": "Pâte de farine blanche levée et fourrée au fromage",
+            "price": 4,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Keema Naan",
+            "description": "Pain farci à la viande d'agneau",
+            "price": 5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Menthe Stuffed Paratha",
+            "description": "Pâte roulée farcie de pommes de terre, petits pois et menthe",
+            "price": 5,
+            "status": "no",
+            "reason": "Paratha au beurre (voir Paratha)"
+          },
+          {
+            "name": "Naan Fromage Épicé",
+            "description": "Pâte de farine blanche levée, fourrée au fromage et piment",
+            "price": 5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Shri Ganesh Naan",
+            "description": "Pâte de farine blanche levée, fourrée au fromage et à l'ail",
+            "price": 5,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Riz",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Riz Nature",
+            "description": "Riz basmati nature",
+            "price": 4,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz Pulao",
+            "description": "Riz basmati au safran",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Souvent cuit au ghee"
+          },
+          {
+            "name": "Kashmiri Pulao",
+            "description": "Riz basmati avec amandes et raisins",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Amandes"
+          },
+          {
+            "name": "Matar Pulao",
+            "description": "Riz basmati aux petits pois",
+            "price": 5.5,
+            "status": "check",
+            "reason": "Souvent cuit au ghee"
+          }
+        ]
+      },
+      {
+        "name": "Légumes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Mixte Dal",
+            "description": "Mélange de lentilles indiennes, assaisonnées d'ail, de cumin et de coriandre",
+            "price": 10,
+            "status": "check",
+            "reason": "Tarka souvent au ghee ; tomate possible"
+          },
+          {
+            "name": "Dal Palak",
+            "description": "Lentilles avec épinards au cumin",
+            "price": 10.5,
+            "status": "check",
+            "reason": "Tarka souvent au ghee ; tomate possible"
+          },
+          {
+            "name": "Légumes Curry",
+            "description": "Curry de légumes",
+            "price": 10.5,
+            "status": "check",
+            "reason": "Sauce souvent à la tomate ; légumes non précisés"
+          },
+          {
+            "name": "Aloo Gobi",
+            "description": "Choux fleurs et pommes de terre avec tomates et épices parfumées",
+            "price": 11,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Aloo Palak",
+            "description": "Pommes de terre et épinards",
+            "price": 11,
+            "status": "check",
+            "reason": "Crème ou ghee possibles"
+          },
+          {
+            "name": "Aloo Panir",
+            "description": "Pommes de terre cuites dans une sauce au fromage blanc maison",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Baingan Bharta",
+            "description": "Caviar d'aubergine façon Punjab",
+            "price": 12,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Mattar Panir",
+            "description": "Petits pois, fromage blanc, sauce de tomate, oignons et épices parfumées",
+            "price": 12,
+            "status": "no",
+            "reason": "Fromage, tomate"
+          },
+          {
+            "name": "Palak Panir",
+            "description": "Épinards avec fromage maison",
+            "price": 12,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Mixte Légumes Korma",
+            "description": "Plusieurs légumes, fromage avec noix de cajou et épices parfumés",
+            "price": 13,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Butter Panir Masala",
+            "description": "Fromage maison préparé avec sauce tomate et noix de cajou",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Fromage, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Poissons",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poisson Curry",
+            "description": "Curry de poisson",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poisson Madras",
+            "description": "Curry de poisson, relevé",
+            "price": 13,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poisson Bengali",
+            "description": "Poisson en sauce avec menthe, tomates et noix de coco",
+            "price": 14,
+            "status": "no",
+            "reason": "Poisson, tomate"
+          },
+          {
+            "name": "Poisson Jalfrezi",
+            "description": "Poisson sauté aux oignons, poivrons parfumés au cumin et épices",
+            "price": 14,
+            "status": "no",
+            "reason": "Poisson, poivron"
+          },
+          {
+            "name": "Poisson Masala",
+            "description": "Poisson cuit dans une sauce aux épices, tomates, oignons et citron vert",
+            "price": 14,
+            "status": "no",
+            "reason": "Poisson, tomate, citron vert"
+          },
+          {
+            "name": "Saumon Royal",
+            "description": "Poisson mijoté dans une sauce au lait de coco",
+            "price": 17,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Saumon Royal Tikka Masala",
+            "description": "Brochette de saumon grillée avec épices, tomates et citron vert",
+            "price": 17,
+            "status": "no",
+            "reason": "Poisson, tomate, citron vert"
+          }
+        ]
+      },
+      {
+        "name": "Poulet",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poulet Curry",
+            "description": "Poulet au curry",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Madras",
+            "description": "Curry de poulet, relevé",
+            "price": 13,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Masala",
+            "description": "Poulet en sauce, tomates, épices parfumées, poivrons et gingembre frais",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Rajasthani",
+            "description": "Curry de poulet, sauce menthe, noix de coco, tomate et épices",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Palak",
+            "description": "Poulet désossé aux épinards et épices parfumées",
+            "price": 14,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Vindaloo",
+            "description": "Poulet aux épices, relevé, spécialité vindaloo",
+            "price": 14,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Jalfrezi",
+            "description": "Poulet sauté aux oignons, poivrons parfumés au cumin et épices",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Mughlai",
+            "description": "Poulet en sauce, amandes, raisins secs, noix de cajou, oeuf et épices",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poulet, œuf, amandes"
+          },
+          {
+            "name": "Butter Chicken",
+            "description": "Poulet grillé et désossé, beurre, tomates, noix de cajou et crème fraîche",
+            "price": 15,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Korma",
+            "description": "Poulet en sauce noix de cajou, crème fraîche",
+            "price": 15,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Royal Tikka Masala",
+            "description": "Brochette de poulet avec sauce aux épices parfumées",
+            "price": 15,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Maison",
+            "description": "Poulet, spécialité du chef",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Chicken Chili",
+            "description": "Poulet avec poivrons et tomates, moyennement relevé",
+            "price": 16,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Agneau",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Agneau Curry",
+            "description": "Curry d'agneau.",
+            "price": 13,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Madras",
+            "description": "Curry d'agneau, relevé",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Masala",
+            "description": "Morceaux de viande, tomates, épices parfumées, poivrons et gingembre frais",
+            "price": 14,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Rajasthani",
+            "description": "Curry d'agneau, sauce menthe, noix de coco, tomates et épices",
+            "price": 14,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Baigan",
+            "description": "Curry d'agneau avec des aubergines",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Dal",
+            "description": "Agneau avec lentilles indiennes",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Palak",
+            "description": "Agneau avec épinards",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Vindaloo",
+            "description": "Curry d'agneau avec pommes de terre, relevé",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Jalfrezi",
+            "description": "Agneau sauté aux oignons, poivrons et tomates",
+            "price": 15,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Mughlai",
+            "description": "Agneau, amandes, raisins secs, noix de cajou, oeuf et épices parfumées",
+            "price": 15,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Korma",
+            "description": "Agneau en sauce aux noix de cajou et crème fraîche",
+            "price": 16,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Maison",
+            "description": "Curry d'agneau, spécialité du chef",
+            "price": 16,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Agneau Royal Tikka Masala",
+            "description": "Brochette d'agneau avec sauce aux épices parfumées",
+            "price": 16,
+            "status": "no",
+            "reason": "Agneau"
+          }
+        ]
+      },
+      {
+        "name": "Crevettes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Crevettes Curry",
+            "description": "Curry de crevettes aux herbes et épices",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes Madras",
+            "description": "Curry de crevettes, relevé",
+            "price": 14,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes Masala",
+            "description": "Crevettes en sauce aux épices, tomates, poivrons et gingembre frais",
+            "price": 15,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes Palak",
+            "description": "Crevettes sautées aux épinards",
+            "price": 15,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes Jalfrezi",
+            "description": "Crevettes sautées aux oignons, poivrons et tomates",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes Rajasthani",
+            "description": "Crevettes en sauce, tomates, épices, noix de coco et menthe",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Crevettes Korma",
+            "description": "Crevettes en sauce, noix de cajou et crème fraîche",
+            "price": 17,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Gambas Curry",
+            "description": "Curry de gambas",
+            "price": 22,
+            "status": "no",
+            "reason": "Gambas"
+          },
+          {
+            "name": "Gambas Masala",
+            "description": "Gambas sautées dans une sauce avec gingembre frais",
+            "price": 23,
+            "status": "no",
+            "reason": "Gambas"
+          },
+          {
+            "name": "Gambas Korma",
+            "description": "Gambas grillées et décortiquées en sauce, noix de cajou et crème fraîche",
+            "price": 24,
+            "status": "no",
+            "reason": "Gambas"
+          },
+          {
+            "name": "Gambas Maison",
+            "description": "Spécialité du chef",
+            "price": 25,
+            "status": "no",
+            "reason": "Gambas"
+          }
+        ]
+      },
+      {
+        "name": "Biryani",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Légumes Biryani",
+            "description": "Légumes aux épices parfumées, cuits avec riz",
+            "price": 15,
+            "status": "check",
+            "reason": "Ghee ou yaourt possibles ; légumes non précisés"
+          },
+          {
+            "name": "Poulet Biryani",
+            "description": "Poulet aux épices parfumées, cuit avec riz",
+            "price": 16,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Agneau Biryani",
+            "description": "Plat traditionnel d'agneau, cuit avec riz.",
+            "price": 17,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Crevettes Biryani",
+            "description": "Crevettes aux épices parfumées, cuites avec riz",
+            "price": 18,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Shri Ganesh Biryani",
+            "description": "Mixte biryani",
+            "price": 20,
+            "status": "no",
+            "reason": "Viandes"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Gâteau Maison",
+            "description": "Gâteau de semoule, noix de coco et raisins secs",
+            "price": 6,
+            "status": "no",
+            "reason": "Ghee et lait (recette classique)"
+          },
+          {
+            "name": "Gulab Jamun",
+            "description": "Baba à la rose",
+            "price": 6,
+            "status": "no",
+            "reason": "Lait (gulab jamun)"
+          },
+          {
+            "name": "Glace Maison",
+            "description": "Glace vanille avec coulis de mangue",
+            "price": 7,
+            "status": "no",
+            "reason": "Glace (lait)"
+          },
+          {
+            "name": "Kulfi",
+            "description": "Glace indienne à la pistache",
+            "price": 7,
+            "status": "no",
+            "reason": "Lait, pistache"
+          },
+          {
+            "name": "Salade de Fruits",
+            "description": "Salade de fruits frais",
+            "price": 7,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat marqué vegan. Possibles, à vérifier : mixte dal, dal palak, aloo palak, légumes curry et biryani de légumes, avec riz nature ; en entrée aloo pakoda et oignons bhajiya. Demander sans ghee, crème ni tomate.",
+  "researched": "2026-12-04"
+}

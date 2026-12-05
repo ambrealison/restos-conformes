@@ -8,7 +8,7 @@
   "city": "Paris",
   "lat": null,
   "lng": null,
-  "summary": "Restaurant 100 % végétal : tapas de saison, tex-mex aux tortillas de maïs et burgers grillés au barbecue. Tout le tex-mex est exclu (maïs) ; les burgers sont adaptables.",
+  "summary": "Restaurant 100 % végétal : tapas de saison, tex-mex aux tortillas de maïs et burgers grillés au barbecue. Tout le tex-mex est exclu (maïs) ; les burgers ont une sauce BBQ texane (tomate).",
   "tags": ["réservation", "à emporter", "adapté aux groupes", "sans gluten possible"],
   "price_level": "€€",
   "ratings": [
@@ -35,8 +35,8 @@
         "name": "Tapas de saison (soir et samedi midi ; 2 ou 3 pour un plat)",
         "course": "entrée",
         "items": [
-          { "name": "Pommes de terre grenaille bio crousti-fondantes", "description": "« béarnaise » végétale maison", "price": 7, "status": "adapt", "reason": "Béarnaise végétale à part (base non précisée)" },
-          { "name": "Brochette de brocoli mariné 12 h, grillée au BBQ", "description": "sauce satay maison", "price": 7.5, "status": "adapt", "reason": "Sans sauce satay (arachide) ; marinade à vérifier" },
+          { "name": "Pommes de terre grenaille bio crousti-fondantes", "description": "« béarnaise » végétale maison", "price": 7, "status": "adapt", "reason": "Sans la béarnaise végétale (base non précisée)" },
+          { "name": "Brochette de brocoli mariné 12 h, grillée au BBQ", "description": "sauce satay maison", "price": 7.5, "status": "check", "reason": "Sans la sauce satay (arachide) ; marinade à vérifier (soja ?)" },
           { "name": "Houmous du moment", "description": "huile d'olive bio, pickles maison, grenade, tortillas de maïs", "price": 8, "status": "no", "reason": "Houmous (citron), tortillas de maïs" },
           { "name": "Soupe à l'oignon bio", "description": "oignons frits, pickles d'oignons maison, croûtons", "price": 8, "status": "check", "reason": "Bouillon : sauce soja ou miso fréquents" },
           { "name": "Carotte bio et sa purée fumée", "description": "graines torréfiées au sirop d'érable, pesto d'herbes", "price": 9, "status": "check", "reason": "Pesto d'herbes : fruits à coque ou citron ?" },
@@ -57,8 +57,8 @@
         "name": "Burgers (soir ; avec pommes de terre, brochette de brocoli ou soupe)",
         "course": "plat",
         "items": [
-          { "name": "Burger Portobello", "description": "gros champignon mariné 24 h grillé au BBQ, bun artisanal bio, laitue, coleslaw de pak choi, « cheddar » Violife fondu, oignons frits, pickles, sauces « béarnaise » et BBQ texane maison", "price": 18, "status": "adapt", "reason": "Sans sauce BBQ (tomate ?) ni coleslaw ; marinade à vérifier" },
-          { "name": "Better Burger", "description": "« steak » végétal Beyond grillé au BBQ, mêmes garnitures", "price": 20, "status": "adapt", "reason": "Sans sauce BBQ ni coleslaw ; steak Beyond : liste à vérifier" }
+          { "name": "Burger Portobello", "description": "gros champignon mariné 24 h grillé au BBQ, bun artisanal bio, laitue, coleslaw de pak choi, « cheddar » Violife fondu, oignons frits, pickles, sauces « béarnaise » et BBQ texane maison", "price": 18, "status": "no", "reason": "Sauce BBQ texane (tomate) et coleslaw ; marinade à vérifier" },
+          { "name": "Better Burger", "description": "« steak » végétal Beyond grillé au BBQ, mêmes garnitures", "price": 20, "status": "no", "reason": "Sauce BBQ texane (tomate) et coleslaw" }
         ]
       },
       {
@@ -82,8 +82,8 @@
         "course": "plat",
         "items": [
           { "name": "L'assiette de saison", "description": "purée fumée de carottes et patates, pleurotes marinées à la sauce BBQ texane maison et grillées, oignons frits, grenade, pickles, coriandre (sans accompagnement)", "price": 17, "status": "check", "reason": "Pleurotes marinées à la sauce BBQ (tomate fréquente)" },
-          { "name": "Burger Portobello (déjeuner)", "description": "champignon mariné 12 h, « cheddar » Violife, légumes et salades de saison, pickles, sauces béarnaise et BBQ texane, oignons frits, bun bio ; avec accompagnement", "price": 17, "status": "adapt", "reason": "Sans sauce BBQ (tomate ?) ; marinade à vérifier" },
-          { "name": "Better Burger (déjeuner)", "description": "« steak » végétal Beyond grillé au BBQ ; avec accompagnement", "price": 18, "status": "adapt", "reason": "Sans sauce BBQ ; steak Beyond : liste à vérifier" },
+          { "name": "Burger Portobello (déjeuner)", "description": "champignon mariné 12 h, « cheddar » Violife, légumes et salades de saison, pickles, sauces béarnaise et BBQ texane, oignons frits, bun bio ; avec accompagnement", "price": 17, "status": "no", "reason": "Sauce BBQ texane (tomate) ; marinade à vérifier" },
+          { "name": "Better Burger (déjeuner)", "description": "« steak » végétal Beyond grillé au BBQ ; avec accompagnement", "price": 18, "status": "no", "reason": "Sauce BBQ texane (tomate)" },
           { "name": "Quesadillas & guac (déjeuner)", "description": "tortillas de maïs, cheddar Violife, guacamole, légumes et légumineuses, coriandre", "price": 17, "status": "no", "reason": "Tortillas de maïs, guacamole" },
           { "name": "No chicken tacos (déjeuner)", "description": "nuggets HappyVore, béarnaise, légumes et légumineuses, pickles, tortillas de maïs, persil", "price": 18, "status": "no", "reason": "Tortillas de maïs" }
         ]
@@ -92,8 +92,8 @@
         "name": "Déjeuner : accompagnements",
         "course": "accompagnement",
         "items": [
-          { "name": "Petites patates grenaille bio crousti-fondantes", "description": "sauce « béarnaise » végétale maison", "price": 7.5, "status": "adapt", "reason": "Béarnaise végétale à part (base non précisée)" },
-          { "name": "Mini-brochette de brocoli mariné, grillée au BBQ", "description": "sauce satay maison", "price": 7.5, "status": "adapt", "reason": "Sans sauce satay (arachide) ; marinade à vérifier" },
+          { "name": "Petites patates grenaille bio crousti-fondantes", "description": "sauce « béarnaise » végétale maison", "price": 7.5, "status": "adapt", "reason": "Sans la béarnaise végétale (base non précisée)" },
+          { "name": "Mini-brochette de brocoli mariné, grillée au BBQ", "description": "sauce satay maison", "price": 7.5, "status": "check", "reason": "Sans la sauce satay (arachide) ; marinade à vérifier (soja ?)" },
           { "name": "Soupe à l'oignon bio", "description": "croûtons, oignons frits, pickles d'oignons", "price": 7.5, "status": "check", "reason": "Bouillon : sauce soja ou miso fréquents" },
           { "name": "Houmous du moment", "description": "pickles maison, tortillas de maïs grillées", "price": 7.5, "status": "no", "reason": "Houmous (citron), tortillas de maïs" }
         ]
@@ -102,12 +102,12 @@
         "name": "Déjeuner : formules",
         "course": "formule",
         "items": [
-          { "name": "Formule 20 €", "description": "plat + accompagnement + boisson froide maison ou café/thé", "price": 20, "status": "adapt", "reason": "Burger sans sauce BBQ + pommes de terre sans béarnaise" },
+          { "name": "Formule 20 €", "description": "plat + accompagnement + boisson froide maison ou café/thé", "price": 20, "status": "check", "reason": "À composer : assiette de saison, patates sans béarnaise ; sauce BBQ à vérifier" },
           { "name": "Formule 25 €", "description": "plat + accompagnement + dessert + boisson froide maison ou café/thé", "price": 25, "status": "no", "reason": "Aucun dessert conforme" }
         ]
       }
     ]
   },
-  "verdict": "2 plats principaux adaptables : Burger Portobello (17-18 €) et Better Burger (18-20 €), sans sauce BBQ ni coleslaw ; demander la marinade, la béarnaise et le bun. Tout le tex-mex est au maïs, aucun dessert conforme.",
+  "verdict": "Aucun plat principal conforme ni adaptable : burgers à la sauce BBQ texane (tomate), tex-mex au maïs. Le midi, l'assiette de saison (pleurotes marinées à la sauce BBQ) est à vérifier, en formule avec les patates grenaille sans béarnaise. Brochette de brocoli sans satay à vérifier (marinade). Aucun dessert conforme.",
   "researched": "2026-12-04"
 }

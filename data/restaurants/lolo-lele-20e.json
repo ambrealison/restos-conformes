@@ -1,0 +1,40 @@
+{
+  "id": "lolo-lele-20e",
+  "name": "Lolo Lélé",
+  "type": "vegetarien",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "8 rue Victor Letalle, 75020 Paris",
+  "postcode": "75020",
+  "city": "Paris",
+  "lat": 48.8669957,
+  "lng": 2.3852861,
+  "summary": "Cantine de quartier à Ménilmontant : à chaque ouverture, un menu unique plat végétarien et dessert, cuisiné le matin avec des produits frais et de saison (d'après les avis Google).",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 5.0,
+      "scale": 5,
+      "count": 8,
+      "url": "https://www.google.com/maps/search/Lolo+L%C3%A9l%C3%A9+8+Rue+Victor+Letalle+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Lolo+L%C3%A9l%C3%A9+8+Rue+Victor+Letalle+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://instagram.com/lololele.paris",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": null,
+  "verdict": "Pas de carte fixe : un seul plat végétarien du jour, annoncé sur Instagram. Vérifier chaque jour s'il est végétalien et sans exclus avant de venir.",
+  "researched": "2026-12-04"
+}

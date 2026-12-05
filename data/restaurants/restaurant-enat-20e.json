@@ -38,7 +38,7 @@
         "items": [
           { "name": "SALADE D'AVOCAT", "description": "avocat, tomate, piment vert, thon, sauce maison", "price": 7, "status": "no", "reason": "Avocat, tomate, thon" },
           { "name": "AZIFA", "description": "condiment de lentilles vertes, citron vert, piment vert, ail, huile d'olive, mayonnaise", "price": 6.5, "status": "no", "reason": "Citron vert, mayonnaise" },
-          { "name": "SALADE DE CONCOMBRE", "description": "feuille de salade verte, concombre, tomates, sauce maison", "price": 5, "status": "adapt", "reason": "Sans tomates ; sauce maison à vérifier (citron, moutarde ?)" }
+          { "name": "SALADE DE CONCOMBRE", "description": "feuille de salade verte, concombre, tomates, sauce maison", "price": 5, "status": "no", "reason": "Tomates ; sauce maison (citron, moutarde ?)" }
         ]
       },
       {
@@ -71,7 +71,7 @@
           { "name": "YEATER KIK (POIS CASSES)", "description": "préparation de pois cassés", "price": 14, "status": "ok", "reason": null },
           { "name": "GOMEN (EPINARDS AUX EPICES)", "description": "préparation d'épinards aux épices", "price": 14, "status": "ok", "reason": null },
           { "name": "FOSSELIA KAROT (HARICOTS ET CAROTTES)", "description": "préparation de haricots et carottes", "price": 13, "status": "check", "reason": "Fasolia parfois cuisinée à la tomate, à demander" },
-          { "name": "CHOURO WOT (POIS MOULINES)", "description": "pois chiches moulinés, assaisonnés, épices, avec salade et tomates", "price": 16, "status": "adapt", "reason": "Sans salade ni tomates ; demander si tomate dans la sauce" }
+          { "name": "CHOURO WOT (POIS MOULINES)", "description": "pois chiches moulinés, assaisonnés, épices, avec salade et tomates", "price": 16, "status": "no", "reason": "Salade et tomates ; shiro souvent cuisiné à la tomate" }
         ]
       },
       {
@@ -85,6 +85,6 @@
       }
     ]
   },
-  "verdict": "3 plats principaux conformes ou adaptables : Yeater Kik (pois cassés), Gomen (épinards) et Chouro Wot sans salade ni tomates. L'assortiment vegan (17 €), le Meser Wot et le Fosselia Karot sont à vérifier (tomate dans les ragoûts, citron dans la salade). Injera au sarrasin et au blé.",
+  "verdict": "2 plats principaux conformes : Yeater Kik (pois cassés) et Gomen (épinards). Le Chouro Wot est servi avec salade et tomates. L'assortiment vegan (17 €), le Meser Wot et le Fosselia Karot sont à vérifier (tomate dans les ragoûts, citron dans la salade). Injera au sarrasin et au blé.",
   "researched": "2026-12-04"
 }

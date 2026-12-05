@@ -1,0 +1,486 @@
+{
+  "id": "mae-poke-12e",
+  "name": "Maé Poké",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "60 boulevard de Picpus, 75012 Paris",
+  "postcode": "75012",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké et bubble tea près de Picpus : uniquement des pokés à composer (base, 5 ingrédients, protéine, sauces maison, toppings).",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi",
+    "bon rapport qualité-prix"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 218,
+      "url": "https://www.google.com/maps/search/MA%C3%89+POK%C3%89+60+Bd+de+Picpus+75012+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.8,
+      "scale": 5,
+      "count": 140,
+      "url": "https://www.ubereats.com/fr/store/mae-poke/EijqhroPRqWqC8B8tdnxbw",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://www.maepoke.fr/",
+    "menu": "https://www.maepoke.fr/la-carte",
+    "google_maps": "https://www.google.com/maps/search/MA%C3%89+POK%C3%89+60+Bd+de+Picpus+75012+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h30-20h30, sam 12h-20h, fermé le dimanche",
+  "menu": {
+    "source": "https://www.maepoke.fr/la-carte",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poké à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké seul (petit / grand)",
+            "description": "Base, 5 ingrédients, protéine, sauces maison et toppings au choix ; 12,90 € petit, 14,90 € grand",
+            "price": 12.9,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, mangue, radis, chou blanc, carottes, olive, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Poké + canette + dessert (petit / grand)",
+            "description": "15,90 € petit, 17,90 € grand",
+            "price": 15.9,
+            "status": "ok",
+            "reason": "À composer : poké comme ci-dessus, dessert lychee"
+          },
+          {
+            "name": "Poké + bubble tea (petit / grand)",
+            "description": "16,90 € petit, 18,90 € grand",
+            "price": 16.9,
+            "status": "ok",
+            "reason": "À composer : poké comme ci-dessus"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir complet",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade (batavia et roquette)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients (5 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Feta",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Concombre mariné",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Radis mariné",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Tomate cerise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Tomate séchée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes râpées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignon sauté",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Cuisson non précisée (sauce soja ?)"
+          },
+          {
+            "name": "Champignon",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cream cheese",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Aubergine sautée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Poulet du chef",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tofu grillé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Saumon (cuit, cru ou mariné)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Tempura de crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          }
+        ]
+      },
+      {
+        "name": "Sauces maison",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sauce maison",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miso (soja) et citron"
+          },
+          {
+            "name": "Spicy mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Moutarde et miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, miel"
+          },
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Huile de sésame et soja",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Vinaigre balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sriracha",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Aigre-douce",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce aigre-douce souvent à la tomate ou à l'ananas"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cacahuètes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Tiramisu maison",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mascarpone, œufs"
+          },
+          {
+            "name": "Perles de tapioca",
+            "description": "Lait de coco, mangue",
+            "price": null,
+            "status": "check",
+            "reason": "Recette non détaillée (lait concentré possible)"
+          },
+          {
+            "name": "Mousse au chocolat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œufs (recette classique)"
+          },
+          {
+            "name": "Fromage blanc",
+            "description": "Coulis de framboise ou fruits exotiques",
+            "price": null,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Nougats chinois",
+            "description": "Cacahuètes et sésame",
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Lychee",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké possible : à composer avec riz vinaigré (ou riz noir, salade, lentilles), mangue, radis, chou blanc, carottes, olive ou champignon, huile d'olive ou vinaigre balsamique, sésame, oignons frits, sans protéine. Dessert : lychee.",
+  "researched": "2026-12-05"
+}

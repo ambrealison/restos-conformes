@@ -1,0 +1,1353 @@
+{
+ "42-degres-9e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75009"
+ },
+ "abricot-10e": {
+  "ok": 0,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 4,
+  "arr": "75010"
+ },
+ "abyssinia-20e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75020"
+ },
+ "acai-and-you-brunch-et-coffee-11e": {
+  "ok": 0,
+  "adapt": 7,
+  "qualifies": true,
+  "todo": 7,
+  "arr": "75011"
+ },
+ "adam-et-eve-cafe-1er": {
+  "ok": 0,
+  "adapt": 6,
+  "qualifies": true,
+  "todo": 8,
+  "arr": "75001"
+ },
+ "addis-abeba-9e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75009"
+ },
+ "addis-ethiopia-9e": {
+  "ok": 0,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75009"
+ },
+ "adulis-18e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75018"
+ },
+ "ah-juliette-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75011"
+ },
+ "aike-11e": {
+  "ok": 1,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75011"
+ },
+ "alkaram-15e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "75015"
+ },
+ "ama-vida-casa-elysee-8e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75008"
+ },
+ "ama-vida-casa-monceau-8e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75008"
+ },
+ "apna-punjab-13e": {
+  "ok": 0,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 6,
+  "arr": "75013"
+ },
+ "arpege-7e": {
+  "ok": 0,
+  "adapt": 9,
+  "qualifies": true,
+  "todo": 11,
+  "arr": "75007"
+ },
+ "arya-bhavan-10e": {
+  "ok": 0,
+  "adapt": 7,
+  "qualifies": true,
+  "todo": 14,
+  "arr": "75010"
+ },
+ "ashiana-neuilly-sur-seine-neuilly": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "92200"
+ },
+ "assanabel-6e": {
+  "ok": 0,
+  "adapt": 6,
+  "qualifies": true,
+  "todo": 8,
+  "arr": "75006"
+ },
+ "au-bien-manger-finesse-et-gourmandise-levallois": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 5,
+  "arr": "92300"
+ },
+ "authentic-kaliente-kalentica-10e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75010"
+ },
+ "b-better-4e": {
+  "ok": 0,
+  "adapt": 5,
+  "qualifies": true,
+  "todo": 9,
+  "arr": "75004"
+ },
+ "baba-9e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75009"
+ },
+ "bep-viet-13e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "75013"
+ },
+ "big-love-3e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75003"
+ },
+ "binie-9e": {
+  "ok": 0,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 3,
+  "arr": "75009"
+ },
+ "bloom-sushi-marais-4e": {
+  "ok": 0,
+  "adapt": 8,
+  "qualifies": true,
+  "todo": 16,
+  "arr": "75004"
+ },
+ "bob-s-bagels-bob-s-juice-bar-10e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75010"
+ },
+ "bodhi-vegan-10e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "75010"
+ },
+ "bonnard-3e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75003"
+ },
+ "bowly-wood-8e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75008"
+ },
+ "buja-vegetarien-13e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75013"
+ },
+ "cafe-l-ilebrairie-et-co-6e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75006"
+ },
+ "cafe-studio-10e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75010"
+ },
+ "cantine-de-lotus-2e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 5,
+  "arr": "75002"
+ },
+ "cantine-des-pyrenees-20e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75020"
+ },
+ "castro-3e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 1,
+  "arr": "75003"
+ },
+ "chez-eating-3e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75003"
+ },
+ "chez-funda-le-village-12e": {
+  "ok": 0,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75012"
+ },
+ "chez-funda-voltaire-11e": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 4,
+  "arr": "75011"
+ },
+ "chez-le-libanais-6e": {
+  "ok": 0,
+  "adapt": 7,
+  "qualifies": true,
+  "todo": 8,
+  "arr": "75006"
+ },
+ "chez-magda-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 3,
+  "arr": "75011"
+ },
+ "cloud-cakes-2e": {
+  "ok": 0,
+  "adapt": 7,
+  "qualifies": true,
+  "todo": 7,
+  "arr": "75002"
+ },
+ "coco-cantine-20e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75020"
+ },
+ "comptoir-binder-14e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75014"
+ },
+ "comptoir-veggie-12e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75012"
+ },
+ "conscience-vietnam-in-paris-2e": {
+  "ok": 0,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75002"
+ },
+ "crazy-for-momo-17e": {
+  "ok": 0,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75017"
+ },
+ "cuisine-dada-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75011"
+ },
+ "curb-street-food-18e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75018"
+ },
+ "daimant-saint-honore-1er": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "75001"
+ },
+ "daronne-9e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75009"
+ },
+ "didi-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75011"
+ },
+ "didon-6e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 4,
+  "arr": "75006"
+ },
+ "east-mamma-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75011"
+ },
+ "faubourg-daimant-10e": {
+  "ok": 2,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 3,
+  "arr": "75010"
+ },
+ "fellows-10e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75010"
+ },
+ "fellows-saint-germain-6e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75006"
+ },
+ "fief-fait-ici-en-france-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75011"
+ },
+ "fossette-10e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75010"
+ },
+ "furahaa-2e": {
+  "ok": 0,
+  "adapt": 24,
+  "qualifies": true,
+  "todo": 25,
+  "arr": "75002"
+ },
+ "ginsburger-vegetarian-superstar-4e": {
+  "ok": 0,
+  "adapt": 9,
+  "qualifies": true,
+  "todo": 9,
+  "arr": "75004"
+ },
+ "godjo-5e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 5,
+  "arr": "75005"
+ },
+ "gourou-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 3,
+  "arr": "75011"
+ },
+ "graines-du-jour-5e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75005"
+ },
+ "green-farmer-s-nation-11e": {
+  "ok": 1,
+  "adapt": 15,
+  "qualifies": true,
+  "todo": 18,
+  "arr": "75011"
+ },
+ "green-farmer-s-paris-11-11e": {
+  "ok": 1,
+  "adapt": 16,
+  "qualifies": true,
+  "todo": 19,
+  "arr": "75011"
+ },
+ "green-farmer-s-paris-9e": {
+  "ok": 1,
+  "adapt": 15,
+  "qualifies": true,
+  "todo": 18,
+  "arr": "75009"
+ },
+ "ground-to-grow-3e": {
+  "ok": 1,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 4,
+  "arr": "75003"
+ },
+ "guinga-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75011"
+ },
+ "habesha-15e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75015"
+ },
+ "haweli-house-10e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75010"
+ },
+ "hebe-5e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 4,
+  "arr": "75005"
+ },
+ "homemade-fast-food-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75011"
+ },
+ "imagine-cafe-18e": {
+  "ok": 1,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 3,
+  "arr": "75018"
+ },
+ "jah-jah-by-le-tricycle-10e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75010"
+ },
+ "jo-and-nana-cakes-12e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75012"
+ },
+ "joon-3e": {
+  "ok": 1,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 4,
+  "arr": "75003"
+ },
+ "judy-6e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 1,
+  "arr": "75006"
+ },
+ "junction-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75011"
+ },
+ "kaathal-8e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75008"
+ },
+ "kapunka-vegan-2e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75002"
+ },
+ "karamna-16e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75116"
+ },
+ "keili-11e": {
+  "ok": 0,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 3,
+  "arr": "75011"
+ },
+ "kitchen-3e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 1,
+  "arr": "75003"
+ },
+ "kocha-1er": {
+  "ok": 0,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 4,
+  "arr": "75001"
+ },
+ "krishna-bhavan-10e": {
+  "ok": 0,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 5,
+  "arr": "75010"
+ },
+ "l-embuscade-9e": {
+  "ok": 0,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 4,
+  "arr": "75009"
+ },
+ "la-bonne-heure-13e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75013"
+ },
+ "la-cantine-de-sam-18e": {
+  "ok": 0,
+  "adapt": 11,
+  "qualifies": true,
+  "todo": 11,
+  "arr": "75018"
+ },
+ "la-cantine-de-sam-5e": {
+  "ok": 0,
+  "adapt": 11,
+  "qualifies": true,
+  "todo": 11,
+  "arr": "75005"
+ },
+ "la-cantine-de-sam-9e": {
+  "ok": 0,
+  "adapt": 11,
+  "qualifies": true,
+  "todo": 11,
+  "arr": "75009"
+ },
+ "la-cantine-incognito-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75011"
+ },
+ "la-cop1ne-14e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75014"
+ },
+ "la-table-verte-17e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75017"
+ },
+ "land-et-monkeys-beaubourg-3e": {
+  "ok": 2,
+  "adapt": 0,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75003"
+ },
+ "land-et-monkeys-beaumarchais-11e": {
+  "ok": 2,
+  "adapt": 0,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75011"
+ },
+ "land-et-monkeys-les-halles-1er": {
+  "ok": 2,
+  "adapt": 0,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75001"
+ },
+ "land-et-monkeys-montmartre-18e": {
+  "ok": 2,
+  "adapt": 0,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75018"
+ },
+ "land-et-monkeys-pere-lachaise-20e": {
+  "ok": 2,
+  "adapt": 0,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75020"
+ },
+ "land-et-monkeys-pernety-14e": {
+  "ok": 2,
+  "adapt": 0,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75014"
+ },
+ "land-et-monkeys-roquette-11e": {
+  "ok": 2,
+  "adapt": 0,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75011"
+ },
+ "land-et-monkeys-turenne-4e": {
+  "ok": 2,
+  "adapt": 0,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75004"
+ },
+ "le-baranoux-19e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75019"
+ },
+ "le-bichat-10e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 4,
+  "arr": "75010"
+ },
+ "le-chat-rivari-cafe-13e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75013"
+ },
+ "le-cuistot-tibetain-15e": {
+  "ok": 0,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 3,
+  "arr": "75015"
+ },
+ "le-daily-syrien-veggie-10e": {
+  "ok": 0,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75010"
+ },
+ "le-gouter-parisien-2e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75002"
+ },
+ "le-grenier-de-notre-dame-5e": {
+  "ok": 0,
+  "adapt": 5,
+  "qualifies": true,
+  "todo": 6,
+  "arr": "75005"
+ },
+ "le-mezze-du-chef-cig-kofte-20e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75020"
+ },
+ "le-petit-prince-de-l-inde-levallois": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "92300"
+ },
+ "le-petit-veg-10e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 4,
+  "arr": "75010"
+ },
+ "le-potager-de-charlotte-17e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "75017"
+ },
+ "le-potager-de-charlotte-9e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "75009"
+ },
+ "le-potager-du-marais-4e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "75004"
+ },
+ "les-amants-verts-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75011"
+ },
+ "les-saveurs-d-abyssinie-5e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "75005"
+ },
+ "les-tontons-veg-10e": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 6,
+  "arr": "75010"
+ },
+ "levantine-10e": {
+  "ok": 0,
+  "adapt": 6,
+  "qualifies": true,
+  "todo": 9,
+  "arr": "75010"
+ },
+ "lolo-lele-20e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75020"
+ },
+ "loomi-levallois": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "92300"
+ },
+ "love-juice-bar-7e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75007"
+ },
+ "lucy-restaurant-ethiopien-8e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75008"
+ },
+ "magic-potions-18e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75018"
+ },
+ "maisie-cafe-1er": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75001"
+ },
+ "maison-binder-14e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75014"
+ },
+ "maison-fleuret-the-coffee-shop-7e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75007"
+ },
+ "maison-sukoon-14e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75014"
+ },
+ "mame-kitchen-neuilly-neuilly": {
+  "ok": 0,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 5,
+  "arr": "92200"
+ },
+ "mannie-1er": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75001"
+ },
+ "maora-restaurant-vegan-batignolles-17e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 3,
+  "arr": "75017"
+ },
+ "maoz-saint-andre-des-arts-6e": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 5,
+  "arr": "75006"
+ },
+ "maoz-vegetarian-xavier-privas-5e": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 5,
+  "arr": "75005"
+ },
+ "maslow-1er-pont-neuf-1er": {
+  "ok": 0,
+  "adapt": 5,
+  "qualifies": true,
+  "todo": 7,
+  "arr": "75001"
+ },
+ "maslow-temple-3e": {
+  "ok": 1,
+  "adapt": 6,
+  "qualifies": true,
+  "todo": 8,
+  "arr": "75003"
+ },
+ "massawa-10e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 1,
+  "arr": "75010"
+ },
+ "mesa-de-hoy-9e": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 7,
+  "arr": "75009"
+ },
+ "mister-garden-levallois": {
+  "ok": 0,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "92300"
+ },
+ "momola-9e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "75009"
+ },
+ "mori-cafe-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "75011"
+ },
+ "nagerkovil-arya-bhavan-louvre-1er": {
+  "ok": 1,
+  "adapt": 11,
+  "qualifies": true,
+  "todo": 12,
+  "arr": "75001"
+ },
+ "nagerkovil-arya-bhavan-notre-dame-5e": {
+  "ok": 1,
+  "adapt": 11,
+  "qualifies": true,
+  "todo": 12,
+  "arr": "75005"
+ },
+ "naya-studio-4e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75004"
+ },
+ "ola-s-cafe-18e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75018"
+ },
+ "on-partage-cantine-cafeinee-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75011"
+ },
+ "papa-mia-levallois": {
+  "ok": 0,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 3,
+  "arr": "92300"
+ },
+ "pas-chiche-17e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75017"
+ },
+ "pistil-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75011"
+ },
+ "pita-18e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 1,
+  "arr": "75018"
+ },
+ "plan-d-dwich-et-glace-10e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75010"
+ },
+ "pouliche-10e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75010"
+ },
+ "present-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75011"
+ },
+ "pristine-9e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75009"
+ },
+ "qasti-green-2e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 4,
+  "arr": "75002"
+ },
+ "rani-mahal-2e": {
+  "ok": 0,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 4,
+  "arr": "75002"
+ },
+ "restaurant-enat-20e": {
+  "ok": 2,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75020"
+ },
+ "restaurant-vege-15e": {
+  "ok": 0,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 6,
+  "arr": "75015"
+ },
+ "riz-riz-marais-3e": {
+  "ok": 0,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 3,
+  "arr": "75003"
+ },
+ "riz-riz-paradis-10e": {
+  "ok": 0,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 3,
+  "arr": "75010"
+ },
+ "ryukishin-eiffel-7e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75007"
+ },
+ "sakae-neuilly": {
+  "ok": 1,
+  "adapt": 0,
+  "qualifies": true,
+  "todo": 1,
+  "arr": "92200"
+ },
+ "samah-neuilly-neuilly": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "92200"
+ },
+ "saravanaa-bhavan-10e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75010"
+ },
+ "saveurs-veget-halles-1er": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 5,
+  "arr": "75001"
+ },
+ "season-square-13e": {
+  "ok": 0,
+  "adapt": 5,
+  "qualifies": true,
+  "todo": 7,
+  "arr": "75013"
+ },
+ "shri-ganesh-levallois": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "92300"
+ },
+ "slow-14e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 1,
+  "arr": "75014"
+ },
+ "so-nat-notre-dame-de-lorette-9e": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 6,
+  "arr": "75009"
+ },
+ "sobo-restaurant-17e": {
+  "ok": 0,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 2,
+  "arr": "75017"
+ },
+ "sol-semilla-10e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 1,
+  "arr": "75010"
+ },
+ "sonam-tibetan-family-restaurant-14e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75014"
+ },
+ "soya-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75011"
+ },
+ "station-krishna-13e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 1,
+  "arr": "75013"
+ },
+ "taitu-cuisine-ethiopienne-9e": {
+  "ok": 0,
+  "adapt": 3,
+  "qualifies": true,
+  "todo": 3,
+  "arr": "75009"
+ },
+ "taj-mahal-15e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 6,
+  "arr": "75015"
+ },
+ "tekes-2e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 1,
+  "arr": "75002"
+ },
+ "terre-terre-9e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75009"
+ },
+ "the-friendly-kitchen-11e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "75011"
+ },
+ "tien-hiang-10e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 2,
+  "arr": "75010"
+ },
+ "un-midi-au-moulin-13e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75013"
+ },
+ "urban-greener-18e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75018"
+ },
+ "veganil-5e": {
+  "ok": 0,
+  "adapt": 16,
+  "qualifies": true,
+  "todo": 18,
+  "arr": "75005"
+ },
+ "vege-brancion-15e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75015"
+ },
+ "vege-saveurs-12e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75012"
+ },
+ "vegebowl-10e": {
+  "ok": 0,
+  "adapt": 1,
+  "qualifies": true,
+  "todo": 4,
+  "arr": "75010"
+ },
+ "veggie-lovers-4e": {
+  "ok": 0,
+  "adapt": 2,
+  "qualifies": true,
+  "todo": 4,
+  "arr": "75004"
+ },
+ "vivide-18e": {
+  "ok": 0,
+  "adapt": 0,
+  "qualifies": false,
+  "todo": 0,
+  "arr": "75018"
+ },
+ "wild-et-the-moon-9e": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 5,
+  "arr": "75009"
+ },
+ "wild-et-the-moon-amelot-11e": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 5,
+  "arr": "75011"
+ },
+ "wild-et-the-moon-charlot-3e": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 5,
+  "arr": "75003"
+ },
+ "wild-et-the-moon-demours-17e": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 5,
+  "arr": "75017"
+ },
+ "wild-et-the-moon-marais-3e": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 5,
+  "arr": "75003"
+ },
+ "wild-et-the-moon-saint-honore-1er": {
+  "ok": 0,
+  "adapt": 4,
+  "qualifies": true,
+  "todo": 5,
+  "arr": "75001"
+ }
+}

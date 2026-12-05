@@ -44,7 +44,7 @@
         "course": "entrée",
         "items": [
           { "name": "PAKORA DE COURGE", "description": "beignets de courge butternut à la farine de pois chiche, chutney coriandre-coco", "price": 6, "status": "check", "reason": "Chutney coriandre-coco : citron ou graines de moutarde fréquents" },
-          { "name": "MASALA VADAI", "description": "falafels de lentilles corail, raïta", "price": 7, "status": "adapt", "reason": "Sans raïta (yaourt)" },
+          { "name": "MASALA VADAI", "description": "falafels de lentilles corail, raïta", "price": 7, "status": "check", "reason": "Raïta (yaourt) : vérifier qu'elle est servie à part" },
           { "name": "ALOO SAMOSSAS", "description": "deux samossas aux légumes rôtis, graines de moutarde, chutney mangue-gingembre", "price": 6, "status": "no", "reason": "Graines de moutarde dans la farce" },
           { "name": "CHICKEN SAMOSSAS", "description": "deux samossas au poulet tikka, pomme de terre et oignons, chutney tamarin", "price": 7, "status": "no", "reason": "Poulet" },
           { "name": "VADA PAU", "description": "brioche farcie d'une boulette de pomme de terre en tempura de pois chiches, chutneys, pickles de piment", "price": 8, "status": "no", "reason": "Brioche (beurre, œufs habituels) ; farce souvent aux graines de moutarde" }
@@ -54,8 +54,8 @@
         "name": "Salads",
         "course": "entrée",
         "items": [
-          { "name": "CHANAS CHAAT", "description": "pois chiches, concombre, vermicelles, grenade, sauce yaourt", "price": 7, "status": "adapt", "reason": "Sans sauce yaourt ; citron fréquent dans le chaat, à demander" },
-          { "name": "BHEL PURI", "description": "riz soufflé, carottes, mangue verte, oignons rouges, cacahuètes, menthe", "price": 8, "status": "adapt", "reason": "Sans cacahuètes ; citron fréquent dans le bhel, à demander" }
+          { "name": "CHANAS CHAAT", "description": "pois chiches, concombre, vermicelles, grenade, sauce yaourt", "price": 7, "status": "no", "reason": "Sauce yaourt ; citron fréquent dans le chaat" },
+          { "name": "BHEL PURI", "description": "riz soufflé, carottes, mangue verte, oignons rouges, cacahuètes, menthe", "price": 8, "status": "no", "reason": "Cacahuètes mêlées au bhel ; citron habituel" }
         ]
       },
       {
@@ -114,7 +114,7 @@
         "name": "Chutneys",
         "course": "accompagnement",
         "items": [
-          { "name": "3 CHUTNEYS", "description": "trois chutneys au choix", "price": 3, "status": "check", "reason": "Chutneys au choix : citron ou moutarde fréquents, à demander" }
+          { "name": "3 CHUTNEYS", "description": "trois chutneys au choix", "price": 3, "status": "check", "reason": "Chutneys au choix non listés : citron ou moutarde fréquents" }
         ]
       },
       {
@@ -128,6 +128,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal conforme ou adaptable sûr : le bol du jour végé, le Chanas Curry et le Dal Palak Tadka sont à vérifier (tomate, crème ou ghee, graines de moutarde). En entrée : Masala Vadai sans raïta, Bhel Puri sans cacahuètes. Éviter naans, biryanis et riz pulao.",
+  "verdict": "Aucun plat principal conforme ou adaptable : le bol du jour végé, le Chanas Curry et le Dal Palak Tadka sont à vérifier (tomate, crème ou ghee, graines de moutarde). En entrée, Masala Vadai à vérifier (raïta servie à part ?). Éviter naans, biryanis et riz pulao.",
   "researched": "2026-12-04"
 }

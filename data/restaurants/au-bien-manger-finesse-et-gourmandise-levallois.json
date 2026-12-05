@@ -1,0 +1,314 @@
+{
+  "id": "au-bien-manger-finesse-et-gourmandise-levallois",
+  "name": "Au Bien Manger Finesse et Gourmandise",
+  "type": "vegetarien",
+  "cuisine": [
+    "Cantine healthy",
+    "Française"
+  ],
+  "address": "9 rue Louise Michel, 92300 Levallois-Perret",
+  "postcode": "92300",
+  "city": "Levallois-Perret",
+  "lat": 48.8874236,
+  "lng": 2.2846984,
+  "summary": "Petit café-cantine végétarien, tout fait maison : soupes, quiches, salades, plats chauds et pâtisseries, carte qui change selon le marché. Selon HappyCow, les soupes sont presque toujours vegan et plusieurs plats peuvent l'être sur demande.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "réservation",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 5.0,
+      "scale": 5,
+      "count": 168,
+      "url": "https://www.google.com/maps/place/Au+Bien+Manger+Finesse+Et+Gourmandise/@48.8874236,2.2846984,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66f74860c7815:0xacb062c251d6d554!8m2!3d48.8874236!4d2.2846984",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "TheFork",
+      "score": 9.5,
+      "scale": 10,
+      "count": 46,
+      "url": "https://www.thefork.fr/restaurant/au-bien-manger-r822514",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "HappyCow",
+      "score": 5.0,
+      "scale": 5,
+      "count": 1,
+      "url": "https://www.happycow.net/reviews/au-bien-manger-finesse-et-gourmandise-levallois-perret-410416",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.aubienmanger.com/",
+    "menu": "https://www.thefork.fr/restaurant/au-bien-manger-r822514/menu",
+    "google_maps": "https://www.google.com/maps/place/Au+Bien+Manger+Finesse+Et+Gourmandise/@48.8874236,2.2846984,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66f74860c7815:0xacb062c251d6d554!8m2!3d48.8874236!4d2.2846984",
+    "thefork": "https://www.thefork.fr/restaurant/au-bien-manger-r822514",
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/au-bien-manger-finesse-et-gourmandise-levallois-perret-410416",
+    "instagram": "https://www.instagram.com/aubienmanger_/",
+    "reservation": "https://www.thefork.fr/restaurant/au-bien-manger-r822514"
+  },
+  "hours": "Site officiel : lun 13h15-19h, mar et jeu 8h-19h, mer et ven 8h-17h, dim 13h15-18h, sam sur privatisation (Google et TheFork : fermé le week-end)",
+  "menu": {
+    "source": "https://www.thefork.fr/restaurant/au-bien-manger-r822514/menu",
+    "source_kind": "TheFork",
+    "as_of": "2026-01-02",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Soupes (400 ml)",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Gaspacho à la tomate et ail",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Broccoli coco",
+            "description": null,
+            "price": 5,
+            "status": "check",
+            "reason": "Vegan à confirmer (beurre ou bouillon possibles)"
+          },
+          {
+            "name": "Courgette pomme de terre",
+            "description": null,
+            "price": 5,
+            "status": "check",
+            "reason": "Souvent liée à la crème ou au fromage frais"
+          }
+        ]
+      },
+      {
+        "name": "Entrée (200 gr)",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Trio de pâtes, maïs, tomate cerise, olives vertes avec féta à la menthe",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Maïs, tomate, feta"
+          },
+          {
+            "name": "Lentilles corail avec aubergines rôties avec féta basilic",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Aubergine, feta"
+          },
+          {
+            "name": "Feuille de chêne rouge, dés d'avocat, radis, persil",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Avocat"
+          }
+        ]
+      },
+      {
+        "name": "Quiches",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Celeri féta",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Œufs, feta"
+          },
+          {
+            "name": "Bleu d'auvergne",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Œufs, fromage"
+          },
+          {
+            "name": "Cantal",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Œufs, fromage"
+          },
+          {
+            "name": "Tomate basilic",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Œufs, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Plats (350 gr)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Lentiles vertes aux courgettes rôties avec graines de zaatar et yaourt à la grecque",
+            "description": null,
+            "price": 11,
+            "status": "no",
+            "reason": "Yaourt à la grecque"
+          },
+          {
+            "name": "Riz au curry au poivron farci au chèvre et à l'aneth et son huile d'olive avec protéines végétales",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poivron, chèvre"
+          },
+          {
+            "name": "Boulgour à l'aubergine rôtie aux grains de carvi",
+            "description": null,
+            "price": 11,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Boulgour carottes féta menthe avec protéines végétales",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Feta"
+          }
+        ]
+      },
+      {
+        "name": "Desserts (150gr)",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Panna cotta au coulis de fruits rouges",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Crème (panna cotta)"
+          },
+          {
+            "name": "Yaourt vegan coco",
+            "description": null,
+            "price": 3.9,
+            "status": "check",
+            "reason": "Base coco ; vérifier soja et garniture"
+          },
+          {
+            "name": "Mousse au chocolat noir",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Œufs (recette classique)"
+          },
+          {
+            "name": "Salade de fruit frais de saison",
+            "description": null,
+            "price": 3.9,
+            "status": "check",
+            "reason": "Fruits non précisés (agrumes, banane, kiwi ?)"
+          },
+          {
+            "name": "Tarte aux fruits de saison",
+            "description": null,
+            "price": 5,
+            "status": "check",
+            "reason": "Pâte souvent au beurre ; fruits non précisés"
+          },
+          {
+            "name": "Flan du moment",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Lait, œufs (flan)"
+          }
+        ]
+      },
+      {
+        "name": "Pâtisseries",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Cookies chocolat noir, blanc, caramel",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Beurre, œufs (recette classique)"
+          },
+          {
+            "name": "Matcha choco blanc amande",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Amande, chocolat blanc"
+          },
+          {
+            "name": "Marbré",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Beurre, œufs (recette classique)"
+          },
+          {
+            "name": "Banana bread",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Banane"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Petit déjeuner",
+            "description": "Boisson chaude au choix + jus de fuit ou de légumes + patisserie au choix",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Pâtisseries non conformes"
+          },
+          {
+            "name": "Plat + dessert",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Aucun plat du jour conforme"
+          },
+          {
+            "name": "Plat + gateaux",
+            "description": null,
+            "price": 15.5,
+            "status": "no",
+            "reason": "Pâtisseries non conformes"
+          },
+          {
+            "name": "Entrée + plat + dessert",
+            "description": null,
+            "price": 19.5,
+            "status": "no",
+            "reason": "Aucun plat du jour conforme"
+          },
+          {
+            "name": "Plat + dessert + gateaux",
+            "description": null,
+            "price": 20.5,
+            "status": "no",
+            "reason": "Pâtisseries non conformes"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte TheFork du 2 janvier 2026, alors que la carte change chaque jour. Ce jour-là, aucun plat conforme ni adaptable (yaourt, feta, aubergine, poivron). Soupes souvent vegan selon HappyCow ; prévenir la veille pour un plat vegan sans exclus.",
+  "researched": "2026-12-04"
+}

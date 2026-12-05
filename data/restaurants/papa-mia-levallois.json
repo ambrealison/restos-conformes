@@ -1,0 +1,446 @@
+{
+  "id": "papa-mia-levallois",
+  "name": "Papa Mia",
+  "type": "classique",
+  "cuisine": [
+    "Italienne"
+  ],
+  "address": "50 rue Louis Rouquier, 92300 Levallois-Perret",
+  "postcode": "92300",
+  "city": "Levallois-Perret",
+  "lat": 48.8905821,
+  "lng": 2.2865832,
+  "summary": "Trattoria de pâtes fraîches maison à la semoule de blé dur et de pinsa romaine. La pâte à pinsa contient de la farine de soja : seules les tagliatelles aglio et peperoncino peuvent convenir.",
+  "tags": [
+    "réservation",
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 623,
+      "url": "https://www.google.com/maps/place/Papa+Mia/@48.8905821,2.2865832,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66f31e26824f9:0x2b83ea3825ddff95!8m2!3d48.8905821!4d2.2865832",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "TheFork",
+      "score": 9.3,
+      "scale": 10,
+      "count": 983,
+      "url": "https://www.thefork.fr/restaurant/papa-mia-r418557",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Spinach",
+      "score": 4.3,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/papa-mia-43687/",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "HappyCow",
+      "score": 4.0,
+      "scale": 5,
+      "count": 1,
+      "url": "https://www.happycow.net/reviews/papa-mia-levallois-perret-149887",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://papamia.eu/",
+    "menu": "https://papamia.eu/wp-content/uploads/2025/10/Copia-de-Copia-de-MENU-2024-2.pdf",
+    "google_maps": "https://www.google.com/maps/place/Papa+Mia/@48.8905821,2.2865832,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66f31e26824f9:0x2b83ea3825ddff95!8m2!3d48.8905821!4d2.2865832",
+    "thefork": "https://www.thefork.fr/restaurant/papa-mia-r418557",
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/papa-mia-levallois-perret-149887",
+    "instagram": "https://www.instagram.com/restaurant_papamia/",
+    "reservation": "https://papamia.eu/reservation/"
+  },
+  "hours": "Lun-ven 11h30-14h et 19h-22h, sam 19h-22h, fermé le dimanche (Google)",
+  "menu": {
+    "source": "https://papamia.eu/wp-content/uploads/2025/10/Copia-de-Copia-de-MENU-2024-2.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Tapas",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Duo de bruschettas",
+            "description": "Tomates, pesto de basilic frais, burrata et carpaccio de truffes d'été",
+            "price": null,
+            "status": "no",
+            "reason": "Tomate, burrata"
+          },
+          {
+            "name": "Focaccia Parme",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Jambon"
+          },
+          {
+            "name": "Assiette de saucisse sèche à la truffe",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Charcuterie"
+          },
+          {
+            "name": "Poivrons farcis au thon (6 pièces)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron, thon"
+          },
+          {
+            "name": "Chips de parmesan maison",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "À partager / entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Assiette de légumes grillés",
+            "description": "Aubergines, courgettes, poivrons, tomates séchées et câpres",
+            "price": 13,
+            "status": "no",
+            "reason": "Aubergine, poivron, tomate"
+          },
+          {
+            "name": "Burrata légumes grillés",
+            "description": "Burrata de Pouilles, poivrons grillés, courgettes grillées, aubergines grillées, tomates cerises et basilic frais",
+            "price": 14,
+            "status": "no",
+            "reason": "Burrata, poivron, aubergine, tomate"
+          },
+          {
+            "name": "Chiffonnade de jambon de Parme",
+            "description": null,
+            "price": 13,
+            "status": "no",
+            "reason": "Jambon"
+          },
+          {
+            "name": "Scamorzza fumée grillée",
+            "description": "Cuite au four dans un caquelon, tomates confite et basilic",
+            "price": 14,
+            "status": "no",
+            "reason": "Fromage, tomate"
+          },
+          {
+            "name": "Focaccia à huile d'olive extra vierge et romarin",
+            "description": "Demi : 4 €",
+            "price": 7,
+            "status": "check",
+            "reason": "Pâte non précisée (celle des pinsas contient du soja)"
+          },
+          {
+            "name": "Fraicheur Italienne",
+            "description": "Mozzarella de Bufflone, concassé de noisettes à la truffe, courgettes grillées, tomates cerises, chiffonnade de speck et pesto de basilic maison",
+            "price": 22,
+            "status": "no",
+            "reason": "Fromage, noisette, speck, tomate"
+          },
+          {
+            "name": "Planche de charcuterie de chez Rovagnati",
+            "description": "Spianata piquante, jambon de Parme 16 mois, saucisson à la truffes, jambon blanc paysan aux herbes, speck, beurre et fleurs de câpres",
+            "price": 19,
+            "status": "no",
+            "reason": "Charcuterie, beurre"
+          },
+          {
+            "name": "Burrata des Pouilles 300gr",
+            "description": "Burrata, poivrons grillés, courgettes grillées, aubergines grillées, tomates cerises et basilic frais",
+            "price": 28,
+            "status": "no",
+            "reason": "Burrata, poivron, aubergine, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Bruschetta",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Bruschettas tomates basilic (10 pièces)",
+            "description": "Tomates cerises, huile d'olive et pesto de basilic maison",
+            "price": 13,
+            "status": "no",
+            "reason": "Tomate, pesto (parmesan)"
+          },
+          {
+            "name": "Bruschettas burrata et truffe d'été (10 pièces)",
+            "description": "Burrata de Pouilles et concassé de noisette à là truffe",
+            "price": 15,
+            "status": "no",
+            "reason": "Burrata, noisette"
+          }
+        ]
+      },
+      {
+        "name": "Salade",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Healthy",
+            "description": "Assortiment de salades, champignons frais, tomates cerises, courgettes grillées, aubergines grillées, huile d'olive et vinaigre balsamique",
+            "price": 16,
+            "status": "no",
+            "reason": "Tomates cerises et aubergines grillées"
+          }
+        ]
+      },
+      {
+        "name": "Pinsa romana",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Papa Pinsa",
+            "description": "Fior di latte, gambas, guanciale (porc), whisky, crème de truffe blanche et gorgonzola",
+            "price": 22,
+            "status": "no",
+            "reason": "Pâte à pinsa : farine de soja, fromage, porc"
+          },
+          {
+            "name": "Trentino",
+            "description": "Fior di latte, taleggio, tomates cerises, speck et roquette",
+            "price": 18,
+            "status": "no",
+            "reason": "Pâte à pinsa : farine de soja, fromage, speck"
+          },
+          {
+            "name": "Margarita Romolo",
+            "description": "Sauce tomate, fior di latte, mozzarella de Bufflone D.O.P. (à froid), pesto de basilic et basilic frais",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Pâte à pinsa : farine de soja, tomate, fromage"
+          },
+          {
+            "name": "Capra",
+            "description": "Crème fraîche, fior di latte, chèvre, confiture de figues et concassé de noisettes à la truffe",
+            "price": 19,
+            "status": "no",
+            "reason": "Pâte à pinsa : farine de soja, fromage, noisette"
+          },
+          {
+            "name": "Lazio",
+            "description": "Fior di latte, guanciale (porc), oeufs (x2), pecorino au poivre et romarin",
+            "price": 18,
+            "status": "no",
+            "reason": "Pâte à pinsa : farine de soja, porc, œufs"
+          },
+          {
+            "name": "Regina",
+            "description": "Tomate, fior di latte, jambon blanc paysan aux herbes (sans nitrite) et champignons frais",
+            "price": 17.5,
+            "status": "no",
+            "reason": "Pâte à pinsa : farine de soja, jambon, tomate"
+          },
+          {
+            "name": "Colorata",
+            "description": "Tomate, aubergines, courgettes, oignons, tomates séchées et amandes effilées",
+            "price": 17,
+            "status": "no",
+            "reason": "Pâte à pinsa : farine de soja, tomate, aubergine, amande"
+          },
+          {
+            "name": "Tartufo",
+            "description": "Crème de champignons à là truffe blanche maison, gorgonzola DOP, guanciale (porc), tomates cerises, champignons frais et roquette",
+            "price": 21,
+            "status": "no",
+            "reason": "Pâte à pinsa : farine de soja, fromage, porc"
+          },
+          {
+            "name": "4 Fromages",
+            "description": "Fior di latte, taleggio, gorgonzola et pecorino au poivre",
+            "price": 17,
+            "status": "no",
+            "reason": "Pâte à pinsa : farine de soja, fromage"
+          },
+          {
+            "name": "Basilicata",
+            "description": "Tomate, fior di latte, courgettes, aubergines, taleggio et pesto de basilic maison",
+            "price": 18,
+            "status": "no",
+            "reason": "Pâte à pinsa : farine de soja, tomate, fromage"
+          },
+          {
+            "name": "Diavola",
+            "description": "Fior di latte, spianata piquante, olives noires leccino et fleurs de câpres",
+            "price": 17,
+            "status": "no",
+            "reason": "Pâte à pinsa : farine de soja, fromage, charcuterie"
+          }
+        ]
+      },
+      {
+        "name": "Pasta fresca maison",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Papa pasta",
+            "description": "Tortellonis au cèpe, crème de cèpe et concassé de noisette à là truffe",
+            "price": 23,
+            "status": "no",
+            "reason": "Crème, noisette"
+          },
+          {
+            "name": "Fusilis Cremoso",
+            "description": "Pâtes fraîches, crème de taleggio, et guanciale grillée (porc)",
+            "price": 17,
+            "status": "no",
+            "reason": "Fromage, porc"
+          },
+          {
+            "name": "Fusilis zuca",
+            "description": "Pâtes fraîches, crème de butternut, burrata de Pouilles et amandes effilées",
+            "price": 17,
+            "status": "no",
+            "reason": "Burrata et amandes effilées"
+          },
+          {
+            "name": "Fusilis funghi",
+            "description": "Pâtes fraîches, crème de parmesan, champignons de Paris et concassé de noisette à là truffe",
+            "price": 19,
+            "status": "no",
+            "reason": "Parmesan, noisette"
+          },
+          {
+            "name": "Rigatonis Melanzana et Burrata",
+            "description": "Pâtes fraîches, aubergines, tomates cerises et une belle cuillère de burrata des Pouilles",
+            "price": 17,
+            "status": "no",
+            "reason": "Aubergine, tomate, burrata"
+          },
+          {
+            "name": "Rigatonis al ragu",
+            "description": "Pâtes fraîches, parmesan (18 mois), ragôut de boeuf napolitain (cuisson 6 heures)",
+            "price": 19,
+            "status": "no",
+            "reason": "Bœuf, parmesan"
+          },
+          {
+            "name": "Tagliatelles truffe",
+            "description": "Pâtes fraîches, crème de champignons à la truffe blanche parmesan et carpaccio de truffes d'été",
+            "price": 24,
+            "status": "no",
+            "reason": "Crème, parmesan"
+          },
+          {
+            "name": "Rigatoni agnelo",
+            "description": "Pâtes fraîches, épaule d'agneau confite aux épices, tomates cerises et origan",
+            "price": 20,
+            "status": "no",
+            "reason": "Agneau, tomate"
+          },
+          {
+            "name": "Tagliatelles gamberetti et zucchini",
+            "description": "Pâtes fraîches, courgettes, gambas roses décortiquées et jus de crustacés maison",
+            "price": 21,
+            "status": "no",
+            "reason": "Gambas"
+          },
+          {
+            "name": "Tagliatelles aglio et peperoncino",
+            "description": "Pâtes fraîches, ail, piment et persil",
+            "price": 16,
+            "status": "check",
+            "reason": "Pâtes sans œuf selon HappyCow et Spinach ; parmesan parfois ajouté"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu Déjeuner (midi, lundi au vendredi)",
+            "description": "Entrée + plat ou plat + dessert + une boisson",
+            "price": 25,
+            "status": "no",
+            "reason": "Entrées (tomate, pinsa au soja) et desserts non conformes"
+          },
+          {
+            "name": "Formule petite faim (midi, lundi au vendredi)",
+            "description": "Pinsetta (17 cm) Margherita + ingrédient, salade mixte, duo de desserts, boisson",
+            "price": 19,
+            "status": "no",
+            "reason": "Pâte à pinsa : farine de soja, fromage"
+          },
+          {
+            "name": "Menu Bambino",
+            "description": "1/2 pinsa Margherita ou pasta sauce tomate, petite pinsa nutella, sirop",
+            "price": 13,
+            "status": "no",
+            "reason": "Tomate, fromage, soja"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Tiramisu maison café ou chocolat",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Mascarpone, œufs"
+          },
+          {
+            "name": "Demi Pinsa nutella",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Noisette, lait, pâte au soja"
+          },
+          {
+            "name": "Bouchon de baba au limoncello",
+            "description": "Chantilly",
+            "price": 8,
+            "status": "no",
+            "reason": "Œufs, limoncello (citron), chantilly"
+          },
+          {
+            "name": "Limoncello Gourmand",
+            "description": "Selon l'humeur du chef",
+            "price": 12,
+            "status": "no",
+            "reason": "Limoncello (citron)"
+          },
+          {
+            "name": "Panna cotta passion maison",
+            "description": "Coulis fruits de là passion",
+            "price": 9,
+            "status": "no",
+            "reason": "Crème"
+          },
+          {
+            "name": "Affogato",
+            "description": "Glace à la vanille noyée dans un café expresso et chantilly",
+            "price": 8,
+            "status": "no",
+            "reason": "Glace, chantilly"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ni adaptable. Seules les tagliatelles aglio et peperoncino sont à vérifier (pâtes sans œuf selon HappyCow, parmesan parfois ajouté). Salade Healthy (tomates cerises, aubergines) et fusilis zuca (burrata, amandes) exclus, comme toutes les pinsas (farine de soja dans la pâte). Carte PDF mise en ligne en octobre 2025.",
+  "researched": "2026-12-04"
+}

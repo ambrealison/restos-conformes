@@ -60,8 +60,8 @@
             "name": "Idly",
             "description": "farine de riz et lentilles à la vapeur, chutneys, sambar, poudre de piment",
             "price": 7.5,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutney (tomate, moutarde) ; sans ghee"
+            "status": "no",
+            "reason": "Sambar et chutneys (tomate, moutarde)"
           },
           {
             "name": "Idly vada sambar",
@@ -74,8 +74,8 @@
             "name": "Medhu vada",
             "description": "beignet de lentilles croustillant, sambar et chutney",
             "price": 7,
-            "status": "adapt",
-            "reason": "Sans sambar ni chutney (tomate, moutarde fréquentes)"
+            "status": "no",
+            "reason": "Sambar et chutney (tomate, moutarde)"
           },
           {
             "name": "14 Pcs mini ghee idlies",
@@ -115,8 +115,8 @@
             "name": "Masala dosa",
             "description": "crêpe riz et lentilles, pommes de terre et oignons, légèrement épicée",
             "price": 10.5,
-            "status": "check",
-            "reason": "Farce masala souvent aux graines de moutarde ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutneys et ghee ; farce souvent à la moutarde"
           },
           {
             "name": "Onion rava dosa",
@@ -129,8 +129,8 @@
             "name": "Milagaipodi Masala Dosa",
             "description": "piments secs, lentilles et sésame moulus, pommes de terre et oignons épicés",
             "price": 11,
-            "status": "check",
-            "reason": "Farce masala souvent aux graines de moutarde ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutneys et ghee ; farce souvent à la moutarde"
           },
           {
             "name": "Paneer dosa",
@@ -143,8 +143,8 @@
             "name": "Plain dosa",
             "description": "crêpe fine riz et lentilles",
             "price": 9,
-            "status": "adapt",
-            "reason": "Demander sans ghee ; sambar et chutney à part"
+            "status": "no",
+            "reason": "Sambar, chutneys (tomate, moutarde) et ghee"
           },
           {
             "name": "Ghee Roast masala",
@@ -157,15 +157,15 @@
             "name": "Onion uthappam",
             "description": "crêpe épaisse aux oignons",
             "price": 10,
-            "status": "adapt",
-            "reason": "Demander sans ghee ; sambar et chutney à part"
+            "status": "no",
+            "reason": "Sambar, chutneys (tomate, moutarde) et ghee"
           },
           {
             "name": "Milagaipodi Dosa",
             "description": "piments secs, lentilles et sésame moulus",
             "price": 10,
-            "status": "adapt",
-            "reason": "Podi souvent mélangé au ghee : demander à l'huile"
+            "status": "no",
+            "reason": "Podi souvent au ghee ; sambar et chutneys (tomate, moutarde)"
           },
           {
             "name": "Cheese Dosa",
@@ -199,8 +199,8 @@
             "name": "Paper Roast masala dosa",
             "description": "croustillante, pommes de terre et oignons épicés",
             "price": 12.5,
-            "status": "check",
-            "reason": "Farce masala souvent aux graines de moutarde ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutneys et ghee ; farce souvent à la moutarde"
           },
           {
             "name": "Onion rava masala dosa",
@@ -220,8 +220,8 @@
             "name": "Paper roast",
             "description": "galette fine et croustillante",
             "price": 11,
-            "status": "adapt",
-            "reason": "Demander sans ghee ; sambar et chutney à part"
+            "status": "no",
+            "reason": "Sambar, chutneys (tomate, moutarde) et ghee"
           },
           {
             "name": "Ghee Onion Rava Masala Dosa",
@@ -241,8 +241,8 @@
             "name": "Onion & chilli uthappam",
             "description": "oignons et piments verts",
             "price": 11,
-            "status": "adapt",
-            "reason": "Demander sans ghee ; sambar et chutney à part"
+            "status": "no",
+            "reason": "Sambar, chutneys (tomate, moutarde) et ghee"
           },
           {
             "name": "Rava dosa",
@@ -255,22 +255,22 @@
             "name": "Plain uthappam",
             "description": "crêpe épaisse riz et lentilles",
             "price": 9,
-            "status": "adapt",
-            "reason": "Demander sans ghee ; sambar et chutney à part"
+            "status": "no",
+            "reason": "Sambar, chutneys (tomate, moutarde) et ghee"
           },
           {
             "name": "Onion dosa",
             "description": "crêpe fine croustillante aux oignons",
             "price": 11,
-            "status": "adapt",
-            "reason": "Demander sans ghee ; sambar et chutney à part"
+            "status": "no",
+            "reason": "Sambar, chutneys (tomate, moutarde) et ghee"
           },
           {
             "name": "Kara dosa",
             "description": "légèrement épicée, oignons et pommes de terre",
             "price": 11.5,
-            "status": "check",
-            "reason": "Farce masala souvent aux graines de moutarde ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutneys et ghee ; farce souvent à la moutarde"
           },
           {
             "name": "Tomato onion chilli uthappam",
@@ -290,8 +290,8 @@
             "name": "Onion Masala Dosa",
             "description": "oignons, pommes de terre et oignons épicés",
             "price": 12.5,
-            "status": "check",
-            "reason": "Farce masala souvent aux graines de moutarde ; demander sans ghee"
+            "status": "no",
+            "reason": "Sambar, chutneys et ghee ; farce souvent à la moutarde"
           },
           {
             "name": "Ghee Rava Dosa",
@@ -733,7 +733,7 @@
             "description": "mini idly frits et sautés, raita",
             "price": 10,
             "status": "check",
-            "reason": "Raita (yaourt) à laisser ; épices du sauté à vérifier"
+            "reason": "Sans le raita ; sauté à vérifier (tomate, poivron, ghee ?)"
           },
           {
             "name": "Chilli cauliflower",
@@ -939,6 +939,6 @@
       }
     ]
   },
-  "verdict": "7 dosas et uthappams adaptables (plain, onion, paper roast, podi, uthappams nature, oignon, oignon-piment) en demandant sans ghee, sambar et chutney à part. Les rava dosas sont aux graines de moutarde. Presque tous les currys ont tomate, crème, beurre ou paneer.",
+  "verdict": "Aucun plat principal conforme ni adaptable : dosas et uthappams sont servis avec sambar et chutneys (tomate, moutarde) et souvent cuits au ghee ; presque tous les currys ont tomate, crème, beurre ou paneer. À vérifier : quelques currys aux oignons (tomate, ghee ?), pulaos et pains avec leurs sauces. En accompagnement : riz blanc, poori, chappathi, appalam.",
   "researched": "2026-12-04"
 }

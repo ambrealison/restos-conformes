@@ -75,8 +75,8 @@
             "name": "Petit potager à saucer",
             "description": "Crudo de légumes du moment, trois sauces à deviner.",
             "price": 7,
-            "status": "adapt",
-            "reason": "Moutarde dans les sauces : demander lesquelles ; légumes à vérifier"
+            "status": "no",
+            "reason": "Moutarde dans les sauces (allergènes de la carte)"
           },
           {
             "name": "Spécialité de la maison : les croquettes cochonnes (2 pièces)",
@@ -129,15 +129,15 @@
             "name": "Carpaccio d'hiver",
             "description": "Betteraves bicolores, gelée de vinaigre de framboise, vinaigrette aux agrumes, câpres.",
             "price": 10,
-            "status": "adapt",
-            "reason": "Sans vinaigrette aux agrumes (agrumes, moutarde)"
+            "status": "no",
+            "reason": "Vinaigrette aux agrumes"
           },
           {
             "name": "Carottes laquées de la fane à la pointe",
             "description": "Sauce barbecue au jus de carotte en deux textures, pointe de gingembre, ricotta d'amandes.",
             "price": 15,
-            "status": "adapt",
-            "reason": "Sans ricotta d'amandes ; sauce barbecue à vérifier"
+            "status": "no",
+            "reason": "Ricotta d'amandes"
           },
           {
             "name": "Caviar d'algues bretonnes spécial réserve",
@@ -278,6 +278,6 @@
       }
     ]
   },
-  "verdict": "2 assiettes conformes (Monochrome vert, Caresse de chou-fleur) et 2 adaptables : carpaccio d'hiver sans vinaigrette aux agrumes, carottes laquées sans ricotta d'amandes (sauce barbecue à vérifier). Assiettes à partager, en prévoir deux. Menu déjeuner : aucun plat possible. Entrées : cappuccino de champignons, velouté butternut (déjeuner).",
+  "verdict": "2 assiettes conformes : Monochrome vert, Caresse de chou-fleur. Assiettes à partager, en prévoir deux. Menu déjeuner : aucun plat possible. Entrées : cappuccino de champignons, velouté butternut (déjeuner).",
   "researched": "2026-12-04"
 }

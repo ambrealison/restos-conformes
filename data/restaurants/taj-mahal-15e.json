@@ -83,7 +83,7 @@
             "description": "purée de pommes de terre et petits pois aux épices",
             "price": 5.9,
             "status": "check",
-            "reason": "Pâte parfois au beurre ou ghee ; sauces à part"
+            "reason": "Pâte parfois au beurre ou au ghee ; sauces d'accompagnement à vérifier"
           },
           {
             "name": "Samoussa au Poulet",
@@ -247,22 +247,22 @@
             "name": "Salade Végétarien",
             "description": "salade verte, concombre, tomate, maïs, olives",
             "price": 6.9,
-            "status": "adapt",
-            "reason": "Sans tomate ni maïs ; assaisonnement à vérifier (citron ?)"
+            "status": "no",
+            "reason": "Tomate et maïs"
           },
           {
             "name": "Salade Indian",
             "description": "concombre, tomate, maïs, olives, piment vert, oignons",
             "price": 7.9,
-            "status": "adapt",
-            "reason": "Sans tomate ni maïs ; assaisonnement à vérifier (citron ?)"
+            "status": "no",
+            "reason": "Tomate et maïs"
           },
           {
             "name": "Salade aux Champignons",
             "description": "champignons, salade, concombre, tomates, maïs, olives",
             "price": 8.5,
-            "status": "adapt",
-            "reason": "Sans tomate ni maïs ; assaisonnement à vérifier (citron ?)"
+            "status": "no",
+            "reason": "Tomates et maïs"
           },
           {
             "name": "Salade aux Crevettes",
@@ -1126,8 +1126,8 @@
             "name": "Biryani Végétarien",
             "description": "légumes, riz basmati, amandes, noix de cajou, raisins, épices ; sauce servie à part",
             "price": 14.9,
-            "status": "adapt",
-            "reason": "Sans amandes et sans la sauce servie à part ; ghee possible dans le riz"
+            "status": "no",
+            "reason": "Amandes et sauce à part ; riz souvent au ghee"
           },
           {
             "name": "Biryani Poulet",
@@ -1320,8 +1320,8 @@
             "name": "MENU 24€90",
             "description": "entrée avec naan nature ou fromage, plat avec riz, dessert",
             "price": 24.9,
-            "status": "check",
-            "reason": "Samossa légumes, curry de rajma (tomate ?), sans naan ; dessert à vérifier"
+            "status": "no",
+            "reason": "Naan imposé avec l'entrée (souvent au yaourt, ou au fromage)"
           },
           {
             "name": "MENU 26€90",
@@ -1459,6 +1459,6 @@
       }
     ]
   },
-  "verdict": "1 plat principal adaptable : le biryani végétarien, sans amandes et sans la sauce servie à part (demander si le riz est au ghee). Une dizaine de currys de légumes sans exclu affiché sont à vérifier (tomate, ghee, crème) : légumes maison, alo curry, curry de rajma, dall palak, curry d'épinards, alo mattor, alo gobi, dall tarka, gobi matar, zeera aloo, curry de champignons. Prendre le chapati nature (les naans contiennent souvent du yaourt).",
+  "verdict": "Aucun plat principal conforme ni adaptable : le biryani végétarien a des amandes et une sauce à part (riz souvent au ghee). Une dizaine de currys de légumes sans exclu affiché sont à vérifier (tomate, ghee, crème) : légumes maison, alo curry, curry de rajma, dall palak, curry d'épinards, alo mattor, alo gobi, dall tarka, gobi matar, zeera aloo, curry de champignons. Prendre le chapati nature (les naans contiennent souvent du yaourt).",
   "researched": "2026-12-04"
 }

@@ -53,8 +53,8 @@
         "name": "Petites assiettes à partager (dès 17h30)",
         "course": "accompagnement",
         "items": [
-          { "name": "Pommes de terre grenaille, mayo vegan", "description": "Prix lu sur Spinach", "price": 6, "status": "adapt", "reason": "Sans mayo vegan (moutarde, souvent soja)" },
-          { "name": "Frites de patate douce, mayo vegan", "description": "Prix lu sur Spinach", "price": 8, "status": "adapt", "reason": "Sans mayo vegan (moutarde, souvent soja)" },
+          { "name": "Pommes de terre grenaille, mayo vegan", "description": "Prix lu sur Spinach", "price": 6, "status": "check", "reason": "Mayo vegan à vérifier (moutarde, soja fréquents)" },
+          { "name": "Frites de patate douce, mayo vegan", "description": "Prix lu sur Spinach", "price": 8, "status": "check", "reason": "Mayo vegan à vérifier (moutarde, soja fréquents)" },
           { "name": "Chou-fleur rôti", "description": "Cité sur le site, sélection selon la saison", "price": null, "status": "check", "reason": "Assaisonnement non précisé" },
           { "name": "Labneh", "description": "Cité sur le site", "price": null, "status": "no", "reason": "Labneh : yaourt" },
           { "name": "Burrata", "description": "Citée sur le site", "price": null, "status": "no", "reason": "Fromage" },
@@ -81,6 +81,6 @@
       }
     ]
   },
-  "verdict": "1 plat principal à vérifier : le bol du jour vegan (légumes cuisinés du jour, assaisonnement des crudités). Le soir, pommes grenaille ou frites de patate douce sans la mayo vegan. Carte du jour : petites assiettes lues sur le site et Spinach, bols sur Deliveroo.",
+  "verdict": "Aucun plat principal conforme ou adaptable ; à vérifier : le bol du jour vegan, seul ou en formule (légumes cuisinés du jour, assaisonnement des crudités). Le soir, pommes grenaille ou frites de patate douce : mayo vegan à vérifier (moutarde, soja). Carte du jour : petites assiettes lues sur le site et Spinach, bols sur Deliveroo.",
   "researched": "2026-12-04"
 }

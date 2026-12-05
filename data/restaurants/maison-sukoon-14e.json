@@ -188,7 +188,7 @@
             "description": "Pépites de chocolat ou pistache",
             "price": 4,
             "status": "check",
-            "reason": "Prendre pépites de chocolat (pas pistache) ; lait végétal à vérifier"
+            "reason": "À composer : pépites de chocolat ; lait végétal à vérifier"
           },
           {
             "name": "Mousse au chocolat bio (no-glu)",
@@ -228,8 +228,8 @@
             "name": "Brunch 100 % végétal",
             "description": "Bol granola et fruits ; muffin « œuf » végétal, pommes de terre sautées, salade de kale ; mini entremet chocolat, verrines cheesecake matcha et crème citron ; boissons (menu PDF en anglais)",
             "price": 28,
-            "status": "check",
-            "reason": "Granola et verrine crème citron exclus ; muffin « œuf » souvent au tofu"
+            "status": "no",
+            "reason": "Granola (avoine) et verrine crème citron ; muffin « œuf » (tofu ?)"
           }
         ]
       }

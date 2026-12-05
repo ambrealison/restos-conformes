@@ -1,0 +1,531 @@
+{
+  "id": "sama-beyrouth-1er",
+  "name": "Sama Beyrouth",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise",
+    "Street food"
+  ],
+  "address": "24 rue Saint-Denis, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Traiteur et restaurant libanais de Châtelet : sandwichs, galettes, mezzés et assiettes. La galette au zaatar est le seul plat entièrement conforme.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": "€",
+  "ratings": [],
+  "links": {
+    "website": "https://sama-beyrouth.fr/",
+    "menu": "https://sama-beyrouth.fr/menu",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://sama-beyrouth.fr/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Les sandwiches",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Galette Zaatar",
+            "description": null,
+            "price": 7.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Falafel",
+            "description": null,
+            "price": 7.5,
+            "status": "check",
+            "reason": "Garniture non précisée : sauce tarator souvent citronnée, tomate"
+          },
+          {
+            "name": "Sandwich Chou Fleur",
+            "description": null,
+            "price": 7.5,
+            "status": "check",
+            "reason": "Garniture non précisée : sauce tarator souvent citronnée"
+          },
+          {
+            "name": "Sandwich VÉGÉTARIEN",
+            "description": "feuille de vigne, moutabbal, tabboulé",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Moutabbal (aubergine), taboulé (citron, tomate)"
+          },
+          {
+            "name": "Sandwich Batata Harra",
+            "description": "pommes de terre épicées, tabboulé, hommos ou ail",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Taboulé (citron, tomate)"
+          },
+          {
+            "name": "Galette Jebneh",
+            "description": "fromage",
+            "price": 7.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Sandwich Labneh",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Labneh (yaourt)"
+          },
+          {
+            "name": "Sandwich Halloumi",
+            "description": "halloumi, salade, tomate, menthe, thym, olives",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Halloumi"
+          },
+          {
+            "name": "Chawarma Boeuf",
+            "description": "bœuf et agneau, persil, oignon, tomate, menthe, navet, sauce sésame",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Bœuf, agneau"
+          },
+          {
+            "name": "Chawarma Poulet",
+            "description": "poulet, frites, salade, cornichon, sauce ail",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Chawarma mixte",
+            "description": null,
+            "price": 8.0,
+            "status": "no",
+            "reason": "Bœuf, poulet"
+          },
+          {
+            "name": "Chiche taouk",
+            "description": "poulet, frites, chou à la mayonnaise, cornichon, sauce ail",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Kafta",
+            "description": "kafta, hommous, persil, oignon, tomate, navet",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Soujouk",
+            "description": "soujouk, hommous, tomate, cornichon, sauce ail",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Saucisse"
+          },
+          {
+            "name": "Makanek",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Saucisse"
+          },
+          {
+            "name": "Foies de volaille",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Foie de volaille"
+          }
+        ]
+      },
+      {
+        "name": "Assiettes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Assiette Falafel",
+            "description": "fèves et pois chiche moulés et assaisonnés",
+            "price": 17.0,
+            "status": "check",
+            "reason": "Accompagnements non précisés (houmous, taboulé ?)"
+          },
+          {
+            "name": "Assiette Végétarienne",
+            "description": "hommos, moutabbal, tabboulé, moussaka, fatayer, falafel, samboussek, batata harra",
+            "price": 15.0,
+            "status": "no",
+            "reason": "Houmous, moutabbal, taboulé, moussaka"
+          },
+          {
+            "name": "Assiette Mezzés",
+            "description": "hommos, moutabbal, tabboulé, moussaka, feuilles de vigne, fatayer, falafel, sfiha, batata harra",
+            "price": 16.0,
+            "status": "no",
+            "reason": "Houmous, aubergine, taboulé, viande"
+          },
+          {
+            "name": "Assiette Sama Beyrouth",
+            "description": null,
+            "price": 24.0,
+            "status": "no",
+            "reason": "Viande, houmous, taboulé"
+          },
+          {
+            "name": "Assiette Chawarma Poulet",
+            "description": null,
+            "price": 16.0,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Assiette Chawarma Bœuf",
+            "description": null,
+            "price": 17.0,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Assiette Poulet Mariné",
+            "description": null,
+            "price": 17.0,
+            "status": "no",
+            "reason": "Poulet, sauce tomate"
+          },
+          {
+            "name": "Assiette Grillades Sama Beyrouth",
+            "description": null,
+            "price": 18.0,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Assiette Poulet Citron",
+            "description": null,
+            "price": 17.0,
+            "status": "no",
+            "reason": "Poulet, citron"
+          },
+          {
+            "name": "Assiette Chawarma Mixte",
+            "description": null,
+            "price": 17.0,
+            "status": "no",
+            "reason": "Bœuf, poulet"
+          },
+          {
+            "name": "Assiette Kefta",
+            "description": null,
+            "price": 17.0,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Assiette Foie de Volaille",
+            "description": null,
+            "price": 16.0,
+            "status": "no",
+            "reason": "Foie de volaille"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "SAMA 1",
+            "description": "1 sandwich, 1 beignet, 1 boisson",
+            "price": 11.0,
+            "status": "check",
+            "reason": "À composer : galette zaatar, falafel ; galette comptée comme sandwich ?"
+          },
+          {
+            "name": "SAMA 2",
+            "description": "1 sandwich, 3 beignets ou 1 mezzé froid ou frites, 1 boisson",
+            "price": 14.0,
+            "status": "check",
+            "reason": "À composer : galette zaatar, 3 falafels ; galette comptée comme sandwich ?"
+          },
+          {
+            "name": "SAMA 3",
+            "description": "2 sandwichs au choix, 1 boisson",
+            "price": 15.5,
+            "status": "check",
+            "reason": "À composer : 2 galettes zaatar ; à confirmer"
+          },
+          {
+            "name": "Mezzés pour 2 personnes",
+            "description": "4 entrées chaudes, 4 entrées froides",
+            "price": 59.0,
+            "status": "no",
+            "reason": "Entrées froides presque toutes exclues (citron, tomate, aubergine)"
+          },
+          {
+            "name": "Mezzés pour 4 personnes",
+            "description": "6 entrées chaudes, 6 entrées froides",
+            "price": 89.0,
+            "status": "no",
+            "reason": "Entrées froides presque toutes exclues (citron, tomate, aubergine)"
+          }
+        ]
+      },
+      {
+        "name": "Entrées froides",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Hommos Beyrouti",
+            "description": "pois chiches citronnés, persil, piment, citron, crème de sésame",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Moutabbal",
+            "description": "purée d'aubergines, crème de sésame, citron",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Aubergine, citron"
+          },
+          {
+            "name": "Hommos",
+            "description": "purée de pois chiche, crème de sésame, citron",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Batata Harra",
+            "description": "pommes de terre sautées, pimentées",
+            "price": 8.0,
+            "status": "check",
+            "reason": "Batata harra souvent arrosée de citron"
+          },
+          {
+            "name": "Tabboulé",
+            "description": "persil, tomate, menthe, oignons, blé concassé, citron, huile d'olive",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Tomate, citron"
+          },
+          {
+            "name": "Salade El Rahib",
+            "description": "aubergine, tomate, citron, huile d'olive",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Aubergine, tomate, citron"
+          },
+          {
+            "name": "Warak Enab (9 pièces)",
+            "description": "feuilles de vigne farcies de riz, tomate, persil, oignons, citron",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Tomate, citron"
+          },
+          {
+            "name": "Moussaka",
+            "description": "aubergines, sauce tomate, pois chiche",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Aubergine, tomate"
+          },
+          {
+            "name": "Labneh",
+            "description": "lait caillé, thym",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Labneh Moutawameh",
+            "description": "lait caillé, thym, ail",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Chankiliche",
+            "description": "fromage de chèvre, thym, oignons, tomate, poivron",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Fromage, tomate, poivron"
+          }
+        ]
+      },
+      {
+        "name": "Entrées chaudes",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Falafel",
+            "description": "fèves et pois chiche moulés et assaisonnés",
+            "price": 9.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Arnabite",
+            "description": "chou fleur frit",
+            "price": 8.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Assiette beignets",
+            "description": "4 beignets au choix",
+            "price": 9.0,
+            "status": "ok",
+            "reason": "À composer : 4 falafels"
+          },
+          {
+            "name": "Beignets à la pièce",
+            "description": "falafel, kibbeh, fromage, épinard, viande, sfiha, rkakat",
+            "price": 2.0,
+            "status": "ok",
+            "reason": "À composer : falafel"
+          },
+          {
+            "name": "Batengene",
+            "description": "tranches d'aubergine frites",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Beignets thym et fromage",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Kellaje",
+            "description": "pain libanais grillé au fromage, tomate, menthe",
+            "price": 9.0,
+            "status": "no",
+            "reason": "Fromage, tomate"
+          },
+          {
+            "name": "Halloum grillées",
+            "description": null,
+            "price": 9.0,
+            "status": "no",
+            "reason": "Halloumi"
+          },
+          {
+            "name": "Makanek",
+            "description": "saucisses flambées au citron",
+            "price": 10.0,
+            "status": "no",
+            "reason": "Saucisse, citron"
+          },
+          {
+            "name": "Soujouk",
+            "description": "saucisses pimentées, citron, tomates",
+            "price": 10.0,
+            "status": "no",
+            "reason": "Saucisse, citron"
+          },
+          {
+            "name": "Foie de volaille",
+            "description": "flambé au citron",
+            "price": 10.0,
+            "status": "no",
+            "reason": "Foie de volaille"
+          },
+          {
+            "name": "Hommos Chawarma",
+            "description": null,
+            "price": 11.0,
+            "status": "no",
+            "reason": "Viande, citron"
+          },
+          {
+            "name": "Chawarma viande ou poulet",
+            "description": null,
+            "price": 12.0,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Arayes",
+            "description": "pain farci à la viande hachée et pignons",
+            "price": 10.0,
+            "status": "no",
+            "reason": "Viande"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Assiette de frites",
+            "description": null,
+            "price": 5.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Crème d'ail",
+            "description": null,
+            "price": 5.0,
+            "status": "check",
+            "reason": "Toum souvent montée au citron"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Baklawa (1 pièce)",
+            "description": null,
+            "price": 2.0,
+            "status": "no",
+            "reason": "Fruits à coque et beurre clarifié habituels"
+          },
+          {
+            "name": "Knefeh",
+            "description": "fromage, sirop fleur d'oranger",
+            "price": 7.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Mohalabiyeh",
+            "description": "crème de lait à la fleur d'oranger",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Assiette gourmande",
+            "description": "2 baklawas, café ou thé",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Baklawa"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal conforme : la galette zaatar (7 €). En entrée, falafels et chou-fleur frit conformes. Sandwichs falafel et chou-fleur : demander la sauce (tarator souvent citronné). Horaires non publiés.",
+  "researched": "2026-12-05"
+}

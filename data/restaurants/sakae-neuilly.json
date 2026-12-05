@@ -1,0 +1,609 @@
+{
+  "id": "sakae-neuilly",
+  "name": "SAKAE",
+  "type": "classique",
+  "cuisine": [
+    "Japonaise"
+  ],
+  "address": "7 rue du Château, 92200 Neuilly-sur-Seine",
+  "postcode": "92200",
+  "city": "Neuilly-sur-Seine",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant japonais près du métro Pont de Neuilly : sushis, rolls, yakitoris, tapas japonais et plats chauds (katsu, curry, udon). Presque tout est à base de poisson ou de viande.",
+  "tags": [
+    "à emporter",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 174,
+      "url": "https://www.google.com/maps/search/SAKAE+Restaurant+Japonais+7+rue+du+Ch%C3%A2teau+Neuilly",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://sakae-neuilly.square.site",
+    "menu": "https://sakae-neuilly.square.site/uploads/b/76b3f700-1c44-11ef-a176-bfa88f68079a/b04dace0-d453-11f0-bb0e-152aeaacde29.pdf",
+    "google_maps": "https://www.google.com/maps/search/SAKAE+Restaurant+Japonais+7+rue+du+Ch%C3%A2teau+Neuilly",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/sakae.neuilly/",
+    "reservation": null
+  },
+  "hours": "Lun-sam 12h-15h et 18h-22h30, fermé le dimanche",
+  "menu": {
+    "source": "https://sakae-neuilly.square.site/uploads/b/76b3f700-1c44-11ef-a176-bfa88f68079a/b04dace0-d453-11f0-bb0e-152aeaacde29.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Menus (avec soupe + salade)",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu Rolls : 12 californias",
+            "description": null,
+            "price": 13,
+            "status": "no",
+            "reason": "Saumon, avocat ; soupe miso (soja)"
+          },
+          {
+            "name": "Menu Rolls : 12 printemps",
+            "description": null,
+            "price": 14,
+            "status": "no",
+            "reason": "Saumon, avocat ; soupe miso (soja)"
+          },
+          {
+            "name": "Menu Rolls : 12 cheese rolls",
+            "description": null,
+            "price": 16,
+            "status": "no",
+            "reason": "Saumon, avocat ; soupe miso (soja)"
+          },
+          {
+            "name": "Menu Rolls : Assortiment 18 pièces",
+            "description": "California, Printemps et Spicy Tataki",
+            "price": 17,
+            "status": "no",
+            "reason": "Saumon, avocat ; soupe miso (soja)"
+          },
+          {
+            "name": "Menu Yakitori au choix (4 pièces)",
+            "description": "Boulettes de poulet, Boeuf fromage, Ailes de poulet, poulet ; avec soupe + salade + riz",
+            "price": 12,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          },
+          {
+            "name": "Menu Yakitori saumon (4 pièces)",
+            "description": "Avec soupe + salade + riz",
+            "price": 14,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          },
+          {
+            "name": "Menu Chirashi Saumon",
+            "description": null,
+            "price": 15,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Menu Chirashi Thon",
+            "description": null,
+            "price": 17.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Menu Chirashi Anguille",
+            "description": null,
+            "price": 19,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Menu Chirashi Assortiment",
+            "description": null,
+            "price": 16,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Menu Sashimi Saumon",
+            "description": "12/15 pièces : 16/18 €",
+            "price": 16,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Menu Sashimi Assortiment",
+            "description": "12/15 pièces : 16/18 €",
+            "price": 16,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Menu Tataki Saumon (8 pièces)",
+            "description": null,
+            "price": 15.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Menu Tataki Thon (8 pièces)",
+            "description": null,
+            "price": 17.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Menu Sushis Saumon",
+            "description": "8/10 pièces : 14/16 €",
+            "price": 14,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Menu Sushis Saumon et Thon",
+            "description": "8/10 pièces : 15/17 €",
+            "price": 15,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "TK",
+            "description": "Saumon/Assortiment : 4 sashimis + 4 sushis + 8 californias",
+            "price": 16,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "MS1",
+            "description": "Saumon/Assortiment : 6 makis + 6 sushis + 8 californias",
+            "price": 18,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "MS2",
+            "description": "Saumon/Assortiment : 6 sushis + 8 californias",
+            "price": 15,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "MS10",
+            "description": "Saumon : 6 sushis + 6 cheese rolls",
+            "price": 15,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "G1",
+            "description": "6 sushis saumon + 4 gyozas",
+            "price": 14,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "G2",
+            "description": "8 californias saumon avocat + 4 gyozas",
+            "price": 13,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "ROYAL (pour 2 personnes)",
+            "description": "8 sushis + 8 californias + 6 makis + 16 sashimis + 4 yakitori au choix + 2 soupes + 2 salades",
+            "price": 49,
+            "status": "no",
+            "reason": "Poisson"
+          }
+        ]
+      },
+      {
+        "name": "Tapas japonais",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Crispy Rice (4 pièces, seulement le soir)",
+            "description": "Riz frit avec un tartare de saumon spicy mayo",
+            "price": 10,
+            "status": "no",
+            "reason": "Saumon, mayonnaise"
+          },
+          {
+            "name": "Tempura Légumes",
+            "description": "Légumes de saison frits à la japonaise",
+            "price": 9,
+            "status": "check",
+            "reason": "Sans la sauce (soja) ; pâte à tempura à vérifier (œuf ?)"
+          },
+          {
+            "name": "Tempura Crevettes (4 pièces)",
+            "description": "Crevettes frites à la japonaise",
+            "price": 10,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Gyoza Poulet (5 pièces)",
+            "description": "Raviolis japonais au poulet et légumes",
+            "price": 6,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Karaage (5 pièces)",
+            "description": "Poulet mariné et frit à la japonaise",
+            "price": 6,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": 4,
+            "status": "no",
+            "reason": "Soja"
+          }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Salade de chou",
+            "description": null,
+            "price": 2.5,
+            "status": "check",
+            "reason": "Sauce non précisée (souvent soja ou mayonnaise)"
+          },
+          {
+            "name": "Salade d'algues (Wakame)",
+            "description": null,
+            "price": 4,
+            "status": "check",
+            "reason": "Assaisonnement souvent à la sauce soja"
+          },
+          {
+            "name": "Soupe Miso",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Miso (soja)"
+          },
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": 2.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": 3,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Plats chauds",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Tonkatsu",
+            "description": "Porc pané servi avec une salade de chou",
+            "price": 13,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Chicken Katsu",
+            "description": "Poulet pané servi avec salade de chou",
+            "price": 12,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Curry japonais avec Tonkatsu",
+            "description": "Servi avec du riz",
+            "price": 15,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Curry japonais avec Chicken Katsu",
+            "description": "Servi avec du riz",
+            "price": 14,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Udon sauté Boeuf",
+            "description": null,
+            "price": 14,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Udon sauté Poulet",
+            "description": null,
+            "price": 13,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Udon sauté Crevettes",
+            "description": null,
+            "price": 15,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Yakitori (par paire)",
+            "description": "Boeuf fromage, Poulet, Ailes de poulet, Boulettes de poulet, Saumon (+1€)",
+            "price": 5,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          }
+        ]
+      },
+      {
+        "name": "Rolls (8 pièces) et temaki",
+        "course": "plat",
+        "items": [
+          {
+            "name": "California saumon et avocat",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "California thon et avocat",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "Printemps",
+            "description": "Feuille de riz, salade, saumon et avocat",
+            "price": 8,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "Sunset rolls",
+            "description": "Saumon, avocat, mangue, sauce mangue épicée",
+            "price": 14,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "Cheese rolls",
+            "description": "Saumon et cheese",
+            "price": 9,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "Spicy Tataki",
+            "description": "Saumon mi-cuit, avocat, sauce spicy mayo",
+            "price": 14,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "Temaki Saumon avocat",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "Temaki Thon avocat",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "Temaki Spicy Saumon avocat",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "Temaki Spicy Thon avocat",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "Temaki Anguille",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Sushis, makis, sashimis, tataki",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Sushis Saumon (2 pièces)",
+            "description": null,
+            "price": 4,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Sushis Thon (2 pièces)",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Sushis Daurade (2 pièces)",
+            "description": null,
+            "price": 4,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Sushis Anguille (2 pièces)",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Makis Saumon (6 pièces)",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Makis Thon (6 pièces)",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Makis Avocat (6 pièces)",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Makis Cheese (6 pièces)",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Sashimis Saumon (8 pièces)",
+            "description": null,
+            "price": 10,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Sashimis Thon (8 pièces)",
+            "description": null,
+            "price": 13,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Sashimis Daurade (8 pièces)",
+            "description": null,
+            "price": 11,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Tataki Saumon (8 pièces)",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Tataki Thon (8 pièces)",
+            "description": null,
+            "price": 14,
+            "status": "no",
+            "reason": "Poisson"
+          }
+        ]
+      },
+      {
+        "name": "Makis concombre",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Makis Concombre (6 pièces)",
+            "description": null,
+            "price": 4,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Daifuku",
+            "description": "Pâte de mochi fourée à la crème : Fraise, Mangue, Yuzu",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Crème ; yuzu"
+          },
+          {
+            "name": "Mochi glacé",
+            "description": "Sésame noir, Thé vert, Litchi, Mangue",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Glace (lait probable)"
+          },
+          {
+            "name": "Perles du japon",
+            "description": "Perles de tapioca, lait de coco, bananes et coulis de mangue",
+            "price": 5,
+            "status": "no",
+            "reason": "Bananes"
+          },
+          {
+            "name": "Crème Brûlée",
+            "description": "Sésame noir, Thé vert, Gingembre",
+            "price": 6,
+            "status": "no",
+            "reason": "Crème, œufs"
+          },
+          {
+            "name": "Cheesecake fraise yuzu",
+            "description": "Cheesecake avec coulis fraise et yuzu",
+            "price": 6,
+            "status": "no",
+            "reason": "Fromage, yuzu"
+          },
+          {
+            "name": "Mangue fraîche",
+            "description": "Mangue entière",
+            "price": 10,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal végétalien. Seuls conviennent : makis concombre, riz blanc ou vinaigré et mangue fraîche ; tempura de légumes à vérifier (œuf dans la pâte ?). Ne pas utiliser la sauce soja.",
+  "researched": "2026-12-04"
+}

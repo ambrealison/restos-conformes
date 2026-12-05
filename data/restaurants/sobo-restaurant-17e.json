@@ -130,8 +130,8 @@
             "name": "Chana masala",
             "description": "pois chiches, patate douce, chou-fleur, tempeh caramélisé, riz parfumé",
             "price": 20,
-            "status": "adapt",
-            "reason": "Sans tempeh (soja) ; sauce souvent à la tomate, à vérifier"
+            "status": "no",
+            "reason": "Tempeh (soja), protéine du plat"
           },
           {
             "name": "Salade matcha soba",
@@ -144,8 +144,8 @@
             "name": "Portobello katsu",
             "description": "riz parfumé, sauce tonkatsu",
             "price": 18,
-            "status": "adapt",
-            "reason": "Sans sauce tonkatsu (tomate, soja) ; panure à vérifier"
+            "status": "no",
+            "reason": "Sauce tonkatsu (tomate, soja)"
           }
         ]
       },
@@ -274,21 +274,21 @@
             "description": null,
             "price": 19,
             "status": "check",
-            "reason": "Selon le plat choisi"
+            "reason": "À composer : karaage de seitan ; marinade (soja ?) à vérifier"
           },
           {
             "name": "Formule déjeuner entrée + plat + café ou thé",
             "description": null,
             "price": 24,
             "status": "check",
-            "reason": "Selon l'entrée et le plat choisis"
+            "reason": "À composer : patates douces, karaage de seitan ; crème, marinade à vérifier"
           },
           {
             "name": "Formule déjeuner entrée + plat + dessert + café ou thé",
             "description": null,
             "price": 28,
             "status": "check",
-            "reason": "Selon les plats choisis"
+            "reason": "À composer : patates douces, karaage, mochi ; crème, marinade, glace à vérifier"
           }
         ]
       },
@@ -328,6 +328,6 @@
       }
     ]
   },
-  "verdict": "2 plats principaux adaptables : chana masala sans tempeh (sauce à vérifier) et portobello katsu sans sauce tonkatsu ; karaage de seitan à vérifier (marinade). Rolls et entrées : soja, avocat ou poivron presque partout.",
+  "verdict": "Aucun plat principal conforme ni adaptable : seul le karaage de seitan est à vérifier (marinade souvent à la sauce soja), aussi en formule déjeuner. Chana masala (tempeh) et portobello katsu (sauce tonkatsu) exclus ; rolls et entrées : soja, avocat ou poivron presque partout.",
   "researched": "2026-12-04"
 }

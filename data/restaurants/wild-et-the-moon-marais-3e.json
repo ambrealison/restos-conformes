@@ -109,8 +109,8 @@
             "name": "Autumn Protein Bowl",
             "description": "Mélange quinoa et pois chiche, carotte, céleri rave, houmous betterave, topping granola salé",
             "price": 9.9,
-            "status": "adapt",
-            "reason": "Sans houmous (citron) ni granola salé (avoine ?)"
+            "status": "no",
+            "reason": "Houmous de betterave (citron) et granola salé (avoine ?)"
           }
         ]
       },
@@ -129,8 +129,8 @@
             "name": "Nuggets",
             "description": "6 nuggets végétaux, sauce wild",
             "price": 7.9,
-            "status": "adapt",
-            "reason": "Sans sauce wild (soja, moutarde) ; nuggets non détaillés"
+            "status": "check",
+            "reason": "Sans la sauce wild ; nuggets à vérifier (soja ?)"
           }
         ]
       },
@@ -142,8 +142,8 @@
             "name": "Chicken Burger",
             "description": "Chickmeat, bun brioché gluten, salade, tomate, pickles oignon rouge, sauce wild",
             "price": 12,
-            "status": "adapt",
-            "reason": "Sans tomate ni sauce wild (soja, moutarde) ; chickmeat à vérifier"
+            "status": "no",
+            "reason": "Tomate et sauce wild (soja, moutarde)"
           },
           {
             "name": "Avocado Toast",
@@ -162,8 +162,8 @@
             "name": "Pastrami",
             "description": "Pain aux graines, pastrami, tomate, salade, pickles, sauce wild",
             "price": 12,
-            "status": "adapt",
-            "reason": "Sans tomate ni sauce wild ; pastrami végétal (soja ?) à vérifier"
+            "status": "no",
+            "reason": "Tomate et sauce wild (soja, moutarde)"
           },
           {
             "name": "B.L.T",
@@ -176,8 +176,8 @@
             "name": "Grilled Cheezy",
             "description": "Pain aux graines, vegan cheddar, salade, sauce wild",
             "price": 8.9,
-            "status": "adapt",
-            "reason": "Sans sauce wild (soja, moutarde) ; cheddar végétal à vérifier"
+            "status": "no",
+            "reason": "Sauce wild (soja, moutarde)"
           }
         ]
       },
@@ -257,6 +257,6 @@
       }
     ]
   },
-  "verdict": "4 plats adaptables : Grilled Cheezy et Pastrami (sans sauce wild ni tomate), Chicken Burger (sans tomate ni sauce wild), Autumn Protein Bowl (sans houmous ni granola salé). La sauce wild contient soja et moutarde (liste d'allergènes) ; demander la composition du cheddar végétal, du pastrami et du chickmeat. Lentil Bowl à vérifier (sauce aux câpres, crème).",
+  "verdict": "Aucun plat principal conforme ni adaptable : la sauce wild (soja et moutarde, liste d'allergènes) est dans le burger et les sandwichs, l'Autumn Protein Bowl a houmous et granola salé. Lentil Bowl à vérifier (sauce aux câpres, crème). En entrée, nuggets sans la sauce wild, à vérifier.",
   "researched": "2026-12-04"
 }

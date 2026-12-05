@@ -41,8 +41,8 @@
           { "name": "Green Salad", "description": "salade verte", "price": 6, "status": "check", "reason": "Vinaigrette souvent citron ou moutarde" },
           { "name": "Raw Vegetable Plate", "description": "assiette de crudités", "price": 8, "status": "check", "reason": "Vinaigrette ; tomate ou poivron possibles" },
           { "name": "Mushroom Pâté", "description": "pâté végétal aux champignons (« pâté forestier » selon Gault&Millau)", "price": 8, "status": "check", "reason": "Pâté végétal : base non précisée (noix, soja ?)" },
-          { "name": "French Onion Soup", "description": "soupe à l'oignon gratinée au fromage d'amande fondant (texte du site)", "price": 9.5, "status": "adapt", "reason": "Sans fromage d'amande gratiné ; bouillon à vérifier" },
-          { "name": "Roast Potatoe With Olive Tapenade, Sprout And Hazelnut Pesto", "description": "pomme de terre rôtie, tapenade, graines germées, pistou aux noisettes", "price": 9.5, "status": "adapt", "reason": "Sans pesto aux noisettes ; tapenade (citron ?) à vérifier" },
+          { "name": "French Onion Soup", "description": "soupe à l'oignon gratinée au fromage d'amande fondant (texte du site)", "price": 9.5, "status": "no", "reason": "Fromage d'amande gratiné" },
+          { "name": "Roast Potatoe With Olive Tapenade, Sprout And Hazelnut Pesto", "description": "pomme de terre rôtie, tapenade, graines germées, pistou aux noisettes", "price": 9.5, "status": "no", "reason": "Pesto aux noisettes" },
           { "name": "Seaweed Tartare", "description": "tartare d'algues, vinaigrette au citron (texte du site)", "price": 10, "status": "no", "reason": "Vinaigrette au citron" },
           { "name": "Tartinade Plate", "description": "assiette de tartinades", "price": 15, "status": "check", "reason": "Tartinades non précisées (houmous, noix ?)" }
         ]
@@ -96,6 +96,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal sûr : les plats (bourguignon de seitan, blanquette, roulé de lupin, salades) sont tous à vérifier (marinade soja, crème végétale, vinaigrette). Entrées adaptables : soupe à l'oignon sans fromage d'amande, pomme de terre rôtie sans pesto aux noisettes ; tarte tatin conforme.",
+  "verdict": "Aucun plat principal conforme ou adaptable : les plats (bourguignon de seitan, blanquette, roulé de lupin, salades) sont tous à vérifier (marinade soja, crème végétale, vinaigrette). Aucune entrée adaptable (fromage d'amande, pesto aux noisettes) ; tarte tatin conforme.",
   "researched": "2026-12-04"
 }

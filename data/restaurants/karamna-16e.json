@@ -62,7 +62,7 @@
           { "name": "Zaatar Manouché (2 pc)", "description": "Galettes au thym", "price": 4, "status": "ok", "reason": null },
           { "name": "Sambousek Viande (4 pc)", "description": "Chaussons fourrés à la viande", "price": 8, "status": "no", "reason": "Viande" },
           { "name": "Rikakat Fromage (4 pc)", "description": "Rouleaux feuilletés au fromage", "price": 8, "status": "no", "reason": "Fromage" },
-          { "name": "Falafel (4 pc)", "description": "Boulettes de pois chiches, crème de sésame, citron", "price": 8, "status": "adapt", "reason": "Sans la sauce sésame-citron" },
+          { "name": "Falafel (4 pc)", "description": "Boulettes de pois chiches, crème de sésame, citron", "price": 8, "status": "no", "reason": "Sauce sésame au citron (tarator)" },
           { "name": "Fatayer Épinards (4 pc)", "description": "Chaussons aux épinards, oignons et sumac", "price": 8, "status": "check", "reason": "Farce souvent au jus de citron (recette classique)" },
           { "name": "Arayess Fromage", "description": "Pain libanais grillé au fromage", "price": 8, "status": "no", "reason": "Fromage" },
           { "name": "Arayess Bœuf", "description": "Pain libanais grillé farci au bœuf haché, pignons", "price": 9, "status": "no", "reason": "Bœuf" },
@@ -142,6 +142,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal possible. En mezze : zaatar manouché (conforme), falafels sans la sauce sésame-citron, batata harra et fatayer aux épinards à vérifier (citron). Prix et desserts lus sur les PDF officiels de juin 2026.",
+  "verdict": "Aucun plat principal possible. En mezze : zaatar manouché (conforme) ; batata harra et fatayer aux épinards à vérifier (citron). Les falafels sont servis avec une sauce sésame au citron. Prix et desserts lus sur les PDF officiels de juin 2026.",
   "researched": "2026-12-04"
 }

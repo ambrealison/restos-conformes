@@ -1,0 +1,647 @@
+{
+  "id": "haweli-house-10e",
+  "name": "Haweli House",
+  "type": "vegetarien",
+  "cuisine": [
+    "Indienne"
+  ],
+  "address": "36 rue de Chabrol, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant indien du Pendjab 100 % végétarien : paneer, currys de légumes, poulet et saumon végétaux, naans. Cuisine très riche en tomate, crème et beurre.",
+  "tags": [
+    "réservation",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 264,
+      "url": "https://www.google.com/maps/search/Haweli+House+36+rue+de+Chabrol+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Spinach",
+      "score": 4.6,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/haweli-house-restaurant-indien-100-vegetarien-47649/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "http://www.hawelihouse.fr/",
+    "menu": "https://www.hawelihouse.fr/menu.html",
+    "google_maps": "https://www.google.com/maps/search/Haweli+House+36+rue+de+Chabrol+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://www.opentable.fr/restaurant/profile/418095"
+  },
+  "hours": "Lun-sam 11h-15h et 18h-23h (site officiel)",
+  "menu": {
+    "source": "https://www.hawelihouse.fr/menu.html",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Punjab Classics",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Makki di Roti & Sarson da Saag",
+            "description": "Galette rustique de farine de maïs, purée de feuilles de moutarde mijotée au ghee, à l'ail et épices douces",
+            "price": 14,
+            "status": "no",
+            "reason": "Maïs, moutarde, ghee"
+          },
+          {
+            "name": "Chole Bhature",
+            "description": "Pois chiches mijotés dans une sauce épicée et parfumée, servis avec un bhatura : naan frit moelleux",
+            "price": 12,
+            "status": "no",
+            "reason": "Chole : sauce à la tomate dans la recette"
+          },
+          {
+            "name": "Amritsari Kulcha & Chole",
+            "description": "Pain farci de pommes de terre épicées, curry de pois chiches et raita maison",
+            "price": 13,
+            "status": "no",
+            "reason": "Raita (yaourt), chole à la tomate"
+          }
+        ]
+      },
+      {
+        "name": "Tandoori Grills",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Paneer Tikka Haweli",
+            "description": "Cubes de paneer marinés dans des épices maison, grillés",
+            "price": 13,
+            "status": "no",
+            "reason": "Paneer"
+          },
+          {
+            "name": "Stuffed Mushroom Tikka",
+            "description": "Champignons grillés, farcis d'épinards et de paneer, marinés aux épices tandoori",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Paneer"
+          },
+          {
+            "name": "Malai Paneer Tikka",
+            "description": "Paneer mariné dans une sauce crémeuse au yaourt, crème et épices douces",
+            "price": 13,
+            "status": "no",
+            "reason": "Paneer"
+          },
+          {
+            "name": "Haweli Tandoori Platter",
+            "description": "Poulet végétal, paneer mariné tikka, champignons fumés et kebab végétal, chutneys maison",
+            "price": 18,
+            "status": "no",
+            "reason": "Paneer"
+          },
+          {
+            "name": "Veg Lamb Seekh Kebab",
+            "description": "Brochettes végétariennes à base de protéines de soja et de pois, sauce yaourt à la menthe et sauce au tamarin",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Soja ; sauce yaourt"
+          },
+          {
+            "name": "Vegetal Chick'n Tikka/Malai",
+            "description": "Poulet végétal mariné aux épices tandoori, grillé au tandoor",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Marinade tandoori (yaourt, citron) ; soja probable"
+          },
+          {
+            "name": "Veg Saumon Tikka",
+            "description": "Alternative végétale à base de soja du saumon, marinée aux épices et grillée au tandoor",
+            "price": 13,
+            "status": "no",
+            "reason": "Soja"
+          }
+        ]
+      },
+      {
+        "name": "Rice & Biryani",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Biryani Légumes",
+            "description": "Riz basmati aux légumes frais, épices entières et herbes fraîches",
+            "price": 14,
+            "status": "check",
+            "reason": "Biryani souvent au yaourt, ghee ou tomate"
+          },
+          {
+            "name": "Riz au Safran",
+            "description": "Riz basmati parfumé au safran, subtilement épicé, légèrement beurré",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Jeera Mattar Rice",
+            "description": "Riz basmati aux petits pois et graines de cumin",
+            "price": 4.9,
+            "status": "check",
+            "reason": "Souvent revenu au ghee"
+          },
+          {
+            "name": "Riz Nature",
+            "description": "Riz basmati blanc parfumé",
+            "price": 4,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Baingan Pakora",
+            "description": "Beignets d'aubergines enrobés de pâte de pois chiches",
+            "price": 6,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Puri Shots (Pani Puri)",
+            "description": "Cinq puris garnis de pommes de terre épicées, eau parfumée à la menthe et aux épices",
+            "price": 6,
+            "status": "check",
+            "reason": "Eau épicée souvent au citron"
+          },
+          {
+            "name": "Spring Rolls Masala",
+            "description": "Mini rouleaux croustillants farcis de légumes, servis avec chutneys maison",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Chutneys non précisés"
+          },
+          {
+            "name": "Tikki Chaat Royale",
+            "description": "Galette de pommes de terre, pois chiches, yaourt, sauces tamarin et menthe, oignons rouges",
+            "price": 7,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Honey Chilli Potato",
+            "description": "Frites enrobées d'une sauce sucrée-piquante au miel et piment, graines de sésame",
+            "price": 8,
+            "status": "no",
+            "reason": "Miel"
+          },
+          {
+            "name": "Haweli's Special Samosa Chaat",
+            "description": "Samosa nappé de pois chiches épicés et yaourt frais, chutneys et oignons rouges",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Dahi Shots (Dahi Puri)",
+            "description": "Cinq puris garnis de pommes de terre épicées, nappés de yaourt doux et chutneys",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Samosa Nature & Chutney",
+            "description": "Samosa farci de légumes légèrement épicés, duo de chutneys (menthe et tamarin)",
+            "price": 3.5,
+            "status": "check",
+            "reason": "Pâte parfois au ghee ; chutney menthe souvent au yaourt"
+          },
+          {
+            "name": "Raita Maison",
+            "description": "Yaourt, concombres, tomates, oignons rouges et épices douces",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Yaourt, tomates"
+          },
+          {
+            "name": "Mixt Pakora Haweli",
+            "description": "Pakora de légumes variés, chou-fleur frit et cubes de paneer, chutneys maison",
+            "price": 8,
+            "status": "no",
+            "reason": "Paneer"
+          }
+        ]
+      },
+      {
+        "name": "Paneer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Paneer Tikka Masala",
+            "description": "Paneer, poivrons, sauce tomates, crème et épices",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Paneer Butter Masala",
+            "description": "Paneer, sauce tomates, beurre, crème",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Paneer Mushroom Butter Masala",
+            "description": "Paneer et champignons, sauce au beurre, tomates et crème",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Paneer Bhurji",
+            "description": "Paneer émietté, oignons, tomates, petits pois",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Mattar Paneer",
+            "description": "Curry à base de tomates, paneer et petits pois",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Karahi Paneer",
+            "description": "Paneer, tomates fraîches, oignons, poivrons",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Shahi Paneer",
+            "description": "Paneer, sauce tomates, crème, noix de cajou",
+            "price": 14,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          },
+          {
+            "name": "Palak Paneer",
+            "description": "Curry d'épinards onctueux avec cubes de paneer",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Paneer (fromage)"
+          }
+        ]
+      },
+      {
+        "name": "Plant-Based Salmon",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Saumon Curry Végétal",
+            "description": "Saumon végétal dans une sauce aux tomates, oignons, ail, gingembre et épices",
+            "price": 15,
+            "status": "no",
+            "reason": "Tomates ; saumon végétal (soja ?)"
+          },
+          {
+            "name": "Saumon Végétal Tikka Masala",
+            "description": "Saumon végétal, poivrons, sauce tikka masala à base de tomates, crème et garam masala",
+            "price": 15,
+            "status": "no",
+            "reason": "Tomates, poivrons, crème"
+          }
+        ]
+      },
+      {
+        "name": "Vegetable Curries",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bombay Aloo",
+            "description": "Pommes de terre sautées dans un mélange d'épices relevées, façon Mumbai",
+            "price": 12,
+            "status": "check",
+            "reason": "Souvent graines de moutarde ou tomate : demander"
+          },
+          {
+            "name": "Aloo Rajma",
+            "description": "Haricots rouges dans une sauce aux tomates, pommes de terre",
+            "price": 12,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Malayi Kofta",
+            "description": "Boulettes de lait, sauce crémeuse à la noix de cajou et tomates",
+            "price": 14,
+            "status": "no",
+            "reason": "Lait, tomates"
+          },
+          {
+            "name": "Daal Tadka",
+            "description": "Lentilles jaunes aux épices",
+            "price": 10.5,
+            "status": "check",
+            "reason": "Tadka souvent au ghee ou à la tomate"
+          },
+          {
+            "name": "Daal Makhni",
+            "description": "Lentilles noires crémeuses",
+            "price": 11,
+            "status": "no",
+            "reason": "Dal makhani : beurre et crème"
+          },
+          {
+            "name": "Aloo Gobi",
+            "description": "Pommes de terre et chou-fleur sautés avec oignons, tomates et épices douces",
+            "price": 12,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Baingan Bharta",
+            "description": "Aubergine rôtie au tandoor, écrasée, oignons, tomates, ail",
+            "price": 13,
+            "status": "no",
+            "reason": "Aubergine, tomates"
+          },
+          {
+            "name": "Mix Veg",
+            "description": "Légumes mijotés dans une sauce aux tomates, oignons et épices douces",
+            "price": 12,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Aloo Palak/Mattar",
+            "description": "Pommes de terre, sauce tomate-oignon, petits pois ou épinards",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Channa Masala",
+            "description": "Pois chiches, tomates fraîches, oignons, ail, gingembre, garam masala",
+            "price": 10,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Chana Daal",
+            "description": "Pois chiches cassés aux épices",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Tomates (selon la description anglaise de la carte)"
+          }
+        ]
+      },
+      {
+        "name": "Plant-Based Chick'n Curries",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Veg Chicken Punjabi Style",
+            "description": "Poulet végétal, oignons caramélisés, tomates, gingembre, ail, piments verts",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Haweli Butter Végétal",
+            "description": "Chick'n végétal, sauce à la tomate, au beurre et à la crème",
+            "price": 15,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Tikka Masala Végétal",
+            "description": "Poulet végétal, sauce tikka masala à base de poivrons, tomates",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Madras Végétal",
+            "description": "Poulet végétal, sauce aux tomates, ail, gingembre, oignons, piment",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Poulet Curry",
+            "description": "Morceaux végétaux façon poulet, sauce aux tomates, oignons, ail, gingembre",
+            "price": 14,
+            "status": "no",
+            "reason": "Tomates"
+          },
+          {
+            "name": "Palak Végétal",
+            "description": "Poulet végétal dans une purée d'épinards au cumin et épices douces",
+            "price": 14,
+            "status": "check",
+            "reason": "Poulet végétal (soja ?) ; crème ou beurre possibles"
+          },
+          {
+            "name": "Poulet Vindaloo Végétal",
+            "description": "Poulet végétal, sauce piquante au vinaigre, ail, gingembre et piment",
+            "price": 14,
+            "status": "check",
+            "reason": "Poulet végétal (soja ?) ; vindaloo souvent à la tomate"
+          },
+          {
+            "name": "Korma Poulet Végétal",
+            "description": "Poulet végétal, sauce à la crème, noix de cajou et épices douces",
+            "price": 14,
+            "status": "no",
+            "reason": "Crème"
+          }
+        ]
+      },
+      {
+        "name": "Naans & Breads",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Naan Fromage",
+            "description": "Farci de Vache qui rit",
+            "price": 4,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Naan au Beurre",
+            "description": null,
+            "price": 3,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Naan Mozzarella Mix",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Chapatti",
+            "description": "Galette fine de blé complet cuit au tandoor",
+            "price": 2,
+            "status": "check",
+            "reason": "Parfois badigeonné de ghee"
+          },
+          {
+            "name": "Amritsari Kulcha",
+            "description": "Pain farci d'oignons, pommes de terre épicées, herbes",
+            "price": 5.5,
+            "status": "check",
+            "reason": "Pâte et cuisson (beurre, yaourt ?) à vérifier"
+          },
+          {
+            "name": "Naan à l'Ail",
+            "description": "Ail frais et beurre fondu",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Naan Fromage & Ail",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Thali Midi",
+            "description": "Un plat du jour servi avec du riz basmati ou un naan nature au choix. Uniquement le midi",
+            "price": 12,
+            "status": "check",
+            "reason": "Plat du jour à vérifier ; prendre le riz"
+          },
+          {
+            "name": "Menu Dégustation Haweli",
+            "description": "Samosa ou spring roll, plat du jour, daal ou pois chiches, riz, naan, dessert ou boisson",
+            "price": 27,
+            "status": "check",
+            "reason": "Plat du jour, daal et naan à vérifier"
+          },
+          {
+            "name": "Thali Haweli",
+            "description": "Plat du jour, daal ou pois chiches, riz, naan nature, dessert (Gulab Jamun ou Halwa). Uniquement le midi",
+            "price": 19,
+            "status": "no",
+            "reason": "Dessert imposé (lait, ghee)"
+          },
+          {
+            "name": "Menu Enfant",
+            "description": "Cheese naan, daal, frites, 3 nuggets végétariens, boisson",
+            "price": 12,
+            "status": "no",
+            "reason": "Cheese naan"
+          }
+        ]
+      },
+      {
+        "name": "Naan'wichs",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Creamy Malai Wrap (Paneer ou Poulet Végétal)",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Naan au fromage"
+          },
+          {
+            "name": "Cheesy Paneer Tikka Wrap",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Naan au fromage"
+          },
+          {
+            "name": "Cheese Chilli Wrap (Paneer ou Poulet Végétal)",
+            "description": null,
+            "price": 11.5,
+            "status": "no",
+            "reason": "Naan au fromage"
+          },
+          {
+            "name": "Veg Seekh Kebab Naan Signature",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Naan au fromage"
+          }
+        ]
+      },
+      {
+        "name": "Salades",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Signature Vegan Salad",
+            "description": "Salade verte, tomates cerises, poivrons, avocat, oignons rouges, concombre, faux poulet, saumon végétal ou paneer tikka, sauce Chutney Haweli",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Tomates, poivrons, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Rasmalai",
+            "description": "Boules de fromage tendre dans un lait à la cardamome et à la rose",
+            "price": 6,
+            "status": "no",
+            "reason": "Fromage, lait"
+          },
+          {
+            "name": "Kulfi Maison",
+            "description": "Glace indienne à la cardamome et à la pistache",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Lait, pistache"
+          },
+          {
+            "name": "Halwa du Chef",
+            "description": "Semoule ou carottes, ghee, sucre et éclats de noix",
+            "price": 6,
+            "status": "no",
+            "reason": "Ghee, noix"
+          },
+          {
+            "name": "Gulab Jamun",
+            "description": "Beignets moelleux imbibés de sirop de rose et cardamome",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Gulab jamun : lait dans la recette"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "100 % végétarien mais très laitier et tomaté : aucun plat sûr. 2 plats principaux à vérifier, Bombay Aloo et Daal Tadka (moutarde, ghee, tomate), avec riz nature. Le reste des currys est à la tomate ou à la crème.",
+  "researched": "2026-12-04"
+}

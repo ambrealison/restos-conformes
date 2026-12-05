@@ -138,13 +138,13 @@
             "name": "Plat Végétarien",
             "description": "assortiment : lentilles, petits pois cassés, lentilles corail, chou blanc, carottes, haricots, betterave, pomme de terre, épinards",
             "price": 16.5,
-            "status": "check",
-            "reason": "Demander : sans beurre épicé, ragoûts sans tomate, betterave sans citron"
+            "status": "no",
+            "reason": "Ragoûts souvent au beurre épicé et à la tomate ; betterave au citron"
           }
         ]
       }
     ]
   },
-  "verdict": "Aucun plat principal conforme ou adaptable affiché. Le plat végétarien (assortiment sur injera, sans mention lait ni œuf sur la carte) est à vérifier : beurre épicé (niter kibbeh), tomate dans les ragoûts de lentilles, citron dans la betterave, farine de l'injera. Pas de dessert à la carte actuellement.",
+  "verdict": "Aucun plat principal conforme ni adaptable. Le plat végétarien (assortiment sur injera, sans mention lait ni œuf sur la carte) demanderait plusieurs retraits : beurre épicé (niter kibbeh) et tomate fréquents dans les ragoûts, citron dans la betterave, farine de l'injera à vérifier. Pas de dessert à la carte actuellement.",
   "researched": "2026-12-04"
 }

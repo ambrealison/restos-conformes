@@ -1,0 +1,442 @@
+{
+  "id": "toppin-11e",
+  "name": "TOPP'IN Poke Bowl & Bubble Tea",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "115 boulevard Voltaire, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké et bubble tea de quartier : poké à composer et cinq pokés classiques. Une composition sans sauce et sans protéine évite tous les exclus.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi",
+    "bon rapport qualité-prix"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 511,
+      "url": "https://www.google.com/maps/search/TOPP'IN+Poke+Bowl+115+Bd+Voltaire+75011+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://toppin-paris.fr/",
+    "menu": "https://toppin-paris.fr/fr/menu/poke-bowl",
+    "google_maps": "https://www.google.com/maps/search/TOPP'IN+Poke+Bowl+115+Bd+Voltaire+75011+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h30-21h, sam 11h30-19h, fermé le dimanche",
+  "menu": {
+    "source": "https://toppin-paris.fr/fr/menu/poke-bowl",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poke bowl à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke bowl (à composer)",
+            "description": "Base au choix (riz vinaigré, salade, quinoa), 5 garnitures, 1 protéine, 2 toppings, 1 sauce",
+            "price": null,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, concombre, radis, carotte, chou rouge, mangue, sésame, sans sauce"
+          }
+        ]
+      },
+      {
+        "name": "Les classiques",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké Saumon",
+            "description": "Riz vinaigré, mangue, edamame, chou rouge, radis, carotte râpées, ciboulette, graine de sésame, sauce soja sucré",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Saumon, edamame, sauce soja"
+          },
+          {
+            "name": "Poké Végé",
+            "description": "Riz vinaigré, tofu mariné ou protéine végétale (HappyVore), mangue, wakame, concombre, carottes râpées, radis, oignons frits, grenade, sauce soja sucrée",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Sauce soja sucrée, tofu (soja)"
+          },
+          {
+            "name": "Poké Poulet",
+            "description": "Riz vinaigré, poulet, concombre, carotte, chou rouge, maïs, oignon rouge, oignons frits, ciboulette, sauce verte maison",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Poulet, maïs"
+          },
+          {
+            "name": "Poké Mixte",
+            "description": "Riz vinaigré, 2 protéines au choix, mangue, wakame, carottes râpés, edamame, chou rouge, coriandre, oignons frits, sauce soja sésame",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Edamame, sauce soja sésame"
+          },
+          {
+            "name": "Poké Mi-Cuit",
+            "description": "Riz vinaigré ou riz chaud, saumon mi-cuit, concombre, radis, maïs, oignon rouge, oignons frits, ciboulette, sauce soja sucrée",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Saumon, maïs, sauce soja"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa (+1,50 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Garnitures (5 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carotte râpées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Edamame (fève soja)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tomate cerise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Oignon rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Wakame (salade d'algues)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Guacamole fait maison (+1,50 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Saumon mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poulet frit karaage",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tofu mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Protéine végétale HappyVore",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée (pois, blé ou soja ?)"
+          }
+        ]
+      },
+      {
+        "name": "Topp'in (2 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre mariné",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Perle de wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Wasabi industriel souvent à la moutarde"
+          },
+          {
+            "name": "Noix de cajou",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sauce miel-passion",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel"
+          },
+          {
+            "name": "Sauce ponzu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et agrumes"
+          },
+          {
+            "name": "Sauce cacahuète",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Sauce soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce spicy mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Sauce soja sésame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce verte",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée (herbes, citron ?)"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Salade d'algues",
+            "description": null,
+            "price": 3.9,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Perle de wasabi",
+            "description": null,
+            "price": 3.5,
+            "status": "check",
+            "reason": "Wasabi industriel souvent à la moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cookie chocolat noir",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Cookie : beurre et œuf (recette classique)"
+          },
+          {
+            "name": "Mochi",
+            "description": "Thé vert / Sésame / Taro / Haricot rouge",
+            "price": 2.0,
+            "status": "check",
+            "reason": "Mochi glacé (lait) ou daifuku ? À demander"
+          },
+          {
+            "name": "Banana Bread",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Banane"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké possible : à composer avec riz vinaigré (ou salade, quinoa), concombre, radis, carotte, chou rouge, mangue, toppings coriandre, grenade, sésame ou oignons frits, sans sauce ni protéine (toutes les sauces contiennent soja, œuf, miel, arachide ou agrumes, sauf la sauce verte à vérifier). Aucun poké classique conforme.",
+  "researched": "2026-12-05"
+}

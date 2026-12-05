@@ -1,0 +1,261 @@
+{
+  "id": "wild-et-the-moon-charlot-3e",
+  "name": "Wild & The Moon Charlot",
+  "type": "vegan",
+  "cuisine": [
+    "Cantine healthy",
+    "Brunch"
+  ],
+  "address": "55 rue Charlot, 75003 Paris",
+  "postcode": "75003",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Café-cantine 100 % végétal de la chaîne Wild & The Moon, seconde adresse du 3e (la première est rue des Gravilliers) : superbowls, salades, sandwichs, bowls, pâtisseries et jus pressés à froid. Carte commune publiée sur le site de la marque.",
+  "tags": [
+    "à emporter",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.2,
+      "scale": 5,
+      "count": 1725,
+      "url": "https://www.google.com/maps/search/Wild+%26+The+Moon+55+rue+Charlot+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.wildandthemoon.fr/fr/",
+    "menu": "https://www.wildandthemoon.fr/fr/content/31-menu",
+    "google_maps": "https://www.google.com/maps/search/Wild+%26+The+Moon+55+rue+Charlot+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 8h-19h ; sam-dim 9h-19h",
+  "menu": {
+    "source": "https://www.wildandthemoon.fr/img/cms/MENU/Menu_FR.jpg",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Superbowls",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Six Pack Bowl",
+            "description": "Protéine vanille vegan, banane, cacao cru, wild granola, beurre de cajou, fruits frais, lait d'amande",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Banane, lait d'amande, granola"
+          },
+          {
+            "name": "Acai Bowl",
+            "description": "Açaï, banane, wild granola, fruits frais, lait d'amande",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Banane, lait d'amande"
+          },
+          {
+            "name": "Granola Bowl",
+            "description": "Yaourt coco, wild granola, fruits frais",
+            "price": 8.9,
+            "status": "check",
+            "reason": "Granola (avoine, fruits à coque ?) et fruits frais non précisés"
+          },
+          {
+            "name": "Porridge",
+            "description": "Avoine, figue, noisette, cannelle, fruits frais, lait d'amande",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Avoine, noisette, lait d'amande"
+          },
+          {
+            "name": "Chia Pudding",
+            "description": "Lait de coco, graines de chia, fruits frais",
+            "price": 8.9,
+            "status": "check",
+            "reason": "Fruits frais non précisés (banane, agrumes ?)"
+          }
+        ]
+      },
+      {
+        "name": "Salades",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Falafel Salad Bowl",
+            "description": "Quinoa, falafels, légumes du soleil, pois chiche, olives kalamata, laitue, sauce à l'ail",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Légumes du soleil (tomate, poivron) ; sauce à l'ail souvent citronnée"
+          },
+          {
+            "name": "Lentil Bowl",
+            "description": "Lentille verte au balsamique, potimarron, carotte, oignon et sauce aux câpres, crème au paprika fumé, épinard et cranberry",
+            "price": 9.9,
+            "status": "check",
+            "reason": "Sauce aux câpres et crème : citron ou moutarde possibles"
+          },
+          {
+            "name": "Autumn Protein Bowl",
+            "description": "Mélange quinoa et pois chiche, carotte, céleri rave, houmous betterave, topping granola salé",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Houmous (citron) et granola salé (avoine ?)"
+          }
+        ]
+      },
+      {
+        "name": "Munchies",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Holy Chick",
+            "description": "Falafels, houmous, mix graines chanvre & courge",
+            "price": 7.9,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Nuggets",
+            "description": "6 nuggets végétaux, sauce wild",
+            "price": 7.9,
+            "status": "check",
+            "reason": "Sans la sauce wild ; nuggets végétaux à vérifier (soja ?)"
+          }
+        ]
+      },
+      {
+        "name": "Hot Dishes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Chicken Burger",
+            "description": "Chickmeat, bun brioché gluten, salade, tomate, pickles oignon rouge, sauce wild",
+            "price": 12,
+            "status": "no",
+            "reason": "Tomate et sauce wild (soja, moutarde)"
+          },
+          {
+            "name": "Avocado Toast",
+            "description": "Pain aux graines, avocat, roquette, pickles, graines de chanvre et courge, sauce cajou",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Avocat"
+          }
+        ]
+      },
+      {
+        "name": "Sandwichs",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pastrami",
+            "description": "Pain aux graines, pastrami, tomate, salade, pickles, sauce wild",
+            "price": 12,
+            "status": "no",
+            "reason": "Tomate et sauce wild (soja, moutarde)"
+          },
+          {
+            "name": "B.L.T",
+            "description": "Pain aux graines, avocat, bacon, tomate, salade, pickles, sauce wild",
+            "price": 12,
+            "status": "no",
+            "reason": "Avocat, tomate, bacon végétal au soja"
+          },
+          {
+            "name": "Grilled Cheezy",
+            "description": "Pain aux graines, vegan cheddar, salade, sauce wild",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Sauce wild (soja, moutarde)"
+          }
+        ]
+      },
+      {
+        "name": "Bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Jack's Bowl",
+            "description": "Riz de konjac, beans n'tomatoes, coriandre, vegan meat, cacahuètes",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Haricots à la tomate, cacahuètes, viande végétale au soja"
+          },
+          {
+            "name": "Vitality Plate",
+            "description": "Falafels, quinoa, houmous, beans n'tomatoes, avocat, coriandre, pickles d'oignons, graines de courge",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Houmous, haricots à la tomate, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Pâtisseries",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Blueberry Scone",
+            "description": "Poudre d'amande, myrtille, vanille, lait de coco",
+            "price": 7,
+            "status": "no",
+            "reason": "Poudre d'amande"
+          },
+          {
+            "name": "Smashed Cookie",
+            "description": "Farine de riz et d'amandes, cacao cru, beurre d'amandes, lait d'avoine, sucre de coco, cacahuètes",
+            "price": 7,
+            "status": "no",
+            "reason": "Amande, lait d'avoine, cacahuètes"
+          },
+          {
+            "name": "Banana Cake",
+            "description": "Banane, farine de riz, noisette, flocon de sarrasin, noix de coco râpée, farine de riz blanc, muscade, cannelle",
+            "price": 7,
+            "status": "no",
+            "reason": "Banane, noisette"
+          },
+          {
+            "name": "Greek Tomato Muffin",
+            "description": "Feta vegan, tomate, épinard, flocon d'avoine, basilic, menthe, moutarde, graines de chia et tournesol",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Tomate, avoine, moutarde"
+          },
+          {
+            "name": "Wild Bounty",
+            "description": "Lait de coco, noix de coco râpée, chocolat noir, amande, vanille",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Amande"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Dessert de saison",
+            "description": "Notre selection de dessert au choix dans nos frigos",
+            "price": 6.2,
+            "status": "check",
+            "reason": "Sélection variable : demander la composition"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ou adaptable : burgers et sandwichs ont la sauce wild (soja et moutarde selon la liste d'allergènes), souvent avec tomate, et l'Autumn Protein Bowl du houmous et du granola salé. À vérifier : Lentil Bowl (sauce aux câpres, crème), Granola Bowl et Chia Pudding (granola, fruits). En snack, nuggets sans la sauce wild, à vérifier.",
+  "researched": "2026-12-04"
+}

@@ -40,7 +40,7 @@
           { "name": "Creamcheese", "description": "Crème fouettée, radis, concombre, huile d'olive", "price": 8, "status": "check", "reason": "Fromage frais végétal non précisé (soja, cajou ? citron ?)" },
           { "name": "Fried Chicky", "description": "Pleurotes panés, corn flakes, sauces ranch & buffalo", "price": 11, "status": "no", "reason": "Panure aux corn flakes (maïs)" },
           { "name": "Croque Monsieur", "description": "Sauce ranch", "price": 12, "status": "check", "reason": "Jambon et fromage végétaux non précisés ; ranch = mayo (soja, moutarde ?)" },
-          { "name": "Frites", "description": "Sauce ranch", "price": 6, "status": "adapt", "reason": "Sans sauce ranch (mayo vegan : soja, moutarde ?)" },
+          { "name": "Frites", "description": "Sauce ranch", "price": 6, "status": "adapt", "reason": "Sans la sauce ranch" },
           { "name": "Cordon bleu", "description": "Chapelure aux herbes, crème ciboulette", "price": 11, "status": "check", "reason": "Simili et fromage végétal non précisés (soja ?)" },
           { "name": "Effiloché au vin rouge", "description": "Filet confit, échalotes, gondino, cerfeuil", "price": 13, "status": "check", "reason": "Filet végétal et gondino (fromage végétal) : bases non précisées" },
           { "name": "Polpette", "description": "Boulettes, sauce tomate, gondino", "price": 13, "status": "no", "reason": "Sauce tomate" }
@@ -90,9 +90,9 @@
         "name": "Formules",
         "course": "formule",
         "items": [
-          { "name": "Petite formule du midi (en semaine)", "description": "Petite assiette au choix (effiloché au vin rouge, polpette, croque monsieur, cordon bleu, fried chicky) + accompagnement au choix (pâtes, riz, frites, salade) avec sauce au choix (tomate, « cheddar », huile d'olive, ranch, ketchup / moutarde) + boisson", "price": 21, "status": "check", "reason": "Prendre effiloché, croque ou cordon bleu (à vérifier), sauce huile d'olive" },
+          { "name": "Petite formule du midi (en semaine)", "description": "Petite assiette au choix (effiloché au vin rouge, polpette, croque monsieur, cordon bleu, fried chicky) + accompagnement au choix (pâtes, riz, frites, salade) avec sauce au choix (tomate, « cheddar », huile d'olive, ranch, ketchup / moutarde) + boisson", "price": 21, "status": "check", "reason": "À composer : effiloché, riz ou frites, huile d'olive ; effiloché à vérifier" },
           { "name": "Grande formule du midi (en semaine)", "description": "Petite formule + dessert au choix (fondant au chocolat et crème anglaise caramel, petit crumble aux pommes caramélisées, affogato café et glace maison vanille tonka)", "price": 25, "status": "check", "reason": "Assiette et dessert à vérifier (voir la carte)" },
-          { "name": "Formule brunch (le week-end)", "description": "Boisson + plat au choix (pasta façon mac'n'cheese carbonara, toast brunch, brioche perdue) + dessert au choix", "price": 30, "status": "check", "reason": "Seul plat envisageable : la pasta, à vérifier (lardons, sauce cheddar)" }
+          { "name": "Formule brunch (le week-end)", "description": "Boisson + plat au choix (pasta façon mac'n'cheese carbonara, toast brunch, brioche perdue) + dessert au choix", "price": 30, "status": "check", "reason": "À composer : pasta (lardons, sauce cheddar à vérifier), dessert à vérifier" }
         ]
       }
     ]

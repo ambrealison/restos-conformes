@@ -43,9 +43,9 @@
         "name": "Plats signature",
         "course": "plat",
         "items": [
-          { "name": "Phở (Gratitude)", "description": "bouillon de légumes frais, tofu, champignons, soja, seitan, pâtes de riz, herbes fraîches", "price": 17, "status": "adapt", "reason": "Sans tofu, soja ni seitan ; bouillon (sauce soja ?) et citron vert à vérifier" },
+          { "name": "Phở (Gratitude)", "description": "bouillon de légumes frais, tofu, champignons, soja, seitan, pâtes de riz, herbes fraîches", "price": 17, "status": "no", "reason": "Tofu (soja) ; seitan souvent mariné au soja" },
           { "name": "Bò bún (Ancrage)", "description": "nems maison, soja, citronnelle, crudités, vermicelle de riz, sauce maison", "price": 18, "status": "no", "reason": "Soja ; nems et sauce maison (citron vert, arachide habituels)" },
-          { "name": "Crêpe « Bánh xèo » (Chemin)", "description": "crêpe au curcuma et lait de coco, tofu, champignon, pousses de soja, salade crudités", "price": 19, "status": "adapt", "reason": "Sans tofu ; sauce d'accompagnement souvent au citron vert, à part" },
+          { "name": "Crêpe « Bánh xèo » (Chemin)", "description": "crêpe au curcuma et lait de coco, tofu, champignon, pousses de soja, salade crudités", "price": 19, "status": "no", "reason": "Tofu (soja), garniture principale" },
           { "name": "Mì xào giòn – Florilège vegan (Présence)", "description": "assortiment végétal, soja et champignons marinés, nid de nouilles croustillantes", "price": 24, "status": "no", "reason": "Soja mariné" }
         ]
       },
@@ -59,6 +59,6 @@
       }
     ]
   },
-  "verdict": "2 plats principaux adaptables : le phở sans tofu, soja ni seitan (vérifier l'assaisonnement du bouillon, citron vert à part) et le bánh xèo sans tofu (sauce à part). Dessert conforme : chè au haricot mungo.",
+  "verdict": "Aucun plat principal conforme ni adaptable : tofu ou soja dans tous les plats (phở, bò bún, bánh xèo, mì xào). Dessert conforme : chè au haricot mungo.",
   "researched": "2026-12-04"
 }

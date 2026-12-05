@@ -63,8 +63,8 @@
             "name": "Crêpes de riz & pois chiche",
             "description": "crème cajou · jeunes pousses · ciboulette · piment d'Espelette · graines de courge et de tournesol",
             "price": 13,
-            "status": "adapt",
-            "reason": "Moutarde signalée (allergène) : demander d'où elle vient et l'ôter"
+            "status": "no",
+            "reason": "Moutarde signalée (allergène), élément non précisé"
           },
           {
             "name": "Tofu mariné au sésame",
@@ -91,8 +91,8 @@
             "name": "Velouté de butternut",
             "description": "crème aneth & ciboulette · graines de courge · raisin sec · champignon de Paris · cerfeuil",
             "price": 11,
-            "status": "adapt",
-            "reason": "Soja signalé (crème probable) : demander sans la crème"
+            "status": "check",
+            "reason": "Sans la crème aneth ; origine du soja signalé à vérifier"
           }
         ]
       },
@@ -192,6 +192,6 @@
       }
     ]
   },
-  "verdict": "1 plat principal à vérifier : lentilles vertes & shiitake (demander si le pesto de persil contient du citron). En entrée, velouté de butternut sans la crème et crêpes de riz si la moutarde peut être ôtée ; dessert : mousse au chocolat (noix de pécan).",
+  "verdict": "1 plat principal à vérifier : lentilles vertes & shiitake (demander si le pesto de persil contient du citron). En entrée, velouté de butternut à vérifier (soja signalé : demander s'il vient de la crème) ; crêpes de riz exclues (moutarde signalée). Dessert : mousse au chocolat (noix de pécan).",
   "researched": "2026-12-04"
 }

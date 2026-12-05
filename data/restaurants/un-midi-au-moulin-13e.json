@@ -1,0 +1,32 @@
+{
+  "id": "un-midi-au-moulin-13e",
+  "name": "Un midi au Moulin",
+  "type": "vegetarien",
+  "cuisine": ["Française", "Cantine healthy"],
+  "address": "14 rue du Moulin des Prés, 75013 Paris",
+  "postcode": "75013",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petite cantine végétarienne du midi à la Butte-aux-Cailles : plat du jour fait maison avec des produits de saison, quiches et sandwichs, sur place ou à emporter.",
+  "tags": ["midi seulement", "à emporter"],
+  "price_level": null,
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 53, "url": "https://www.google.com/maps/search/Un+midi+au+Moulin+14+rue+du+Moulin+des+Pr%C3%A9s+Paris", "checked": "2026-12-04" },
+    { "platform": "Spinach", "score": 4.6, "scale": 5, "count": null, "url": "https://spinach.guide/venues/un-midi-au-moulin-249172/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Un+midi+au+Moulin+14+rue+du+Moulin+des+Pr%C3%A9s+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 10h-14h30 (Google)",
+  "menu": null,
+  "verdict": "Pas de carte en ligne : un plat du jour végétarien qui change chaque jour (les quiches contiennent des œufs). Spinach, d'après HappyCow, cite des choix vegan passés (lasagnes, curry de lentilles, gnocchis de légumes) : demander s'il y a un plat vegan du jour et vérifier tomate, soja et citron.",
+  "researched": "2026-12-04"
+}

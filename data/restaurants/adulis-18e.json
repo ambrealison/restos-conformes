@@ -84,7 +84,7 @@
             "description": "samoussas bœuf ou végétariens",
             "price": 8.0,
             "status": "check",
-            "reason": "Prendre la version végétarienne ; farce et pâte à vérifier"
+            "reason": "À composer : version végétarienne ; farce et pâte à vérifier"
           }
         ]
       },
@@ -186,8 +186,8 @@
             "name": "9 - Hilbet",
             "description": "crème de fèves et de fenugrec, sauce épicée",
             "price": 16.0,
-            "status": "check",
-            "reason": "Sauce épicée souvent à la tomate (silsi) : la demander à part"
+            "status": "no",
+            "reason": "Sauce épicée (silsi) : tomate dans la recette"
           },
           {
             "name": "10 - Duba",
@@ -200,6 +200,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal conforme ou adaptable affiché, mais six plats végétariens sans exclu sur la carte, à vérifier : hamli (épinards) et alecha (pommes de terre, carottes, chou) sont les plus sûrs, shiro, tumtumo, hilbet et duba sont souvent à la tomate. Demander une cuisson sans beurre épicé (tesmi). Le plateau mixte existe en version végétarienne (décrit comme vegan dans des avis clients).",
+  "verdict": "Aucun plat principal conforme ou adaptable affiché, mais cinq plats végétariens sans exclu sur la carte, à vérifier : hamli (épinards) et alecha (pommes de terre, carottes, chou) sont les plus sûrs, shiro, tumtumo et duba sont souvent à la tomate. Le hilbet est servi avec une sauce silsi (tomate). Demander s'ils sont cuits à l'huile ou au beurre épicé (tesmi). Le plateau mixte existe en version végétarienne (décrit comme vegan dans des avis clients).",
   "researched": "2026-12-04"
 }

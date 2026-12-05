@@ -1,0 +1,75 @@
+{
+  "id": "comptoir-binder-14e",
+  "name": "Comptoir Binder",
+  "type": "vegetarien",
+  "cuisine": ["Autre"],
+  "address": "14 rue Sophie Germain, 75014 Paris",
+  "postcode": "75014",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Café de spécialité de l'équipe de Maison Binder : sandwichs, quiche et salade du moment, pâtisseries maison, sans viande ni poisson sur la carte. Un seul produit marqué vegan, le banana bread.",
+  "tags": ["à emporter", "ouvert le dimanche", "ouvert le lundi"],
+  "price_level": "€",
+  "ratings": [
+    { "platform": "Google", "score": 4.8, "scale": 5, "count": 152, "url": "https://www.google.com/maps/search/Comptoir+Binder+14+rue+Sophie+Germain+75014+Paris", "checked": "2026-12-04" },
+    { "platform": "Spinach", "score": 4.3, "scale": 5, "count": null, "url": "https://spinach.guide/venues/comptoir-binder-248748/", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://comptoirbinder.fr",
+    "menu": "https://comptoirbinder.fr",
+    "google_maps": "https://www.google.com/maps/search/Comptoir+Binder+14+rue+Sophie+Germain+75014+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/comptoirbinder/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 8h-17h30, sam-dim 9h-17h30 (Google)",
+  "menu": {
+    "source": "https://comptoirbinder.fr",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Petit-déjeuner",
+        "course": "brunch",
+        "items": [
+          { "name": "Granola bowl", "description": "Granola maison, fromage blanc à la fève de tonka, miel & fruit de saison", "price": 7, "status": "no", "reason": "Fromage blanc et miel ; granola souvent à l'avoine" }
+        ]
+      },
+      {
+        "name": "Déjeuner",
+        "course": "plat",
+        "items": [
+          { "name": "Egg Foccacia", "description": "Mayonnaise vegan, œufs durs, échalote, cornichons & herbes folles", "price": 7.5, "status": "no", "reason": "Œufs durs" },
+          { "name": "Grilled Cheese", "description": "Compotée d'oignons, crème carottes, emmental râpé, comté", "price": 7.5, "status": "no", "reason": "Emmental, comté" },
+          { "name": "L'automnal", "description": "Tofu mariné, mayonnaise vegan, pickles de carottes, concombre, herbes fraîches", "price": 7.5, "status": "no", "reason": "Tofu (soja) ; mayonnaise vegan souvent à la moutarde" },
+          { "name": "Quiche du moment", "description": null, "price": 6, "status": "no", "reason": "Quiche : œufs et crème" },
+          { "name": "Salade du moment", "description": null, "price": 9, "status": "check", "reason": "Composition non publiée : fromage, œuf et sauce à vérifier" }
+        ]
+      },
+      {
+        "name": "Pâtisseries",
+        "course": "dessert",
+        "items": [
+          { "name": "Cookie", "description": "Sésame noir, chocolat noir, fleur de sel", "price": 4, "status": "no", "reason": "Non marqué vegan : beurre et œuf (recette classique)" },
+          { "name": "Banana Bread Vegan", "description": null, "price": 4, "status": "no", "reason": "Banane" },
+          { "name": "Cheesecake basque", "description": null, "price": 6, "status": "no", "reason": "Fromage frais, œufs" },
+          { "name": "Carott Cake", "description": null, "price": 6, "status": "no", "reason": "Non marqué vegan : œufs (recette classique)" }
+        ]
+      },
+      {
+        "name": "Glaces et sorbets",
+        "course": "dessert",
+        "items": [
+          { "name": "1 boule", "description": "Selon la saison", "price": 3.5, "status": "check", "reason": "Parfums non publiés : sorbet ou glace au lait ?" },
+          { "name": "2 boules", "description": "Selon la saison", "price": 5, "status": "check", "reason": "Parfums non publiés : sorbet ou glace au lait ?" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat salé sûr : seule la salade du moment est à vérifier (fromage, œuf, sauce). Les sandwichs contiennent œufs, fromage ou tofu. Côté sucré, le seul produit vegan est à la banane. Plutôt un café qu'un lieu où déjeuner.",
+  "researched": "2026-12-04"
+}

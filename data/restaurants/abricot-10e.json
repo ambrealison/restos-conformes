@@ -1,0 +1,122 @@
+{
+  "id": "abricot-10e",
+  "name": "Abricot",
+  "type": "vegan",
+  "cuisine": [
+    "Américaine",
+    "Brunch"
+  ],
+  "address": "189 rue Saint-Maur, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à cocktails 100 % végétal d'inspiration californienne : trois en-cas salés le soir et un brunch le week-end (11h-16h).",
+  "tags": [
+    "brunch",
+    "réservation",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 226,
+      "url": "https://www.google.com/maps/search/Abricot+189+rue+Saint-Maur+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Spinach",
+      "score": 4.7,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/abricot-247944/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://abricotbar.com",
+    "menu": "https://www.abricotbar.com/our-menu",
+    "google_maps": "https://www.google.com/maps/search/Abricot+189+rue+Saint-Maur+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-jeu 18h-minuit, ven 18h-2h, sam 11h-2h, dim 11h-minuit ; brunch sam-dim 11h-16h",
+  "menu": {
+    "source": "https://www.abricotbar.com/our-menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Bites",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Vegan Dog",
+            "description": "Hot-dog, ketchup, moutarde, oignons frits",
+            "price": 7,
+            "status": "no",
+            "reason": "Ketchup (tomate) et moutarde"
+          },
+          {
+            "name": "Nachos",
+            "description": "Chips de tortilla, queso (contient des noix de cajou), guacamole, oignons marinés, crema, salsa",
+            "price": 15,
+            "status": "no",
+            "reason": "Chips de maïs, guacamole, salsa"
+          },
+          {
+            "name": "Sandwich V.L.T",
+            "description": "Bacon végan, salade, tomate, aïoli maison",
+            "price": 12,
+            "status": "no",
+            "reason": "Tomate (le T de V.L.T) ; aïoli souvent citronné"
+          }
+        ]
+      },
+      {
+        "name": "Brunch Bites (week-end)",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Vegan Chorizo Burrito",
+            "description": "Tortilla moelleuse garnie de chorizo vegan épicé, pommes de terre, queso, crème + oignons marinés. Ajoutez du guacamole +3",
+            "price": 15,
+            "status": "check",
+            "reason": "Chorizo végétal (soja ?), tortilla, queso et crème à vérifier"
+          },
+          {
+            "name": "Pancakes!!!",
+            "description": "Une petite pile de pancakes moelleux façon américaine, avec du sirop d'érable. Ajoutez 2 tranches de « bacon » +2 ; avocat et « saumon » fumé +4",
+            "price": 12,
+            "status": "check",
+            "reason": "Pâte non détaillée (lait végétal : avoine, soja ?)"
+          },
+          {
+            "name": "Tartine à la Abricot",
+            "description": "Pain complet grillé avec beurre vegan, miel de dattes vegan maison + figues rôties",
+            "price": 11,
+            "status": "check",
+            "reason": "Beurre végétal non précisé"
+          },
+          {
+            "name": "Granola Bowl",
+            "description": "Granola (inspiré d'une recette populaire de Nantucket) avec des abricots secs + du yaourt à la noix de coco",
+            "price": 9,
+            "status": "check",
+            "reason": "Granola : avoine probable"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Bar plus que restaurant. Aucun plat principal conforme ni adaptable : Vegan Dog (ketchup, moutarde) et sandwich V.L.T (tomate) exclus. Au brunch du week-end, burrito, pancakes et tartine sont à vérifier (chorizo végétal, pâte, beurre végétal).",
+  "researched": "2026-12-04"
+}

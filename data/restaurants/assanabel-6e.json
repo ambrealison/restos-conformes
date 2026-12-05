@@ -63,7 +63,7 @@
           { "name": "Kebbe krass", "description": "coques de blé concassé farcies de viande hachée, noix et pignons de pin", "price": 9, "status": "no", "reason": "Viande, noix" },
           { "name": "Fatayer", "description": "beignets aux épinards, pignons de pin, sumak", "price": 9, "status": "check", "reason": "Farce aux épinards souvent au citron" },
           { "name": "Rekak", "description": "feuilleté croustillant au fromage", "price": 9, "status": "no", "reason": "Fromage" },
-          { "name": "Falafel", "description": "purée de pois chiche, coriandre, oignons, sauce tahina", "price": 9, "status": "adapt", "reason": "Sans sauce tahina (citron)" },
+          { "name": "Falafel", "description": "purée de pois chiche, coriandre, oignons, sauce tahina", "price": 9, "status": "check", "reason": "Sauce tahina (citron) : vérifier qu'elle est servie à part" },
           { "name": "Foul", "description": "fèves assaisonnées, huile d'olive", "price": 9, "status": "check", "reason": "Assaisonnement souvent au citron" },
           { "name": "Soujouk", "description": "saucisses libanaises légèrement pimentées", "price": 10, "status": "no", "reason": "Viande" },
           { "name": "Jawanah beltoum", "description": "ailes de poulet, ail, citron", "price": 9, "status": "no", "reason": "Poulet, citron" },
@@ -75,12 +75,12 @@
         "name": "Mezzés à partager (prix par personne, option végétarienne ou vegan possible)",
         "course": "plat",
         "items": [
-          { "name": "Mezzés pour 1 personne", "description": "assiette composée de mezzés froids et chauds", "price": 27, "status": "adapt", "reason": "Version vegan à composer : moujadara, falafel sans tahina, etc." },
-          { "name": "Mezzés pour 2 personnes", "description": "suggestion du chef / 7 mezzés à choisir", "price": null, "status": "adapt", "reason": "Choisir les mezzés compatibles (moujadara, falafel sans tahina)" },
-          { "name": "Mezzés pour 3 personnes", "description": "suggestion du chef / 10 mezzés à choisir", "price": null, "status": "adapt", "reason": "Choisir les mezzés compatibles (moujadara, falafel sans tahina)" },
-          { "name": "Mezzés pour 4 personnes", "description": "suggestion du chef / 12 plats à choisir", "price": null, "status": "adapt", "reason": "Choisir les mezzés compatibles (moujadara, falafel sans tahina)" },
-          { "name": "Mezzés pour 5 personnes", "description": "suggestion du chef / 14 mezzés à choisir", "price": null, "status": "adapt", "reason": "Choisir les mezzés compatibles (moujadara, falafel sans tahina)" },
-          { "name": "Mezzés pour 6 personnes", "description": "suggestion du chef / 16 mezzés à choisir", "price": null, "status": "adapt", "reason": "Choisir les mezzés compatibles (moujadara, falafel sans tahina)" }
+          { "name": "Mezzés pour 1 personne", "description": "assiette composée de mezzés froids et chauds", "price": 27, "status": "no", "reason": "Assiette du chef : houmous, taboulé, moutabal habituels" },
+          { "name": "Mezzés pour 2 personnes", "description": "suggestion du chef / 7 mezzés à choisir", "price": null, "status": "no", "reason": "7 mezzés à choisir : 1 seul conforme (moujadara), 4 à vérifier" },
+          { "name": "Mezzés pour 3 personnes", "description": "suggestion du chef / 10 mezzés à choisir", "price": null, "status": "no", "reason": "10 mezzés à choisir : 1 seul conforme (moujadara), 4 à vérifier" },
+          { "name": "Mezzés pour 4 personnes", "description": "suggestion du chef / 12 plats à choisir", "price": null, "status": "no", "reason": "12 plats à choisir : 1 seul conforme (moujadara), 4 à vérifier" },
+          { "name": "Mezzés pour 5 personnes", "description": "suggestion du chef / 14 mezzés à choisir", "price": null, "status": "no", "reason": "14 mezzés à choisir : 1 seul conforme (moujadara), 4 à vérifier" },
+          { "name": "Mezzés pour 6 personnes", "description": "suggestion du chef / 16 mezzés à choisir", "price": null, "status": "no", "reason": "16 mezzés à choisir : 1 seul conforme (moujadara), 4 à vérifier" }
         ]
       },
       {
@@ -104,12 +104,12 @@
           { "name": "Backlawa mixte", "description": "assortiment de pâtisseries libanaises", "price": 8.5, "status": "no", "reason": "Pistaches ou noix, beurre fréquent" },
           { "name": "Ousmalieh (week-end seulement)", "description": "cheveux d'ange recouvrant un cœur de crème de lait", "price": 9, "status": "no", "reason": "Crème de lait" },
           { "name": "Knefe (week-end seulement)", "description": "cœur fromager coulant recouvert de semoule", "price": 9, "status": "no", "reason": "Fromage" },
-          { "name": "Plateau de fruits frais", "description": "plateau de fruits frais de saison à partager", "price": 20, "status": "check", "reason": "Fruits non précisés : demander sans agrumes, ananas, kiwi, banane" },
+          { "name": "Plateau de fruits frais", "description": "plateau de fruits frais de saison à partager", "price": 20, "status": "check", "reason": "Fruits non précisés (agrumes, ananas, kiwi, banane ?)" },
           { "name": "Mouhalabia", "description": "crème à base de lait, parfumée à la fleur d'oranger", "price": 8, "status": "no", "reason": "Lait" }
         ]
       }
     ]
   },
-  "verdict": "Repas possible en mezzés : moujadara conforme, falafel sans sauce tahina, et à vérifier patata hara, foul et fatayer (citron fréquent). Demander l'assiette ou le plateau de mezzés en version vegan en excluant houmous, taboulé, moutabal et feuilles de vigne. Prix non affichés sur le site : relevés sur Parisgourmand (non vérifiés), qui donne aussi 27 € ou 29,50 € par personne pour les mezzés à partager.",
+  "verdict": "Aucun plat principal conforme ou adaptable : les mezzés à partager imposent l'assiette du chef (houmous, taboulé, moutabal habituels) ou 7 à 16 mezzés, et un seul mezzé est conforme. Repas possible en mezzés à l'unité : moujadara conforme ; à vérifier : patata hara, foul, fatayer (citron fréquent) et falafel (sauce tahina servie à part ?). Prix non affichés sur le site : relevés sur Parisgourmand (non vérifiés), qui donne aussi 27 € ou 29,50 € par personne pour les mezzés à partager.",
   "researched": "2026-12-04"
 }

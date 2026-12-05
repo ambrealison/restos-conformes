@@ -168,8 +168,8 @@
             "name": "Salade de falafels - Végan",
             "description": "Houmous, taboulé",
             "price": 15,
-            "status": "adapt",
-            "reason": "Sans houmous ni taboulé (citron, tomate) ; vinaigrette à vérifier"
+            "status": "no",
+            "reason": "Houmous et taboulé (citron, tomate)"
           },
           {
             "name": "Salade aux trois beignets",
@@ -182,8 +182,8 @@
             "name": "Bowl",
             "description": "Base de salade, quinoa + blé ou riz (au choix) + 2 mezzés (à choisir) + 2 entrées chaudes (à choisir)",
             "price": 16,
-            "status": "adapt",
-            "reason": "Entrées chaudes : falafels ; mezzés froids tous exclus, demander sans"
+            "status": "no",
+            "reason": "Deux mezzés froids imposés, tous exclus (citron, tomate, yaourt)"
           }
         ]
       },
@@ -223,8 +223,8 @@
             "name": "Assiette de falafels - Végan",
             "description": "Falafels, houmous et taboulé servi avec blé ou riz au choix",
             "price": 16,
-            "status": "adapt",
-            "reason": "Sans houmous ni taboulé ; prendre le riz (blé souvent à la tomate)"
+            "status": "no",
+            "reason": "Houmous et taboulé (citron, tomate)"
           },
           {
             "name": "Assiette de beignets",
@@ -284,8 +284,8 @@
             "name": "Formule du midi - Entrée + plat",
             "description": "Lundi au vendredi",
             "price": 18.5,
-            "status": "adapt",
-            "reason": "Entrée : 2 falafels ; plat : salade de falafels sans houmous ni taboulé"
+            "status": "no",
+            "reason": "Aucun plat conforme (houmous, taboulé ou mezzés partout)"
           },
           {
             "name": "Formule du midi - Plat + Dessert",
@@ -339,6 +339,6 @@
       }
     ]
   },
-  "verdict": "3 plats principaux adaptables : salade de falafels et assiette de falafels sans houmous ni taboulé (prendre le riz), bowl avec falafels en entrée chaude. Demander l'assaisonnement de la salade (citron ?). Aucun mezzé froid ni dessert possible.",
+  "verdict": "Aucun plat principal conforme ni adaptable : les plats aux falafels sont servis avec houmous et taboulé (citron, tomate), et le bowl impose deux mezzés froids, tous exclus. Seule piste en entrée : la çorba (soupe de lentilles), à vérifier. Aucun dessert possible.",
   "researched": "2026-12-04"
 }

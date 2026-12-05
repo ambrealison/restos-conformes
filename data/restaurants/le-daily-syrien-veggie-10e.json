@@ -46,8 +46,8 @@
         "name": "Nos salades veggie",
         "course": "plat",
         "items": [
-          { "name": "Salade Falafel", "description": "Salade mixte, tomates cerises, 5 boulettes de falafel aux pois chiches, concombre, mélasse de grenade, crème de sésame, thym, menthe, radis, persil, citron, oignons", "price": 15, "status": "adapt", "reason": "Sans tomates cerises ni citron ; crème de sésame souvent citronnée" },
-          { "name": "Salade Fatouche", "description": "Salade mixte, tomates cerises, concombre, thym, sumak, menthe, pita croustillante, mélasse de grenade, huile d'olive, citron", "price": 15, "status": "adapt", "reason": "Sans tomates cerises ni citron (assaisonnement mélasse et huile)" },
+          { "name": "Salade Falafel", "description": "Salade mixte, tomates cerises, 5 boulettes de falafel aux pois chiches, concombre, mélasse de grenade, crème de sésame, thym, menthe, radis, persil, citron, oignons", "price": 15, "status": "no", "reason": "Tomates cerises et citron" },
+          { "name": "Salade Fatouche", "description": "Salade mixte, tomates cerises, concombre, thym, sumak, menthe, pita croustillante, mélasse de grenade, huile d'olive, citron", "price": 15, "status": "no", "reason": "Tomates cerises et citron" },
           { "name": "Salade Fêta", "description": "Salade mixte, tomates cerises, 2 cigares de fêta, fromage fêta, radis, concombre, sumak, mélasse de grenade, noix, huile d'olive, citron, thym, menthe", "price": 15, "status": "no", "reason": "Feta, noix" }
         ]
       },
@@ -64,6 +64,6 @@
       }
     ]
   },
-  "verdict": "2 plats principaux adaptables : Salade Falafel et Salade Fatouche, sans tomates cerises ni citron ; demander une crème de sésame sans citron ou la retirer. Aucune assiette ni dessert conforme.",
+  "verdict": "Aucun plat principal conforme ni adaptable : tomate, citron, houmous ou aubergine dans toutes les assiettes et salades. Aucun dessert conforme.",
   "researched": "2026-12-04"
 }

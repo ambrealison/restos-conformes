@@ -1,0 +1,152 @@
+{
+  "id": "addis-ethiopia-9e",
+  "name": "Addis Ethiopia",
+  "type": "classique",
+  "cuisine": [
+    "Éthiopienne"
+  ],
+  "address": "52 rue Blanche, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant éthiopien chaleureux avec salle voûtée, près de Pigalle. Courte carte avec un plat végétarien et un assortiment végétarien (Yetsom beyonetou).",
+  "tags": [
+    "réservation",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 419,
+      "url": "https://www.google.com/maps/search/Addis+Ethiopia+52+rue+Blanche+Paris",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://addis-ethiopia-restaurant-paris.fr",
+    "menu": "https://addis-ethiopia-restaurant-paris.fr/fr/services",
+    "google_maps": "https://www.google.com/maps/search/Addis+Ethiopia+52+rue+Blanche+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-dim 11h-minuit (site officiel)",
+  "menu": {
+    "source": "https://addis-ethiopia-restaurant-paris.fr/fr/services",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Azifa",
+            "description": null,
+            "price": 4,
+            "status": "no",
+            "reason": "Azifa : citron dans la recette"
+          },
+          {
+            "name": "Samoussa",
+            "description": null,
+            "price": 5,
+            "status": "check",
+            "reason": "Farce non précisée (viande ou légumes ?)"
+          },
+          {
+            "name": "Salade d'avocat",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Avocat"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Riz avec poulet",
+            "description": null,
+            "price": 11,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Riz avec poisson en sauce",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Plat végétarien",
+            "description": "Epinards, chou, haricot vert, lentilles aux oignons, pois cassés, grignard de légumes et salade Ethiopienne",
+            "price": 14,
+            "status": "no",
+            "reason": "Salade éthiopienne (tomate, citron) ; cuisson à vérifier"
+          },
+          {
+            "name": "Riz avec viande haché à l'Ethiopienne",
+            "description": null,
+            "price": 14,
+            "status": "no",
+            "reason": "Viande"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mangue fraiche",
+            "description": null,
+            "price": 5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Baqlava",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Baklava : fruits à coque et souvent miel"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Yefeseg beyonetou",
+            "description": "Poulet en sauces, oeuf dur, ragout bœuf, chou, lentilles rouges, épinards, carottes, pommes de terre. Avec 6 autres sauces différentes",
+            "price": 18,
+            "status": "no",
+            "reason": "Poulet, œuf, bœuf"
+          },
+          {
+            "name": "Yetsom beyonetou",
+            "description": "Epinards, chou, haricot vert, lentilles aux oignons, pois cassés, grignard de légumes et salade Ethiopienne. Assortiment avec 6 autres sauces différentes",
+            "price": 16,
+            "status": "no",
+            "reason": "Salade éthiopienne (tomate, citron) ; 6 sauces inconnues"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ni adaptable : le plat végétarien et le Yetsom beyonetou comportent une salade éthiopienne (tomate, citron), et la cuisson (huile ou beurre épicé) comme les sauces restent inconnues. Dessert conforme : mangue fraîche. Carte courte du site officiel, peut-être incomplète.",
+  "researched": "2026-12-04"
+}

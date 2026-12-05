@@ -1,0 +1,51 @@
+{
+  "id": "pas-chiche-17e",
+  "name": "Pas Chiche",
+  "type": "vegetarien",
+  "cuisine": [
+    "Moyen-Orient",
+    "Street food"
+  ],
+  "address": "3 rue Guy Môquet, 75017 Paris",
+  "postcode": "75017",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Sandwicherie végétarienne (falafels, sandwichs, bowls, jus pressés) près de Guy Môquet, d'après Spinach.",
+  "tags": [
+    "ouvert le lundi"
+  ],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 158,
+      "url": "https://www.google.com/maps/search/Pas+Chiche+3+rue+Guy+M%C3%B4quet+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Spinach",
+      "score": 4.2,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/pas-chiche-3522/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Pas+Chiche+3+rue+Guy+M%C3%B4quet+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://instagram.com/paschiche17",
+    "reservation": null
+  },
+  "hours": "Lun-mer et sam 11h45-15h et 18h-21h, jeu 11h45-17h et 18h-21h, ven 9h-17h, fermé le dimanche (Spinach)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne (pas de site, Spinach ne liste aucun plat). Spinach conseille de demander le falafel vegan. Les sauces tahini et le houmous contiennent souvent du citron : demander sans.",
+  "researched": "2026-12-04"
+}

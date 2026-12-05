@@ -76,7 +76,7 @@
             "description": "Pissenlit sauvage finement haché, sauté à l'huile d'olive, oignons caramélisés",
             "price": 10,
             "status": "check",
-            "reason": "Souvent servi avec du citron : demander sans"
+            "reason": "Sans le quartier de citron ; citron dans la cuisson à vérifier"
           },
           {
             "name": "Feuilles de vigne farçies - 6 pièces",
@@ -179,14 +179,14 @@
             "description": "Servi avec sauce tahini",
             "price": 10,
             "status": "adapt",
-            "reason": "Sans la sauce tahini (citron)"
+            "reason": "Sans la sauce tahini"
           },
           {
             "name": "Falafel - 4 pièces",
             "description": "Boulettes frites de pois chiches aux herbes et épices libanaises",
             "price": 12,
             "status": "check",
-            "reason": "Sauce d'accompagnement souvent au citron : demander sans"
+            "reason": "Sauce d'accompagnement non précisée (souvent citronnée) à vérifier"
           },
           {
             "name": "Chaussons féta & menthe - 4 pièces",
@@ -370,7 +370,7 @@
             "description": "Buffet salé de mezzés végétariens froids et chauds, plat chaud, buffet sucré, jus pressés ; le dimanche",
             "price": 34,
             "status": "check",
-            "reason": "Buffet variable : demander les mezzés vegan sans citron"
+            "reason": "Buffet non détaillé : mezzés vegan à vérifier (citron, tomate ?)"
           }
         ]
       }

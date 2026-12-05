@@ -1,0 +1,75 @@
+{
+  "id": "aike-11e",
+  "name": "AïKÉ",
+  "type": "vegetarien",
+  "cuisine": ["Cantine healthy", "Fusion"],
+  "address": "10 rue Pache, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petite cantine végétarienne bio près de Voltaire, cuisine créative autour des légumes, carte courte qui change avec les saisons. La moitié des plats est vegan.",
+  "tags": ["à emporter"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 5.0, "scale": 5, "count": 80, "url": "https://www.google.com/maps/search/A%C3%AFK%C3%89+10+Rue+Pache+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://commande-en-ligne.laddition.com/commande-en-ligne/aikeparis11/carte",
+    "google_maps": "https://www.google.com/maps/search/A%C3%AFK%C3%89+10+Rue+Pache+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/aike-paris-479194",
+    "instagram": "https://instagram.com/aike.restaurant",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://commande-en-ligne.laddition.com/commande-en-ligne/aikeparis11/carte",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Empanada", "description": "Champignons et mozzarella, pâte croustillante, thym, origan et sésame", "price": 6, "status": "no", "reason": "Mozzarella" },
+          { "name": "Velouté carottes curcuma", "description": "Onctueux au lait de coco, curcuma et citronnelle. Vegan et sans gluten", "price": 6, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          { "name": "Grande Salade", "description": "Feuilles vertes, avocat en rose, brocoli, patate douce, pamplemousse, amandes grillées, pesto de noix de cajou. Vegan et sans gluten", "price": 13, "status": "no", "reason": "Avocat, pamplemousse et amandes grillées" },
+          { "name": "Bowl du jour", "description": "Boulettes croustillantes de quinoa, houmous citron, légumes rôtis et crudités. Vegan et sans gluten", "price": 13, "status": "no", "reason": "Houmous (citron)" },
+          { "name": "Hachis parmentier", "description": "Parmentier de lentilles vertes, champignons et oignon confit, purée de butternut au thym. Vegan", "price": 13, "status": "ok", "reason": null },
+          { "name": "Brick Pastilla", "description": "Poireaux confits, champignons, brisures de marron, ricotta, miel et amandes, riz au ras-el-hanout et petite salade", "price": 13, "status": "no", "reason": "Ricotta, miel, amandes" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Cookie", "description": "Chocolat 70 % et amandes", "price": 3.5, "status": "no", "reason": "Amandes" },
+          { "name": "Petit cake", "description": "Sans gluten et sans lactose", "price": 3.5, "status": "check", "reason": "Œufs et fruits à coque possibles" },
+          { "name": "Cake (part)", "description": "Cake du jour sans gluten et sans lactose", "price": 3.5, "status": "check", "reason": "Œufs possibles ; parfum du jour à vérifier" },
+          { "name": "Fondant au chocolat", "description": "Sans gluten", "price": 5, "status": "check", "reason": "Restaurant végétarien : œufs et beurre probables" }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          { "name": "Formule entrée + plat", "description": "Menu du jour", "price": 16, "status": "check", "reason": "À composer : velouté carottes, hachis parmentier ; menu du jour à vérifier" },
+          { "name": "Formule entrée + plat + dessert", "description": null, "price": 19, "status": "check", "reason": "À composer : velouté, hachis parmentier, cake ; cake (œufs ?) à vérifier" },
+          { "name": "Formule plat + dessert", "description": "Menu du jour", "price": 16, "status": "check", "reason": "À composer : hachis parmentier, cake ; cake (œufs ?) à vérifier" }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal conforme : le hachis parmentier de lentilles. Grande salade (avocat, pamplemousse, amandes) et bowl du jour (houmous) exclus. Velouté de carottes conforme en entrée ; formules possibles avec velouté et hachis, cake à vérifier (œufs). La carte tourne : vérifier sur place.",
+  "researched": "2026-12-04"
+}

@@ -62,36 +62,36 @@
             "name": "(New) Winter Bowl",
             "description": "Base de crème d'açaï. Toppings : beurre de cacahuètes maison, banane, kiwi, grenade, granola croquant maison aux noix, amandes, baies de goji et graines de courge",
             "price": 13,
-            "status": "adapt",
-            "reason": "Sans cacahuète, banane, kiwi, granola ni amandes ; base açaï à vérifier"
+            "status": "no",
+            "reason": "Beurre de cacahuète, banane, kiwi, granola aux noix et amandes"
           },
           {
             "name": "Super Bowl Caramel Cashew",
             "description": "Base de crème d'açaï. Toppings : beurre de cacahuètes maison, banane, noix de cajou torréfiées, caramel beurre salé, myrtilles, granola croquant maison aux noix, amandes, baies de goji et graines de courge",
             "price": 13,
-            "status": "adapt",
-            "reason": "Sans cacahuète, banane, caramel au beurre, granola ni amandes ; base à vérifier"
+            "status": "no",
+            "reason": "Beurre de cacahuète, banane, caramel au beurre, granola aux noix, amandes"
           },
           {
             "name": "Mango Bowl",
             "description": "Base de crème d'açaï. Toppings : beurre de cacahuètes maison, banane, mangue, granola croquant maison aux noix, amandes, baies de goji et graines de courge",
             "price": 11.5,
-            "status": "adapt",
-            "reason": "Sans cacahuète, banane, granola ni amandes ; base açaï à vérifier (banane ?)"
+            "status": "no",
+            "reason": "Beurre de cacahuète, banane, granola aux noix et amandes"
           },
           {
             "name": "Berry Bowl - Myrtilles",
             "description": "Base de crème d'açaï. Toppings : beurre de cacahuètes maison, banane, myrtilles, granola croquant maison aux noix, amandes, baies de goji et graines de courge",
             "price": 11.5,
-            "status": "adapt",
-            "reason": "Sans cacahuète, banane, granola ni amandes ; base açaï à vérifier (banane ?)"
+            "status": "no",
+            "reason": "Beurre de cacahuète, banane, granola aux noix et amandes"
           },
           {
             "name": "Framboises Bowl",
             "description": "Base de crème d'açaï. Toppings : beurre de cacahuètes maison, banane, framboise, granola croquant maison aux noix, amandes, baies de goji et graines de courge",
             "price": 12,
-            "status": "adapt",
-            "reason": "Sans cacahuète, banane, granola ni amandes ; base açaï à vérifier (banane ?)"
+            "status": "no",
+            "reason": "Beurre de cacahuète, banane, granola aux noix et amandes"
           }
         ]
       },
@@ -151,8 +151,8 @@
             "name": "Bahia Bowl vegan - poké signature",
             "description": "Riz vinaigré (sans sucre), avocat, radis, mangue, chou rouge, édamamé, concombre, wakamé, duo de sésames, germes de betterave & oignons frits",
             "price": 12.9,
-            "status": "adapt",
-            "reason": "Sans avocat, edamame ni sauce soja ; wakamé souvent assaisonné au soja"
+            "status": "no",
+            "reason": "Avocat et edamame (soja)"
           },
           {
             "name": "Bahia Bowl protéiné - saumon",
@@ -185,8 +185,8 @@
             "name": "Télétravail avec un Bowl d'açaï",
             "description": "Plat salé au choix + açaï bowl (taille petit : base açaï, banane, granola maison, beurre de cacahuète maison) + option boisson",
             "price": 21.9,
-            "status": "adapt",
-            "reason": "Bahia vegan adapté + açaï bowl sans banane, granola ni cacahuète"
+            "status": "no",
+            "reason": "Açaï bowl (banane, granola, cacahuète) ; aucun plat salé conforme"
           },
           {
             "name": "Menu Brunch Coloré",
@@ -268,6 +268,6 @@
       }
     ]
   },
-  "verdict": "1 plat salé adaptable : Bahia Bowl vegan sans avocat, edamame ni sauce soja (demander l'assaisonnement du wakamé). Bols d'açaï possibles sans banane, cacahuète ni granola, à condition que la base d'açaï ne soit pas mixée à la banane.",
+  "verdict": "Aucun plat conforme ni adaptable : les bols d'açaï sont garnis de beurre de cacahuète, banane, granola aux noix et amandes, et le Bahia Bowl vegan contient avocat et edamame (soja).",
   "researched": "2026-12-04"
 }

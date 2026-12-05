@@ -46,7 +46,7 @@
         "name": "Plats",
         "course": "plat",
         "items": [
-          { "name": "Artichaut (végan)", "description": "confit et grillé, fromage frais végétal herbacé, condiment à la grecque, raisin vert, émulsion barigoule, croûtons", "price": 25, "status": "adapt", "reason": "Sans émulsion barigoule (soja) ; citron du condiment à vérifier" },
+          { "name": "Artichaut (végan)", "description": "confit et grillé, fromage frais végétal herbacé, condiment à la grecque, raisin vert, émulsion barigoule, croûtons", "price": 25, "status": "no", "reason": "Émulsion barigoule (soja, allergènes) ; condiment à la grecque (citron ?)" },
           { "name": "Risotto (végétarien)", "description": "aux champignons, pleurote grise, pickles de girolles, noix, gel vin jaune, émulsion ciboulette", "price": 29, "status": "no", "reason": "Lait, noix" },
           { "name": "Cuissot de chevreuil", "description": "en filet, mini légumes racines, pickles de navet, groseille, jus de gibier (à partager 114 €)", "price": 57, "status": "no", "reason": "Chevreuil" },
           { "name": "Onglet de bœuf", "description": "grillé, échalotte farcie, cèpe, topinambour, pruneaux, jus infusé aux quetsches", "price": 45, "status": "no", "reason": "Bœuf" },
@@ -62,8 +62,8 @@
         "course": "accompagnement",
         "items": [
           { "name": "Frites en triple cuisson", "description": "vapeur, tournesol, graisse de bœuf", "price": 6, "status": "no", "reason": "Graisse de bœuf" },
-          { "name": "Sucrine grillée", "description": "labné citronné, zaatar, sumac", "price": 5, "status": "adapt", "reason": "Sans labné citronné (lait, citron) ; vinaigrette à vérifier" },
-          { "name": "Chou rôti", "description": "sauce sésame, condiment épinard et citron confit, chips de pain libanais", "price": 7, "status": "adapt", "reason": "Sans sauce sésame (œuf) ni condiment au citron confit" }
+          { "name": "Sucrine grillée", "description": "labné citronné, zaatar, sumac", "price": 5, "status": "no", "reason": "Labné citronné (lait, citron)" },
+          { "name": "Chou rôti", "description": "sauce sésame, condiment épinard et citron confit, chips de pain libanais", "price": 7, "status": "no", "reason": "Sauce sésame (œuf) et condiment au citron confit" }
         ]
       },
       {
@@ -71,7 +71,7 @@
         "course": "dessert",
         "items": [
           { "name": "Camembert", "description": "grand cru du Pays d'Auge en deux textures, coing, poivre de Timut, roquette, duo de noisettes (18 € / 32 €)", "price": 18, "status": "no", "reason": "Fromage, noisettes" },
-          { "name": "Poire (vegan et sans gluten)", "description": "caramélisée, chou-fleur au macis en deux textures, gingembre, pain d'épices", "price": 16, "status": "adapt", "reason": "Sans pain d'épices (soja) ni granola (fruits à coque)" },
+          { "name": "Poire (vegan et sans gluten)", "description": "caramélisée, chou-fleur au macis en deux textures, gingembre, pain d'épices", "price": 16, "status": "no", "reason": "Pain d'épices (soja) et granola (fruits à coque)" },
           { "name": "Baba", "description": "au Calvados, déclinaisons de Granny Smith, gingembre, pistaches torréfiées, chantilly à la vanille", "price": 19, "status": "no", "reason": "Œufs, lait, pistaches" },
           { "name": "Chocolat", "description": "fondant en gâteau, ganache blanche à la menthe, fraises, tuile et sorbet de fraise à la menthe", "price": 18, "status": "no", "reason": "Œufs, lait, soja" }
         ]
@@ -90,6 +90,6 @@
       }
     ]
   },
-  "verdict": "1 plat principal adaptable : l'artichaut vegan sans émulsion barigoule (soja d'après la liste des allergènes), en demandant si le condiment à la grecque contient du citron. Dessert poire sans pain d'épices ni granola ; garnitures sucrine sans labné et chou rôti sans sauce ni citron confit. Entrée vegan (courge) exclue : agrumes et moutarde. Menu midi sans option.",
+  "verdict": "Aucun plat principal conforme ni adaptable : l'artichaut vegan est nappé d'une émulsion barigoule au soja (liste des allergènes) et son condiment à la grecque contient souvent du citron. Garnitures et dessert vegan exclus aussi (labné, citron confit, pain d'épices). Entrée vegan (courge) exclue : agrumes et moutarde. Menu midi sans option.",
   "researched": "2026-12-04"
 }

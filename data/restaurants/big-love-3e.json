@@ -1,0 +1,105 @@
+{
+  "id": "big-love-3e",
+  "name": "Big Love",
+  "type": "vegetarien",
+  "cuisine": ["Italienne", "Brunch"],
+  "address": "30 rue Debelleyme, 75003 Paris",
+  "postcode": "75003",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Trattoria 100 % végétarienne du groupe Big Mamma dans le Marais : pâtes fraîches, burrata, salades et brunch le week-end. Presque tout repose sur le fromage, la crème ou les œufs.",
+  "tags": ["réservation", "brunch", "ouvert le dimanche"],
+  "price_level": "€€",
+  "ratings": [
+    { "platform": "Google", "score": 4.7, "scale": 5, "count": 10582, "url": "https://www.google.com/maps/search/Big+Love+30+rue+Debelleyme+Paris", "checked": "2026-12-04" }
+  ],
+  "links": {
+    "website": "https://www.bigmammagroup.com/fr/restaurants-italiens/biglove",
+    "menu": "https://menu.bigmammagroup.com/biglove?service=all",
+    "google_maps": "https://www.google.com/maps/search/Big+Love+30+rue+Debelleyme+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://www.sevenrooms.com/explore/bigloveparis/reservations/create/search"
+  },
+  "hours": "Brunch sam-dim 11h-15h30 ; formule midi Dolce Vita du lundi au vendredi",
+  "menu": {
+    "source": "https://menu.bigmammagroup.com/biglove?service=all",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Antipasti",
+        "course": "entrée",
+        "items": [
+          { "name": "Focaccia", "description": "focaccia au romarin et à l'huile d'olive", "price": 4.5, "status": "ok", "reason": null },
+          { "name": "Stracciatella", "description": "le cœur crémeux et fumé de la burrata", "price": 5, "status": "no", "reason": "Fromage" },
+          { "name": "Bruschetta ai funghi", "description": "pain grillé, champignons portobello rôtis, gorgonzola et caciocavallo", "price": 9.5, "status": "no", "reason": "Fromages" },
+          { "name": "Stracciatella & porro confit", "description": "poireaux confits, stracciatella en tzatziki, sauce gribiche et noisettes", "price": 7, "status": "no", "reason": "Fromage, yaourt, œuf, noisette" },
+          { "name": "Piccola Siena", "description": "pousses d'épinards, patates douces rôties, quinoa, scamorza fumée, vinaigrette miel-moutarde, noix et grenade", "price": 8.5, "status": "no", "reason": "Fromage, miel, moutarde, noix" },
+          { "name": "Mozzarella e pomodorini confit", "description": "mozzarella di bufala, tomates cerises confites", "price": 9.5, "status": "no", "reason": "Mozzarella, tomate" },
+          { "name": "Carciofi grigliati", "description": "artichauts grillés, sauce au yaourt et salsa verde", "price": 12, "status": "no", "reason": "Sauce au yaourt ; salsa verde souvent citronnée" },
+          { "name": "Burratina e datterini al forno", "description": "burratina, tomates Datterini rôties", "price": 9.5, "status": "no", "reason": "Fromage, tomate" },
+          { "name": "Burrata al pesto", "description": "burrata de 250 g, pesto de basilic, pain carasau", "price": 14, "status": "no", "reason": "Fromage ; pesto au parmesan" }
+        ]
+      },
+      {
+        "name": "Primi piatti (pâtes fraîches maison)",
+        "course": "plat",
+        "items": [
+          { "name": "Spaghetti al pomodoro", "description": "spaghettoni à la sauce tomate italienne", "price": 13.5, "status": "no", "reason": "Sauce tomate ; pâtes fraîches (œufs ?)" },
+          { "name": "Cacio e pepe", "description": "spaghetti, salsa cacio e pepe au pecorino romano et poivre noir", "price": 16, "status": "no", "reason": "Pecorino" },
+          { "name": "Lasagna ricotta e spinaci", "description": "lasagnes à la ricotta et aux épinards, béchamel et parmigiano", "price": 18, "status": "no", "reason": "Ricotta, béchamel, parmesan" },
+          { "name": "Mafaldine al tartufo", "description": "pâtes au mascarpone et crème de truffe, truffe fraîche", "price": 21, "status": "no", "reason": "Mascarpone, crème" },
+          { "name": "Gnocchi con tartufo", "description": "gnocchi de pomme de terre à la crème de parmigiano, truffe fraîche", "price": 22, "status": "no", "reason": "Crème de parmesan" }
+        ]
+      },
+      {
+        "name": "Secondi piatti",
+        "course": "plat",
+        "items": [
+          { "name": "Insalata Siena", "description": "pousses d'épinards, roquette, boulgour, patates douces rôties, quinoa, scamorza fumée, vinaigrette miel-moutarde, noix et grenade", "price": 14, "status": "no", "reason": "Fromage, miel, moutarde, noix" },
+          { "name": "La Trevigiana", "description": "radicchio et endives, quinoa, pois chiches rôtis au sirop d'érable, gorgonzola et pommes", "price": 16, "status": "no", "reason": "Gorgonzola" },
+          { "name": "La Caesar", "description": "laitue romaine, branzi grillé, roquette, boulgour, chou rouge, parmigiano et sauce Caesar aux câpres", "price": 17, "status": "no", "reason": "Fromages, sauce Caesar" }
+        ]
+      },
+      {
+        "name": "Dolci",
+        "course": "dessert",
+        "items": [
+          { "name": "Tigramisù", "description": "tiramisu au marsala", "price": 8, "status": "no", "reason": "Mascarpone, œufs" },
+          { "name": "Panna cotta al limone", "description": "panna cotta à la vanille, coulis de citron", "price": 6, "status": "no", "reason": "Crème, citron" },
+          { "name": "Pistacchiomisù", "description": "tiramisu à la pistache", "price": 9, "status": "no", "reason": "Pistache, mascarpone" },
+          { "name": "Il Montebianco", "description": "crème de marrons, marrons confits, génoise, meringue, cerises noires confites, crème fouettée", "price": 10, "status": "no", "reason": "Meringue, crème, cerise" },
+          { "name": "Pavlova agli agrumi", "description": "meringue, crème mascarpone, compotée d'agrumes, coulis d'orange sanguine", "price": 9, "status": "no", "reason": "Meringue, mascarpone, agrumes" }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          { "name": "Menu Dolce Vita (midi en semaine)", "description": "entrée + plat ou plat + dessert (19 €), entrée + plat + dessert (23 €) ; choix parmi stracciatella, bruschetta, Insalata Siena, La Trevigiana, tiramisu, panna cotta, mousse au chocolat praliné", "price": 19, "status": "no", "reason": "Aucune entrée ni dessert sans laitage ; plat seulement Trevigiana sans fromage" },
+          { "name": "Menu Bambini", "description": "petite portion de pâtes, sauce du jour, boisson, petite mousse au chocolat", "price": 12, "status": "no", "reason": "Pâtes fraîches et sauce du jour non précisées ; mousse au chocolat" },
+          { "name": "Menu Brunch (sam-dim)", "description": "plat + dessert + boisson chaude + cocktail sans alcool", "price": 27, "status": "no", "reason": "Tous les plats et desserts du brunch contiennent œufs ou laitages" }
+        ]
+      },
+      {
+        "name": "Brunch (plats au choix)",
+        "course": "brunch",
+        "items": [
+          { "name": "Brioche Benedict", "description": "brioche maison toastée, épinards sautés, œufs pochés et sauce hollandaise", "price": null, "status": "no", "reason": "Brioche, œufs, hollandaise" },
+          { "name": "Uova alla diavola", "description": "œufs parfaits, sauce tomate épicée, poivrons et focaccia au romarin", "price": null, "status": "no", "reason": "Œufs, tomate, poivron" },
+          { "name": "Egg & Truffle", "description": "œufs à la truffe, grilled-cheese à la scamorza et caciocavallo, salade mesclun", "price": null, "status": "no", "reason": "Œufs, fromages" },
+          { "name": "Tiramisu French Toast", "description": "pain perdu brioché, crème au mascarpone, cacao et crème anglaise café-vanille", "price": null, "status": "no", "reason": "Brioche, mascarpone, crème anglaise" },
+          { "name": "Frutti rossi pancakes", "description": "pancakes aux fruits rouges et sirop d'érable", "price": null, "status": "no", "reason": "Pâte à pancakes : œufs et lait" },
+          { "name": "Power Bowl", "description": "yaourt grec, fruits rouges, coulis de myrtille, granola d'amandes grillées et avoine", "price": null, "status": "no", "reason": "Yaourt, amande, avoine" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ni adaptable : pâtes, salades, brunch et desserts reposent tous sur fromage, crème ou œufs (La Trevigiana a du gorgonzola). Seule entrée conforme : la focaccia.",
+  "researched": "2026-12-04"
+}

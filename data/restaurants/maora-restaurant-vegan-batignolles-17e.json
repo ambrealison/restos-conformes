@@ -54,15 +54,15 @@
             "name": "Hercule Poirot",
             "description": "poireaux de l'Oise, noix de cajou torréfiées, baies rouges, vinaigrette soyeuse au yuzu",
             "price": 9,
-            "status": "adapt",
-            "reason": "Sans vinaigrette au yuzu (agrume)"
+            "status": "no",
+            "reason": "Vinaigrette au yuzu (agrume)"
           },
           {
             "name": "Spicy Caulikiss",
             "description": "beignets de chou-fleur, mayonnaise épicée",
             "price": 7,
-            "status": "adapt",
-            "reason": "Sans la mayonnaise épicée (moutarde, soja fréquents)"
+            "status": "no",
+            "reason": "Mayonnaise épicée (moutarde, soja fréquents)"
           },
           {
             "name": "Duo de spring rolls",
@@ -122,8 +122,8 @@
             "name": "Mont-Fuji",
             "description": "glace végétale à la vanille, crème de châtaignes, éclats de cajou et pistaches",
             "price": 9,
-            "status": "adapt",
-            "reason": "Sans éclats de pistache ; glace végétale non précisée (soja ?)"
+            "status": "check",
+            "reason": "Sans les éclats de pistache ; glace végétale à vérifier (soja ?)"
           },
           {
             "name": "Pavlova",
@@ -150,6 +150,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal sûr : seul le Soleil noir (curry de lentilles corail) est à vérifier (roux du curry). Entrées adaptables : Hercule Poirot sans vinaigrette au yuzu, chou-fleur sans mayonnaise ; Mont-Fuji sans pistaches. Carte du soir lue sur le site (en images).",
+  "verdict": "Aucun plat principal sûr : seul le Soleil noir (curry de lentilles corail) est à vérifier (roux du curry). Aucune entrée conforme ni adaptable. Dessert à vérifier : Mont-Fuji sans les éclats de pistache (glace végétale). Carte du soir lue sur le site (en images).",
   "researched": "2026-12-04"
 }

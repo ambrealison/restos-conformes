@@ -193,7 +193,7 @@
           { "name": "Kulfi Pistache", "description": "Glace indienne artisanale à la pistache", "price": 5.5, "status": "no", "reason": "Lait, pistache" },
           { "name": "Watalappam", "description": "Flan sri-lankais au lait de coco et aux épices", "price": 5.5, "status": "no", "reason": "Flan : œufs (recette classique)" },
           { "name": "Salade de fruits", "description": "Mélange de fruits", "price": 5.5, "status": "check", "reason": "Fruits non précisés (agrumes, banane, ananas ?)" },
-          { "name": "Trio de sorbets/glaces", "description": "Choix de 3 sorbets ou glaces", "price": 5.5, "status": "check", "reason": "Choisir des sorbets : parfums à vérifier (agrumes ?)" }
+          { "name": "Trio de sorbets/glaces", "description": "Choix de 3 sorbets ou glaces", "price": 5.5, "status": "check", "reason": "À composer : 3 sorbets ; parfums non précisés (agrumes ?)" }
         ]
       }
     ]

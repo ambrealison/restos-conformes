@@ -1,0 +1,276 @@
+{
+  "id": "riz-riz-paradis-10e",
+  "name": "Riz Riz Paradis",
+  "type": "vegan",
+  "cuisine": [
+    "Fusion",
+    "Asiatique"
+  ],
+  "address": "66 rue d'Hauteville, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Seconde adresse de Riz Riz : cuisine 100 % végétale autour du riz, influences asiatiques et indiennes. Le site publie une seule carte pour les deux adresses ; tomate, avocat, soja et amande reviennent souvent.",
+  "tags": [
+    "réservation"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 195,
+      "url": "https://www.google.com/maps/search/Riz+Riz+Paradis+66+rue+d%27Hauteville+Paris",
+      "checked": "2026-12-04"
+    },
+    {
+      "platform": "Spinach",
+      "score": 4.6,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/riz-riz-paradis-3512/",
+      "checked": "2026-12-04"
+    }
+  ],
+  "links": {
+    "website": "https://www.riz-riz.com",
+    "menu": "https://www.riz-riz.com/menu",
+    "google_maps": "https://www.google.com/maps/search/Riz+Riz+Paradis+66+rue+d%27Hauteville+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://www.riz-riz.com/réservations"
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.riz-riz.com/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Rice Table et menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Rice Table",
+            "description": "Gaufre de Patate Douce / Black Panther / Curry du Dragon / Taboulé de Riz / Mango Masala / Chotpoti / Dhal d'Épinards / Houmous de Betterave",
+            "price": 29,
+            "status": "no",
+            "reason": "Assortiment imposé : tomate, avocat, soja, aubergine, ananas"
+          },
+          {
+            "name": "Full Table",
+            "description": "Rice Table + le dessert de votre choix",
+            "price": 33,
+            "status": "no",
+            "reason": "Assortiment imposé : tomate, avocat, soja, aubergine, ananas"
+          },
+          {
+            "name": "Menu Midi Entrée-Plat",
+            "description": "Taboulé de Riz ou Chotpoti ; Curry du Dragon ou Gaufre de Patate Douce ou Dhal d'Épinards (en semaine)",
+            "price": 21,
+            "status": "no",
+            "reason": "Les deux entrées contiennent de la tomate"
+          },
+          {
+            "name": "Menu Midi Plat-Dessert",
+            "description": "Curry du Dragon ou Gaufre de Patate Douce ou Dhal d'Épinards ; Riz Riz au Lait ou Banana Bread (autre dessert +3 €)",
+            "price": 21,
+            "status": "check",
+            "reason": "À composer : dhal (sans le citron vert), mango sticky rice ; épices à vérifier"
+          },
+          {
+            "name": "Menu Midi Entrée-Plat-Dessert",
+            "description": "Taboulé de Riz ou Chotpoti ; Curry du Dragon ou Gaufre de Patate Douce ou Dhal d'Épinards ; Riz Riz au Lait ou Banana Bread",
+            "price": 25,
+            "status": "no",
+            "reason": "Les deux entrées contiennent de la tomate"
+          }
+        ]
+      },
+      {
+        "name": "Brunch Table du weekend",
+        "course": "brunch",
+        "items": [
+          {
+            "name": "Brunch Table",
+            "description": "Gaufre de Patate Douce / Black Panther / Curry du Dragon / Taboulé de Riz / Mango Masala / Banana Bread / Dhal d'Épinards / Riz Riz au Lait, avec thé ou café et jus d'orange",
+            "price": 31,
+            "status": "no",
+            "reason": "Assortiment imposé : tomate, soja, avocat, banane, jus d'orange"
+          }
+        ]
+      },
+      {
+        "name": "Entrées à partager",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Plateau Apéritif",
+            "description": "guacamole maison, houmous à la betterave, galettes de riz soufflé, popcorn salé, edamame, tomates cerises, olives de Kalamata",
+            "price": 18,
+            "status": "no",
+            "reason": "Guacamole, popcorn (maïs), edamame, tomates"
+          },
+          {
+            "name": "Guacamole maison & Galettes de Riz",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Guacamole (avocat)"
+          },
+          {
+            "name": "Panier de Nachos",
+            "description": "tortillas de maïs chaudes, salsa de petits pois crémeuse, houmous à la betterave, dip épicé de tomates pimentées",
+            "price": 16,
+            "status": "no",
+            "reason": "Tortillas de maïs, tomate"
+          },
+          {
+            "name": "Houmous de Betteraves & Galettes de Riz",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Chotpoti",
+            "description": "entremets chaud de lentilles, pois chiche, tomate & oignon frais, épinards, ail, coriandre ciselée, chips de maïs",
+            "price": 8,
+            "status": "no",
+            "reason": "Tomate, chips de maïs"
+          },
+          {
+            "name": "Aubergine au Four (entrée)",
+            "description": "marinade sésame-cacahuètes, aubergine braisée, riz soufflé, piment doux, tahini, ail & citron, coriandre",
+            "price": 10,
+            "status": "no",
+            "reason": "Aubergine, cacahuètes, citron"
+          },
+          {
+            "name": "Taboulé de Riz",
+            "description": "tomate en dés, menthe fraîche, riz jasmin, oignon frais, pois chiche, vinaigrette maison",
+            "price": 8,
+            "status": "no",
+            "reason": "Tomate"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Aubergine au Four (plat)",
+            "description": "marinade sésame-cacahuètes, aubergine braisée, riz soufflé, piment doux, tahini, ail & citron, coriandre ; servi façon moussaka",
+            "price": 17,
+            "status": "no",
+            "reason": "Aubergine, cacahuètes, citron"
+          },
+          {
+            "name": "Curry du Dragon",
+            "description": "curry légèrement relevé de courgettes & aubergines, lait de coco, riz jasmin parfumé, noix de cajou torréfiées",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Aubergines dans le curry"
+          },
+          {
+            "name": "Gaufre de Patate Douce",
+            "description": "patate douce, lait de coco & curcuma sur lit de roquette & feuilles de chêne, guacamole frais, graines de grenade, vinaigrette maison",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Guacamole (avocat) ; vinaigrette maison (citron, moutarde ?)"
+          },
+          {
+            "name": "Black Panther",
+            "description": "buddha bol tiède d'edamame, tofu 5 parfums, carottes grillées à la marocaine, tranche d'avocat, riz noir interdit, sauce sésame-soja gingembre",
+            "price": 18,
+            "status": "no",
+            "reason": "Edamame, tofu, sauce soja, avocat"
+          },
+          {
+            "name": "Dhal d'Epinards",
+            "description": "ragoût de lentilles corail aux 9 épices, épinards, sésame, ail & oignon, servi avec un duo de riz yin + yang & une tranche de citron vert",
+            "price": 17,
+            "status": "check",
+            "reason": "Sans la tranche de citron vert ; 9 épices à vérifier (moutarde ?)"
+          },
+          {
+            "name": "Mango Masala",
+            "description": "curry jaune & doux de mangues, courgettes & ananas avec tomates, poivrons rouges, ail & oignon, sur lit de riz jasmin parfumé",
+            "price": 17,
+            "status": "no",
+            "reason": "Ananas, tomates, poivrons"
+          }
+        ]
+      },
+      {
+        "name": "Desserts pâtissiers",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Incroyable Chocolat",
+            "description": "ganache de chocolat noir sur base de crumble aux amandes, nougatine de cacahuète & riz soufflé au caramel",
+            "price": 9,
+            "status": "no",
+            "reason": "Amandes, cacahuète"
+          },
+          {
+            "name": "Mousse Chocolat & Peanut Butter",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Beurre de cacahuète"
+          },
+          {
+            "name": "Cheesecake Miroir à la Framboise",
+            "description": "cheesecake de noix de cajou & framboises, coulis miroir à la framboise sur pâte sablée aux amandes",
+            "price": 9,
+            "status": "no",
+            "reason": "Pâte sablée aux amandes"
+          },
+          {
+            "name": "Cheesecake Matcha",
+            "description": "cheesecake de noix de cajou sur pâte sablée aux amandes, matcha & citron",
+            "price": 9,
+            "status": "no",
+            "reason": "Amandes, citron"
+          },
+          {
+            "name": "Riz Riz au Lait",
+            "description": "riz arborio mijoté à la vanille, laits de coco & soja, graines de grenade, morceaux de pâte sablée émiettée",
+            "price": 8,
+            "status": "no",
+            "reason": "Lait de soja"
+          },
+          {
+            "name": "Banana Bread",
+            "description": "cake moelleux avec bananes caramélisées, garniture d'amandes concassées",
+            "price": 7,
+            "status": "no",
+            "reason": "Banane, amandes"
+          },
+          {
+            "name": "Mango Sticky Rice",
+            "description": "mélange de riz noir & riz arborio cuits en pudding, dés de mangue & lait de coco",
+            "price": 9,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme ni adaptable. À vérifier : le Dhal d'épinards sans la tranche de citron vert (moutarde dans les 9 épices ?), seul ou au menu midi plat-dessert avec le Mango Sticky Rice (+3 €). Dessert conforme : Mango Sticky Rice. Carte commune aux deux adresses (site officiel), à confirmer sur place.",
+  "researched": "2026-12-04"
+}

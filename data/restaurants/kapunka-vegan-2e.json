@@ -1,6 +1,6 @@
 {
   "id": "kapunka-vegan-2e",
-  "name": "Kapunka Vegan",
+  "name": "Kha Vegan (ex-Kapunka Vegan)",
   "type": "vegan",
   "cuisine": [
     "Thaïlandaise"
@@ -10,7 +10,7 @@
   "city": "Paris",
   "lat": null,
   "lng": null,
-  "summary": "Cantine thaïe 100 % vegan et sans gluten (currys, pad thaï, satay, pho). La carte repose sur le tofu, l'arachide, le citron vert et la tomate.",
+  "summary": "Cantine thaïe 100 % vegan et sans gluten, renommée Kha Vegan (même adresse, même carte que Kapunka Vegan). Currys, pad thaï, satay, pho : la carte repose sur le tofu, l'arachide, le citron vert et la tomate.",
   "tags": [
     "réservation",
     "à emporter",
@@ -22,24 +22,24 @@
   "ratings": [
     {
       "platform": "Google",
-      "score": 4.6,
+      "score": 4.5,
       "scale": 5,
-      "count": 801,
-      "url": "https://spinach.guide/venues/kapunka-vegan-2766/",
-      "checked": "2026-12-04"
+      "count": 812,
+      "url": "https://www.google.com/maps/place/Kha+Vegan+cantine+tha%C3%AF+vegan+et+gluten+free/@48.867868,2.3484819,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66f912d074dd9:0x3130aa7e7002553a!8m2!3d48.867868!4d2.3484819!16s%2Fg%2F11gjmt101s",
+      "checked": "2026-12-05"
     }
   ],
   "links": {
     "website": "https://www.kapunka-vegan.fr",
     "menu": "https://www.kapunka-vegan.fr/fr/menus/",
-    "google_maps": null,
+    "google_maps": "https://www.google.com/maps/place/Kha+Vegan+cantine+tha%C3%AF+vegan+et+gluten+free/@48.867868,2.3484819,17z/data=!3m1!4b1!4m6!3m5!1s0x47e66f912d074dd9:0x3130aa7e7002553a!8m2!3d48.867868!4d2.3484819!16s%2Fg%2F11gjmt101s",
     "thefork": null,
     "tripadvisor": null,
     "happycow": "https://www.happycow.net/reviews/kapunka-vegan-paris-126050",
     "instagram": "https://instagram.com/kha_vegan_paris/",
     "reservation": "https://bookings.zenchef.com/gtc?rid=360772&host=www.kapunka-vegan.fr"
   },
-  "hours": "Lun-ven 12h-14h30 et 18h-22h30 ; sam-dim 12h-15h et 18h-22h30",
+  "hours": "Lun-ven 12h-15h et 18h15-22h30 ; sam-dim 12h-15h30 (Google, 5 déc. 2026 ; le site indique d'autres horaires)",
   "menu": {
     "source": "https://www.kapunka-vegan.fr/fr/menus/",
     "source_kind": "site officiel",

@@ -1,0 +1,186 @@
+{
+  "id": "king-libanais-maison-des-galettes-10e",
+  "name": "King Libanais Maison des Galettes",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise",
+    "Street food"
+  ],
+  "address": "36 rue du Faubourg Saint-Martin, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petite adresse libanaise de Strasbourg-Saint-Denis spécialisée dans les man'ouchés cuites au four, avec sandwich falafel et mezzés. La man'ouché au zaatar est vegan.",
+  "tags": [
+    "à emporter",
+    "terrasse",
+    "livraison"
+  ],
+  "price_level": "€",
+  "ratings": [],
+  "links": {
+    "website": "https://kinglibanais.fr/",
+    "menu": "https://kinglibanais.fr/collections/all",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://kinglibanais.fr/collections/all",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Manakish",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Zaatar",
+            "description": "man'ouché vegan : pâte fraîche, zaatar (thym, sésame, sumac), huile d'olive",
+            "price": 4.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Man'ouché zaatar veggie",
+            "description": "zaatar, légumes frais, galette roulée (vegan)",
+            "price": 4.99,
+            "status": "check",
+            "reason": "Légumes frais non précisés (tomate ?)"
+          },
+          {
+            "name": "Labneh & Zaatar",
+            "description": "labneh, zaatar",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Labneh (yaourt)"
+          },
+          {
+            "name": "Zaatar + Fromage",
+            "description": "zaatar, fromage akkawi",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Ascenseur Extra",
+            "description": "double galette, fromage fondant, zaatar",
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Lahem Bi Aajin",
+            "description": "viande hachée halal, épices",
+            "price": 6.99,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Soujouk + Fromage",
+            "description": "soujouk, fromage",
+            "price": 8.5,
+            "status": "no",
+            "reason": "Saucisse, fromage"
+          }
+        ]
+      },
+      {
+        "name": "Falafels",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Sandwich falafel",
+            "description": "falafels, tomates, herbes fraîches, pain libanais roulé",
+            "price": 4.99,
+            "status": "adapt",
+            "reason": "Sans les tomates"
+          },
+          {
+            "name": "Assiette de falafels",
+            "description": "falafels, crudités, pain pita",
+            "price": null,
+            "status": "check",
+            "reason": "Crudités non précisées (tomate ?)"
+          },
+          {
+            "name": "Menu Solo Falafel",
+            "description": "sandwich falafel en formule",
+            "price": null,
+            "status": "check",
+            "reason": "Composition de la formule non précisée"
+          }
+        ]
+      },
+      {
+        "name": "Mezzés",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Houmous",
+            "description": "pois chiches, tahini, jus de citron, huile d'olive",
+            "price": 4.99,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Moutabal",
+            "description": "aubergines grillées, tahini, citron, ail",
+            "price": 4.99,
+            "status": "no",
+            "reason": "Aubergine, citron"
+          },
+          {
+            "name": "Labneh",
+            "description": "yaourt égoutté, huile d'olive, menthe",
+            "price": 4.99,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Foul moudammas",
+            "description": "fèves à la libanaise",
+            "price": null,
+            "status": "no",
+            "reason": "Foul : citron dans la recette"
+          },
+          {
+            "name": "Labné & makdous",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Labné (yaourt) ; makdous aux aubergines et noix"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Flan Libanais",
+            "description": "œufs, lait",
+            "price": 3.0,
+            "status": "no",
+            "reason": "Œufs, lait"
+          },
+          {
+            "name": "Manouché Chocolat",
+            "description": "galette garnie de chocolat fondant",
+            "price": null,
+            "status": "check",
+            "reason": "Pâte à tartiner non précisée (lait, noisette ?)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats principaux : la man'ouché au zaatar (conforme, 4 €) et le sandwich falafel sans les tomates. Man'ouché zaatar veggie : demander les légumes. Horaires et carte complète non publiés sur le site.",
+  "researched": "2026-12-05"
+}

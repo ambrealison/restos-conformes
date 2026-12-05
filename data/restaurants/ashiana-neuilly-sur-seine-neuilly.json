@@ -61,7 +61,7 @@
           { "name": "Garlic Nan", "description": "Pain à l'ail", "price": 7, "status": "check", "reason": "Nan souvent au yaourt ou au lait ; beurre ?" },
           { "name": "Garlic Cheese Nan", "description": "Pain à l'ail avec fromage", "price": 8, "status": "no", "reason": "Fromage" },
           { "name": "Butter Nan", "description": "Pain au beurre", "price": 5, "status": "no", "reason": "Beurre" },
-          { "name": "Roti", "description": "Pâte non levée, farine complète nature", "price": 4, "status": "check", "reason": "Parfois badigeonné de ghee : demander sans" },
+          { "name": "Roti", "description": "Pâte non levée, farine complète nature", "price": 4, "status": "check", "reason": "Ghee parfois badigeonné : à vérifier" },
           { "name": "Paratha", "description": "Farine complète au beurre", "price": 6, "status": "no", "reason": "Beurre" },
           { "name": "Stuff Nan", "description": "Fourré aux pommes de terre", "price": 7, "status": "check", "reason": "Pâte à nan souvent au yaourt ou au lait" },
           { "name": "Peshwari Nan", "description": "Raisins, amandes", "price": 8, "status": "no", "reason": "Amandes" },
@@ -150,7 +150,7 @@
         "items": [
           { "name": "Menu fixe", "description": "Entrée (onion bhaja, raita ou poulet tandoori), nan, plat (curry de poulet, agneau ou crevettes) avec riz, dessert", "price": 36, "status": "no", "reason": "Plats uniquement poulet, agneau ou crevettes" },
           { "name": "Thali Poulet Tandoori", "description": "Formule du midi, riz, légumes, raita, nan, halwa", "price": 20, "status": "no", "reason": "Poulet" },
-          { "name": "Thali Végétarien", "description": "Formule du midi, riz basmati, légumes, raita, nan, halwa", "price": 20, "status": "check", "reason": "Contenu non détaillé ; raita et halwa à retirer, nan à vérifier" },
+          { "name": "Thali Végétarien", "description": "Formule du midi, riz basmati, légumes, raita, nan, halwa", "price": 20, "status": "no", "reason": "Raita (yaourt) et halwa (ghee)" },
           { "name": "Thali Poulet Tikka", "description": "Formule du midi", "price": 24, "status": "no", "reason": "Poulet" },
           { "name": "Thali Poulet Curry", "description": "Formule du midi", "price": 26, "status": "no", "reason": "Poulet" },
           { "name": "Thali Agneau Curry", "description": "Formule du midi", "price": 26, "status": "no", "reason": "Agneau" },
@@ -170,6 +170,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat principal conforme ou adaptable sur la carte. À vérifier : Dall, Mix Vegetables, Alou Palak, Alou Matar, Alou Curry et le thali végétarien (tomate, ghee, crème). Spinach cite un aloo matar et un curry de champignons vegan (ce dernier absent de la carte) : appeler avant.",
+  "verdict": "Aucun plat principal conforme ou adaptable sur la carte. À vérifier : Dall, Mix Vegetables, Alou Palak, Alou Matar et Alou Curry (tomate, ghee, crème) ; le thali végétarien contient raita et halwa. Spinach cite un aloo matar et un curry de champignons vegan (ce dernier absent de la carte) : appeler avant.",
   "researched": "2026-12-04"
 }

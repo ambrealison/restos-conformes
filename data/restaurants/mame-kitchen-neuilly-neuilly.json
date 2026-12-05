@@ -79,22 +79,22 @@
             "name": "MAMÉ à composer",
             "description": "3 recettes veggie + 1 protéine + 1 sauce & 1 topping",
             "price": 12.9,
-            "status": "adapt",
-            "reason": "Sans protéine ni sauce ; riz, potatoes, frites de patate douce, oignons frits"
+            "status": "no",
+            "reason": "À composer, mais aucune protéine conforme (tofu à la sauce tomate)"
           },
           {
             "name": "LITTLE MAMÉ à composer",
             "description": "2 recettes veggie + 1 protéine + 1 sauce & 1 topping",
             "price": 10.9,
-            "status": "adapt",
-            "reason": "Sans protéine ni sauce ; riz, potatoes ou frites de patate douce"
+            "status": "no",
+            "reason": "À composer, mais aucune protéine conforme (tofu à la sauce tomate)"
           },
           {
             "name": "MAMÉ TASTY à composer",
             "description": "Double portion de riz + 1 recette végétale + 1 protéine + 2 sauces & 1 topping",
             "price": 11.5,
-            "status": "adapt",
-            "reason": "Sans protéine ni sauce ; double riz + potatoes ou frites de patate douce"
+            "status": "no",
+            "reason": "À composer, mais aucune protéine conforme (tofu à la sauce tomate)"
           }
         ]
       },
@@ -244,8 +244,8 @@
             "name": "Kale, sauce balsamique & graines toastées",
             "description": "Graines toastées : amande, courge, tournesol, kasha",
             "price": 3,
-            "status": "adapt",
-            "reason": "Sans graines toastées (amande, miso)"
+            "status": "no",
+            "reason": "Graines toastées (amande, miso)"
           }
         ]
       },
@@ -430,8 +430,8 @@
             "name": "Mangue fraîche & citron vert",
             "description": "Mangue fraîche et une tranche de citron vert à presser",
             "price": 3.7,
-            "status": "adapt",
-            "reason": "Sans la tranche de citron vert"
+            "status": "no",
+            "reason": "Citron vert (cité dans le nom)"
           },
           {
             "name": "Cake marbré Chocolat & Vanille",
@@ -500,6 +500,6 @@
       }
     ]
   },
-  "verdict": "Aucun plat complet conforme, mais un MAMÉ à composer est possible sans protéine ni sauce : duo de riz, potatoes et frites de patate douce, avec herbes, oignons frits ou pickles. Demander quel fruit à coque contient le curry coco.",
+  "verdict": "Aucun plat principal conforme ni adaptable : les bols à composer demandent une protéine et la seule vegan est un tofu à la sauce tomate. Accompagnements conformes : duo de riz, potatoes, frites de patate douce, herbes, oignons frits, pickles, pain pita. Demander quel fruit à coque contient le curry coco.",
   "researched": "2026-12-04"
 }
