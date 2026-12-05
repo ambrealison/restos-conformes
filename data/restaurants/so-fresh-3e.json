@@ -1,0 +1,629 @@
+{
+  "id": "so-fresh-3e",
+  "name": "So Fresh",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Coréenne"
+  ],
+  "address": "21 rue aux Ours, 75003 Paris",
+  "postcode": "75003",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké et bubble tea de la rue aux Ours : bowls sur mesure et signatures, bibimbap, quelques plats coréens et desserts. Google indique 75002, Uber Eats 75003 (la rue est dans le 3e).",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.4,
+      "scale": 5,
+      "count": 246,
+      "url": "https://www.google.com/maps/place/So+Fresh/@48.8631777,2.3514492,17z",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.4,
+      "scale": 5,
+      "count": 30,
+      "url": "https://www.ubereats.com/fr/store/so-fresh-poke/AYGWDGpiX7-Z8YvzMeYBXQ",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/so-fresh-poke/AYGWDGpiX7-Z8YvzMeYBXQ",
+    "google_maps": "https://www.google.com/maps/place/So+Fresh/@48.8631777,2.3514492,17z",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h-22h (Google, Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/so-fresh-poke/AYGWDGpiX7-Z8YvzMeYBXQ",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Bowls sur mesure",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Petit bowl sur mesure",
+            "description": "1 base, 1 protéine, 1 à 4 ingrédients, 1 ou 2 toppings et 1 sauce au choix (protéine obligatoire)",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Protéine obligatoire (poisson, crevettes, tofu ou œuf)"
+          },
+          {
+            "name": "Grand bowl sur mesure",
+            "description": "1 base, 2 protéines, 5 ingrédients, 1 topping et 1 sauce au choix",
+            "price": 17.9,
+            "status": "no",
+            "reason": "Protéine obligatoire (poisson, crevettes, tofu ou œuf)"
+          }
+        ]
+      },
+      {
+        "name": "Bowls signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bowl samouraï",
+            "description": "Poulet confit, edamamé, choux rouge, shitaké, carotte, tomate cerise, sésame, cacahuète",
+            "price": 17.9,
+            "status": "no",
+            "reason": "Poulet, edamame, tomate, cacahuète"
+          },
+          {
+            "name": "Bowl royal",
+            "description": "Saumon, thon, crevettes, avocat, edamamé, concombre, oignon rouge, sésame, oignon frit",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Poisson, crevettes, avocat, edamame"
+          },
+          {
+            "name": "Bowl trapani végétarien",
+            "description": "Tofu, avocat, épinard, concombre, pousse de soja, radis, sésame, coriandre",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Tofu (soja), avocat"
+          },
+          {
+            "name": "Bowl California",
+            "description": "Saumon, avocat, choux rouge, wakamé, concombre, edamamé, sésame, oignon frit",
+            "price": 17.9,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame"
+          },
+          {
+            "name": "Bowl Waikiki",
+            "description": "Thon, avocat, œuf, gingembre, carotte, choux rouge, sésame, coriandre",
+            "price": 17.9,
+            "status": "no",
+            "reason": "Thon, avocat, œuf"
+          },
+          {
+            "name": "Bowl Pattaya",
+            "description": "Crevettes, avocat, tomate cerise, carotte, concombre, mangue, sésame, cacahuète",
+            "price": 17.9,
+            "status": "no",
+            "reason": "Crevettes, avocat, tomate, cacahuète"
+          }
+        ]
+      },
+      {
+        "name": "Bibimbap et plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bibimbap",
+            "description": "Riz, bulgogi bœuf, shitaké, épinards, soja, carottes, courgettes et œuf",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Bœuf, œuf"
+          },
+          {
+            "name": "Bulgogi bœuf",
+            "description": "Riz accompagné de 2 légumes",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Saumon Teriyaki",
+            "description": "Riz accompagné de 2 légumes",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Saumon, teriyaki (soja)"
+          },
+          {
+            "name": "Bugogi porc",
+            "description": "Riz accompagné de 2 légumes",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Porc"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule Bowl bubble tea",
+            "description": "Bowl (1 base, 1 protéine obligatoire, 4 ingrédients, 1 topping, 1 sauce) et bubble tea",
+            "price": 19.9,
+            "status": "no",
+            "reason": "Protéine obligatoire (poisson, crevettes, tofu ou œuf)"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Gyozas",
+            "description": "4 pièces",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Farce non précisée"
+          },
+          {
+            "name": "Salade wakamé",
+            "description": "Salade d'algues wakamé assaisonnées",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (soja fréquent)"
+          },
+          {
+            "name": "Kimchi",
+            "description": "Chou chinois fermenté à la coréenne, relevé au piment",
+            "price": 4.9,
+            "status": "check",
+            "reason": "Kimchi souvent à la sauce de poisson ou aux crevettes"
+          },
+          {
+            "name": "Soupe miso",
+            "description": "Bouillon japonais au miso",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Miso (soja)"
+          },
+          {
+            "name": "Salade choux",
+            "description": "Chou finement émincé en salade",
+            "price": 4.9,
+            "status": "check",
+            "reason": "Assaisonnement non précisé"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Riz noir",
+            "description": "Portion de riz noir",
+            "price": 3.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz blanc",
+            "description": "Portion de riz blanc nature",
+            "price": 3.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâte soba",
+            "description": "Nouilles de sarrasin japonaises (soba)",
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Tiramisu caramel beurre salé et spéculoos",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Crème, beurre"
+          },
+          {
+            "name": "Tapioca au lait de coco et aux mangues fraîches",
+            "description": "Perles de tapioca au lait de coco, dés de mangue fraîche",
+            "price": 4.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tiramisu Oréo",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Crème"
+          },
+          {
+            "name": "Fromage blanc 0% au coulis de fruits",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Fromage blanc"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Pâte soba",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz blanc (chaud)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines (obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Saumon mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Thon cuit",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Œuf",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients (1 à 4)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Choux",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Edamamé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Épinard",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Kimchi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Kimchi souvent à la sauce de poisson"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Pousse de soja",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Shitaké",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Champignons souvent marinés au soja"
+          },
+          {
+            "name": "Wakame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "White cheese",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Poivron rouge confit",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          }
+        ]
+      },
+      {
+        "name": "Toppings (1 ou 2)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Cacahuète",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Herbe coriandres ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Parmesan",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Sésames",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces (1 au plus)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Olive balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Piment au miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel"
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent à base de soja"
+          },
+          {
+            "name": "Soja salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Wasabi citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Yuzu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Yuzu (agrume)"
+          },
+          {
+            "name": "Spicy mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun bowl conforme : la protéine est obligatoire (poisson, crevettes, tofu ou œuf) et les signatures sont exclues. Sans protéine, le reste le serait (riz vinaigré, carotte, concombre, mangue, radis, sésame, oignons frits, huile d'olive balsamique) : à demander sur place. Dessert conforme : tapioca au lait de coco et mangue.",
+  "researched": "2026-12-05"
+}

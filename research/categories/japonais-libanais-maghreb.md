@@ -162,3 +162,125 @@ Faible pour un recensement complet : libanais et japonais dépassent le seuil, m
 partie des man'ouchés et des comptoirs d'onigiris (une trentaine de pistes nommées ci-dessus restent à lire). Bonne
 sur la règle qui se dégage : chez les libanais, la man'ouché au zaatar seul ; chez les japonais, l'onigiri aux algues
 ou au sésame ; chez les maghrébins, rien d'écrit qui permette mieux que `check`.
+
+## Suite du 5 décembre
+
+Agent de relance (le premier agent de relance, coupé par la limite d'usage, n'avait rien écrit : aucun fichier de
+`data/restaurants/` ni de `research/` modifié après 05h00). Mission : finir le recensement des boulangeries et comptoirs
+libanais (man'ouché) et des comptoirs d'onigiris. Aucune fiche existante réécrite.
+
+**Résultat : 7 fiches écrites, toutes validées par `check.mjs`.**
+
+### Sources
+
+- Google Maps dans le navigateur intégré (onglet propre, fermé à la fin ; **pas de blocage 429 cette fois**,
+  affichage limité à une dizaine de résultats par recherche) : « man'ouché zaatar Paris », « boulangerie libanaise
+  Paris », « galette libanaise Paris », « manakish Paris », « manakiche » centré sur trois secteurs (sud-ouest,
+  nord-ouest, est), « onigiri Paris », « onigiri » centré sur trois secteurs, « onigiri épicerie japonaise Paris »,
+  « omusubi Paris », « onigiri Levallois-Perret Neuilly-sur-Seine », « man'ouché Levallois-Perret Neuilly-sur-Seine »,
+  puis fiches de lieux (notes, adresses, sites).
+- Uber Eats (navigateur, mode à emporter) : recherches « onigiri », « libanais », « man'ouché », « Zaatar », et par nom
+  pour chaque piste ; pages de cartes citées ci-dessous.
+- Deliveroo (navigateur) : https://deliveroo.fr/fr/menu/paris/Passy/minato-maki-trocadero
+- Sites officiels : https://www.onigirimamma.fr/ , https://11h11.shop/ (carte en image
+  https://11h11.shop/wp-content/uploads/2025/10/11h11-menu-onigiri-site-1-1.jpg , lue à l'écran) , https://gili-gili.fr/
+  (PDF https://files.cargocollective.com/c1124313/GiliGili-20260717-MENU-2627-Salle.pdf ), https://onigiri-bar.com/ ,
+  https://mami.paris/ , https://zama.eatbu.com/ , https://maisondulibanrestaurant.fr/fr/services ,
+  https://lamezeterie.fr/fr/menu/notre-menu , https://albacha.fr/menu/ , https://lapauselibanaise.com/menu-comptoir/ ,
+  https://lolivierbeyrouth.fr/ , https://mezzencore.fr/ , https://thymsauvage.com/ .
+- Guides : Le Bonbon, onigiris (mis à jour le 13/10/2026) https://www.lebonbon.fr/paris/les-tops-food-et-drink/onigiri-paris-meilleurs-tokyo/ ;
+  Paris Secret (20/09/2024) https://parissecret.com/en/best-onigiris-paris/ ; Sortiraparis onigiris (21/03/2026,
+  rien de neuf).
+- Plantspack (`research/sources/plantspack-pas-encore-vus.json`) : pistes libanaises et japonaises recoupées (Topoly,
+  Al Boustan, Liban Bienvenue, Mezzé de Beyrouth, Qasti, Thym-Thym, Tilal, Au Vieux Cèdre, Chawarma, Libshop…).
+- 5 WebSearch utilisées sur 10.
+
+### Fiches écrites
+
+| id | Plats principaux ok + adapt | Source de la carte |
+|---|---|---|
+| `le-street-four-libanais-6e` | Man'ouché Zaatar (ok, 6 €) | Uber Eats |
+| `thyme-on-time-8e` | Man'ouché Thyme Maison, zaatar seul (ok, 8 €) | Uber Eats |
+| `zama-14e` | Manakich zaatar au feu de bois (ok, 7 €) | Uber Eats (horaires : site officiel) |
+| `topoly-6e` | Manouché Zaatar, sans les tomates (adapt, 8 €) ; Menu Street Foodist et Menu Topoly avec cette galette (adapt) | Uber Eats |
+| `maison-du-liban-5e` | Sandwich saj Zaatar, sans les tomates (adapt, 6 €) | site officiel |
+| `mami-deli-11e` | Pain zaatar (ok, 4 €, petite galette) | Uber Eats (`complete: false`, sandwichs du comptoir absents) |
+| `omusubi-gonbei-republique-3e` | Omusubi Sel, riz, sel et sésame (ok, 1,50 €) ; `chain` « Omusubi Gonbei » | Uber Eats, carte de la boutique Palais Royal (`complete: false`) |
+
+Remarque : la carte Uber Eats d'Omusubi Gonbei affiche aujourd'hui l'omusubi Sel à 1,50 € ; la fiche
+`omusubi-gonbei-1er` (non réécrite) indique 1,10 € d'après Spinach (septembre 2026).
+
+### Lieux lus sans plat possible
+
+Libanais et Moyen-Orient :
+
+| Lieu | Adresse | Carte lue | Raison |
+|---|---|---|---|
+| Rannouch City | 44 rue de Turbigo, 3e | Uber Eats | Pas de man'ouché ; pitas falafel, frites, batata harra sans garniture précisée (`check`) ; reste houmous, aubergine, fromage |
+| L'instant libanais | 45 rue Descartes, 5e | Uber Eats | Sandwich falafel : tomate et tarator ; assiette végétarienne non détaillée |
+| Mezze de Beyrouth | 38 rue de l'Ouest, 14e | Uber Eats | Galette zaatar vendue comme petit beignet (mezzé), pas en plat ; plats à la viande |
+| Liban Bienvenue | 63 av. du Maine, 14e | Uber Eats | Sandwich falafel : crudités et crème de sésame (`check` au mieux) |
+| Cham Cuisine Libanaise | 38 bd du Montparnasse, 15e | Uber Eats | Sandwich falafel : tomates et crème de sésame |
+| De Damas à Beyrouth | 96 bd du Montparnasse, 14e | Uber Eats | Sandwich falafel : tomates et crème de sésame ; beignet zaatar au fromage |
+| Al Fadi | 98 bd du Montparnasse, 14e | Uber Eats | Formule végétarienne : 4 entrées froides au choix, une seule conforme (lentilles) |
+| Libshop | 8 rue de la Victoire, 9e | Uber Eats | Bowl à composer : riz aux vermicelles (souvent revenu au beurre) + 3 falafels + patates douces au zaatar, `check` ; wraps à la crème de sésame |
+| Qasti Shawarma & Grill (Alan Geaam) | 214 rue Saint-Martin, 3e | Uber Eats | Shawarmas ; mezzés au citron ou à la tomate ; patates douces au zaatar en accompagnement seulement |
+| Kifak | 87 rue Ordener, 18e | Uber Eats | Sandwich falafel : tomate et sauce tahine ; pas de man'ouché |
+| Shawar'Mama | 30 bd Saint-Michel, 6e | Uber Eats | Pita falafel : tomates et tahini ; Végé Bowl : 4 mezzés froids imposés, un seul possible |
+| Al Boustan | 37 rue Saint-Didier, 16e | Uber Eats | Sandwich falafel : « crudités et sauce » non précisées (`check`) |
+| Al Boustan Montorgueil | 21 rue Montorgueil, 1er | Uber Eats | Sandwich falafel : sauce sésame et crudités ; falafels et kebbé végétarien seulement en beignets |
+| Noura Traiteur | 29 av. Marceau, 16e | Uber Eats | Pizzeta au thym « et son bouquet de légumes » non précisé (`check`), comme Noura Opéra |
+| Zaroub | 36 rue du Colisée, 8e | Uber Eats | Sandwich falafel à la sauce à l'ail (toum souvent au citron, `check`) |
+| Le Mont Liban | 42 bd des Batignolles, 17e | Uber Eats | Sandwich falafel : tomates et crème de sésame |
+| Liban Bowls | 56 bd de Clichy, 18e | Uber Eats | Bowls au houmous, taboulé, moussaka, aubergine |
+| Thym Sauvage | 14 rue de Maubeuge, 9e | Uber Eats | Pas de man'ouché ; sandwich falafel crudités et sauce sésame ; bowls au houmous |
+| La Pause Libanaise | 10 rue de l'Isly, 8e | site (carte comptoir) | Sandwich falafel : tomate et tahini ; pizza zaatar seulement en bouchée à 2 € ; bowl à composer sans liste des choix |
+| La Mézéterie | 2 rue des Petits Carreaux, 2e | site officiel | Pas de man'ouché ; brioche au zaatar (brioche) ; mezzés au citron, à l'aubergine |
+| Al Bacha | 78 rue du Château, 14e | site officiel | Pas de man'ouché ; assiette végétarienne au taboulé, hommos, labné |
+
+Japonais (comptoirs d'onigiris) :
+
+| Lieu | Adresse | Carte lue | Raison |
+|---|---|---|---|
+| Komé Komé | 43 rue de Caumartin, 9e | Uber Eats | Onigiris au poisson ou à la viande ; végétaux : aubergine, umeboshi (prune) |
+| WANOKA | 54 bis rue de Clichy, 9e | Uber Eats | Onigiri végétarien au kombu salé (souvent cuit à la sauce soja, `check`) ; bento végétarien avec omelette |
+| Bentouya | 12 rue des Prêcheurs, 1er | Uber Eats | Onigiris viande, poisson, oeuf ; végétaux : aubergine, tofu frit |
+| Nari Nari | 7 rue Saint-Augustin, 2e | Uber Eats | Onigiris viande, poisson, oeuf ; inari au tofu |
+| Bonmi | 73 rue Pernety, 14e | Uber Eats | Restaurant de sushis ; onigiris au poulet ou au saumon |
+| Okomusu | 11 rue Charlot, 3e | Uber Eats | Okonomiyaki ; yaki onigiri en entrée (souvent badigeonné de sauce soja) |
+| MINATO Onigiri (Trocadéro 16e, Bourgogne 7e) | Passy et Invalides | Deliveroo (Trocadéro) | Onigiri kombu aux « algues marinées » (`check`) ; reste thon, prune, saumon, poulet, boeuf |
+| 11h11 Artisan Onigiri | 5 rue de Turbigo, 1er (aussi 100 av. de Flandre, 19e) | carte en image, site officiel | Végé : oeuf mariné, champignons pleurotes (assaisonnement non précisé, `check`), kombu en salade goma wakame (souvent à la sauce soja), edamame (soja) |
+| Gili-Gili | 3 bis rue de Budapest, 9e | PDF officiel juillet 2026 | Kombu et shiitake (mijotés, sauce soja habituelle), miso aux noix ; onigiri du jour à l'ardoise |
+
+Déjà couverts : Sâj, la galette libanaise (212 rue Saint-Martin) est « situé dans Faurn » selon Google Maps, donc
+`faurn-par-alan-geaam-3e` ; Qasti pâtisserie libanaise (même adresse) est une pâtisserie. Hors zone : Halal Libanais
+(Pierrefitte-sur-Seine). Fermé : Eats Thyme (44 rue Coquillière, « définitivement fermé » sur Google).
+Levallois et Neuilly : aucun comptoir de man'ouché ni d'onigiri trouvé (seulement des restaurants de sushis).
+
+### Non lus et pourquoi
+
+- Carte introuvable en ligne : Onigiri Mamma (58 bis rue Sainte-Anne, 2e ; site sans carte, onigiri à composer avec
+  deux garnitures d'après les avis), UMEUME (11 rue Bréa, 6e ; pas de site), aoba (23 rue Daval, 11e ; Instagram
+  seulement), KONBI Onigiri & Mart (139 rue Saint-Martin, 4e ; pas de site), Onigiri Bar Kunitoraya (101 bis quai
+  Jacques Chirac, 15e ; site sans carte), Zaatar (123 rue Oberkampf, 11e ; pas de site, absent d'Uber Eats), Les
+  galettes de Beyrouth (44 rue d'Artois, 8e ; pas de site, absent d'Uber Eats), L'Olivier Beyrouth (25 rue Francisque
+  Gay, 6e ; carte en PDF image), Mezzencore (88 rue Pierre Demours, 17e ; PDF trop lourd pour être lu).
+- Pas lus faute de temps (pistes restantes) : libanais SITTI (173 rue de Vaugirard, 15e), MiraGarden (17 rue Guy de la
+  Brosse, 5e), Julia, Tilal, Au Vieux Cèdre, Thym-Thym, Chawarma (Plantspack), L'Orient des Champs, Al Assil, Elysées
+  Liban, Chawarma de Mamie, Shop Falafel, Tasca, Karimaa (81 rue Lecourbe), Chez Marc Libanais (12 rue des
+  Volontaires), Zamane 16, Beit Zena, Madito, Hallab 1881, Maw'Ade (366 rue de Vaugirard), Noura Printemps (même
+  pizzeta « et légumes » probable, `check`) ; japonais Musubi / Onigiriya (marché des Batignolles, 17e), MiniYama
+  (58 rue de Babylone, 7e), Koedo Dozo (7 rue Rouget de Lisle, 1er), TORA TORA (1 rue Villédo, 1er), Aki Café et Aki
+  Boulanger (rue Sainte-Anne), Onigiriz (6 place d'Estienne d'Orves, 9e), Kurashi Cafe & Mart (133 rue Saint-Denis),
+  Maison V, Espace Gohan, Yamiyami (3e), Inari-Onigiri (9e), Le Renard Café, Bacabon Izakaya.
+- Falafels israéliens du Marais : hors de cette mission (sandwich falafel à la tahini citronnée et à la tomate, `no`
+  partout où il a été lu).
+
+### Confiance sur l'exhaustivité
+
+Moyenne pour les comptoirs de man'ouché : les recherches Google Maps « man'ouché », « manakish », « galette
+libanaise » et Uber Eats ressortent toujours les mêmes lieux, presque tous lus maintenant ; restent surtout des
+restaurants libanais assis dont la carte peut cacher une manakiche. Moyenne à faible pour les onigiris : la liste est
+connue (une vingtaine de comptoirs), mais quatre comptoirs spécialisés n'ont aucune carte en ligne (Onigiri Mamma,
+UMEUME, aoba, KONBI) et seule la garniture sel et sésame passe ; les onigiris « végétariens » sont presque toujours au
+kombu ou aux shiitakés mijotés à la sauce soja.

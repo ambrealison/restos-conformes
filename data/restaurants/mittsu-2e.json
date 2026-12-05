@@ -1,0 +1,40 @@
+{
+  "id": "mittsu-2e",
+  "name": "Mittsu",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "110 rue de Richelieu, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de la rue de Richelieu (catégorie Google « Bar à poke »).",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 172,
+      "url": "https://www.google.com/maps/search/Mittsu+110+rue+de+Richelieu%2C+75002+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Mittsu+110+rue+de+Richelieu%2C+75002+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : ni site, ni page Uber Eats ou Deliveroo trouvée. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

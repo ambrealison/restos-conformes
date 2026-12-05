@@ -1,0 +1,195 @@
+{
+  "id": "bar-a-pates-et-salades-levallois",
+  "name": "Bar à pâtes & salades Aufan",
+  "chain": "Bar à pâtes & salades",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy",
+    "Italienne"
+  ],
+  "address": "96 rue Marius Aufan, 92300 Levallois-Perret",
+  "postcode": "92300",
+  "city": "Levallois-Perret",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de pâtes chaudes et de salades à composer, base au choix et ingrédients en supplément.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.4,
+      "scale": 5,
+      "count": 133,
+      "url": "https://www.google.com/maps/search/Bar+%C3%A0+p%C3%A2tes+%26+salades+96+rue+Marius+Aufan+Levallois-Perret",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/bar-a-pates-%26-salades/oWCPoJqkTK2pLRg-rwHMLg",
+    "google_maps": "https://www.google.com/maps/search/Bar+%C3%A0+p%C3%A2tes+%26+salades+96+rue+Marius+Aufan+Levallois-Perret",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven, 10h30-18h (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/bar-a-pates-%26-salades/oWCPoJqkTK2pLRg-rwHMLg",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Salades",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade à composer",
+            "description": "base au choix, ingrédients en supplément (1 € à 3,50 €), assaisonnement maison",
+            "price": 4.0,
+            "status": "ok",
+            "reason": "À composer : mâche, champignons, concombre, carottes râpées, olives, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Salade + 3 ingrédients + boisson",
+            "description": "1 base, 3 ingrédients, 1 assaisonnement maison, 1 boisson",
+            "price": 15.9,
+            "status": "ok",
+            "reason": "À composer : mâche, champignons, concombre, carottes râpées, huile d'olive"
+          },
+          {
+            "name": "Salade + 3 ingrédients + boisson + dessert",
+            "description": "1 base, 3 ingrédients, 1 assaisonnement, 1 dessert, 1 boisson",
+            "price": 19.9,
+            "status": "ok",
+            "reason": "À composer : mâche, champignons, concombre, carottes râpées, huile d'olive"
+          },
+          {
+            "name": "Salade + 4 ingrédients + boisson + dessert",
+            "description": "1 base, 4 ingrédients, 1 assaisonnement, 1 dessert, 1 boisson",
+            "price": 20.9,
+            "status": "ok",
+            "reason": "À composer : mâche, champignons, concombre, carottes râpées, olives, huile d'olive"
+          },
+          {
+            "name": "Formule pâtes",
+            "description": "pâtes, dessert et boisson au choix",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Sauces des pâtes exclues"
+          }
+        ]
+      },
+      {
+        "name": "Pâtes chaudes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pâtes à la bolognaise",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Viande, tomate"
+          },
+          {
+            "name": "Pâtes au poulet",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Pâtes à la carbonara",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Lardons, crème ou œuf"
+          },
+          {
+            "name": "Pâtes aux 4 fromages",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Pâtes au saumon",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Pâtes aux champignons",
+            "description": null,
+            "price": 11.9,
+            "status": "check",
+            "reason": "Sauce aux champignons non détaillée (crème ?)"
+          }
+        ]
+      },
+      {
+        "name": "Éléments de la salade à composer",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Bases : salade mâche, salade iceberg, salade mesclun, lentilles, quinoa, riz nature",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes fusilli",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Pâtes non détaillées (œufs ?)"
+          },
+          {
+            "name": "Ingrédients conformes : olives, champignons, concombre, carottes râpées, mangues, falafels, mélange de graines, grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs, ananas, tomates cerises, avocat, edamame, poivrons marinés",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Exclus"
+          },
+          {
+            "name": "Assaisonnements huile d'olive, vinaigre balsamique, balsamique et huile d'olive, sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Balsamique au miel, César, vinaigrette à la moutarde, vinaigrette avocat, citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel, fromage, moutarde, avocat ou citron"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Salade à composer conforme (4 € la base, ingrédients en supplément, ou en formule de 15,90 € à 20,90 €) : mâche ou mesclun, champignons, concombre, carottes râpées, olives ou falafels, assaisonnement huile d'olive ou vinaigre balsamique. Pâtes chaudes toutes exclues (champignons à vérifier). Carte lue sur Uber Eats.",
+  "researched": "2026-12-05"
+}

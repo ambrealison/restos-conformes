@@ -1,0 +1,133 @@
+{
+  "id": "grainette-godot-de-mauroy-9e",
+  "name": "Grainette Godot de Mauroy",
+  "chain": "Grainette",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "16 rue Godot de Mauroy, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à salade de Grainette (deux adresses dans le 9e) : salade sur mesure parmi plus de 80 produits, sauces maison dont la composition est affichée.",
+  "tags": [
+    "midi seulement",
+    "à emporter"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.4,
+      "scale": 5,
+      "count": 197,
+      "url": "https://www.google.com/maps/search/Grainette+16+rue+Godot+de+Mauroy+75009+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://grainette.fr/",
+    "menu": "https://commandes.grainette.fr/home/1064/2/menu",
+    "google_maps": "https://www.google.com/maps/search/Grainette+16+rue+Godot+de+Mauroy+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/grainette75/",
+    "reservation": null
+  },
+  "hours": "Lun-ven, 11h30-15h",
+  "menu": {
+    "source": "https://commandes.grainette.fr/home/1064/2/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Bar à salade",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Menu sur Mesure",
+            "description": "2 bases, 4 ingrédients, 2 condiments, 1 sauce",
+            "price": 11.9,
+            "status": "ok",
+            "reason": "À composer : mâche, betterave, concombre, carottes râpées, champignons, sauce Classique"
+          },
+          {
+            "name": "Menu Signature",
+            "description": "salade signature au choix",
+            "price": 11.9,
+            "status": "check",
+            "reason": "Recettes signature non lues"
+          }
+        ]
+      },
+      {
+        "name": "Éléments du menu sur mesure",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Bases : iceberg, mâche, batavia, mesclun, pousses d'épinard, roquette, lentilles, quinoa, pommes de terre vapeur, lentilles chaudes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes fusilli tricolores, perles de blé et ciboulette, riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Préparation non détaillée"
+          },
+          {
+            "name": "Poêlée de légumes et céréales, taboulé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivrons ; taboulé souvent citron et tomate"
+          },
+          {
+            "name": "Ingrédients conformes : betterave, concombre, carottes râpées, champignons, chou rouge râpé, oignons rouges, courgettes râpées, brocolis, olives kalamata, pomme, mangue, falafels, patates douces, carottes et courgettes rôties",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs, tomates, edamames, poivrons, avocat, ananas, houmous, aubergines marinées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Exclus"
+          },
+          {
+            "name": "Condiments : basilic, coriandre, ciboulette, graines, sésame, oignons frits, cornichons, pickles d'oignon rouge, raisins secs, grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sauces balsamique (huile d'olive, balsamique), classique (huile d'olive, vinaigre de cidre, échalotes), huile d'olive, vinaigres, sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sauces ancienne, pesto, citronnée, épicée, mangue et passion, sésame, miel moutarde, caesar, andalouse, nordique",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, citron, soja, fromage, lait ou tomate"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat à composer conforme : menu sur mesure (11,90 €) avec mâche ou pousses d'épinard, betterave, concombre, carottes râpées, champignons (ou chou rouge, falafels, olives), sauce Classique (huile d'olive, vinaigre de cidre, échalotes) ou Balsamique. Carte lue sur la commande en ligne de l'adresse le 05/12/2026.",
+  "researched": "2026-12-05"
+}

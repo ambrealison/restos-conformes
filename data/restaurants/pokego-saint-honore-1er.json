@@ -1,0 +1,43 @@
+{
+  "id": "pokego-saint-honore-1er",
+  "name": "Pokego saint honoré",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "7 rue Gomboust, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit comptoir de poké près du marché Saint-Honoré, ouvert le midi en semaine (ancienne adresse de Bowly Saint-Honoré).",
+  "tags": [
+    "midi seulement",
+    "ouvert le lundi"
+  ],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 17,
+      "url": "https://www.google.com/maps/search/Pokego+saint+honor%C3%A9+7+rue+Gomboust%2C+75001+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Pokego+saint+honor%C3%A9+7+rue+Gomboust%2C+75001+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h-14h30 (Google)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : ni site, ni page Uber Eats ou Deliveroo trouvée. Sans lien établi avec Poké Go (19e) : téléphones et horaires différents. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

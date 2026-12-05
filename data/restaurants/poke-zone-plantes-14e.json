@@ -1,0 +1,659 @@
+{
+  "id": "poke-zone-plantes-14e",
+  "name": "Poke Zone Plantes",
+  "chain": "Poke Zone",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "3 rue des Plantes, 75014 Paris",
+  "postcode": "75014",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Adresse historique de la petite enseigne Poke Zone (10e, 12e, 14e), surtout tournée vers la livraison : ouverte tard le soir, avis Google centrés sur les commandes Uber Eats. Deux pokés à composer, signatures, chirashis.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 3.0,
+      "scale": 5,
+      "count": 148,
+      "url": "https://www.google.com/maps/search/Poke+Zone+3+rue+des+Plantes+75014+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.5,
+      "scale": 5,
+      "count": null,
+      "url": "https://www.ubereats.com/fr/store/poke-zone-14/IqxVFcrISbicPah2GSf4Ig",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/poke-zone-14/IqxVFcrISbicPah2GSf4Ig",
+    "google_maps": "https://www.google.com/maps/search/Poke+Zone+3+rue+des+Plantes+75014+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Dim-jeu 11h-2h30, ven-sam 11h-3h30 (horaires Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/poke-zone-14/IqxVFcrISbicPah2GSf4Ig",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokés à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké bowl à composer",
+            "description": "Taille au choix ; base (riz, carotte, salade, quinoa, chou), 4 ou 5 ingrédients, 1 protéine ou « sans protéine », 1 topping, 1 sauce ou « sans sauce »",
+            "price": 16.75,
+            "status": "ok",
+            "reason": "À composer : riz, sans protéine, mangue, concombre, chou rouge, radis, carottes, sésame, sans sauce"
+          },
+          {
+            "name": "Composez votre poké",
+            "description": "Taille au choix ; base, 3 à 5 fruits et légumes, 1 ou 2 protéines, 1 ou 2 toppings, 1 sauce obligatoire (soja, spicy mayo, pimentée, sweet chili)",
+            "price": 12.75,
+            "status": "check",
+            "reason": "À composer : riz, falafel, mangue, carottes, radis, concombre, sésame ; sauce obligatoire"
+          }
+        ]
+      },
+      {
+        "name": "Signatures bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké bowl saumon",
+            "description": null,
+            "price": 11.75,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame"
+          },
+          {
+            "name": "Poké bowl protéine",
+            "description": null,
+            "price": 12.75,
+            "status": "no",
+            "reason": "Saumon, thon, avocat, edamame"
+          },
+          {
+            "name": "Poké bowl poulet teriyaki",
+            "description": null,
+            "price": 11.75,
+            "status": "no",
+            "reason": "Poulet, teriyaki (soja), avocat, edamame"
+          },
+          {
+            "name": "Poké bowl falafels",
+            "description": "Base et fruit au choix, falafels bio, avocats, edamame, carotte, radis, concombre, chou rouge, sésame",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Avocat, edamame (soja)"
+          },
+          {
+            "name": "Poké bowl crevettes",
+            "description": null,
+            "price": 11.75,
+            "status": "no",
+            "reason": "Crevettes, avocat, edamame"
+          },
+          {
+            "name": "Poké bowl tofu fumé",
+            "description": null,
+            "price": 10.9,
+            "status": "no",
+            "reason": "Tofu (soja), avocat, edamame"
+          },
+          {
+            "name": "Poké bowl thon rouge",
+            "description": null,
+            "price": 11.75,
+            "status": "no",
+            "reason": "Thon, avocat, edamame"
+          }
+        ]
+      },
+      {
+        "name": "Spécialités et chirashis",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Vegan bowl",
+            "description": "Base et fruits au choix, falafels, tofu, avocat, carotte, radis, concombre, edamame, tomate cerise, chou rouge",
+            "price": 11.75,
+            "status": "no",
+            "reason": "Tofu (soja), avocat, edamame, tomate cerise"
+          },
+          {
+            "name": "Green bowl",
+            "description": null,
+            "price": 11.75,
+            "status": "no",
+            "reason": "Poisson, avocat, edamame"
+          },
+          {
+            "name": "Master Green",
+            "description": null,
+            "price": 13.75,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame"
+          },
+          {
+            "name": "Fish bowl",
+            "description": null,
+            "price": 12.75,
+            "status": "no",
+            "reason": "Saumon, thon, crevettes, avocat, edamame, tomate"
+          },
+          {
+            "name": "Master hawaïen",
+            "description": null,
+            "price": 12.75,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "Power bowl",
+            "description": null,
+            "price": 13.75,
+            "status": "no",
+            "reason": "Saumon, fromage, avocat"
+          },
+          {
+            "name": "Poké bowl popular",
+            "description": null,
+            "price": 10.75,
+            "status": "no",
+            "reason": "Avocat, edamame, tomates cerises"
+          },
+          {
+            "name": "Poké lover",
+            "description": "Base, protéine, fruit et topping au choix, avocats, edamame",
+            "price": 11.75,
+            "status": "no",
+            "reason": "Avocat, edamame"
+          },
+          {
+            "name": "Hawaïen bowl",
+            "description": null,
+            "price": 19.75,
+            "status": "no",
+            "reason": "Saumon, thon, avocat"
+          },
+          {
+            "name": "Cheese bowl",
+            "description": null,
+            "price": 19.75,
+            "status": "no",
+            "reason": "Saumon, fromage, avocat"
+          },
+          {
+            "name": "Chirashi hawaïen",
+            "description": null,
+            "price": 19.75,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "Chirashi saumon avocat",
+            "description": null,
+            "price": 13.75,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "Chirashi saumon et cheese",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Saumon, fromage"
+          },
+          {
+            "name": "Chirashi saumon",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Chirashi thon rouge",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Chirashi saumon et thon",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Saumon, thon"
+          }
+        ]
+      },
+      {
+        "name": "Formules signatures bowls",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule signature bowl 1",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Tous les signature bowls ont avocat et edamame"
+          },
+          {
+            "name": "Formule signature bowl 3",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Tous les signature bowls ont avocat et edamame"
+          },
+          {
+            "name": "Formule signature bowl 2",
+            "description": null,
+            "price": 15.95,
+            "status": "no",
+            "reason": "Tous les signature bowls ont avocat et edamame"
+          },
+          {
+            "name": "Formule signature bowl 4",
+            "description": null,
+            "price": 30.9,
+            "status": "no",
+            "reason": "Tous les signature bowls ont avocat et edamame"
+          }
+        ]
+      },
+      {
+        "name": "Entrées et salades",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Falafels de pois-chiches",
+            "description": "6 falafels de pois chiche",
+            "price": 5.75,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Bol de riz vinaigré",
+            "description": null,
+            "price": 2.75,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Saumon avocat bowl mini",
+            "description": null,
+            "price": 7.75,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "Saumon bowl mini",
+            "description": null,
+            "price": 7.75,
+            "status": "no",
+            "reason": "Saumon, fromage"
+          },
+          {
+            "name": "Salade wakamé",
+            "description": null,
+            "price": 4.75,
+            "status": "check",
+            "reason": "Algues souvent assaisonnées à la sauce soja"
+          },
+          {
+            "name": "Salade edamame",
+            "description": null,
+            "price": 4.75,
+            "status": "no",
+            "reason": "Edamame (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Salade de mangue",
+            "description": null,
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade de grenade",
+            "description": null,
+            "price": 4.75,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade de fruits",
+            "description": "Ananas, grenade et mangue",
+            "price": 4.9,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Salade d'ananas",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Cheesecake",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Moelleux au chocolat",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Beurre, œufs (recette habituelle)"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz, carotte, salade, quinoa (+1 €) et leurs mélanges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade chou (seule ou avec riz ou quinoa)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade de chou : assaisonnement non précisé"
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sans protéine (Poké bowl à composer)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Falafel",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tofu fumé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Saumon, thon rouge",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Fruits et légumes",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Onions rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade chou",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade de chou : assaisonnement non précisé"
+          },
+          {
+            "name": "Wakame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Algues souvent assaisonnées à la sauce soja"
+          },
+          {
+            "name": "Avocats",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Cream cheese",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Crispy onion",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pas de toppings",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Wasabi nuts",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Wasabi nuts : souvent des cacahuètes enrobées (arachide), à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sans sauce (Poké bowl à composer)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sauce pimentée",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce pimentée : composition non publiée"
+          },
+          {
+            "name": "Sweet chili (piment doux)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sweet chili : souvent épaissie à l'amidon de maïs"
+          },
+          {
+            "name": "Gingembre (Poké bowl à composer)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce gingembre : composition non publiée"
+          },
+          {
+            "name": "Soja salée, soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Spicy mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké conforme : Poké bowl à composer avec riz (ou quinoa), « sans protéine » ou falafel, 4 ou 5 parmi mangue, concombre, chou rouge, radis, carottes, grenade, oignon rouge, sésame ou oignon frit, « sans sauce ». Le « Composez votre poké » impose une sauce (pimentée ou sweet chili à vérifier). Desserts : salade de mangue ou de grenade.",
+  "researched": "2026-12-05"
+}

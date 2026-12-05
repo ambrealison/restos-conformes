@@ -1,0 +1,40 @@
+{
+  "id": "eat-fresh-9e",
+  "name": "Eat Fresh",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "31 rue Saint-Georges, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de la rue Saint-Georges, ouvert en semaine (catégorie Google « Bar à poke »).",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 54,
+      "url": "https://www.google.com/maps/search/Eat+Fresh+31+rue+Saint-Georges%2C+75009+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Eat+Fresh+31+rue+Saint-Georges%2C+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-jeu 11h30-18h, ven 11h30-15h (Google)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : ni site, ni page Uber Eats ou Deliveroo trouvée. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

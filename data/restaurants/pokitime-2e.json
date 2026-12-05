@@ -1,0 +1,514 @@
+{
+  "id": "pokitime-2e",
+  "name": "Pokitime",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Asiatique"
+  ],
+  "address": "73 rue Réaumur, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir asiatique de la rue Réaumur : poké à composer, raviolis, bao, bobun, bento, soupes de nouilles, bubble teas et glaces.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 228,
+      "url": "https://www.google.com/maps/search/Pokitime+73+Rue+R%C3%A9aumur+75002+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://pokitime-paris.fr/",
+    "menu": "https://pokitime-paris.fr/fr/services",
+    "google_maps": "https://www.google.com/maps/search/Pokitime+73+Rue+R%C3%A9aumur+75002+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/pokitime.paris/",
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h-22h, sam 12h-22h, dim 13h30-20h (Google)",
+  "menu": {
+    "source": "https://pokitime-paris.fr/fr/services",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Menu Pokébowl",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Petit Poké seul",
+            "description": "Base (riz blanc ou noir), protéine et garnitures au choix ; garniture +1 €, protéine +2,50 € (choix détaillés sur Uber Eats)",
+            "price": 11.8,
+            "status": "check",
+            "reason": "À composer : riz, carottes, concombre, radis, brocoli, mangue ; protéine et sauce à préciser"
+          },
+          {
+            "name": "Grand Poké seul",
+            "description": "Même composition, grande taille",
+            "price": 13.8,
+            "status": "check",
+            "reason": "À composer : riz, carottes, concombre, radis, brocoli, mangue ; protéine et sauce à préciser"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu petit Poké",
+            "description": "Petit poké, boisson 33 cl, mochi, brownie ou macaron",
+            "price": 14.8,
+            "status": "check",
+            "reason": "Poké à vérifier ; desserts : mochi à vérifier, brownie et macaron exclus"
+          },
+          {
+            "name": "Menu grand Poké",
+            "description": "Grand poké, boisson 33 cl, mochi, brownie ou macaron",
+            "price": 16.8,
+            "status": "check",
+            "reason": "Poké à vérifier ; desserts : mochi à vérifier, brownie et macaron exclus"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Raviolis poulet vapeur ou à la poêle",
+            "description": "10 pièces",
+            "price": 9.8,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Bao poulet",
+            "description": "6 pièces",
+            "price": 10.8,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Rouleau de printemps",
+            "description": "1 pièce",
+            "price": 3.8,
+            "status": "check",
+            "reason": "Garniture non précisée (crevettes fréquentes)"
+          },
+          {
+            "name": "Nem poulet",
+            "description": "5 pièces",
+            "price": 6.25,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Shaomai crevette",
+            "description": "10 pièces",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Raviolis crevette",
+            "description": "10 pièces",
+            "price": 9.8,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Maki saumon",
+            "description": "5 pièces",
+            "price": 4.95,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Sushi",
+            "description": "5 pièces",
+            "price": 8.2,
+            "status": "no",
+            "reason": "Poisson"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Sandwich seul",
+            "description": "Poulet frit, bœuf oignons ou nem poulet",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Panini seul",
+            "description": "Jambon fromage tomates pesto ou nems au poulet",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Jambon, fromage ou poulet"
+          },
+          {
+            "name": "Box poulet",
+            "description": "Cuisse de poulet mijoté ou poulet frit aigre-doux, pommes de terre sautées",
+            "price": 11.8,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Box chirashi",
+            "description": "Avocat, saumon, riz vinaigré",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "Chicken Wrap",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Bobun bœuf aux oignons",
+            "description": "Avec nems au poulet",
+            "price": 12.0,
+            "status": "no",
+            "reason": "Bœuf, poulet"
+          },
+          {
+            "name": "Bobun poulet frit",
+            "description": "Avec nems au poulet",
+            "price": 12.0,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Bobun crevettes et tofu grillé",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Crevettes, tofu"
+          },
+          {
+            "name": "Bento",
+            "description": "Bœuf sauté aux oignons, raviolis poulet ou salade d'algues, cuisse de poulet ou poulet frit",
+            "price": 13.8,
+            "status": "no",
+            "reason": "Bœuf, poulet"
+          },
+          {
+            "name": "Soupe de nouilles crevettes et fruits de mer",
+            "description": null,
+            "price": 12.0,
+            "status": "no",
+            "reason": "Crevettes, fruits de mer"
+          },
+          {
+            "name": "Soupe de nouilles bœuf",
+            "description": null,
+            "price": 12.0,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Soupe de nouilles porc",
+            "description": null,
+            "price": 12.0,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Soupe de nouilles poulet",
+            "description": null,
+            "price": 12.0,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Soupe miso",
+            "description": "L'unité",
+            "price": 2.5,
+            "status": "no",
+            "reason": "Miso (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mille crêpe Oreo",
+            "description": null,
+            "price": 6.0,
+            "status": "no",
+            "reason": "Crème, œufs"
+          },
+          {
+            "name": "Macaron",
+            "description": "1 pièce",
+            "price": 1.25,
+            "status": "no",
+            "reason": "Amande, blanc d'œuf"
+          },
+          {
+            "name": "Brownie",
+            "description": null,
+            "price": 2.8,
+            "status": "no",
+            "reason": "Œufs, beurre (recette classique)"
+          },
+          {
+            "name": "Mochi",
+            "description": "1 pièce",
+            "price": 1.8,
+            "status": "check",
+            "reason": "Garniture non précisée"
+          },
+          {
+            "name": "Donut",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Œufs, lait (recette classique)"
+          },
+          {
+            "name": "Glaces (cornet, fraise vanille, signature, chocolat)",
+            "description": null,
+            "price": 5.0,
+            "status": "no",
+            "reason": "Glace au lait (recette classique)"
+          },
+          {
+            "name": "Bingsu mangue, fraise ou melon",
+            "description": "L'été seulement",
+            "price": 8.5,
+            "status": "check",
+            "reason": "Base non précisée (lait concentré fréquent)"
+          }
+        ]
+      },
+      {
+        "name": "Bases (Uber Eats)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines en supplément (Uber Eats)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Saumon mariné",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Œuf",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Poulet frit",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Garnitures en supplément (Uber Eats)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": 1.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": 1.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Poivrons",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Mozzarella",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": 1.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Kimchi",
+            "description": null,
+            "price": 1.0,
+            "status": "check",
+            "reason": "Kimchi souvent à la sauce de poisson"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Choux rouges",
+            "description": null,
+            "price": 1.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cream cheese",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Algues",
+            "description": null,
+            "price": 1.0,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (soja fréquent)"
+          },
+          {
+            "name": "Champignons",
+            "description": null,
+            "price": 1.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Brocoli",
+            "description": null,
+            "price": 1.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": 1.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": 1.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": 1.0,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Poké à composer probablement conforme mais à vérifier : riz, carottes, concombre, radis, brocoli, mangue (garnitures listées sur Uber Eats), sans protéine ni sauce ; la protéine et la sauce incluses ne sont pas détaillées. Les autres plats sont à la viande, au poisson ou aux crevettes.",
+  "researched": "2026-12-05"
+}

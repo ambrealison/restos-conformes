@@ -1,0 +1,40 @@
+{
+  "id": "eat-time-6e",
+  "name": "Eat time",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "70 boulevard Saint-Michel, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de poké et de bubble tea du boulevard Saint-Michel (catégorie Google « Restaurant hawaïen »).",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 52,
+      "url": "https://www.google.com/maps/search/Eat+time+70+boulevard+Saint-Michel%2C+75006+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Eat+time+70+boulevard+Saint-Michel%2C+75006+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : ni site, ni page Uber Eats ou Deliveroo trouvée. Le site eattime-paris.fr ne répond plus. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

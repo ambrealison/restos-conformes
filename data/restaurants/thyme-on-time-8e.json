@@ -1,0 +1,361 @@
+{
+  "id": "thyme-on-time-8e",
+  "name": "Thyme on Time",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise",
+    "Street food"
+  ],
+  "address": "61 rue La Boétie, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir libanais : man'ouchés, sandwichs et mezzés. La man'ouché Thyme Maison (zaatar seul) évite tous les exclus.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 815,
+      "url": "https://www.google.com/maps/search/manakish+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.2,
+      "scale": 5,
+      "count": null,
+      "url": "https://www.ubereats.com/fr/store/thyme-on-time/LIgtLlpQWIW8zSCeuKfcmA",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/thyme-on-time/LIgtLlpQWIW8zSCeuKfcmA",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/thyme-on-time/LIgtLlpQWIW8zSCeuKfcmA",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Manouché",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Thyme Maison",
+            "description": "mélange signature de thym, graines de sésame, sumac et huile d'olive",
+            "price": 8.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Thyme Extra",
+            "description": "thym maison accompagné de tomates, concombres, olives et menthe",
+            "price": 9.0,
+            "status": "no",
+            "reason": "Tomates parmi les crudités principales : prendre la Thyme Maison"
+          },
+          {
+            "name": "Special Kafta",
+            "description": "viande de bœuf, oignon, persil, sumac, mozzarella, tomates, mayonnaise maison au thym",
+            "price": 12.0,
+            "status": "no",
+            "reason": "Boeuf, fromage, tomate"
+          },
+          {
+            "name": "Fromage",
+            "description": "mozzarella et akkawi",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Fromage Pimenté",
+            "description": "mozzarella, akkawi, piment libanais",
+            "price": 9.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Mixte",
+            "description": "thym maison et fromages fondus",
+            "price": 9.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Lahm B'ajin",
+            "description": "viande de veau, tomates, oignons, épices libanaises",
+            "price": 10.0,
+            "status": "no",
+            "reason": "Veau, tomate"
+          },
+          {
+            "name": "Eggs & Cheese",
+            "description": "mozzarella, akkawi, deux oeufs mi-cuits",
+            "price": 12.0,
+            "status": "no",
+            "reason": "Oeufs, fromage"
+          }
+        ]
+      },
+      {
+        "name": "Sandwichs",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Shawarma de Bœuf",
+            "description": "bœuf mariné, laitue, persil, oignons, tomates, cornichons, sauce à base de moutarde",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Boeuf, moutarde"
+          },
+          {
+            "name": "Spécial Chicken",
+            "description": "poulet mariné, frites twister, poivrons, oignons rouges, mayonnaise maison au thym",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Poulet, poivrons"
+          },
+          {
+            "name": "Falafel Maison",
+            "description": "falafels, tomates, salade, navets marinés, sauce sésame",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Tomates et sauce sésame (souvent au citron)"
+          },
+          {
+            "name": "Sandwish Kafta",
+            "description": "kafta grillée, houmous, persil, oignons, tomates, cornichons",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Viande, houmous"
+          },
+          {
+            "name": "Sandwish Végétarien",
+            "description": "aubergines, courgettes, choux-fleurs grillés, tomates, cornichons, sauce sésame",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Aubergines, tomates"
+          },
+          {
+            "name": "Halloumi",
+            "description": "halloumi grillé, roquette, concombre, tomates, sauce à base de pesto",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Taouk",
+            "description": "poulet mariné, coleslaw au thym, batata harra, cornichon, sauce à l'ail",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Wasabi Chicken Sandwich (Sandwich du Moment)",
+            "description": "chou rouge, chou blanc, oignon rouge confit, batata harra wasabi, mayonnaise wasabi",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Poulet, mayonnaise"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule Plat du Jour de Grand-mère 1",
+            "description": "1 entrée ou 2 bouchées et plat du jour",
+            "price": 19.5,
+            "status": "check",
+            "reason": "Plat du jour non précisé"
+          },
+          {
+            "name": "Formule Plat du Jour de Grand-mère 2",
+            "description": "1 dessert au choix et plat du jour",
+            "price": 19.5,
+            "status": "check",
+            "reason": "Plat du jour non précisé ; desserts non conformes"
+          },
+          {
+            "name": "Formule Découverte 1",
+            "description": "1 entrée, 1 plat et boisson au choix",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Aucune entrée conforme (citron, tomate, aubergine, viande)"
+          },
+          {
+            "name": "Formule Gourmand",
+            "description": "1 entrée, 1 plat, 1 dessert et 1 boisson au choix",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Aucune entrée conforme"
+          },
+          {
+            "name": "Formule Découverte 2",
+            "description": "1 plat, 1 dessert et boisson au choix",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Desserts : noix, miel, lait, banane ou namoura souvent au yaourt"
+          }
+        ]
+      },
+      {
+        "name": "Les Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Tabouleh",
+            "description": "persil, tomates, boulgour, citron, huile d'olive",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Tomate, citron"
+          },
+          {
+            "name": "Hommous",
+            "description": "pois chiches, tahini, citron",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Moutabal",
+            "description": "aubergine fumée, tahini, citron",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Aubergine, citron"
+          },
+          {
+            "name": "Labneh du daron",
+            "description": "yaourt libanais, makdous (aubergines farcies aux noix)",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Yaourt, aubergine, noix"
+          },
+          {
+            "name": "Vigne et Yaourt",
+            "description": "feuille de vigne, yaourt, sauce à la grenade",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Fatteh D'aubergine",
+            "description": "aubergine, yaourt, viande, pain croustillant",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Aubergine, yaourt, viande"
+          },
+          {
+            "name": "Salade fattouche",
+            "description": "légumes de saison, pain grillé, sumac",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Légumes non précisés (tomate, poivron ?), assaisonnement souvent citronné"
+          }
+        ]
+      },
+      {
+        "name": "À Grignoter",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Trio de Sambousek Viande",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Trio de Rakakat Fromage",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Trio de Kébé",
+            "description": "viande et blé concassé",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Trio de Sfiha",
+            "description": "viande hachée épicée",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Trio de Samboussek Épinards",
+            "description": "épinards légèrement citronnés",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Trio de Falafel",
+            "description": "boulettes de pois chiches et herbes (x3)",
+            "price": 8.9,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Les Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Baklava",
+            "description": "noix, miel",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Noix, miel"
+          },
+          {
+            "name": "Namoura",
+            "description": "gâteau de semoule imbibé de sirop",
+            "price": 6.0,
+            "status": "check",
+            "reason": "Namoura souvent au yaourt ou au beurre"
+          },
+          {
+            "name": "Mouhalabieh",
+            "description": "flan libanais à la fleur d'oranger",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Sambousek géant Nutella Banane",
+            "description": null,
+            "price": 8.0,
+            "status": "no",
+            "reason": "Noisette, lait, banane"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat conforme : la man'ouché Thyme Maison (8 €, zaatar seul). En plus, le trio de falafels (8,90 €), sans sauce. Sandwichs et autres man'ouchés : tomate, fromage, viande ou sauce sésame.",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,274 @@
+{
+  "id": "hawaiian-poke-2e",
+  "name": "Hawaiian Poké",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "152 rue Montmartre, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de la rue Montmartre, ouvert le midi en semaine : poké à composer au poisson, trois signatures au thon et trois bowls végétariens, dont un « My Veggie » à composer.",
+  "tags": [
+    "midi seulement"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 703,
+      "url": "https://www.google.com/maps/search/Hawaiian+pok%C3%A9+152+Rue+Montmartre+75002+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "http://www.hawaiian-poke.fr/",
+    "menu": "http://www.hawaiian-poke.fr/carte-menu-hawaiian-poke.pdf",
+    "google_maps": "https://www.google.com/maps/search/Hawaiian+pok%C3%A9+152+Rue+Montmartre+75002+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 12h-14h30 (site officiel)",
+  "menu": {
+    "source": "http://www.hawaiian-poke.fr/carte-menu-hawaiian-poke.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokés",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Mon Poké Bowl",
+            "description": "Classic : 1 base, 3 accompagnements, 2 portions de poké (poisson ou crevettes) ; Big (15,50 €) : 4 accompagnements, 3 portions",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poisson ou crevettes obligatoires"
+          },
+          {
+            "name": "Da Hawaiian Classic",
+            "description": "Riz blanc, thon sauce shoyu légèrement épicé, sunomono (concombre vinaigré), chou rouge mariné au sésame, edamame",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Thon, sauce shoyu (soja), edamame"
+          },
+          {
+            "name": "Da Traditional Bowl",
+            "description": "Riz blanc, thon à la fleur de sel rouge d'Hawaï et noix de macadamia, sunomono, chou rouge mariné au sésame, pousses de soja épicées",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Da Spicy Bowl",
+            "description": "Riz blanc, thon sauce spicy mayo, sunomono, wakamé (salade d'algues), edamame",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Thon, mayonnaise épicée, edamame"
+          }
+        ]
+      },
+      {
+        "name": "Veggie Bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Veggie Poké",
+            "description": "Riz blanc, sunomono, pousses de soja aux épices, salade d'algues, fèves de soja, radis daikon, guacamole",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Fèves de soja (edamame), guacamole (avocat)"
+          },
+          {
+            "name": "Tofu Shiitaké Bowl",
+            "description": "Riz blanc, tofu shiitaké sauce miso, sunomono, pousses de soja marinées, chou rouge mariné au sésame",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Tofu et miso (soja)"
+          },
+          {
+            "name": "My Veggie (personnalisé)",
+            "description": "1 base + 6 accompagnements au choix (listes ci-dessous) ; Classic 12,50 €, Big 15,50 €",
+            "price": 12.5,
+            "status": "ok",
+            "reason": "À composer : riz blanc ou brun, daikon, takuan, pousses de soja au sésame"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc thaï",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz brun complet",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": 0.9,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Pousse de soja épicées",
+            "description": "Marinées aux épices coréennes",
+            "price": null,
+            "status": "check",
+            "reason": "Marinade coréenne non détaillée (soja fréquent)"
+          },
+          {
+            "name": "Sunomono",
+            "description": "Concombre vinaigré",
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non détaillé (sauce soja fréquente)"
+          },
+          {
+            "name": "Chou rouge",
+            "description": "Mariné au sésame",
+            "price": null,
+            "status": "check",
+            "reason": "Marinade au sésame non détaillée (souvent soja)"
+          },
+          {
+            "name": "Edamame",
+            "description": "Fèves de soja",
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Wakame",
+            "description": "Salade d'algues (+0,50 € à partir du 2e)",
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Daikon",
+            "description": "Radis blanc râpé",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Takuan",
+            "description": "Pickles de radis",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pousse de soja au sésame",
+            "description": "Marinées à l'huile de sésame",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Pokés (poissons, protéines)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Traditional Ahi (thon)",
+            "description": "Sel rouge d'Hawaï, piment séché, macadamia",
+            "price": null,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Spicy Ahi (thon)",
+            "description": "Œufs de capelan, sauce mayonnaise épicée",
+            "price": null,
+            "status": "no",
+            "reason": "Thon, œufs, mayonnaise"
+          },
+          {
+            "name": "Ginger Mac (thon)",
+            "description": "Gingembre, oignon cébette, sauce macadamia",
+            "price": null,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Shoyu Ahi (thon)",
+            "description": "Oignon cébette, sésame torréfié, sauce soja",
+            "price": null,
+            "status": "no",
+            "reason": "Thon, sauce soja"
+          },
+          {
+            "name": "Hawaiian Pesto (crevettes cuites)",
+            "description": "Pesto de coriandre, piment séché, citron",
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes, citron"
+          },
+          {
+            "name": "Shrimp Furikaké (crevettes cuites)",
+            "description": "Sauce aïoli à l'huile de sésame, algue torréfiée, piment séché, citron",
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes, aïoli, citron"
+          },
+          {
+            "name": "Sweet Shoyu (saumon)",
+            "description": "Oignons rouges, oignons cébette, sauce shoyu sucrée",
+            "price": null,
+            "status": "no",
+            "reason": "Saumon, sauce soja"
+          }
+        ]
+      },
+      {
+        "name": "Suppléments",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Guacamole hawaïen",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Poké (poisson)",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Poisson"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un bowl conforme : My Veggie (personnalisé) avec riz blanc ou brun, daikon, takuan et pousses de soja au sésame ; sunomono, chou rouge et wakamé à vérifier (assaisonnement). Pokés au poisson, signatures et deux autres veggie bowls exclus. Carte PDF du site datée d'octobre 2023.",
+  "researched": "2026-12-05"
+}

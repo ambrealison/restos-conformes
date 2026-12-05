@@ -1,0 +1,186 @@
+{
+  "id": "eco-bowl-3e",
+  "name": "eco bowl",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Japonaise"
+  ],
+  "address": "33 rue des Gravilliers, 75003 Paris",
+  "postcode": "75003",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de la rue des Gravilliers : poké bowl sur mesure en deux tailles, quelques entrées et plats japonais (gyozas, chirashi, sashimi).",
+  "tags": [
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 171,
+      "url": "https://www.google.com/maps/search/eco+bowl+33+Rue+des+Gravilliers+75003+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.eat-list.fr/paris-3-75003/restaurant-hawaien-106/eco-bowl-220776",
+    "google_maps": "https://www.google.com/maps/search/eco+bowl+33+Rue+des+Gravilliers+75003+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 12h-16h, sam 12h-19h (Google)",
+  "menu": {
+    "source": "https://www.eat-list.fr/paris-3-75003/restaurant-hawaien-106/eco-bowl-220776",
+    "source_kind": "autre",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Poké bowl sur mesure",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké bowl sur mesure petit",
+            "description": "Base, fruits et légumes, protéine, topping, sauce (choix non publiés)",
+            "price": 9.5,
+            "status": "check",
+            "reason": "Choix non publiés : protéine végétale et sauce à vérifier"
+          },
+          {
+            "name": "Poké bowl sur mesure grand",
+            "description": "Base, fruits et légumes, protéine, topping, sauce (choix non publiés)",
+            "price": 12.5,
+            "status": "check",
+            "reason": "Choix non publiés : protéine végétale et sauce à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Panier gyoza à la vapeur",
+            "description": null,
+            "price": 9.5,
+            "status": "check",
+            "reason": "Farce non précisée"
+          },
+          {
+            "name": "Soupe raviolis",
+            "description": null,
+            "price": 9.5,
+            "status": "check",
+            "reason": "Farce et bouillon non précisés"
+          },
+          {
+            "name": "Chirashi saumon",
+            "description": null,
+            "price": 9.5,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Sashimi saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Salade algue",
+            "description": null,
+            "price": 3.5,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (soja fréquent)"
+          },
+          {
+            "name": "Gyoza poulet",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Gyoza fromage",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Tartare saumon avocat",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "Tempura crevette",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Crevettes"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Cheese cake",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Fromage frais"
+          },
+          {
+            "name": "Chocolat cake",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Œufs, beurre (recette classique)"
+          },
+          {
+            "name": "Flan",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Lait, œufs"
+          },
+          {
+            "name": "Salade de fruits",
+            "description": null,
+            "price": 3.5,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte lue sur une photo de l'ardoise publiée par eat-list (non datée, prix sans doute anciens) : poké sur mesure sans liste des choix. Pas de page Uber Eats trouvée. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,215 @@
+{
+  "id": "ilia-caumartin-9e",
+  "name": "ILIA Caumartin",
+  "chain": "ILIA",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy",
+    "Moyen-Orient"
+  ],
+  "address": "24 rue de Caumartin, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine méditerranéenne de la chaîne ILIA : bowls de saison, mezzés maison et bowl sur mesure (base, protéine, trois toppings, sauce).",
+  "tags": [
+    "midi seulement",
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€€",
+  "ratings": [],
+  "links": {
+    "website": "https://www.ilia.fr/",
+    "menu": "https://www.ubereats.com/fr/store/ilia-casanova/zghmY-d0WpGWGJGGx7M5jw",
+    "google_maps": "https://www.google.com/maps/search/ILIA+24+rue+Caumartin+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven, 11h30-14h30",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/ilia-casanova/zghmY-d0WpGWGJGGx7M5jw",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Bowl sur mesure",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bowl sur mesure",
+            "description": "1 ou 2 bases, 1 protéine, 1 dip en option, 3 toppings, 1 sauce",
+            "price": 14.9,
+            "status": "ok",
+            "reason": "À composer : mesclun, falafel, betteraves et carottes rôties, pickles de chou rouge, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Bowls signature",
+        "course": "plat",
+        "items": [
+          {
+            "name": "John's Bowl",
+            "description": "poulet raz el hanout, crème au raz el hanout, chou-fleur, fenouil et carottes rôtis, Grana crunch",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poulet, crème, fromage"
+          },
+          {
+            "name": "Jul's Bowl",
+            "description": "saumon grillé au zaatar, poireaux rôtis, crème de yaourt grec, potimarron, Grana crunch",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Saumon, yaourt, fromage"
+          },
+          {
+            "name": "Plant Bowl",
+            "description": "PST rôtis, amandes torréfiées, betteraves rôties, champignons grillés, raw ilia mix",
+            "price": 15.9,
+            "status": "no",
+            "reason": "PST (soja), amandes"
+          },
+          {
+            "name": "Meat Bowl",
+            "description": "bœuf effiloché, carottes et poireaux rôtis, pickles d'oignons rouges, betteraves rôties",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Season's Bowl",
+            "description": "falafel maison, houmous, crackers maison, pickles de chou rouge, aubergines grillées",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Houmous (citron), aubergines"
+          },
+          {
+            "name": "Shakshuka Bowl",
+            "description": "shakshouka maison, spitiko, pois chiches, œuf mollet",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Shakshouka (tomate, poivron), œuf, fromage"
+          },
+          {
+            "name": "Fish Bowl",
+            "description": "thon snacké, spitiko, avocat, patates douces rôties, wasabi peanuts",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Thon, fromage, avocat, cacahuètes"
+          }
+        ]
+      },
+      {
+        "name": "Petite faim",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Houmous nature",
+            "description": "houmous, pois chiches, sumac",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Caviar d'aubergines",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Tabouleh Ilia",
+            "description": "taboulé, grenade, tomates cerises, pickles d'oignon rouge, citron",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Tomates, citron"
+          },
+          {
+            "name": "Burratina",
+            "description": "burratina, salade, tomates cerises, olives kalamata",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Fromage, tomates"
+          },
+          {
+            "name": "Labné & Zaatar",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Labné (lait)"
+          },
+          {
+            "name": "Falafels & Tahina (5 pièces)",
+            "description": null,
+            "price": 8.9,
+            "status": "check",
+            "reason": "Sauce tahina (souvent au citron)"
+          }
+        ]
+      },
+      {
+        "name": "Éléments du bowl sur mesure",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Bases : mesclun, riz rouge, quinoa, lentilles, fregola sarda",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Taboulé libanais (base)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Taboulé : citron et tomate"
+          },
+          {
+            "name": "Protéine : falafel maison ou sans protéine",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Toppings conformes : pois chiches, betteraves, carottes, poireaux, fenouil et chou-fleur rôtis, champignons grillés, pickles de chou rouge et d'oignons rouges, olives kalamata, grenade, patates douces rôties",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Aubergines, poivrons, maïs, avocat, tomates cerises, amandes, wasabi peanuts",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Exclus"
+          },
+          {
+            "name": "Sauce huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tahina, spicy mayo, soja salée, quartier de citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron, œuf ou soja"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat à composer conforme : bowl sur mesure (14,90 €) avec mesclun, falafel maison (ou sans protéine), trois toppings parmi betteraves, carottes, poireaux ou chou-fleur rôtis, pickles de chou rouge, pois chiches, olives, et sauce huile d'olive, sans dip. Les 7 bowls signature sont exclus. Carte lue sur Uber Eats (ILIA Casanova), même offre annoncée dans les 6 adresses. Fiche Google sans avis (adresse récente).",
+  "researched": "2026-12-05"
+}

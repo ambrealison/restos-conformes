@@ -1,0 +1,415 @@
+{
+  "id": "maison-du-liban-5e",
+  "name": "Maison du Liban",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise",
+    "Street food"
+  ],
+  "address": "84 rue Mouffetard, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant libanais de la rue Mouffetard : sandwichs au pain saj, assiettes et mezzés. Le sandwich saj au zaatar passe sans ses tomates.",
+  "tags": [
+    "réservation"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 882,
+      "url": "https://www.google.com/maps/search/galette+libanaise+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://maisondulibanrestaurant.fr/",
+    "menu": "https://maisondulibanrestaurant.fr/fr/services",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://maisondulibanrestaurant.fr/fr/services",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Sandwiches saj",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Zaatar (thym)",
+            "description": "avec légumes, tomates, concombres, olives, cornichons, menthe",
+            "price": 6.0,
+            "status": "adapt",
+            "reason": "Sans les tomates"
+          },
+          {
+            "name": "Zaatar labneh",
+            "description": "avec légumes, tomates, concombres, olives, menthe",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Labneh (laitage)"
+          },
+          {
+            "name": "Fromage halloumi",
+            "description": "avec légumes, tomates, concombres, olives, cornichons, menthe",
+            "price": 7.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Falafel",
+            "description": "légumes, persil, oignon, sauce sésame",
+            "price": 7.0,
+            "status": "no",
+            "reason": "Sauce sésame (souvent au citron), légumes non précisés"
+          },
+          {
+            "name": "Shawarma bœuf",
+            "description": "légumes, cornichons, sauce sésame",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Boeuf"
+          },
+          {
+            "name": "Shawarma poulet",
+            "description": "légumes, cornichons, sauce à l'ail",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet tawouk",
+            "description": "légumes, cornichons, sauce à l'ail",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Soujouk",
+            "description": "légumes, cornichons, sauce à l'ail",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Saucisse de boeuf"
+          },
+          {
+            "name": "Kafta",
+            "description": "légumes, persil, oignon, mayonnaise",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Viande, mayonnaise"
+          },
+          {
+            "name": "Dinde fromage",
+            "description": "légumes, cornichons, maïs, mayonnaise",
+            "price": 7.0,
+            "status": "no",
+            "reason": "Dinde, fromage, maïs"
+          },
+          {
+            "name": "Phillysteak",
+            "description": "bœuf, oignons, poivrons, champignons, fromage, maïs, soja, mayonnaise, guacamole",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Boeuf, fromage, poivron"
+          },
+          {
+            "name": "Fajita",
+            "description": "poulet, oignons, poivrons, champignons, maïs, soja, mayonnaise, guacamole",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poulet, poivron, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Formules saj (sur place)",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule saj",
+            "description": "un sandwich saj, plus une entrée froide, deux beignets ou un kebbé, et une boisson",
+            "price": 10.9,
+            "status": "check",
+            "reason": "Sandwich zaatar sans les tomates ; beignets aux épinards souvent citronnés"
+          }
+        ]
+      },
+      {
+        "name": "Plats (avec 3 entrées froides au choix)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Assiette falafel",
+            "description": "4 falafels, sauce tahina, 3 entrées froides au choix",
+            "price": 12.0,
+            "status": "no",
+            "reason": "Aucune entrée froide conforme ; sauce tahina"
+          },
+          {
+            "name": "Assiette shawarma poulet",
+            "description": "poulet mariné, sauce à l'ail",
+            "price": 14.0,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Assiette shawarma bœuf",
+            "description": "bœuf mariné, sauce tahina",
+            "price": 14.0,
+            "status": "no",
+            "reason": "Boeuf"
+          },
+          {
+            "name": "Assiette kafta",
+            "description": "bœuf haché, persil, oignon, sauce tahina",
+            "price": 15.0,
+            "status": "no",
+            "reason": "Boeuf"
+          },
+          {
+            "name": "Assiette chiche tawouk",
+            "description": "poulet mariné à la sauce tomate, sauce à l'ail",
+            "price": 15.0,
+            "status": "no",
+            "reason": "Poulet, tomate"
+          },
+          {
+            "name": "Assiette shawarma mixte",
+            "description": "bœuf et poulet",
+            "price": 18.0,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Assiette mezzé dégustation",
+            "description": "3 entrées froides et 3 entrées chaudes",
+            "price": 15.0,
+            "status": "no",
+            "reason": "Entrées froides toutes exclues"
+          },
+          {
+            "name": "Assiette fajitas poulet",
+            "description": "poulet, poivrons, fromage, sauce avocat",
+            "price": 15.0,
+            "status": "no",
+            "reason": "Poulet, poivron, fromage"
+          },
+          {
+            "name": "Assiette philly steak",
+            "description": "bœuf, poivrons, fromage, sauce avocat",
+            "price": 15.0,
+            "status": "no",
+            "reason": "Boeuf, fromage"
+          },
+          {
+            "name": "Assiette halloumi grillé",
+            "description": "halloumi, sauce tahina, 3 entrées froides",
+            "price": 14.0,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Entrées froides",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Fattouch",
+            "description": "salade, tomates, concombres, oignons, pain libanais, sauce spéciale",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Taboulé",
+            "description": "persil, tomates, oignons, sauce spéciale",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Houmous",
+            "description": "pois chiches, sauce sésame",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Caviar d'aubergines",
+            "description": null,
+            "price": 6.0,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Mousakaa",
+            "description": "aubergines, pois chiches, tomates, oignons",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Aubergine, tomate"
+          },
+          {
+            "name": "Labneh",
+            "description": "fromage frais libanais",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Laitage"
+          },
+          {
+            "name": "Feuille de vigne",
+            "description": "farcie aux légumes",
+            "price": 6.0,
+            "status": "check",
+            "reason": "Farce souvent à la tomate et au citron"
+          },
+          {
+            "name": "Salade aubergines",
+            "description": "aubergines, poivrons, tomates, sauce spéciale",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Aubergine, poivron, tomate"
+          },
+          {
+            "name": "Bourgoul",
+            "description": "blé concassé à la sauce tomate",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Sauce tomate"
+          },
+          {
+            "name": "Chanklish",
+            "description": "fromage, thym, huile d'olive, menthe, persil",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Makdous",
+            "description": "aubergines farcies aux noix et piment",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Aubergine, noix"
+          }
+        ]
+      },
+      {
+        "name": "Entrées chaudes",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Pomme de terre épicées",
+            "description": "pommes de terre, coriandre, ail",
+            "price": 5.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Falafel",
+            "description": "4 boulettes de pois chiches",
+            "price": 6.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Beignets",
+            "description": "4 pièces : boeuf, épinards ou fromage",
+            "price": 6.0,
+            "status": "check",
+            "reason": "Épinards souvent citronnés ; boeuf et fromage exclus"
+          },
+          {
+            "name": "Kebbé",
+            "description": "viande hachée et blé concassé",
+            "price": 7.0,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Soujouk",
+            "description": "mini saucisses de boeuf",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Boeuf"
+          },
+          {
+            "name": "Fatteh houmous",
+            "description": "pois chiches, pain croustillant, yaourt, sauce spéciale",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Foul mdammas",
+            "description": "fèves libanaises",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Foul souvent au citron"
+          },
+          {
+            "name": "Halloumi grillé",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Pâtisserie libanaise",
+            "description": "4 baklawas et gâteau",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Fruits à coque, beurre"
+          },
+          {
+            "name": "Muhalabya",
+            "description": "flan à la fleur d'oranger",
+            "price": 4.0,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Kunefe libanais",
+            "description": "semoule, fromage akkawi, sirop, pistache",
+            "price": 7.0,
+            "status": "no",
+            "reason": "Fromage, pistache"
+          },
+          {
+            "name": "Glace libanaise ashta",
+            "description": "pistache",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Lait, pistache"
+          },
+          {
+            "name": "Saj nutella halva",
+            "description": "Nutella, halva, pistache",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Noisette, pistache"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat adaptable : le sandwich saj Zaatar (6 €), sans les tomates. En plus : falafels (6 €) et pommes de terre épicées (5 €) en entrées chaudes. Assiettes : entrées froides au choix toutes exclues.",
+  "researched": "2026-12-05"
+}

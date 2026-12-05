@@ -1,0 +1,160 @@
+{
+  "id": "come-marbeuf-8e",
+  "name": "Côme Marbeuf",
+  "chain": "Côme",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "4 rue de la Renaissance, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à bowls du midi de la chaîne Côme : bowl à composer (une base, quatre toppings, une sauce) parmi une quarantaine d'éléments, et bowls signature.",
+  "tags": [
+    "midi seulement",
+    "à emporter"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.4,
+      "scale": 5,
+      "count": 196,
+      "url": "https://www.google.com/maps/search/C%C3%B4me+Marbeuf+4+rue+de+la+Renaissance+75008+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://www.come-paris.fr/",
+    "menu": "https://come-marbeuf.tastycloud.menu/",
+    "google_maps": "https://www.google.com/maps/search/C%C3%B4me+Marbeuf+4+rue+de+la+Renaissance+75008+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam, 10h30-15h30",
+  "menu": {
+    "source": "https://come-marbeuf.tastycloud.menu/24a1effec63139108008f3c614244c8f435908ba6428371d3a93a902b9a09fac/formulaDetails/10361/productFullView/592064?noPrice=true",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Bowl à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bowl 4 ingrédients",
+            "description": "1 base, 4 toppings, graines ou condiment en option, 1 sauce, pain en option",
+            "price": 12.1,
+            "status": "ok",
+            "reason": "À composer : mesclun, betterave, champignon frais, chou rouge, concombre, huile d'olive seule"
+          }
+        ]
+      },
+      {
+        "name": "Bowls végétal",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Santorino Bowl",
+            "description": "pousses d'épinard, avocat, salade grecque (tomate, feta, concombre), maïs, tzatziki, olives, noisettes ; sauce olive citron",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Avocat, tomate, feta, maïs, noisettes"
+          },
+          {
+            "name": "Cajun Rice Bowl",
+            "description": "riz basmati, carotte orientale, petits pois, aubergine rôtie, houmous, graines ; sauce teriyaki",
+            "price": 12.1,
+            "status": "no",
+            "reason": "Aubergine, houmous (citron), teriyaki (soja)"
+          },
+          {
+            "name": "Tofu Bowl",
+            "description": "quinoa-épinard, tofu teriyaki, houmous, edamame, tomate cerise, betterave, oignon rouge, graines",
+            "price": 15.4,
+            "status": "no",
+            "reason": "Tofu et edamame (soja), houmous, tomate"
+          },
+          {
+            "name": "Ginza Bowl",
+            "description": "quinoa-épinard, gyozas aux légumes, tomates, edamame, avocat, chou rouge ; sauce soja sweet spicy",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Edamame et sauce soja, avocat, tomates"
+          },
+          {
+            "name": "Rococco Bowl",
+            "description": "mesclun, falafel, salade marocaine, aubergine rôtie, chou rouge, betterave, menthe-coriandre ; sauce tahini",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Aubergine rôtie, sauce tahini (citron)"
+          }
+        ]
+      },
+      {
+        "name": "Éléments du bowl à composer",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Bases : pousses d'épinard, roquette, mesclun, quinoa, riz basmati, lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes, pâtes roquette, orzo",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Pâtes non détaillées (œufs ?)"
+          },
+          {
+            "name": "Toppings conformes : betterave, carotte râpée, champignon frais, chou rouge, concombre, duo d'olives, falafels, pois chiche au cumin",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Petits pois cuisinés, carotte orientale, brocolis rôtis aux épices, patate douce au zaatar",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non détaillé"
+          },
+          {
+            "name": "Avocat, tomate, poivrons grillés, aubergines, maïs, édamame, tofu teriyaki, houmous",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Exclus (avocat, tomate, poivron, aubergine, maïs, soja, citron)"
+          },
+          {
+            "name": "Sauces huile d'olive seule, balsamique seul, olive balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Autres sauces (olive citron, vinaigrette, miel moutarde, soja, miso, tahini, teriyaki…)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron, moutarde, miel, soja ou produit laitier"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat à composer conforme : bowl 4 ingrédients avec base de mesclun (ou pousses d'épinard), betterave, champignon frais, chou rouge, concombre (ou olives, falafels, pois chiches au cumin), sauce huile d'olive seule ou balsamique. Les 5 bowls végétal sont tous exclus. Carte lue sur la commande en ligne de Côme Marbeuf (même offre dans les 6 adresses) ; bowls terre et mer non lus.",
+  "researched": "2026-12-05"
+}

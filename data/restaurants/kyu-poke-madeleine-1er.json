@@ -1,0 +1,155 @@
+{
+  "id": "kyu-poke-madeleine-1er",
+  "name": "Kyu Poké Madeleine",
+  "chain": "Kyu Poké",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "15 rue Duphot, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de la Madeleine (« Kyu Poké (Madeleine) », enseigne KYU au registre des entreprises), avec un étage pour manger sur place selon les avis. Même marque KYU que Kyu Poké Bonne Nouvelle.",
+  "tags": [],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 253,
+      "url": "https://www.google.com/maps/search/Kyu+Pok%C3%A9+15+rue+Duphot+75001+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://menufans.com/en-US/place/kyu-pok%C3%A9-madeleine-019b61beb91f747fbc089413bc9fd2f7",
+    "google_maps": "https://www.google.com/maps/search/Kyu+Pok%C3%A9+15+rue+Duphot+75001+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/kyupoke/",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://menufans.com/en-US/place/kyu-pok%C3%A9-madeleine-019b61beb91f747fbc089413bc9fd2f7",
+    "source_kind": "autre",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Poké sur mesure",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Custom Poké / Poké sur Mesure",
+            "description": "Taille, base (riz ou salade), protéine (poisson, poulet, tofu), garnitures, sauce ; prix selon les choix",
+            "price": null,
+            "status": "check",
+            "reason": "Choix non publiés ; protéines citées toutes exclues (poisson, poulet, tofu)"
+          }
+        ]
+      },
+      {
+        "name": "Signature Poké",
+        "course": "plat",
+        "items": [
+          {
+            "name": "VEGGIE POKÉ (M)",
+            "description": "Riz brun, tofu, 5 garnitures au choix",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "KYUPOKÉ (M)",
+            "description": "Riz assaisonné, saumon, crevettes, edamame, maïs, tomate, radis, salade wakamé",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Saumon, crevettes, edamame, maïs, tomate"
+          },
+          {
+            "name": "AHIPOKÉ (M)",
+            "description": "Riz brun, thon rouge, crevettes, edamame, chou rouge, tomate, mangue, avocat",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Thon, crevettes, edamame, tomate, avocat"
+          },
+          {
+            "name": "GOURMET POKÉ (XL)",
+            "description": "Riz assaisonné, thon rouge, saumon, crevettes, daikon, concombre, poivrons, mangue, avocat",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Thon, saumon, crevettes, poivron, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Poké Combos",
+        "course": "formule",
+        "items": [
+          {
+            "name": "POKÉ (M) + BOISSON",
+            "description": null,
+            "price": 14.9,
+            "status": "check",
+            "reason": "Selon le poké choisi : aucun poké M conforme écrit"
+          },
+          {
+            "name": "POKÉ (M) + DESSERT",
+            "description": null,
+            "price": 15.9,
+            "status": "check",
+            "reason": "Selon le poké choisi : aucun poké M conforme écrit"
+          },
+          {
+            "name": "POKÉ (M) + BOISSON + DESSERT",
+            "description": null,
+            "price": 17.9,
+            "status": "check",
+            "reason": "Selon le poké choisi : aucun poké M conforme écrit"
+          }
+        ]
+      },
+      {
+        "name": "À la carte",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "SOUPE",
+            "description": null,
+            "price": 3.5,
+            "status": "check",
+            "reason": "Soupe non précisée (souvent miso, soja)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "DESSERT COCO MANGO",
+            "description": "Noix de coco et mangue",
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "DESSERT COCO AZUKI",
+            "description": "Noix de coco et haricots rouges azuki",
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte partielle et non datée (agrégateur menufans, prix sans doute anciens ; site kyupoke.com mort) : aucun poké conforme écrit, les signatures ont poisson, tofu, edamame, tomate ou avocat. Poké sur mesure à demander sans protéine ni sauce (choix non publiés). Desserts coco mangue ou coco azuki possibles.",
+  "researched": "2026-12-05"
+}

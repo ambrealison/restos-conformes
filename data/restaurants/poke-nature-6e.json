@@ -1,0 +1,40 @@
+{
+  "id": "poke-nature-6e",
+  "name": "Poke Nature",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "127 rue de Sèvres, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de la rue de Sèvres, ouvert le midi tous les jours (catégorie Google « Bar à poke »).",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 25,
+      "url": "https://www.google.com/maps/search/Poke+Nature+127+rue+de+S%C3%A8vres%2C+75006+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Poke+Nature+127+rue+de+S%C3%A8vres%2C+75006+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours 11h-15h (Google)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : ni site, ni page Uber Eats ou Deliveroo trouvée. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

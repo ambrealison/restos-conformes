@@ -1,0 +1,365 @@
+{
+  "id": "kochai-10e",
+  "name": "Kochaï",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "5 rue Charles Robin, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de poké et de bubble tea du 10e : poké à composer en cinq étapes (base, protéine, ingrédients, garnitures, sauce), cinq exemples de bowls et bubble teas.",
+  "tags": [
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 793,
+      "url": "https://www.google.com/maps/search/KOCHAI+Pok%C3%A9+Bowl+%26+Bubble+tea+5+Rue+Charles+Robin+75010+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.eat-list.fr/paris-10-75010/restaurant-hawaien-106/kochai-238360",
+    "google_maps": "https://www.google.com/maps/search/KOCHAI+Pok%C3%A9+Bowl+%26+Bubble+tea+5+Rue+Charles+Robin+75010+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 12h-19h, fermé le dimanche et les jours fériés",
+  "menu": {
+    "source": "https://www.eat-list.fr/paris-10-75010/restaurant-hawaien-106/kochai-238360",
+    "source_kind": "autre",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Poké Bowl",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké solo",
+            "description": "Poké à composer : 1 base, 1 protéine, ingrédients au choix, garnitures, sauce",
+            "price": 13.9,
+            "status": "ok",
+            "reason": "À composer : riz, concombre, radis, champignon, betterave, sésame, oignon frit, sans sauce"
+          },
+          {
+            "name": "Hawaï Saumon (exemple)",
+            "description": "Saumon, radis, chou rouge, edamame, oignon, avocat, riz",
+            "price": null,
+            "status": "no",
+            "reason": "Saumon, edamame, avocat"
+          },
+          {
+            "name": "Aloha Chicken (exemple)",
+            "description": "Poulet, radis, carotte, poivron, mangue, riz, avocat",
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, poivron, avocat"
+          },
+          {
+            "name": "Poké Shrimp (exemple)",
+            "description": "Crevettes, concombre, edamame, carotte, radis, citron vert, riz",
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes, edamame, citron vert"
+          },
+          {
+            "name": "Poké Thon (exemple)",
+            "description": "Thon, maïs, avocat, betterave, carotte, kiwi, ananas, riz",
+            "price": null,
+            "status": "no",
+            "reason": "Thon, maïs, avocat, kiwi, ananas"
+          },
+          {
+            "name": "Poké Veggie (exemple)",
+            "description": "Tofu, avocat, edamame, tomate cerise, radis, wakamé, ciboulette, riz",
+            "price": null,
+            "status": "no",
+            "reason": "Tofu et edamame (soja), avocat, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Étape 1 : base",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mix",
+            "description": "Riz et salade",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Étape 2 : protéine",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Chicken",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Étape 3 : à composer",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Champignon",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Betterave",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Fruits légumes saison",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Fruits et légumes non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Étape 4 : garnitures",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Graine de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon frit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cacahuètes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Algue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Étape 5 : sauce",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent à base de soja"
+          },
+          {
+            "name": "Sauce poké",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée (soja fréquent)"
+          },
+          {
+            "name": "Wasabi-citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Mayonnaise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, moutarde"
+          },
+          {
+            "name": "Vinaigrette Kochaï",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Vinaigrette non détaillée (citron ou moutarde fréquents)"
+          },
+          {
+            "name": "Thaï chili",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké conforme à composer d'après le panneau en boutique : riz, concombre, radis, champignon, betterave, sésame, oignon frit, sans protéine (comprise dans le prix, à refuser) et sans sauce. Exemples de bowls tous non conformes. Carte lue sur une photo du panneau publiée par eat-list, non datée.",
+  "researched": "2026-12-05"
+}

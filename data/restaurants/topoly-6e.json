@@ -1,0 +1,351 @@
+{
+  "id": "topoly-6e",
+  "name": "Topoly",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise",
+    "Street food"
+  ],
+  "address": "25 rue Saint-André des Arts, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Street food libanaise : manouchés (galettes maison) garnies, mezzés et assiettes. La manouché Zaatar passe sans ses tomates.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 1688,
+      "url": "https://www.google.com/maps/search/Topoly+25+rue+Saint-Andr%C3%A9+des+Arts+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/topoly-l-street-food-libanaise/c6ysqpZqVxeTCpw0PE1KGQ",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "11h30-23h45 (horaire du jour sur Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/topoly-l-street-food-libanaise/c6ysqpZqVxeTCpw0PE1KGQ",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Manouchés : galettes végés",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Zaatar",
+            "description": "galette maison, thym, graines de sésame, tomates, huile d'olive et salade",
+            "price": 8.0,
+            "status": "adapt",
+            "reason": "Sans les tomates"
+          },
+          {
+            "name": "Fromage",
+            "description": "galette maison, halloumi râpé, salade, tomates, huile d'olive",
+            "price": 8.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Falafel",
+            "description": "galette maison, falafels, crudités, houmous, crème de sésame",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Houmous (citron), crème de sésame"
+          },
+          {
+            "name": "Moussaka",
+            "description": "galette maison, moussaka, crudités, houmous, crème de sésame",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Moussaka (aubergine), houmous"
+          },
+          {
+            "name": "Mix végé",
+            "description": "moussaka, falafels, crudités, houmous, crème de sésame",
+            "price": 10.0,
+            "status": "no",
+            "reason": "Aubergine, houmous"
+          }
+        ]
+      },
+      {
+        "name": "Manouchés : galettes viandes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Shawarma poulet",
+            "description": "poulet mariné, crudités, crème d'ail",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Shawarma boeuf",
+            "description": "émincé de bœuf, crudités, houmous, crème de sésame",
+            "price": 12.0,
+            "status": "no",
+            "reason": "Boeuf"
+          },
+          {
+            "name": "Mix shawarma",
+            "description": "bœuf et poulet, crudités, houmous, crème d'ail",
+            "price": 12.0,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Taouk",
+            "description": "blanc de poulet mariné, crudités, crème d'ail",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Kafta",
+            "description": "viande hachée, crudités, houmous, crème de sésame",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Viande"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu Street Foodist",
+            "description": "1 manouché au choix, boisson et frites",
+            "price": 13.5,
+            "status": "adapt",
+            "reason": "Sans les tomates de la manouché zaatar (avec frites)"
+          },
+          {
+            "name": "Menu Topoly",
+            "description": "1 manouché au choix, frites, boisson et 1 mezzé ou 2 beignets au choix",
+            "price": 16.5,
+            "status": "adapt",
+            "reason": "Sans les tomates de la manouché zaatar (frites et 2 falafels)"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Assiette Shawarma Poulet",
+            "description": "poulet, taboulé, houmous, moutabal, moussaka, labné, warak inab, toum",
+            "price": 17.0,
+            "status": "no",
+            "reason": "Poulet, mezzés au citron et à l'aubergine"
+          },
+          {
+            "name": "Assiette Shawarma",
+            "description": "viande au choix, mêmes mezzés",
+            "price": 17.0,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Assiette Brochettes",
+            "description": "deux brochettes, mêmes mezzés",
+            "price": 17.0,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Assiette Mezzés",
+            "description": "mezzés végé ou viandes, crème de sésame, taboulé, houmous, moutabal, moussaka, labné, warak inab, toum",
+            "price": 17.0,
+            "status": "no",
+            "reason": "Taboulé, houmous, aubergine, labné"
+          },
+          {
+            "name": "Assiette La Découverte",
+            "description": "brochettes, shawarmas, sambousseks, mezzés",
+            "price": 31.0,
+            "status": "no",
+            "reason": "Viande, fromage"
+          }
+        ]
+      },
+      {
+        "name": "Beignets",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Samboussek viande",
+            "description": null,
+            "price": 5.0,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Samboussek fromage",
+            "description": null,
+            "price": 5.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Fatayer",
+            "description": "chausson frit aux épinards et sumac",
+            "price": 5.0,
+            "status": "check",
+            "reason": "Farce aux épinards souvent citronnée"
+          },
+          {
+            "name": "Kébbé",
+            "description": "viande hachée, blé concassé",
+            "price": 5.0,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Falafel",
+            "description": "croquettes de légumes, nombre de pièces au choix",
+            "price": 5.0,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Mezzés froids et pain maison",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Taboulé libanais",
+            "description": "persil, tomates, oignons, blé, jus de citron",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Tomate, citron"
+          },
+          {
+            "name": "Houmous",
+            "description": "pois chiches, crème de sésame",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Labné au concombre",
+            "description": "fromage frais, concombre, ail, menthe",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Laitage"
+          },
+          {
+            "name": "Toum",
+            "description": "crème à l'ail libanaise",
+            "price": 6.9,
+            "status": "check",
+            "reason": "Toum souvent au citron"
+          },
+          {
+            "name": "Moutabal",
+            "description": "caviar d'aubergine, crème de sésame",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Warak inab",
+            "description": "feuille de vigne farcie de riz et de tomates",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Moussaka",
+            "description": "aubergines et pois chiches",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Aubergine"
+          }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Frites",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pain maison",
+            "description": null,
+            "price": 1.5,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Baklawa",
+            "description": "feuilleté au miel, pistaches, noix de cajou",
+            "price": 3.0,
+            "status": "no",
+            "reason": "Miel, pistache"
+          },
+          {
+            "name": "Halwa",
+            "description": "pâtisserie sablée à la crème de sésame et aux pistaches",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Pistache"
+          },
+          {
+            "name": "Loukoum",
+            "description": "à la pistache ou à la rose",
+            "price": 3.0,
+            "status": "check",
+            "reason": "Prendre la rose ; amidon souvent de maïs"
+          },
+          {
+            "name": "Mouhalabieh",
+            "description": "flan au lait",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Manouché sucré",
+            "description": "Nutella ou halwa",
+            "price": 4.0,
+            "status": "no",
+            "reason": "Nutella (noisette, lait) ; halwa souvent aux pistaches"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat adaptable : la manouché Zaatar (8 €), sans les tomates ; aussi en Menu Street Foodist (13,50 €, avec frites). En plus : falafels à la pièce, frites. Autres galettes : houmous, aubergine, fromage ou viande.",
+  "researched": "2026-12-05"
+}

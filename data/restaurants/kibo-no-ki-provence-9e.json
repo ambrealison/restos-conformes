@@ -1,0 +1,477 @@
+{
+  "id": "kibo-no-ki-provence-9e",
+  "name": "KIBO NO KI Bubble Tea & Poke",
+  "chain": "Kibo No Ki",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Japonaise"
+  ],
+  "address": "70 rue de Provence, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de pokés et de bentos à composer, gyozas et bubble tea près des grands magasins ; même enseigne que le restaurant de ramen Kibo No Ki (rue Vignon).",
+  "tags": [
+    "à emporter",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 210,
+      "url": "https://www.google.com/maps/search/KIBO+NO+KI+Bubble+Tea+%26+Poke+70+Rue+de+Provence+75009+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "http://www.kibonoki.com/",
+    "menu": "https://rankeat.fr/restaurants/kibo-no-ki-paris-9e#menu_officiel",
+    "google_maps": "https://www.google.com/maps/search/KIBO+NO+KI+Bubble+Tea+%26+Poke+70+Rue+de+Provence+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 9h-20h",
+  "menu": {
+    "source": "https://rankeat.fr/restaurants/kibo-no-ki-paris-9e#menu_officiel",
+    "source_kind": "autre",
+    "as_of": "2026-11-07",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Poke",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Petit poke à composer",
+            "description": "Base, 1 protéine, 5 ingrédients, sauce et topping au choix",
+            "price": 11.9,
+            "status": "check",
+            "reason": "À composer : riz vinaigré, gyozas veggie (soja ?), mangue, huile d'olive ; légumes non publiés"
+          },
+          {
+            "name": "Grand poke à composer",
+            "description": "Base, 2 protéines, 5 ingrédients, sauce et topping au choix",
+            "price": 14.9,
+            "status": "check",
+            "reason": "Deux protéines : seuls les gyozas veggie peuvent convenir (soja ?)"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Poké + entrée",
+            "description": null,
+            "price": 13.8,
+            "status": "check",
+            "reason": "Entrée possible : gyozas veggie, farce non détaillée"
+          },
+          {
+            "name": "Bento à composer + entrée",
+            "description": "Base au choix, légume du jour ou 2 garnitures",
+            "price": 14.5,
+            "status": "check",
+            "reason": "Bento : protéine et garnitures non détaillées"
+          },
+          {
+            "name": "Bento à composer + entrée + boisson",
+            "description": "Base au choix, légume du jour ou 2 garnitures",
+            "price": 16.0,
+            "status": "check",
+            "reason": "Bento : protéine et garnitures non détaillées"
+          }
+        ]
+      },
+      {
+        "name": "Entrées (formules)",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Gyozas veggie",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Farce non détaillée (soja fréquent)"
+          },
+          {
+            "name": "Gyozas poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Nems poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Poke : bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Pâtes torti",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles dans les pâtes"
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Poke : protéines (obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Bœuf sauté",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Poulet épicé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet au four citronnelle",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet au four curry",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Poulet karaage",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tempura",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Tempura non précisé (crevette ? œuf dans la pâte ?)"
+          },
+          {
+            "name": "Tofu épicé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Porc caramel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Nems poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Gyozas poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Gyozas veggie",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Farce non détaillée (soja fréquent)"
+          }
+        ]
+      },
+      {
+        "name": "Poke : suppléments",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Supplément feta",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Supplément mangue",
+            "description": null,
+            "price": 1.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Supplément avocat",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Supplément 4 gyozas végétariens ou porc (grand poke)",
+            "description": null,
+            "price": 2.9,
+            "status": "check",
+            "reason": "Farce non détaillée (soja fréquent)"
+          }
+        ]
+      },
+      {
+        "name": "Poke : sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Mayonnaise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, moutarde"
+          },
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Piment miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel"
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent au soja"
+          },
+          {
+            "name": "Vinaigre balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ponzu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Agrumes, soja"
+          },
+          {
+            "name": "Wasabi citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Soja salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          }
+        ]
+      },
+      {
+        "name": "Poke : toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Amandes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Amande"
+          },
+          {
+            "name": "Noix",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Noix"
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cacahuètes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Bento : bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz cantonais",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf (recette habituelle)"
+          },
+          {
+            "name": "Riz sauté à la tomate",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles dans les pâtes"
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mâche",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Laitue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte relevée par Rankeat sur la page de commande de l'adresse (07/11/2026), légumes du poké non publiés. Le poké impose une protéine : toutes sont animales ou au soja, sauf les gyozas veggie (farce non détaillée). À demander : poké sans protéine ou avec gyozas veggie, riz vinaigré ou quinoa, mangue, huile d'olive ou vinaigre balsamique, sésame.",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "mon-poke-9e",
+  "name": "Mon Poké",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "12 rue Vignon, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de la rue Vignon, ouvert le midi du lundi au samedi : poké sur mesure en deux tailles.",
+  "tags": [
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 196,
+      "url": "https://www.google.com/maps/search/Mon+Pok%C3%A9+12+Rue+Vignon+75009+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.eat-list.fr/paris-9-75009/restaurant-hawaien-106/mon-poke-216100",
+    "google_maps": "https://www.google.com/maps/search/Mon+Pok%C3%A9+12+Rue+Vignon+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h30-16h30 (Google)",
+  "menu": {
+    "source": "https://www.eat-list.fr/paris-9-75009/restaurant-hawaien-106/mon-poke-216100",
+    "source_kind": "autre",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Poké bowl sur mesure",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Petit poke",
+            "description": "1 base, 4 légumes, 1 protéine, topping, sauce au choix (choix non publiés)",
+            "price": 9.8,
+            "status": "check",
+            "reason": "Choix non publiés : protéine végétale et sauce à vérifier"
+          },
+          {
+            "name": "Grand poke",
+            "description": "1 base, 5 légumes, 2 protéines, topping, sauce au choix ; base quinoa +1 €",
+            "price": 11.8,
+            "status": "check",
+            "reason": "Deux protéines ; choix non publiés"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte lue sur une affiche publiée par eat-list (non datée, prix sans doute anciens) : poké sur mesure sans liste des bases, protéines, légumes ni sauces. Pas de page Uber Eats trouvée. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

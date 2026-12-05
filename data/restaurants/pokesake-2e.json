@@ -1,0 +1,40 @@
+{
+  "id": "pokesake-2e",
+  "name": "Pokesake",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "25 boulevard de Bonne Nouvelle, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de poké du boulevard de Bonne Nouvelle, ouvert récemment (6 avis Google).",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 6,
+      "url": "https://www.google.com/maps/search/Pokesake+25+boulevard+de+Bonne+Nouvelle%2C+75002+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Pokesake+25+boulevard+de+Bonne+Nouvelle%2C+75002+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h30-22h30 (Google)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : ni site, ni page Uber Eats ou Deliveroo trouvée. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

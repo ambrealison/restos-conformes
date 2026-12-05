@@ -1,0 +1,120 @@
+{
+  "id": "pho-et-poke-house-1er",
+  "name": "Pho & Poké House by Pandasia",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Vietnamienne"
+  ],
+  "address": "117 rue Saint-Honoré, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant vietnamien et bar à poké de la rue Saint-Honoré (Google le classe restaurant de phở) : pokés signature, poké à composer, bobun, rouleaux et nems.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 485,
+      "url": "https://www.google.com/maps/search/Pho+%26+Pok%C3%A9+HOUSE+by+Pandasia+117+Rue+Saint-Honor%C3%A9+75001+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.4,
+      "scale": 5,
+      "count": 50,
+      "url": "https://www.ubereats.com/fr/store/pho-%26-poke-house/Zliks0FUTiaeKDEDaD7qKg",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/pho-%26-poke-house/Zliks0FUTiaeKDEDaD7qKg",
+    "google_maps": "https://www.google.com/maps/search/Pho+%26+Pok%C3%A9+HOUSE+by+Pandasia+117+Rue+Saint-Honor%C3%A9+75001+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h30-16h et 18h-21h (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/pho-%26-poke-house/Zliks0FUTiaeKDEDaD7qKg",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Poké Signature",
+        "course": "plat",
+        "items": [
+          {
+            "name": "California bowl",
+            "description": "Riz vinaigré, saumon mariné, avocat, edamame, gingembre, mangue, chou blanc, sésame, oignon frit, sauce soja sucré",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame, sauce soja"
+          },
+          {
+            "name": "Royal poké bowl",
+            "description": "Riz vinaigré, crevettes, carotte, concombre, avocat, maïs, chou rouge, oignon frit, sauce yuzu",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Crevettes, avocat, maïs, yuzu"
+          }
+        ]
+      },
+      {
+        "name": "Plats Vietnamiens",
+        "course": "plat",
+        "items": [
+          {
+            "name": "B1. Bobun (bœuf « Merlan Angus »)",
+            "description": "Salade, soja, vermicelle de riz, concombre, carottes marinées, oignon frit, cacahuète, menthe, coriandre, 2 nems au poulet, bœuf à la citronnelle",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Bœuf, nems au poulet, cacahuète"
+          },
+          {
+            "name": "B2. Bun au poulet",
+            "description": "Mêmes garnitures, 2 nems au poulet, poulet à la citronnelle",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poulet, cacahuète"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "26. Rouleaux de printemps",
+            "description": "2 pièces",
+            "price": 7.9,
+            "status": "check",
+            "reason": "Garniture non précisée (crevettes fréquentes)"
+          },
+          {
+            "name": "28/2. Nems au poulet",
+            "description": "2 pièces",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat conforme lisible : les deux pokés signature et les bobuns sont exclus ; la rubrique « Poké bowl à composer » existe sur Uber Eats mais sans choix affichés, et les phở ne sont pas en ligne. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "poke-bowl-5e",
+  "name": "Poké bowl",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "1 rue Gay-Lussac, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit comptoir nommé « Poké bowl » en haut du boulevard Saint-Michel (catégorie Google « Restaurant asiatique », 4 avis).",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.0,
+      "scale": 5,
+      "count": 4,
+      "url": "https://www.google.com/maps/search/Pok%C3%A9+bowl+1+rue+Gay-Lussac%2C+75005+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Pok%C3%A9+bowl+1+rue+Gay-Lussac%2C+75005+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : ni site, ni page Uber Eats ou Deliveroo trouvée. Type d'offre à confirmer sur place. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

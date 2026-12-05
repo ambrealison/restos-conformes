@@ -1870,5 +1870,401 @@
   "lng": 2.291139,
   "score": 0.9800754545454544,
   "label": "54 Avenue Kléber 75116 Paris"
+ },
+ "96 rue marius aufan, 92300 levallois-perret": {
+  "lat": 48.89295,
+  "lng": 2.282616,
+  "score": 0.9762099999999999,
+  "label": "96 Rue Marius Aufan 92300 Levallois-Perret"
+ },
+ "14 rue jean bologne, 75016 paris": {
+  "lat": 48.857351,
+  "lng": 2.28015,
+  "score": 0.9719318181818182,
+  "label": "14 Rue Jean Bologne 75016 Paris"
+ },
+ "11 rue de la bourse, 75002 paris": {
+  "lat": 48.869528,
+  "lng": 2.339071,
+  "score": 0.9607372727272726,
+  "label": "11 Rue de la Bourse 75002 Paris"
+ },
+ "172 boulevard haussmann, 75008 paris": {
+  "lat": 48.875157,
+  "lng": 2.308091,
+  "score": 0.9738236363636363,
+  "label": "172 Boulevard Haussmann 75008 Paris"
+ },
+ "4 rue de la renaissance, 75008 paris": {
+  "lat": 48.867343,
+  "lng": 2.302896,
+  "score": 0.9616854545454545,
+  "label": "4 Rue de la Renaissance 75008 Paris"
+ },
+ "44 avenue marceau, 75008 paris": {
+  "lat": 48.868557,
+  "lng": 2.299205,
+  "score": 0.9683509090909089,
+  "label": "44 Avenue Marceau 75008 Paris"
+ },
+ "49 rue des mathurins, 75008 paris": {
+  "lat": 48.873329,
+  "lng": 2.323067,
+  "score": 0.969000909090909,
+  "label": "49 Rue des Mathurins 75008 Paris"
+ },
+ "36 rue washington, 75008 paris": {
+  "lat": 48.873811,
+  "lng": 2.304146,
+  "score": 0.9694799999999999,
+  "label": "36 Rue Washington 75008 Paris"
+ },
+ "31 rue saint-georges, 75009 paris": {
+  "lat": 48.876584,
+  "lng": 2.337017,
+  "score": 0.9721109090909091,
+  "label": "31 Rue Saint-Georges 75009 Paris"
+ },
+ "70 boulevard saint-michel, 75006 paris": {
+  "lat": 48.843484,
+  "lng": 2.338488,
+  "score": 0.9702681818181819,
+  "label": "70 Boulevard Saint-Michel 75006 Paris"
+ },
+ "33 rue des gravilliers, 75003 paris": {
+  "lat": 48.864022,
+  "lng": 2.355914,
+  "score": 0.9714154545454544,
+  "label": "33 Rue des Gravilliers 75003 Paris"
+ },
+ "54 rue pierre brossolette, 92300 levallois-perret": {
+  "lat": 48.896679,
+  "lng": 2.295535,
+  "score": 0.9720845454545454,
+  "label": "54 Rue Pierre Brossolette 92300 Levallois-Perret"
+ },
+ "123 rue saint-lazare, 75008 paris": {
+  "lat": 48.875252,
+  "lng": 2.325254,
+  "score": 0.9633572727272727,
+  "label": "123 Rue Saint-Lazare 75008 Paris"
+ },
+ "16 rue godot de mauroy, 75009 paris": {
+  "lat": 48.870921,
+  "lng": 2.326995,
+  "score": 0.9712981818181817,
+  "label": "16 Rue Godot de Mauroy 75009 Paris"
+ },
+ "27 rue de mogador, 75009 paris": {
+  "lat": 48.875508,
+  "lng": 2.331181,
+  "score": 0.9700563636363635,
+  "label": "27 Rue de Mogador 75009 Paris"
+ },
+ "152 rue montmartre, 75002 paris": {
+  "lat": 48.869587,
+  "lng": 2.343094,
+  "score": 0.9706863636363635,
+  "label": "152 Rue Montmartre 75002 Paris"
+ },
+ "15 rue danielle casanova, 75002 paris": {
+  "lat": 48.867977,
+  "lng": 2.331888,
+  "score": 0.8009183116883116,
+  "label": "Rue Danielle Casanova 75002 Paris"
+ },
+ "24 rue de caumartin, 75009 paris": {
+  "lat": 48.871864,
+  "lng": 2.32826,
+  "score": 0.9735809090909091,
+  "label": "24 Rue de Caumartin 75009 Paris"
+ },
+ "12 rue du commandant rivière, 75008 paris": {
+  "lat": 48.872759,
+  "lng": 2.308439,
+  "score": 0.9629927272727271,
+  "label": "12 Rue du Commandant Rivière 75008 Paris"
+ },
+ "58 rue des mathurins, 75008 paris": {
+  "lat": 48.873502,
+  "lng": 2.322166,
+  "score": 0.969000909090909,
+  "label": "58 Rue des Mathurins 75008 Paris"
+ },
+ "13 rue vernier, 75017 paris": {
+  "lat": 48.883713,
+  "lng": 2.290758,
+  "score": 0.9742963636363635,
+  "label": "13 Rue Vernier 75017 Paris"
+ },
+ "70 rue de provence, 75009 paris": {
+  "lat": 48.874332,
+  "lng": 2.33249,
+  "score": 0.9758054545454544,
+  "label": "70 Rue de Provence 75009 Paris"
+ },
+ "20 rue du renard, 75004 paris": {
+  "lat": 48.859601,
+  "lng": 2.352753,
+  "score": 0.9665618181818181,
+  "label": "20 Rue du Renard 75004 Paris"
+ },
+ "5 rue charles robin, 75010 paris": {
+  "lat": 48.877241,
+  "lng": 2.36991,
+  "score": 0.9637736363636363,
+  "label": "5 Rue Charles Robin 75010 Paris"
+ },
+ "9 rue du faubourg poissonnière, 75009 paris": {
+  "lat": 48.871541,
+  "lng": 2.347804,
+  "score": 0.9743490909090909,
+  "label": "9 Rue du Faubourg Poissonnière 75009 Paris"
+ },
+ "15 rue duphot, 75001 paris": {
+  "lat": 48.868319,
+  "lng": 2.325502,
+  "score": 0.9622863636363637,
+  "label": "15 Rue Duphot 75001 Paris"
+ },
+ "1 rue de lille, 92200 neuilly-sur-seine": {
+  "lat": 48.894158,
+  "lng": 2.275186,
+  "score": 0.9640590909090908,
+  "label": "1 Rue de Lille 92200 Neuilly-sur-Seine"
+ },
+ "49 boulevard du montparnasse, 75006 paris": {
+  "lat": 48.844638,
+  "lng": 2.322234,
+  "score": 0.972910909090909,
+  "label": "49 Boulevard du Montparnasse 75006 Paris"
+ },
+ "84 rue mouffetard, 75005 paris": {
+  "lat": 48.842045,
+  "lng": 2.349682,
+  "score": 0.9763227272727272,
+  "label": "84 Rue Mouffetard 75005 Paris"
+ },
+ "44 rue du faubourg du temple, 75011 paris": {
+  "lat": 48.869323,
+  "lng": 2.369153,
+  "score": 0.9765090909090909,
+  "label": "44 Rue du Faubourg du Temple 75011 Paris"
+ },
+ "110 rue de richelieu, 75002 paris": {
+  "lat": 48.871508,
+  "lng": 2.339923,
+  "score": 0.9675354545454545,
+  "label": "110 Rue de Richelieu 75002 Paris"
+ },
+ "12 rue vignon, 75009 paris": {
+  "lat": 48.870785,
+  "lng": 2.326244,
+  "score": 0.9681472727272726,
+  "label": "12 Rue Vignon 75009 Paris"
+ },
+ "14 avenue pierre mendès-france, 75013 paris": {
+  "lat": 48.837244,
+  "lng": 2.371027,
+  "score": 0.9801990909090909,
+  "label": "14 Avenue Pierre Mendès France 75013 Paris"
+ },
+ "42 rue des jeûneurs, 75002 paris": {
+  "lat": 48.869807,
+  "lng": 2.343698,
+  "score": 0.9666754545454544,
+  "label": "42 Rue des Jeûneurs 75002 Paris"
+ },
+ "30 rue godot de mauroy, 75009 paris": {
+  "lat": 48.871955,
+  "lng": 2.327378,
+  "score": 0.9712981818181817,
+  "label": "30 Rue Godot de Mauroy 75009 Paris"
+ },
+ "22 rue saint-augustin, 75002 paris": {
+  "lat": 48.868934,
+  "lng": 2.335161,
+  "score": 0.9660681818181818,
+  "label": "22 Rue Saint-Augustin 75002 Paris"
+ },
+ "54 rue du faubourg poissonnière, 75010 paris": {
+  "lat": 48.874774,
+  "lng": 2.348143,
+  "score": 0.9760827272727272,
+  "label": "54 Rue du Faubourg Poissonnière 75010 Paris"
+ },
+ "24 rue joubert, 75009 paris": {
+  "lat": 48.874724,
+  "lng": 2.329685,
+  "score": 0.970991818181818,
+  "label": "24 Rue Joubert 75009 Paris"
+ },
+ "12 rue de la victoire, 75009 paris": {
+  "lat": 48.875099,
+  "lng": 2.339915,
+  "score": 0.9745463636363635,
+  "label": "12 Rue de la Victoire 75009 Paris"
+ },
+ "33 rue washington, 75008 paris": {
+  "lat": 48.87377,
+  "lng": 2.30384,
+  "score": 0.9694799999999999,
+  "label": "33 Rue Washington 75008 Paris"
+ },
+ "8 rue joubert, 75009 paris": {
+  "lat": 48.87467,
+  "lng": 2.331697,
+  "score": 0.970991818181818,
+  "label": "8 Rue Joubert 75009 Paris"
+ },
+ "31 rue de ponthieu, 75008 paris": {
+  "lat": 48.871036,
+  "lng": 2.308316,
+  "score": 0.9709436363636363,
+  "label": "31 Rue de Ponthieu 75008 Paris"
+ },
+ "2 rue washington, 75008 paris": {
+  "lat": 48.872272,
+  "lng": 2.301798,
+  "score": 0.9694799999999999,
+  "label": "2 Rue Washington 75008 Paris"
+ },
+ "83 rue de turbigo, 75003 paris": {
+  "lat": 48.866651,
+  "lng": 2.36086,
+  "score": 0.9700345454545453,
+  "label": "83 Rue de Turbigo 75003 Paris"
+ },
+ "117 rue saint-honoré, 75001 paris": {
+  "lat": 48.861463,
+  "lng": 2.342034,
+  "score": 0.9731518181818182,
+  "label": "117 Rue Saint-Honoré 75001 Paris"
+ },
+ "36 rue coquillière, 75001 paris": {
+  "lat": 48.86439,
+  "lng": 2.341339,
+  "score": 0.9641290909090909,
+  "label": "36 Rue Coquillière 75001 Paris"
+ },
+ "1 rue gay-lussac, 75005 paris": {
+  "lat": 48.846887,
+  "lng": 2.340909,
+  "score": 0.9731718181818181,
+  "label": "1 Rue Gay-Lussac 75005 Paris"
+ },
+ "30 rue des acacias, 75017 paris": {
+  "lat": 48.876862,
+  "lng": 2.291756,
+  "score": 0.9769990909090909,
+  "label": "30 Rue des Acacias 75017 Paris"
+ },
+ "127 rue de sèvres, 75006 paris": {
+  "lat": 48.847514,
+  "lng": 2.318734,
+  "score": 0.9720527272727272,
+  "label": "127 Rue de Sèvres 75006 Paris"
+ },
+ "18 rue d'abbeville, 75010 paris": {
+  "lat": 48.878638,
+  "lng": 2.3504,
+  "score": 0.79321868338558,
+  "label": "Rue d'Abbeville 75010 Paris"
+ },
+ "139 rue de charenton, 75012 paris": {
+  "lat": 48.845224,
+  "lng": 2.381534,
+  "score": 0.9848218181818181,
+  "label": "139 Rue de Charenton 75012 Paris"
+ },
+ "3 rue des plantes, 75014 paris": {
+  "lat": 48.831916,
+  "lng": 2.324727,
+  "score": 0.9789963636363637,
+  "label": "3 Rue des Plantes 75014 Paris"
+ },
+ "7 rue gomboust, 75001 paris": {
+  "lat": 48.867311,
+  "lng": 2.332703,
+  "score": 0.9587399999999998,
+  "label": "7 Rue Gomboust 75001 Paris"
+ },
+ "25 boulevard de bonne nouvelle, 75002 paris": {
+  "lat": 48.870207,
+  "lng": 2.349408,
+  "score": 0.9631290909090908,
+  "label": "25 Boulevard de Bonne Nouvelle 75002 Paris"
+ },
+ "73 rue réaumur, 75002 paris": {
+  "lat": 48.866693,
+  "lng": 2.349506,
+  "score": 0.9683899999999999,
+  "label": "73 Rue Réaumur 75002 Paris"
+ },
+ "25 rue d'assas, 75006 paris": {
+  "lat": 48.847731,
+  "lng": 2.329763,
+  "score": 0.9743981818181818,
+  "label": "25 Rue d'Assas 75006 Paris"
+ },
+ "8 rue du faubourg poissonnière, 75010 paris": {
+  "lat": 48.871307,
+  "lng": 2.347993,
+  "score": 0.9760827272727272,
+  "label": "8 Rue du Faubourg Poissonnière 75010 Paris"
+ },
+ "62 rue de clichy, 75009 paris": {
+  "lat": 48.881616,
+  "lng": 2.328413,
+  "score": 0.9746427272727272,
+  "label": "62 Rue de Clichy 75009 Paris"
+ },
+ "47 rue condorcet, 75009 paris": {
+  "lat": 48.880144,
+  "lng": 2.343373,
+  "score": 0.9735199999999999,
+  "label": "47 Rue Condorcet 75009 Paris"
+ },
+ "18 avenue mac-mahon, 75017 paris": {
+  "lat": 48.877421,
+  "lng": 2.294678,
+  "score": 0.9751954545454545,
+  "label": "18 Avenue Mac-Mahon 75017 Paris"
+ },
+ "6 rue treilhard, 75008 paris": {
+  "lat": 48.877055,
+  "lng": 2.315046,
+  "score": 0.9666790909090909,
+  "label": "6 Rue Treilhard 75008 Paris"
+ },
+ "21 rue aux ours, 75003 paris": {
+  "lat": 48.863165,
+  "lng": 2.351442,
+  "score": 0.964659090909091,
+  "label": "21 Rue aux Ours 75003 Paris"
+ },
+ "61 rue la boétie, 75008 paris": {
+  "lat": 48.873139,
+  "lng": 2.312091,
+  "score": 0.9735345454545454,
+  "label": "61 Rue La Boëtie 75008 Paris"
+ },
+ "25 rue saint-andré des arts, 75006 paris": {
+  "lat": 48.853267,
+  "lng": 2.342471,
+  "score": 0.9700899999999999,
+  "label": "25 Rue Saint-André des Arts 75006 Paris"
+ },
+ "19 rue linné, 75005 paris": {
+  "lat": 48.84493,
+  "lng": 2.354536,
+  "score": 0.9704999999999999,
+  "label": "19 Rue Linné 75005 Paris"
+ },
+ "84 rue daguerre, 75014 paris": {
+  "lat": 48.83579,
+  "lng": 2.324845,
+  "score": 0.9787281818181817,
+  "label": "84 Rue Daguerre 75014 Paris"
  }
 }

@@ -1,0 +1,222 @@
+{
+  "id": "omusubi-gonbei-republique-3e",
+  "name": "Omusubi Gonbei République",
+  "type": "classique",
+  "cuisine": [
+    "Japonaise",
+    "Street food"
+  ],
+  "address": "83 rue de Turbigo, 75003 Paris",
+  "postcode": "75003",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Deuxième boutique parisienne de l'enseigne japonaise d'omusubi (onigiris). L'omusubi au sel et au sésame évite tous les exclus.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.4,
+      "scale": 5,
+      "count": 522,
+      "url": "https://www.google.com/maps/search/onigiri+Paris+rive+gauche+15e+14e+13e",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/omusubi-gonbei-bento-%26-onigiri-palais-royal/UBuhGIItSVizqE3PeF0Tqg",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/omusubi-gonbei-bento-%26-onigiri-palais-royal/UBuhGIItSVizqE3PeF0Tqg",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Omusubi",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Sel",
+            "description": "riz blanc, sel et sésame",
+            "price": 1.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Saumon",
+            "description": "saumon grillé",
+            "price": 4.3,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Saumon riz complet",
+            "description": "saumon grillé, riz complet",
+            "price": 4.3,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Poulet Mayo",
+            "description": "poulet frit, mayonnaise à la sauce soja",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Poulet, sauce soja"
+          },
+          {
+            "name": "Poulet Piquant",
+            "description": "poulet frit, mayonnaise épicée",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Piquant riz complet",
+            "description": "poulet frit, mayonnaise épicée, riz complet",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Thon Mayo",
+            "description": "thon, bonite séchée, mayonnaise à la sauce soja",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Thon Piquant",
+            "description": "thon, mayonnaise épicée",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Thon Mayo riz complet",
+            "description": "thon, bonite séchée, mayonnaise, sauce soja, riz complet",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Tempura de crevette",
+            "description": "tempura de crevette à la sauce maison",
+            "price": 5.0,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Omusubi BOMBE",
+            "description": "saumon, thon mayo, poulet piquant",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Poisson, poulet"
+          },
+          {
+            "name": "Takana",
+            "description": "feuilles de moutarde marinées, légèrement pimentées",
+            "price": 4.3,
+            "status": "no",
+            "reason": "Feuilles de moutarde, marinade souvent à la sauce soja"
+          },
+          {
+            "name": "Prune salée",
+            "description": "umeboshi",
+            "price": 4.2,
+            "status": "no",
+            "reason": "Umé (prune)"
+          },
+          {
+            "name": "Curry",
+            "description": "algues cuisinées, maïs, edamame",
+            "price": 3.8,
+            "status": "no",
+            "reason": "Maïs, edamame (soja)"
+          },
+          {
+            "name": "Kombu",
+            "description": "algues kombu mijotées sucrées-salées",
+            "price": 3.8,
+            "status": "no",
+            "reason": "Kombu mijoté : sauce soja dans la recette habituelle"
+          }
+        ]
+      },
+      {
+        "name": "Formules Omusubi",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Bento Gonbei",
+            "description": "2 omusubi au choix, 2 karaage, edamame, omelette japonaise",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, oeuf, edamame"
+          },
+          {
+            "name": "Bento Vegan",
+            "description": "2 omusubi au choix, galette de citrouille, edamame, tomate cerise, shiitake mariné",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Edamame (soja), tomate cerise, shiitake mariné"
+          }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Edamame",
+            "description": "fèves de soja",
+            "price": 2.8,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soupe miso au tofu",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Miso et tofu (soja)"
+          },
+          {
+            "name": "Galette de citrouille",
+            "description": "galette de citrouille panée et frite",
+            "price": 2.8,
+            "status": "check",
+            "reason": "Panure souvent à l'oeuf"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Dorayaki",
+            "description": "pâte de haricots rouges",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Pâte aux oeufs, souvent au miel"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat conforme : l'omusubi Sel (riz, sel et sésame, 1,50 €), petit : en prendre trois ou quatre, sans sauce soja. Carte de l'enseigne lue sur Uber Eats (boutique Palais Royal) ; les autres garnitures ont poisson, viande, soja ou umé.",
+  "researched": "2026-12-05",
+  "chain": "Omusubi Gonbei"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "kimi-poke-et-boba-4e",
+  "name": "Kimi poke & boba",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "20 rue du Renard, 75004 Paris",
+  "postcode": "75004",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de poké et de bubble tea (boba) près du Centre Pompidou.",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 63,
+      "url": "https://www.google.com/maps/search/Kimi+poke+%26+boba+20+rue+du+Renard%2C+75004+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Kimi+poke+%26+boba+20+rue+du+Renard%2C+75004+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h30-20h (Google)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : ni site, ni page Uber Eats ou Deliveroo trouvée. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "bowly-passy-16e",
+  "name": "Bowly Passy",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "14 rue Jean Bologne, 75016 Paris",
+  "postcode": "75016",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de Passy, ouvert le midi du lundi au samedi. Dernière adresse ouverte de l'enseigne Bowly (Levallois, rue Gomboust et Boulogne fermés).",
+  "tags": [
+    "midi seulement"
+  ],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.1,
+      "scale": 5,
+      "count": 106,
+      "url": "https://www.google.com/maps/place/Bowly+Passy/@48.857273,2.280243,17z",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/place/Bowly+Passy/@48.857273,2.280243,17z",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h-15h (Google)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : le site bowlypoke.com ne répond plus et l'adresse n'a pas de page Uber Eats ni Deliveroo. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

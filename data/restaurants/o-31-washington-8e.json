@@ -1,0 +1,370 @@
+{
+  "id": "o-31-washington-8e",
+  "name": "O'31 Washington",
+  "chain": "O'31",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Cantine healthy"
+  ],
+  "address": "2 rue Washington, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de la petite chaîne O'31 (8e, 9e) près des Champs-Élysées : bowl à composer et bubble tea, ouvert le midi.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.3,
+      "scale": 5,
+      "count": 97,
+      "url": "https://www.google.com/maps/search/O%2731+2+Rue+Washington+75008+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.8,
+      "scale": 5,
+      "count": 60,
+      "url": "https://www.ubereats.com/fr/store/o31-washington/sliAskWvQfGvEWCXFjObMw",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://www.o31paris.com/",
+    "menu": "https://www.ubereats.com/fr/store/o31-washington/sliAskWvQfGvEWCXFjObMw",
+    "google_maps": "https://www.google.com/maps/search/O%2731+2+Rue+Washington+75008+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h30-15h30",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/o31-washington/sliAskWvQfGvEWCXFjObMw",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Pokes bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bowl à composer",
+            "description": "1 base, 4 ingrédients, 1 protéine, 2 toppings et 1 sauce au choix",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Protéine obligatoire : saumon, thon, crevettes, poulet ou œuf"
+          }
+        ]
+      },
+      {
+        "name": "Base",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Pâte",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles dans les pâtes"
+          },
+          {
+            "name": "Riz noir vinaigré « sauvage »",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients (4)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Carottes marinées",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non détaillée"
+          },
+          {
+            "name": "Concombre mariné",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non détaillée"
+          },
+          {
+            "name": "Wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Betteraves",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Olives",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coleslaw",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Oignons",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéine (une obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon nature",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Saumon mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Thon cuit",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Œuf",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Saumon cuit",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          }
+        ]
+      },
+      {
+        "name": "Topping",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sésames",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauce",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Mayonnaise épicée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Sauce sriracha",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sriracha pure ou mélangée à de la mayonnaise ?"
+          },
+          {
+            "name": "César",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, parmesan, anchois (recette habituelle)"
+          },
+          {
+            "name": "Ranch",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait, œuf (recette habituelle)"
+          },
+          {
+            "name": "Citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Vinaigre balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat conforme sur la carte Uber Eats : le bowl à composer impose une protéine (saumon, thon, crevettes, poulet ou œuf). Sans protéine, riz noir vinaigré, mangue, concombre, radis, betterave, chou rouge, huile d'olive conviendraient : à demander au comptoir (O'31 Ponthieu le permet en commande en ligne).",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,97 @@
+{
+  "id": "fresh-bowl-levallois",
+  "name": "Fresh'Bowl",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "54 rue Pierre Brossolette, 92300 Levallois-Perret",
+  "postcode": "92300",
+  "city": "Levallois-Perret",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de poké, bubble tea et café de Levallois, ouvert le midi en semaine : poke bowl en deux tailles (4 accompagnements, 1 protéine, 1 topping) et onigiris.",
+  "tags": [
+    "midi seulement",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 83,
+      "url": "https://www.google.com/maps/search/FRESH%27BOWL+54+Rue+Pierre+Brossolette+92300+Levallois-Perret",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://restaurant.restaurants-de-france.fr/f/fresh-bowl-6444959/menu/",
+    "google_maps": "https://www.google.com/maps/search/FRESH%27BOWL+54+Rue+Pierre+Brossolette+92300+Levallois-Perret",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h-14h30 (Google)",
+  "menu": {
+    "source": "https://restaurant.restaurants-de-france.fr/f/fresh-bowl-6444959/menu/",
+    "source_kind": "autre",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Poke bowl",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke bowl petit",
+            "description": "4 accompagnements, 1 protéine, 1 topping (choix non publiés)",
+            "price": 10.5,
+            "status": "check",
+            "reason": "Choix non publiés : protéine végétale et sauce à vérifier"
+          },
+          {
+            "name": "Poke bowl grand",
+            "description": "4 accompagnements, 1 protéine, 1 topping (choix non publiés)",
+            "price": 12.5,
+            "status": "check",
+            "reason": "Choix non publiés : protéine végétale et sauce à vérifier"
+          },
+          {
+            "name": "Onigiri",
+            "description": "Thon mayo, thon mayo pimenté, saumon cru, saumon cru pimenté",
+            "price": 2.5,
+            "status": "no",
+            "reason": "Thon ou saumon"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule midi petit",
+            "description": "Poké, boisson et dessert (prix selon la boisson)",
+            "price": 14.0,
+            "status": "check",
+            "reason": "Choix du poké et desserts non publiés"
+          },
+          {
+            "name": "Formule midi grand",
+            "description": "Poké, boisson et dessert (prix selon la boisson)",
+            "price": 16.0,
+            "status": "check",
+            "reason": "Choix du poké et desserts non publiés"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte lue seulement sur une photo de l'affiche en vitrine (relayée par restaurants-de-france, non datée) : le poke bowl se compose de 4 accompagnements, 1 protéine et 1 topping, sans liste des choix. Sur place, demander un bowl avec riz, légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

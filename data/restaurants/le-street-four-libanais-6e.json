@@ -1,0 +1,278 @@
+{
+  "id": "le-street-four-libanais-6e",
+  "name": "Le Street Four Libanais",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise",
+    "Street food"
+  ],
+  "address": "49 boulevard du Montparnasse, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Four libanais de rue : man'ouchés traditionnelles et galettes garnies. La man'ouché au zaatar simple évite tous les exclus.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 450,
+      "url": "https://www.google.com/maps/search/galette+libanaise+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.6,
+      "scale": 5,
+      "count": null,
+      "url": "https://www.ubereats.com/fr/store/le-street-four-libanais-49-boulevard-du-montparnasse-75006/JkacSKzaQs-mQAuz3wKZtw",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/le-street-four-libanais-49-boulevard-du-montparnasse-75006/JkacSKzaQs-mQAuz3wKZtw",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "12h-21h45 (horaire du jour sur Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/le-street-four-libanais-49-boulevard-du-montparnasse-75006/JkacSKzaQs-mQAuz3wKZtw",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Les traditionnelles",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Zaatar",
+            "description": "thym sauvage, sumac, sésame, huile d'olive",
+            "price": 6.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Zaatar jebneh",
+            "description": "thym sauvage, sumac, sésame, huile d'olive, fromage varié",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Labneh",
+            "description": "fromage blanc, tomate, concombre, menthe, olive",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Labneh (laitage), tomate"
+          },
+          {
+            "name": "Keshek",
+            "description": "keshek libanais, tomate, oignon",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Keshek (yaourt fermenté), tomate"
+          },
+          {
+            "name": "Lahm bi ajine",
+            "description": "viande hachée, tomate, oignon",
+            "price": 9.0,
+            "status": "no",
+            "reason": "Viande, tomate"
+          },
+          {
+            "name": "Fromage",
+            "description": "fromage varié akawi et mozzarella",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Zaatar labneh",
+            "description": "thym sauvage, sumac, sésame, huile d'olive, fromage blanc, tomate, concombre, menthe, olives",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Labneh (laitage), tomate"
+          }
+        ]
+      },
+      {
+        "name": "Supplément traditionnelles",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Crudités traditionnelles",
+            "description": "tomates, concombre, menthe, olives",
+            "price": 2.0,
+            "status": "no",
+            "reason": "Tomates"
+          }
+        ]
+      },
+      {
+        "name": "Les revisitées",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Kafta",
+            "description": "kafta, tomate, cornichon, mayo faite maison",
+            "price": 10.0,
+            "status": "no",
+            "reason": "Viande, mayonnaise"
+          },
+          {
+            "name": "Kafta jebneh",
+            "description": "kafta, fromage, tomate, cornichon, mayo faite maison",
+            "price": 12.0,
+            "status": "no",
+            "reason": "Viande, fromage"
+          },
+          {
+            "name": "Shawarma",
+            "description": "viande marinée, tomate, oignon, persil, cornichon, sauce tahini",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Taouk",
+            "description": "blanc de poulet mariné, salade, tomate, cornichon, sauce ail faite maison",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Falafel",
+            "description": "falafel, tomate, salade, navet pickles, sauce tahini",
+            "price": 9.0,
+            "status": "no",
+            "reason": "Tomate et sauce tahini (souvent au citron)"
+          },
+          {
+            "name": "Moutabal",
+            "description": "caviar d'aubergine, tomate, salade, menthe, concombre",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Aubergine, tomate"
+          },
+          {
+            "name": "Halloumi",
+            "description": "fromage halloumi, pesto fait maison, tomate, salade",
+            "price": 9.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Houmous",
+            "description": "houmous, tomate, salade, cornichon",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Houmous (citron), tomate"
+          },
+          {
+            "name": "Séjouk",
+            "description": "viande hachée, mélange d'épices, tomate, cornichon, mayo faite maison",
+            "price": 11.0,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Chicken pesto",
+            "description": "poulet mariné, pesto, tomate, cornichon, roquette, fromage, mayo faite maison",
+            "price": 11.0,
+            "status": "no",
+            "reason": "Poulet, fromage"
+          },
+          {
+            "name": "Séjouk w fromage",
+            "description": "viande hachée, épices, tomate, cornichon, mayo, fromage",
+            "price": 13.0,
+            "status": "no",
+            "reason": "Viande, fromage"
+          },
+          {
+            "name": "Taouk spécial",
+            "description": "poulet mariné, salade, tomate, sauce ail, mayonnaise, mozzarella, emmental, akkawi",
+            "price": 13.0,
+            "status": "no",
+            "reason": "Poulet, fromage"
+          }
+        ]
+      },
+      {
+        "name": "Les accompagnements",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Houmous mezze",
+            "description": null,
+            "price": 6.0,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Caviar d'aubergine",
+            "description": null,
+            "price": 6.0,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Tabboulé",
+            "description": null,
+            "price": 6.0,
+            "status": "no",
+            "reason": "Tomate, citron"
+          },
+          {
+            "name": "Fattouche",
+            "description": null,
+            "price": 6.0,
+            "status": "no",
+            "reason": "Tomate, citron"
+          },
+          {
+            "name": "Labneh mezze",
+            "description": null,
+            "price": 6.0,
+            "status": "no",
+            "reason": "Labneh (laitage)"
+          }
+        ]
+      },
+      {
+        "name": "Les sucrées",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Nutella",
+            "description": null,
+            "price": 6.0,
+            "status": "no",
+            "reason": "Noisette, lait"
+          },
+          {
+            "name": "Nutella halawi",
+            "description": "Nutella, pâte à tartiner au sésame",
+            "price": 7.0,
+            "status": "no",
+            "reason": "Noisette, lait"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat conforme : la man'ouché Zaatar (6 €), sans le supplément crudités (tomate). Galettes revisitées, mezzés et desserts : fromage, viande, tomate, citron ou noisette.",
+  "researched": "2026-12-05"
+}

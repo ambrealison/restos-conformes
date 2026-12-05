@@ -1,0 +1,214 @@
+{
+  "id": "popotes-assas-6e",
+  "name": "Popotes Assas",
+  "chain": "Popotes",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "25 rue d'Assas, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Café-cantine sur mesure de la chaîne Popotes : plats à composer (base, ingrédients, toppings) et plats du moment, carte renouvelée tous les deux mois.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.4,
+      "scale": 5,
+      "count": 230,
+      "url": "https://www.google.com/maps/search/Popotes+25+rue+d'Assas+75006+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://popotes.fr/",
+    "menu": "https://commande.popotes.fr/fr/shops/cantine/commander-assas",
+    "google_maps": "https://www.google.com/maps/search/Popotes+25+rue+d'Assas+75006+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/popotes.allday",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://commande.popotes.fr/fr/shops/cantine/commander-assas",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Foodbar (à composer)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Petit Plat",
+            "description": "1 base, 2 ingrédients, 3 toppings",
+            "price": 8.9,
+            "status": "ok",
+            "reason": "À composer : romaine, carottes râpées, brocoli à l'anglaise, pickles d'oignons, sans sauce"
+          },
+          {
+            "name": "Grand Plat",
+            "description": "1 base, 1 protéine, 3 ingrédients, 3 toppings",
+            "price": 11.9,
+            "status": "check",
+            "reason": "Seule protéine proposée : gravlax ; plat sans protéine à confirmer"
+          },
+          {
+            "name": "Protéine du jour",
+            "description": "1 base, protéine du jour, 3 ingrédients, 3 toppings",
+            "price": null,
+            "status": "check",
+            "reason": "Protéine du jour non détaillée"
+          }
+        ]
+      },
+      {
+        "name": "Plats du moment",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Gravlax Mandarine",
+            "description": "riz rouge, edamame et citron confit, gravlax mandarine, vinaigrette soja",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Saumon, edamame et soja, agrumes"
+          },
+          {
+            "name": "Comfy Crispy Chicken",
+            "description": "sarrasin, orge et millet, crispy chicken, champignons au miso, chou braisé, brocoli",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poulet, miso (soja)"
+          },
+          {
+            "name": "Chicken Harissa",
+            "description": "céréales, poulet harissa, tajine pois chiche, dukkah, green yogurt",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poulet, yaourt"
+          },
+          {
+            "name": "Green Eggs Fiber",
+            "description": "lentilles, green eggs et yogurt, slaw aux noix, potimarron, crispy maïs, miel moutarde",
+            "price": 10.8,
+            "status": "no",
+            "reason": "Œufs, yaourt, noix, maïs, moutarde"
+          },
+          {
+            "name": "Tofu in Tokyo",
+            "description": "riz rouge, tofu miso-yuzu, edamame, champignons au miso, patates douces, gochujang-miel-miso",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Tofu, miso (soja), yuzu, miel"
+          },
+          {
+            "name": "Verde Dukkah",
+            "description": "lentilles, romaine, edamame, concombre et daikon gingembre-sésame, dukkah, vinaigrette mandarine et kumquat",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Edamame (soja), vinaigrette mandarine"
+          }
+        ]
+      },
+      {
+        "name": "Chaud devant",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Soupe chaude",
+            "description": null,
+            "price": 5.5,
+            "status": "check",
+            "reason": "Soupe du jour non détaillée"
+          },
+          {
+            "name": "Tourte maison",
+            "description": null,
+            "price": 9.9,
+            "status": "check",
+            "reason": "Garniture et pâte non détaillées"
+          }
+        ]
+      },
+      {
+        "name": "Éléments du foodbar",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Bases : romaine, jeunes pousses d'épinards",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Rigatoni ; sarrasin, orge et millet, persil et abricot ; lentilles vertes, épinard et mix superfood",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non détaillé"
+          },
+          {
+            "name": "Riz rouge complet, edamame et citron confit",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Edamame (soja), citron"
+          },
+          {
+            "name": "Ingrédients : carottes juste râpées, brocoli à l'anglaise, pickles de panais et carotte jaune",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou blanc braisé et oignons au balsamique, tajine pois chiche et carotte, concombre et daikon gingembre-sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Préparation non détaillée"
+          },
+          {
+            "name": "Avocat, edamame, champignons au miso, pink slaw aux noix, fromage grec",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Exclus"
+          },
+          {
+            "name": "Toppings : pickles d'oignons rouges, germes de poireau, coriandre, oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Dukkah fumé, mix superfood, crispy spicy maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Dukkah souvent à la noisette ; maïs ; mix non détaillé"
+          },
+          {
+            "name": "Vinaigrette soja, gingembre, sésame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat à composer conforme mais simple : petit plat avec romaine (ou jeunes pousses d'épinards), carottes juste râpées, brocoli à l'anglaise, pickles d'oignons rouges, germes de poireau et coriandre, sans assaisonnement (la seule vinaigrette proposée est au soja). Grand plat à vérifier (seule protéine : gravlax). Les 6 plats du moment sont exclus. Carte lue sur la commande en ligne de l'adresse le 05/12/2026.",
+  "researched": "2026-12-05"
+}

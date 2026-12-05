@@ -1,0 +1,560 @@
+{
+  "id": "o-31-joubert-9e",
+  "name": "O'31 Joubert",
+  "chain": "O'31",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Cantine healthy"
+  ],
+  "address": "8 rue Joubert, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de la petite chaîne O'31 (8e, 9e) entre Saint-Lazare et La Fayette : poké et salades à composer, bubble tea.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.3,
+      "scale": 5,
+      "count": 93,
+      "url": "https://www.google.com/maps/search/O%2731+Joubert+8+Rue+Joubert+75009+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://www.o31paris.com/",
+    "menu": "https://www.ubereats.com/fr/store/o31-joubert/TS3bNBqFSx24oldto1vVlA",
+    "google_maps": "https://www.google.com/maps/search/O%2731+Joubert+8+Rue+Joubert+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h-20h, dim 11h-18h",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/o31-joubert/TS3bNBqFSx24oldto1vVlA",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Salades",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Petite salade",
+            "description": "Base (1 à 2), 4 ingrédients et sauce au choix",
+            "price": 13.9,
+            "status": "ok",
+            "reason": "À composer : quinoa, concombre, cœur d'artichaut, cœur de palmier, melon, huile d'olive"
+          },
+          {
+            "name": "Grande salade",
+            "description": "Base (1 à 2), 6 ingrédients et sauce au choix",
+            "price": 15.9,
+            "status": "ok",
+            "reason": "À composer : quinoa, lentilles, concombre, artichaut, palmier, olives, melon, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Poke bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke",
+            "description": "Petit ou grand (+3 €) ; base, 1 à 5 ingrédients, protéine, 1 à 2 sauces, 3 toppings max",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Protéine obligatoire (poisson ou poulet) ; sauces : soja, citron ou mayo"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu petite salade",
+            "description": "Petite salade, dessert du jour, pain et boisson 33 cl au choix",
+            "price": 16.9,
+            "status": "check",
+            "reason": "Dessert du jour et pain non précisés"
+          },
+          {
+            "name": "Menu grande salade",
+            "description": "Grande salade, dessert du jour, pain et boisson 33 cl au choix",
+            "price": 18.9,
+            "status": "check",
+            "reason": "Dessert du jour et pain non précisés"
+          },
+          {
+            "name": "Menu poke bowl",
+            "description": "Poke bowl, dessert du jour et boisson 33 cl",
+            "price": 17.9,
+            "status": "no",
+            "reason": "Poke non conforme (protéine obligatoire)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Brownie",
+            "description": "Brownie aux noix",
+            "price": 3.8,
+            "status": "no",
+            "reason": "Noix ; œuf, beurre (recette habituelle)"
+          },
+          {
+            "name": "Cookie",
+            "description": "Cookie pépite de chocolat et noix",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Noix ; œuf, beurre (recette habituelle)"
+          },
+          {
+            "name": "Maxi muffin pépites de chocolat",
+            "description": null,
+            "price": 4.2,
+            "status": "no",
+            "reason": "Œuf, lait (recette habituelle)"
+          }
+        ]
+      },
+      {
+        "name": "Salade : bases (1 à 2)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Batavia",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pousse d'épinard",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mache",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pate",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles dans les pâtes"
+          },
+          {
+            "name": "Lentille",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Salade : ingrédients",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Émincé de poulet « halal »",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Tomates",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Cœur d'artichaut",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cœur de palmier",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Emmental",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Comté",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Fromage méditerranéenne",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Cheddar",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Olives vertes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Melon",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Croûton",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Beurre possible"
+          }
+        ]
+      },
+      {
+        "name": "Salade : sauces (1 à 3)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Moutarde au miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, miel"
+          },
+          {
+            "name": "Ranch",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait, œuf (recette habituelle)"
+          },
+          {
+            "name": "Huile d'olives",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Jus de citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Vinaigre balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "mayonnaise épicée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          }
+        ]
+      },
+      {
+        "name": "Poke : bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentille",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Poke : ingrédients (1 à 5)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis mariné coreen",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non détaillée"
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Petit concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Algues wakame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          }
+        ]
+      },
+      {
+        "name": "Poke : protéine (obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Saumon mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Émincé de poulet « halal »",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Poke : sauces (1 à 2, obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Jus de citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "mayonnaise épicée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          }
+        ]
+      },
+      {
+        "name": "Poke : toppings (3 max)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Graines de sesame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre mariné",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Pâte de wasabi : moutarde fréquente"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Salade à composer possible (petite ou grande) : quinoa, lentilles ou salade verte, concombre, cœur d'artichaut, cœur de palmier, olives, melon, huile d'olive ou vinaigre balsamique. Le poké impose une protéine (poisson ou poulet) et une sauce (soja, citron ou mayonnaise) : non conforme. Desserts non conformes.",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,323 @@
+{
+  "id": "mami-deli-11e",
+  "name": "MaMi Deli",
+  "type": "classique",
+  "cuisine": [
+    "Moyen-Orient",
+    "Israélienne"
+  ],
+  "address": "44 rue du Faubourg du Temple, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Boulangerie levantine : babkas, hallah, pains et petits snacks salés. Le pain zaatar (galette au za'atar et huile d'olive) évite tous les exclus.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 559,
+      "url": "https://www.google.com/maps/place/MaMi+Deli/@48.8691346,2.369389,17z",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.5,
+      "scale": 5,
+      "count": null,
+      "url": "https://www.ubereats.com/fr/store/mami-deli-boulangerie-levantine/aLfzGL03Wh2tsn9y8sDTiw",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://mami.paris/",
+    "menu": "https://www.ubereats.com/fr/store/mami-deli-boulangerie-levantine/aLfzGL03Wh2tsn9y8sDTiw",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-dim, 6h30-20h (site officiel)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/mami-deli-boulangerie-levantine/aLfzGL03Wh2tsn9y8sDTiw",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Snacks",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pain zaatar",
+            "description": "pizza moelleuse au za'atar et huile d'olive",
+            "price": 4.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pain zaatar feta",
+            "description": "pain plat au za'atar, garni de feta émiettée",
+            "price": 4.7,
+            "status": "no",
+            "reason": "Feta"
+          },
+          {
+            "name": "Pizza orientale",
+            "description": "pizza moelleuse, sauce tomate, mozzarella et olives",
+            "price": 4.7,
+            "status": "no",
+            "reason": "Sauce tomate, fromage"
+          },
+          {
+            "name": "Borekas",
+            "description": "feuilletés maison, parfum au choix",
+            "price": 4.0,
+            "status": "check",
+            "reason": "Garnitures non précisées ; pâte feuilletée souvent au beurre"
+          }
+        ]
+      },
+      {
+        "name": "Snacks : salades et mezzés",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Houmous",
+            "description": "purée de pois chiches et tehina",
+            "price": 5.2,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Babaganoush",
+            "description": "caviar d'aubergine",
+            "price": 5.2,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Labneh",
+            "description": "fromage frais traditionnel du Levant",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Laitage"
+          },
+          {
+            "name": "Salade levantine",
+            "description": "concombre, tomate, feta, oignon rouge, vinaigrette",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Tomate, feta"
+          },
+          {
+            "name": "Taboulé rouge",
+            "description": "boulgour, halloumi, grenade, persil, menthe",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Halloumi"
+          },
+          {
+            "name": "Salade de quinoa",
+            "description": "quinoa, feta, cranberries, vinaigrette",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Feta"
+          },
+          {
+            "name": "Salade carottes-cumin",
+            "description": "carottes au cumin, sauce vinaigrette",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Vinaigrette souvent citron ou moutarde"
+          },
+          {
+            "name": "Tchoutchouka",
+            "description": "confit de tomates et poivrons grillés, persil",
+            "price": 5.7,
+            "status": "no",
+            "reason": "Tomate, poivron"
+          },
+          {
+            "name": "Tzatziki",
+            "description": "yaourt, labneh, menthe, aneth, concombre",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Yaourt"
+          }
+        ]
+      },
+      {
+        "name": "Pains",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Hallah",
+            "description": "pain brioché sans produits laitiers",
+            "price": 4.0,
+            "status": "check",
+            "reason": "Hallah traditionnellement aux oeufs (et parfois au miel)"
+          },
+          {
+            "name": "Bagel",
+            "description": "bagel new-yorkais poché puis cuit au four, 150 g",
+            "price": 2.5,
+            "status": "check",
+            "reason": "Bagel parfois au miel ou au malt, à vérifier"
+          },
+          {
+            "name": "Jérusalem",
+            "description": "pain de campagne, farine T80 et seigle, 300 g",
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Jérusalem aux fruits",
+            "description": "farine T80 et seigle, raisin, pistache, noisette",
+            "price": 5.0,
+            "status": "no",
+            "reason": "Pistache, noisette"
+          },
+          {
+            "name": "Bichat",
+            "description": "pain bio aux graines, seigle, épeautre et blé, 450 g",
+            "price": 4.8,
+            "status": "check",
+            "reason": "Graines non précisées"
+          },
+          {
+            "name": "Pain aux noix",
+            "description": "pain tradition aux noix, 450 g",
+            "price": 5.4,
+            "status": "no",
+            "reason": "Noix"
+          },
+          {
+            "name": "Pain eytan",
+            "description": "pain au zaatar et halloumi",
+            "price": 3.0,
+            "status": "no",
+            "reason": "Halloumi"
+          }
+        ]
+      },
+      {
+        "name": "Brioches et gâteaux",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Babka chocolat",
+            "description": "brioche tressée",
+            "price": 14.0,
+            "status": "no",
+            "reason": "Brioche (beurre, oeufs)"
+          },
+          {
+            "name": "Babka roll chocolat",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Brioche (beurre, oeufs)"
+          },
+          {
+            "name": "Babka roll cannelle",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Brioche (beurre, oeufs)"
+          },
+          {
+            "name": "Babka roll butternut noisettes shiitake",
+            "description": null,
+            "price": 4.0,
+            "status": "no",
+            "reason": "Noisettes, brioche"
+          },
+          {
+            "name": "Mouna fleur d'oranger",
+            "description": "brioche ronde",
+            "price": 3.0,
+            "status": "no",
+            "reason": "Brioche (beurre, oeufs)"
+          },
+          {
+            "name": "Rugelachs",
+            "description": "petits croissants briochés au chocolat",
+            "price": null,
+            "status": "no",
+            "reason": "Brioche (beurre, oeufs)"
+          },
+          {
+            "name": "Brownie halva tehina",
+            "description": null,
+            "price": 4.0,
+            "status": "no",
+            "reason": "Brownie (beurre, oeufs)"
+          },
+          {
+            "name": "Cookie de MaMi",
+            "description": "chocolat, tehina, noix de pécan",
+            "price": 3.8,
+            "status": "check",
+            "reason": "Beurre et oeufs habituels dans un cookie"
+          },
+          {
+            "name": "Keskir",
+            "description": "gâteau au fromage blanc",
+            "price": 4.0,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Babka roll dattes sésame",
+            "description": null,
+            "price": 4.0,
+            "status": "no",
+            "reason": "Brioche (beurre, oeufs)"
+          },
+          {
+            "name": "Babka roll frangipane",
+            "description": null,
+            "price": 3.8,
+            "status": "no",
+            "reason": "Amande, brioche"
+          },
+          {
+            "name": "Galette des rois (part, 4 ou 6-8 parts)",
+            "description": "frangipane maison",
+            "price": 3.8,
+            "status": "no",
+            "reason": "Amande, beurre"
+          },
+          {
+            "name": "Beignet",
+            "description": "soufganiyot",
+            "price": 3.7,
+            "status": "no",
+            "reason": "Pâte levée aux oeufs"
+          },
+          {
+            "name": "Babka roll pistache abricot",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Pistache, brioche"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat conforme : le pain zaatar (4 €, petite galette : en prendre deux). Carte Uber Eats seulement (les sandwichs vendus sur place ne sont pas listés). Pâtisseries : brioche, beurre, fruits à coque.",
+  "researched": "2026-12-05"
+}

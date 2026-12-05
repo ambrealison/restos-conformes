@@ -1,0 +1,167 @@
+{
+  "id": "fresh-burritos-saint-lazare-8e",
+  "name": "Fresh Burritos Saint-Lazare",
+  "chain": "Fresh Burritos",
+  "type": "classique",
+  "cuisine": [
+    "Mexicaine",
+    "Street food"
+  ],
+  "address": "123 rue Saint-Lazare, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant de la chaîne Fresh Burritos : burritos, bols, salades et tacos à composer. Seule adresse encore ouverte de la chaîne à Paris.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.4,
+      "scale": 5,
+      "count": 2028,
+      "url": "https://www.google.com/maps/search/Fresh+Burritos+123+rue+Saint-Lazare+75008+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://freshburritos.fr/",
+    "menu": "https://www.freshburritos.fr/allergenes/",
+    "google_maps": "https://www.google.com/maps/search/Fresh+Burritos+123+rue+Saint-Lazare+75008+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://freshburritos.fr//wp-content/uploads/2025/12/260102-Allergenes-Fresh-Burritos-FR-V5-Jan-2026.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Burrito, bol, salade ou tacos à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bol ou salade à composer",
+            "description": "garnitures au choix",
+            "price": null,
+            "status": "ok",
+            "reason": "À composer : salade, haricots noirs et pinto, jalapeños, sans riz ni salsa"
+          },
+          {
+            "name": "Burrito à composer",
+            "description": "tortilla de blé (vegan), riz, haricots, garnitures au choix",
+            "price": null,
+            "status": "check",
+            "reason": "Riz à la coriandre non détaillé (citron vert ?) ; sans riz à demander"
+          },
+          {
+            "name": "Tacos de blé à composer",
+            "description": "taco de blé (vegan), garnitures au choix",
+            "price": null,
+            "status": "check",
+            "reason": "Garnitures conformes limitées : haricots, salade, jalapeños"
+          },
+          {
+            "name": "Tacos de maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          }
+        ]
+      },
+      {
+        "name": "Recettes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "House Burrito Chili Vegan",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja au tableau des allergènes ; chili (tomate)"
+          },
+          {
+            "name": "House Burrito Guacamole",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Guacamole (avocat)"
+          },
+          {
+            "name": "House Burrito Carnitas, Poulet ou Bœuf",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Queso Fundido, Nachos Queso",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, maïs"
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Haricots noirs, haricots pinto, salade, jalapeños",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz à la coriandre",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée (citron vert ?)"
+          },
+          {
+            "name": "Riz aux tomates, pico de gallo, salsa roja, salsa ranchera",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Poivrons et oignons, salsa maïs, salsa piña picante, guacamole, citron vert",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron, maïs, ananas, avocat, citron vert"
+          },
+          {
+            "name": "Salsa verde, salsa Valentina, chipotle mayo, pickles d'oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Chorizo, poulet asado, bœuf barbacoa, porc carnitas, cheese sauce, emmental, crème fraîche",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Produit animal"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat à composer conforme mais très limité : bol ou salade avec salade, haricots noirs et pinto, jalapeños, sans riz (riz aux tomates exclu, riz à la coriandre non détaillé) ni salsa. Burrito et tacos de blé à vérifier. Ingrédients et mentions vegan lus au tableau des allergènes du 2 janvier 2026 ; prix non vus (localisateur et commande en ligne hors service).",
+  "researched": "2026-12-05"
+}

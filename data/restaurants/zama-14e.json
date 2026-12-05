@@ -1,0 +1,288 @@
+{
+  "id": "zama-14e",
+  "name": "ZAMA",
+  "type": "classique",
+  "cuisine": [
+    "Moyen-Orient",
+    "Pizza"
+  ],
+  "address": "84 rue Daguerre, 75014 Paris",
+  "postcode": "75014",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant syrien de la rue Daguerre : manakichs et pizzas au feu de bois, mezzés. La manakich au zaatar simple évite tous les exclus.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "réservation"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 257,
+      "url": "https://www.google.com/maps/search/ZAMA+84+rue+Daguerre+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.3,
+      "scale": 5,
+      "count": 40,
+      "url": "https://www.ubereats.com/fr/store/pizza-zama-au-feu-du-bois/-Ju5yBdtS-Ww-DF6w1oZsQ",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://zama.eatbu.com/",
+    "menu": "https://www.ubereats.com/fr/store/pizza-zama-au-feu-du-bois/-Ju5yBdtS-Ww-DF6w1oZsQ",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Mar-dim, 12h-minuit ; fermé le lundi (site officiel)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/pizza-zama-au-feu-du-bois/-Ju5yBdtS-Ww-DF6w1oZsQ",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Manakish au feu de bois",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Manakich zaatar",
+            "description": "thym sauvage, graines de sésame, sumac et huile d'olive",
+            "price": 7.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Manakich zaatar fromage",
+            "description": "zaatar, mozzarella",
+            "price": 8.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Manakich fromage",
+            "description": "mozzarella, feta, akawi",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Manakich zama viande",
+            "description": "agneau haché, tomates, oignons, persil",
+            "price": 9.0,
+            "status": "no",
+            "reason": "Agneau, tomate"
+          },
+          {
+            "name": "Manakich zama taouk",
+            "description": "poulet mariné, mozzarella",
+            "price": 9.0,
+            "status": "no",
+            "reason": "Poulet, fromage"
+          },
+          {
+            "name": "Manakich épinards",
+            "description": "épinards frais, oignons, sumac, huile d'olive, jus de citron",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Jus de citron"
+          },
+          {
+            "name": "Manakich épinards fromage",
+            "description": "épinards, oignons, sumac, jus de citron, mozzarella",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Citron, fromage"
+          },
+          {
+            "name": "Manakich mohammara",
+            "description": "poivrons rouges grillés, noix, mélasse de grenade",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poivron, noix"
+          },
+          {
+            "name": "Manakich mohammara fromage",
+            "description": "poivrons rouges grillés, mozzarella, noix, mélasse de grenade",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Poivron, noix, fromage"
+          },
+          {
+            "name": "Manakich labné zaatar",
+            "description": "fromage blanc, zaatar",
+            "price": 8.0,
+            "status": "no",
+            "reason": "Labné (laitage)"
+          }
+        ]
+      },
+      {
+        "name": "Pizza XL au feu de bois",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pizza Marguerita",
+            "description": "sauce tomate, mozzarella, basilic, parmesan, olive",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Sauce tomate, fromage"
+          },
+          {
+            "name": "Pizza Végétarienne",
+            "description": "sauce tomate, mozzarella, tomates, aubergines, poivrons, champignons",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Tomate, fromage, aubergine, poivron"
+          },
+          {
+            "name": "Pizza 4 fromage",
+            "description": "crème fraîche, mozzarella, taleggio, gorgonzola, parmesan",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Pizza orientale",
+            "description": "sauce tomate, mozzarella, viande hachée, mini saucisses",
+            "price": 17.5,
+            "status": "no",
+            "reason": "Viande, fromage"
+          },
+          {
+            "name": "Pizza poulet",
+            "description": "sauce tomate, mozzarella, poulet mariné",
+            "price": 17.5,
+            "status": "no",
+            "reason": "Poulet, fromage"
+          },
+          {
+            "name": "Pizza jambon",
+            "description": "sauce tomate, mozzarella, jambon blanc",
+            "price": 17.5,
+            "status": "no",
+            "reason": "Jambon, fromage"
+          },
+          {
+            "name": "Pizza thon",
+            "description": "sauce tomate, mozzarella, thon",
+            "price": 17.5,
+            "status": "no",
+            "reason": "Thon, fromage"
+          },
+          {
+            "name": "Pizza saumon",
+            "description": "crème fraîche, mozzarella, pesto, saumon",
+            "price": 21.5,
+            "status": "no",
+            "reason": "Saumon, fromage"
+          },
+          {
+            "name": "Pizza pepperoni",
+            "description": "sauce tomate, mozzarella, pepperoni",
+            "price": 17.5,
+            "status": "no",
+            "reason": "Charcuterie, fromage"
+          },
+          {
+            "name": "Pizza tartufo",
+            "description": "mozzarella, champignons, crème de truffe, parmesan",
+            "price": 22.0,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Entrées froides",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Hommos",
+            "description": "purée de pois chiches à la crème de sésame",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Moutabal",
+            "description": "caviar d'aubergine à la crème de sésame",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Baba ghanouge",
+            "description": "aubergine, tomates, oignons, ail, poivrons, persil",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Aubergine, tomate, poivron"
+          },
+          {
+            "name": "Fattouche",
+            "description": "crudités, sumac, huile d'olive, citron, pain grillé",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Labné",
+            "description": "fromage blanc au lait de vache",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Laitage"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Pâtisserie orientale",
+            "description": "pâtisserie orientale sucrée",
+            "price": 7.0,
+            "status": "check",
+            "reason": "Pâtisserie non précisée (fruits à coque, beurre ?)"
+          },
+          {
+            "name": "Konafé",
+            "description": "cheveux d'ange, fromage akawi, sirop de sucre",
+            "price": 10.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Mamoule à la pièce",
+            "description": "saveur au choix",
+            "price": 2.5,
+            "status": "check",
+            "reason": "Maamoul souvent au beurre, farce aux noix ou pistaches possible"
+          },
+          {
+            "name": "Mouhalabié",
+            "description": "flan au lait à la fleur d'oranger",
+            "price": 8.5,
+            "status": "no",
+            "reason": "Lait"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat conforme : la manakich zaatar au feu de bois (7 €). Pizzas, autres manakichs et mezzés : tomate, fromage, citron, poivron ou noix.",
+  "researched": "2026-12-05"
+}

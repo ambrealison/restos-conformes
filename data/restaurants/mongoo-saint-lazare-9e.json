@@ -1,0 +1,155 @@
+{
+  "id": "mongoo-saint-lazare-9e",
+  "name": "Mongoo Saint-Lazare",
+  "chain": "Mongoo",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "24 rue Joubert, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à salades du midi de la chaîne Mongoo (depuis 2009) : salades à composer parmi une cinquantaine d'ingrédients, préparés chaque matin.",
+  "tags": [
+    "midi seulement",
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.2,
+      "scale": 5,
+      "count": 101,
+      "url": "https://www.google.com/maps/search/Mongoo+24+rue+Joubert+75009+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://www.mongoo.fr/",
+    "menu": "https://www.mongoo.fr/ingredients",
+    "google_maps": "https://www.google.com/maps/search/Mongoo+24+rue+Joubert+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven, 11h30-15h",
+  "menu": {
+    "source": "https://mongoo-opera.tastycloud.menu/da77ac9d0b16b5cfd97acea97dfef3465988b5e59b640a0e149ee24a1c46b304/menu/0/productFullView/429499",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Salades à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade J'AIME",
+            "description": "1 ou 2 bases, 3 ingrédients, petit plus, sauce, pain offert",
+            "price": 9.9,
+            "status": "ok",
+            "reason": "À composer : mâche, betteraves, champignons, concombre, graines de sésame, huile d'olive"
+          },
+          {
+            "name": "Salade J'ADORE",
+            "description": "1 ou 2 bases, 4 ingrédients, petit plus, sauce, pain offert",
+            "price": 11.4,
+            "status": "ok",
+            "reason": "À composer : mâche, betteraves, champignons, concombre, radis, huile d'olive"
+          },
+          {
+            "name": "Salade PASSION",
+            "description": "1 ou 2 bases, 5 ingrédients, petit plus, sauce, pain offert",
+            "price": 12.9,
+            "status": "ok",
+            "reason": "À composer : mâche, betteraves, champignons, concombre, radis, fèves, huile d'olive"
+          },
+          {
+            "name": "Votre salade sur mesure",
+            "description": "1 ou 2 bases, ingrédients au choix, sauce, petit plus, petit pain",
+            "price": 5.4,
+            "status": "ok",
+            "reason": "À composer : mâche ou pousses d'épinard, ingrédients conformes, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Éléments des salades",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Bases : mâche, iceberg, pousses d'épinard, quinoa, lentilles, carotte et chou blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes fusilli, pâtes complètes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Pâtes non détaillées (œufs ?)"
+          },
+          {
+            "name": "Ingrédients conformes : betteraves, carotte, champignons, concombre, chou rouge, courgette, petits pois, fèves, lentilles, radis, falafels, pommes, figues, brocolis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cœur d'artichaut, oignons frits, croûtons",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Préparation non détaillée"
+          },
+          {
+            "name": "Avocat, tomates, tomates séchées, poivrons, maïs, pamplemousse",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Exclus (avocat, tomate, poivron, maïs, agrume)"
+          },
+          {
+            "name": "Petits plus : graines de sésame, graines de courge et tournesol, olives vertes, raisins secs, ciboulette, coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sauces huile d'olive, huile pimentée, sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Balsamique, vinaigrette à l'échalote, vinaigrette magique",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée (moutarde ?)"
+          },
+          {
+            "name": "Caesar, citronnée, vinaigrette au miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Produit laitier, citron ou miel"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Salades à composer conformes (J'aime 9,90 €, J'adore 11,40 €, Passion 12,90 €) : base mâche ou pousses d'épinard, betteraves, champignons, concombre, radis, fèves ou falafels, graines de sésame, sauce huile d'olive. Éviter avocat, tomates, poivrons, maïs, pamplemousse et les sauces Caesar, citronnée et au miel. Carte lue sur la commande en ligne de Mongoo Opéra ; salades « incontournables » non lues.",
+  "researched": "2026-12-05"
+}

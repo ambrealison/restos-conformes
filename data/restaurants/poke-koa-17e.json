@@ -1,0 +1,594 @@
+{
+  "id": "poke-koa-17e",
+  "name": "Poké Koa",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "30 rue des Acacias, 75017 Paris",
+  "postcode": "75017",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de la rue des Acacias, ouvert tous les jours : poké à composer en cinq étapes, cinq Koa Signatures, açaí bowls et bubble teas.",
+  "tags": [
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.4,
+      "scale": 5,
+      "count": 126,
+      "url": "https://www.google.com/maps/search/POKEKOA+30+Rue+des+Acacias+75017+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.eat-list.fr/paris-17-75017/restaurant-hawaien-106/poke-koa-216048",
+    "google_maps": "https://www.google.com/maps/search/POKEKOA+30+Rue+des+Acacias+75017+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours 11h-22h (dépliant du restaurant ; 11h-21h selon eat-list)",
+  "menu": {
+    "source": "https://www.eat-list.fr/paris-17-75017/restaurant-hawaien-106/poke-koa-216048",
+    "source_kind": "autre",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poké à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Taille M",
+            "description": "Base au choix, 5 garnitures, protéine au choix, graines illimitées, sauce",
+            "price": 10.9,
+            "status": "ok",
+            "reason": "À composer : riz sushi, chou rouge, concombre, carotte, radis, mangue, falafel, sésame, sans sauce"
+          },
+          {
+            "name": "Taille L",
+            "description": "Même composition, grande taille",
+            "price": 12.9,
+            "status": "ok",
+            "reason": "À composer : riz sushi, chou rouge, concombre, carotte, radis, mangue, falafel, sésame, sans sauce"
+          }
+        ]
+      },
+      {
+        "name": "Koa Signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke Saumon",
+            "description": "Riz au choix, saumon, avocat, choux blanc, grenade, edamame, wakame, oignons crispy, coriandre, sésame, sauce au choix (L 12,90 €)",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame"
+          },
+          {
+            "name": "Poke Thon",
+            "description": "Riz au choix, thon, mangue, radis, edamame, choux rouge, avocat, sésame, sauce au choix (L 12,90 €)",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Thon, edamame, avocat"
+          },
+          {
+            "name": "Poke Crevette",
+            "description": "Riz au choix, crevettes, avocat, mangue, edamame, radis, concombre, sésame, sauce au choix (L 12,90 €)",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Crevettes, avocat, edamame"
+          },
+          {
+            "name": "Poke Falafel",
+            "description": "Quinoa, falafel veggie, radis, edamame, mangue, carotte, avocat, sésame, sauce au choix (L 12,90 €)",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Edamame (soja) et avocat"
+          },
+          {
+            "name": "Poke Poulet Croustillant",
+            "description": "Riz au choix, poulet croustillant, avocat, choux rouge, edamame, carotte, wakame, ciboulette, sauce au choix (L 12,90 €)",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Poulet, avocat, edamame"
+          }
+        ]
+      },
+      {
+        "name": "Étape 1 : base au choix",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz sushi",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz nature",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mix de bases",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Étape 2 : garnitures (5 au choix, 1 € la supplémentaire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Choux blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Choux rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Salade wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Brocoli",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tomate cerise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Soja",
+            "description": "Pousses de soja (photo)",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Betterave",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fraise",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Étape 3 : protéine au choix (2,50 € la supplémentaire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon frais",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Thon frais",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Poulet croustillant",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Saumon tataki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Crevette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Tempura crevette wasabi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Falafel veggie",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Étape 4 : graines illimitées",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Cacahuète",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Noix de cajou",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Noix",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Noix"
+          },
+          {
+            "name": "Oignons crispy",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graine de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Persil",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Menthe",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Amande effilée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Amande"
+          },
+          {
+            "name": "Basilic",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sésame wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Enrobage non détaillé"
+          },
+          {
+            "name": "Graine de tournesol",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graine de chia",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Étape 5 : sauces (0,50 € la supplémentaire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sucré",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée (souvent soja)"
+          },
+          {
+            "name": "Spicy",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée (souvent mayonnaise)"
+          },
+          {
+            "name": "Salé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée (souvent soja)"
+          },
+          {
+            "name": "Coco",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent à base de soja"
+          },
+          {
+            "name": "Lemon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Moutarde miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, miel"
+          },
+          {
+            "name": "Échalote",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Vinaigrette",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Vinaigrette non détaillée (citron ou moutarde fréquents)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Compose ton Açaí Bowl",
+            "description": "Purée d'açaí, une garniture (caramel, granola, noix), 2 fruits (banane, fraise, kiwi, mangue)",
+            "price": 8.9,
+            "status": "check",
+            "reason": "À composer : açaí, fraise, mangue ; garniture caramel à vérifier (granola, noix exclus)"
+          },
+          {
+            "name": "Cheesecake Yuzu",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Fromage frais, yuzu"
+          },
+          {
+            "name": "Cheesecake Matcha",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Fromage frais"
+          },
+          {
+            "name": "Cheesecake coulis de fruits rouges",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Fromage frais"
+          },
+          {
+            "name": "Perles du Japon",
+            "description": null,
+            "price": 3.5,
+            "status": "check",
+            "reason": "Lait (coco ou vache ?) non précisé"
+          },
+          {
+            "name": "Salade des îles",
+            "description": null,
+            "price": 3.5,
+            "status": "check",
+            "reason": "Fruits non précisés (ananas fréquent)"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Taille M + Boisson + Dessert",
+            "description": null,
+            "price": 14.9,
+            "status": "ok",
+            "reason": "À composer : poké M conforme, dessert à vérifier"
+          },
+          {
+            "name": "Taille L + Boisson + Dessert",
+            "description": null,
+            "price": 16.9,
+            "status": "ok",
+            "reason": "À composer : poké L conforme, dessert à vérifier"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké conforme à composer (M ou L) : riz sushi, chou rouge, concombre, carotte, radis, mangue (ou brocoli, betterave, grenade), falafel veggie, sésame, oignons crispy, herbes, sans sauce. Sauces toutes à vérifier ou exclues, signatures exclues. Carte de l'ancien site officiel (pokekoa.fr, expiré) relayée par eat-list : prix possiblement anciens.",
+  "researched": "2026-12-05"
+}

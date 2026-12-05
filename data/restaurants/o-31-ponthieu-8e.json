@@ -1,0 +1,869 @@
+{
+  "id": "o-31-ponthieu-8e",
+  "name": "O'31 Ponthieu",
+  "chain": "O'31",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Cantine healthy"
+  ],
+  "address": "31 rue de Ponthieu, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de la petite chaîne O'31 (8e, 9e) : pokébowls et salades à composer, salades signature, bubble tea.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.2,
+      "scale": 5,
+      "count": 339,
+      "url": "https://www.google.com/maps/search/O%2731%2FO%27NAICHA+31+Rue+de+Ponthieu+75008+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://www.o31paris.com/",
+    "menu": "https://www.o31paris.com/menu",
+    "google_maps": "https://www.google.com/maps/search/O%2731%2FO%27NAICHA+31+Rue+de+Ponthieu+75008+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h30-17h45, sam 12h-17h30",
+  "menu": {
+    "source": "https://1485.webordering.prod.aws.innovorder.io/home/3599/2/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Je compose",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Petit Pokébowl",
+            "description": "Base, 5 ingrédients max, protéine, sauce et toppings (la commande en ligne laisse passer protéine et sauce)",
+            "price": 13.9,
+            "status": "ok",
+            "reason": "À composer : quinoa, concombre, carotte, mangue, radis, grenade, huile d'olive, sésame"
+          },
+          {
+            "name": "Grand Pokébowl",
+            "description": "Base, 5 ingrédients max, protéine, sauce et toppings",
+            "price": 15.9,
+            "status": "ok",
+            "reason": "À composer : quinoa, concombre, carotte, mangue, radis, grenade, huile d'olive, sésame"
+          },
+          {
+            "name": "Petite Salade",
+            "description": "Base(s) + 4 ingrédients + sauce(s) + toppings",
+            "price": 11.9,
+            "status": "ok",
+            "reason": "À composer : quinoa, concombre, carotte, cœur de palmier, artichaut, huile d'olive"
+          },
+          {
+            "name": "Grande Salade",
+            "description": "Base(s) + 6 ingrédients + sauce(s) + toppings",
+            "price": 14.5,
+            "status": "ok",
+            "reason": "À composer : quinoa, concombre, carotte, cœur de palmier, artichaut, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Notre sélection",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade Grecque",
+            "description": "Base de batavia et quinoa, concombres, tomates cerises, oignons rouges, feta, graines de grenade",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Tomates cerises, feta"
+          },
+          {
+            "name": "Salade de la Mer",
+            "description": "Base quinoa et pousses d'épinards, thon, avocat, emmental, tomates",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Thon, avocat, emmental, tomates"
+          },
+          {
+            "name": "Salade Protéinée",
+            "description": "Base pâtes et batavia, œuf, poulet, cheddar, carottes",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Œuf, poulet, cheddar"
+          },
+          {
+            "name": "Salade Végétarienne",
+            "description": "Base mâche et lentilles, tomates, concombre, mozzarella, avocat, maïs",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Tomates, mozzarella, avocat, maïs"
+          },
+          {
+            "name": "Salade italienne",
+            "description": "Pâtes, épinards, mozzarella, tomates, olives, thon, croûtons",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Mozzarella, tomates, thon"
+          },
+          {
+            "name": "Poké Grenade",
+            "description": "Base de riz noir, edamamé, algues wakamé, radis mariné, grenades, carottes, saumon mariné, graines de sésame",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Saumon, edamame (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Nos Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule Pokébowl",
+            "description": "Pokébowl + boisson + dessert",
+            "price": 16.9,
+            "status": "check",
+            "reason": "Dessert : seule la compote de pomme peut convenir, à vérifier dans la formule"
+          },
+          {
+            "name": "Formule Poké Bubble Tea",
+            "description": "Pokébowl + bubble tea + dessert",
+            "price": 19.9,
+            "status": "check",
+            "reason": "Dessert : seule la compote de pomme peut convenir, à vérifier dans la formule"
+          },
+          {
+            "name": "Formule Salade",
+            "description": "Salade + boisson + dessert",
+            "price": 14.9,
+            "status": "check",
+            "reason": "Dessert : seule la compote de pomme peut convenir, à vérifier dans la formule"
+          },
+          {
+            "name": "Formule Salade Bubble Tea",
+            "description": "Salade + bubble tea + dessert",
+            "price": 17.9,
+            "status": "check",
+            "reason": "Dessert : seule la compote de pomme peut convenir, à vérifier dans la formule"
+          },
+          {
+            "name": "Petit Pokébowl + BubbleTea",
+            "description": "Petit Pokébowl et un bubble tea",
+            "price": 17.9,
+            "status": "ok",
+            "reason": "Avec le Petit Pokébowl composé comme ci-dessus"
+          },
+          {
+            "name": "Grand Pokébowl + BubbleTea",
+            "description": "Grand Pokébowl et un bubble tea",
+            "price": 19.9,
+            "status": "ok",
+            "reason": "Avec le Grand Pokébowl composé comme ci-dessus"
+          },
+          {
+            "name": "Petite Salade + BubbleTea",
+            "description": "Petite Salade et un bubble tea",
+            "price": 15.9,
+            "status": "ok",
+            "reason": "Avec la Petite Salade composée comme ci-dessus"
+          },
+          {
+            "name": "Grande Salade + BubbleTea",
+            "description": "Grande Salade et un bubble tea",
+            "price": 18.5,
+            "status": "ok",
+            "reason": "Avec la Grande Salade composée comme ci-dessus"
+          }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "2 Piece Oeuf",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Salade Ananas",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Salade Coleslaw",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Pot Edamame",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Salade Wakame",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Pot Radis jaune",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Marinade non détaillée"
+          },
+          {
+            "name": "Chips Sel de Guérande",
+            "description": null,
+            "price": 1.8,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Compote de Pomme",
+            "description": null,
+            "price": 2.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fromage Blanc Fruits Rouge",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Fromage blanc (lait)"
+          },
+          {
+            "name": "Fromage Blanc Crème de Marron",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Fromage blanc (lait)"
+          },
+          {
+            "name": "Cookies 3 Chocolats",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Œuf, beurre (recette habituelle)"
+          },
+          {
+            "name": "Brownie",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Œuf, beurre (recette habituelle)"
+          },
+          {
+            "name": "Brookie",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Œuf, beurre (recette habituelle)"
+          },
+          {
+            "name": "Muffin Pépites Chocolat",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Œuf, lait (recette habituelle)"
+          },
+          {
+            "name": "Cookies Bicolores",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Œuf, beurre (recette habituelle)"
+          },
+          {
+            "name": "Donut chocolats",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Œuf, lait (recette habituelle)"
+          },
+          {
+            "name": "Cookies Matcha chocoblanc",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Chocolat blanc (lait), œuf"
+          }
+        ]
+      },
+      {
+        "name": "Bases Pokébowl",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Epinards / Mâches",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles dans les pâtes"
+          },
+          {
+            "name": "Batavia",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Epinards",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mâches",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients Pokébowl (5 max)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Artichauts",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Aubergines Grillées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Batavia",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes rapées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes rondelle",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cheddar",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Chou Rouge Mariné",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non détaillée"
+          },
+          {
+            "name": "Coeur de palmier",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coleslaw",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Comté",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Concombre mini",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombres",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Daikon Radis Jaune",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non détaillée"
+          },
+          {
+            "name": "Edamame feves",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Emmental",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Epinards",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Feta",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Gingembre marinés",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenades",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Melon",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Mâches",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oeuf dur",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Oignons Rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Olives vertes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles dans les pâtes"
+          },
+          {
+            "name": "Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Saumon cuit",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Thon cuit",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Tomate cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Tomates",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Poivrons rouges",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Wakame algues",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Bettraves Rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines Pokébowl",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon Assaisonné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Saumon Nature",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Saumon cuit",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Thon cuit",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Oeuf dur",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevette"
+          }
+        ]
+      },
+      {
+        "name": "Toppings Pokébowl",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Graines de sésames",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre marinés",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons Rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coriandres",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Soja Sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja Salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce Curry Mango",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non publiée (base mayonnaise fréquente)"
+          },
+          {
+            "name": "Sauce Caesar Dressing",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, parmesan, anchois (recette habituelle)"
+          },
+          {
+            "name": "Sauce Moutarde & Miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, miel"
+          },
+          {
+            "name": "Sauce Spicy Mayonnaise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Huile d'Olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Vinaigre Basalmique de Modène",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sauce Jus de Citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Huile d'Olive/Vinaigre Basalmique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Huile d'Olive/Jus de Citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Pokébowl ou salade à composer possibles : quinoa, lentilles ou riz noir, concombre, carotte, mangue, radis, grenade, betterave, cœur de palmier, artichaut, huile d'olive ou vinaigre balsamique, sésame, oignons frits. Toutes les protéines sont animales : la commande en ligne laisse passer l'étape sans protéine, le préciser au comptoir. Salades et poké signature non conformes. Dessert : compote de pomme.",
+  "researched": "2026-12-05"
+}

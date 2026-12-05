@@ -1,0 +1,220 @@
+{
+  "id": "pokaina-1er",
+  "name": "Pokaïna",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Asiatique"
+  ],
+  "address": "36 rue Coquillière, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké et à salades de la rue Coquillière, avec woks, bao burgers, wraps toastés, jus et desserts.",
+  "tags": [
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.3,
+      "scale": 5,
+      "count": 73,
+      "url": "https://www.google.com/maps/search/Poka%C3%AFna+36+Rue+Coquilli%C3%A8re+75001+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://pokaina.com/",
+    "menu": "https://www.eat-list.fr/paris-1-75001/restaurant-hawaien-106/pokaina-248351",
+    "google_maps": "https://www.google.com/maps/search/Poka%C3%AFna+36+Rue+Coquilli%C3%A8re+75001+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun, mar, jeu, ven 11h-19h, sam 11h-15h, fermé mer et dim (Google)",
+  "menu": {
+    "source": "https://www.eat-list.fr/paris-1-75001/restaurant-hawaien-106/pokaina-248351",
+    "source_kind": "autre",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Poke bowl and salad bar",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Lil poké",
+            "description": "Choix non publiés",
+            "price": 11.9,
+            "status": "check",
+            "reason": "Choix non publiés : protéine végétale et sauce à vérifier"
+          },
+          {
+            "name": "Medium poké",
+            "description": "Choix non publiés",
+            "price": 13.9,
+            "status": "check",
+            "reason": "Choix non publiés : protéine végétale et sauce à vérifier"
+          },
+          {
+            "name": "Grand poké",
+            "description": "1 base, 5 veggies, 1 protéine, 2 toppings",
+            "price": 15.9,
+            "status": "check",
+            "reason": "Choix non publiés : protéine végétale et sauce à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Wok",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Base nouille",
+            "description": "1 protéine et 3 légumes au choix",
+            "price": 12.9,
+            "status": "check",
+            "reason": "Protéine et sauce non publiées"
+          },
+          {
+            "name": "Base riz thaï",
+            "description": "1 protéine et 3 légumes au choix",
+            "price": 12.9,
+            "status": "check",
+            "reason": "Protéine et sauce non publiées"
+          },
+          {
+            "name": "Street curry",
+            "description": "Curry jaune, vert ou rouge, 3 légumes et 1 protéine au choix",
+            "price": 12.9,
+            "status": "check",
+            "reason": "Protéine et pâte de curry non détaillées"
+          }
+        ]
+      },
+      {
+        "name": "Bao burger",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Beef thaï",
+            "description": "Bœuf émincé au basilic thaï, carotte râpée, choux rouge pickles, cornichon, spicy mayo",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Bœuf, mayonnaise"
+          },
+          {
+            "name": "Crispy chicken",
+            "description": "Poulet frit, avocat, choux rouge pickles, cornichon, spicy mayo",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Poulet, avocat"
+          },
+          {
+            "name": "Louisianna shrimp",
+            "description": "Crevette sauce sriracha, carotte râpée, choux rouge pickles, cornichon, spicy mayo",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Crevettes, mayonnaise"
+          },
+          {
+            "name": "Smash burger",
+            "description": "Steak smashé, cheddar, mâche, cornichon, oignon rouge",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Bœuf, fromage"
+          }
+        ]
+      },
+      {
+        "name": "Wrap toasté",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Ceasar chicken",
+            "description": "Filet de poulet, pomme frite, mozzarella, pickles, sauce caesar",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Poulet, fromage"
+          },
+          {
+            "name": "Sweet chicken",
+            "description": "Filet de poulet, pomme frite, cheddar, pickles, sauce miel moutarde",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Poulet, fromage, miel"
+          },
+          {
+            "name": "Veggie",
+            "description": "Mozzarella, courgette, aubergine, tomate séchée, choux rouge mariné, pesto",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Fromage, aubergine, tomate"
+          },
+          {
+            "name": "Falafel",
+            "description": "Falafel, carotte râpée, choux rouge, concombre, maïs, sauce yaourt citron",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Maïs, sauce yaourt citron"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Chia pudding",
+            "description": null,
+            "price": 3.2,
+            "status": "check",
+            "reason": "Lait non précisé"
+          },
+          {
+            "name": "Yaourt",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Tarte citron",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Citron, œufs, beurre"
+          },
+          {
+            "name": "Salade de fruits",
+            "description": null,
+            "price": 3.95,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          },
+          {
+            "name": "Muffins",
+            "description": null,
+            "price": 3.2,
+            "status": "no",
+            "reason": "Œufs, beurre (recette classique)"
+          },
+          {
+            "name": "Cookie",
+            "description": null,
+            "price": 2.95,
+            "status": "no",
+            "reason": "Beurre, œuf (recette classique)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte lue sur une photo publiée par eat-list (non datée) : pokés en trois tailles sans liste des choix, woks à vérifier, bao et wraps exclus. Site pokaina.com inaccessible, pas de page Uber Eats trouvée. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

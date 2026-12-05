@@ -1,0 +1,101 @@
+{
+  "id": "yumy-bowl-5e",
+  "name": "Yumy Bowl",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "19 rue Linné, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de poké et de bubble tea près de Jussieu : « Yumy Bowl » à composer en deux tailles, thés frappés et bubble teas.",
+  "tags": [],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 5.0,
+      "scale": 5,
+      "count": 496,
+      "url": "https://www.google.com/maps/search/Yumy+Bowl+19+Rue+Linn%C3%A9+75005+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.eat-list.fr/paris-5-75005/restaurant-hawaien-106/yumy-bowl-236746",
+    "google_maps": "https://www.google.com/maps/search/Yumy+Bowl+19+Rue+Linn%C3%A9+75005+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.eat-list.fr/paris-5-75005/restaurant-hawaien-106/yumy-bowl-236746",
+    "source_kind": "autre",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Composez votre Yumy Bowl",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Petit bowl",
+            "description": "500 ml ; base au choix (riz blanc, riz vinaigré, salade, quinoa), autres choix non publiés",
+            "price": 10.9,
+            "status": "check",
+            "reason": "Choix non publiés : protéine végétale et sauce à vérifier"
+          },
+          {
+            "name": "Grand bowl",
+            "description": "1200 ml ; même composition",
+            "price": 13.9,
+            "status": "check",
+            "reason": "Choix non publiés : protéine végétale et sauce à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte lue sur les photos publiées par eat-list (non datées) : seules les bases et les tailles du bowl sont écrites. Pas de page Uber Eats trouvée. Sur place, demander un bowl avec riz et légumes conformes (concombre, carotte, radis, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

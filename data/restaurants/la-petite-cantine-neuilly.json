@@ -1,0 +1,463 @@
+{
+  "id": "la-petite-cantine-neuilly",
+  "name": "La Petite Cantine",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "1 rue de Lille, 92200 Neuilly-sur-Seine",
+  "postcode": "92200",
+  "city": "Neuilly-sur-Seine",
+  "lat": null,
+  "lng": null,
+  "summary": "Petite cantine du nord de Neuilly, à la limite de Levallois, nommée « La petite cantine - Poké » sur Uber Eats : poke bowls à composer et sandwichs briochés, le midi en semaine.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "midi seulement",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 31,
+      "url": "https://www.google.com/maps/search/La+Petite+Cantine+1+rue+de+Lille+92200+Neuilly-sur-Seine",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.9,
+      "scale": 5,
+      "count": 35,
+      "url": "https://www.ubereats.com/fr/store/la-petite-cantine-poke/ZZUSzYBVUuODMxb0nMBgJw",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/la-petite-cantine-poke/ZZUSzYBVUuODMxb0nMBgJw",
+    "google_maps": "https://www.google.com/maps/search/La+Petite+Cantine+1+rue+de+Lille+92200+Neuilly-sur-Seine",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h-15h (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/la-petite-cantine-poke/ZZUSzYBVUuODMxb0nMBgJw",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poke bowls à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke bowl petit",
+            "description": "1 base, 1 protéine et 4 toppings au choix, graines et sauce facultatives",
+            "price": 11.9,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, falafels, concombre, carottes, mangue, choux rouges, sésame, sans sauce"
+          },
+          {
+            "name": "Poke bowl grand",
+            "description": "1 base, 2 protéines et 5 toppings au choix",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Deux protéines obligatoires, une seule végétale (falafels)"
+          }
+        ]
+      },
+      {
+        "name": "Sandwichs",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Sandwich dinde",
+            "description": "Dinde, moutarde au miel, oignons crispy, fromage frais ciboulette, champignons, cheddar, pain brioché",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Dinde, fromage, moutarde"
+          },
+          {
+            "name": "Sandwich pastrami",
+            "description": "Pastrami, cheddar, choux blancs, cornichons doux, moutarde à l'ancienne, pain brioché",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Pastrami, fromage, moutarde"
+          },
+          {
+            "name": "Sandwich chicken",
+            "description": "Poulet croustillant, choux rouges, mayo maison piquante, cornichons doux, cheddar, pain brioché",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Poulet, mayonnaise, fromage"
+          },
+          {
+            "name": "Sandwich au thon",
+            "description": "Thon-mayo, roquette, pickles de concombre, pain brioché",
+            "price": 11.0,
+            "status": "no",
+            "reason": "Thon, mayonnaise"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule poke bowl à composer",
+            "description": "Poke bowl, dessert et boisson au choix",
+            "price": 15.9,
+            "status": "check",
+            "reason": "Poké conforme ; seul dessert possible : fruits frais (à vérifier)"
+          },
+          {
+            "name": "Formule sandwich",
+            "description": "Sandwich, dessert et boisson au choix",
+            "price": 14.0,
+            "status": "no",
+            "reason": "Sandwichs tous non conformes"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Frites",
+            "description": "Taille au choix",
+            "price": 2.5,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Panna cotta maison",
+            "description": "Graines de chia, coulis de fruits et lait d'amandes",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Lait d'amande"
+          },
+          {
+            "name": "Cake maison du jour",
+            "description": "Cake marbré chocolat-vanille, cœur chocolat",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Œufs et beurre (recette classique)"
+          },
+          {
+            "name": "Mousse au chocolat maison",
+            "description": "Parsemée de céréales croustillantes au chocolat",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Œufs (recette classique)"
+          },
+          {
+            "name": "Compote de pomme maison",
+            "description": "Noix, cannelle et raisins",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Noix"
+          },
+          {
+            "name": "Fruits frais",
+            "description": "Coupés le matin",
+            "price": 3.5,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          },
+          {
+            "name": "Banoffee maison",
+            "description": "Spéculoos, bananes, confiture de lait et chantilly",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Banane, lait, crème"
+          },
+          {
+            "name": "Cookie pépites de chocolat",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Beurre, œuf (recette classique)"
+          },
+          {
+            "name": "Brownie aux noix",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Noix"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz blanc vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Falafels",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Choux rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pois chiche",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pickles oignons",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Saumure non précisée (citron vert possible)"
+          },
+          {
+            "name": "Gingembre confit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Feta",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Cream cheese",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Graines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sésame grillé",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sésame wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Enrobage non détaillé"
+          },
+          {
+            "name": "Sésame blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Menthe",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sauce soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce sweet chili",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Sauce moutarde miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, miel"
+          },
+          {
+            "name": "Sauce vinaigrette citronnée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Sauce sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent à base de soja"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké conforme : le petit poke bowl avec riz blanc vinaigré, falafels, concombre, carottes, mangue, choux rouges (ou pois chiches), sésame, sans sauce. Le grand impose deux protéines (une seule végétale). Sandwichs exclus ; dessert : fruits frais à vérifier. Uber Eats écrit 92300, l'adresse est à Neuilly (92200).",
+  "researched": "2026-12-05"
+}
