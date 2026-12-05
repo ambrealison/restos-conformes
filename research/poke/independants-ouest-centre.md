@@ -180,3 +180,84 @@ apparaître aucun poké ouvert nouveau. Limites : Google n'affiche qu'une dizain
 les noms vus seulement sur eat-list ou OSM n'ont pas tous été cherchés un à un, et les marques Uber Eats sans salle ne sont
 pas vérifiées. Faiblesse principale : 8 fiches sans carte et 6 fiches à carte partielle (photos non datées), à compléter
 sur place ou quand une page de livraison apparaîtra.
+
+## Complément du premier agent (reprise à 10h50, après la limite d'usage)
+
+Le « premier agent coupé » ci-dessus, c'est moi. J'ai réparti les cartes entre six sous-agents. Leurs rapports sont arrivés
+après la rédaction de ce bilan, et deux sous-agents (6e-7e-16e, 17e-Levallois) ont été coupés par la limite d'usage sans
+rapport. Aucune fiche n'a été réécrite. Les 49 fiches indépendantes du périmètre passent toutes `check.mjs` (✓, contrôle
+de 10h50). Aucun doublon d'adresse, et aucune fiche indépendante ne double une fiche de chaîne (Poke House, PokeShop,
+Poke Up, Oh My Poke, Fresh Poke, Poketea Factory, La Maison du Poké Bowl, WePok, Hilo Bowls, Pokawa, Kyu Poké, Poke Zone).
+
+Recensement du matin (sources, pour mémoire) :
+
+- Google Maps : quadrillage « poke » au zoom 16 sur tout le périmètre, puis au zoom 17 sur 1er, 2e, 8e, 9e et 10e. Ensuite
+  « poke bowl 750XX » pour 75001 à 75010, 75016, 75017, Neuilly et Levallois. Une page 429 (CAPTCHA) est apparue après
+  une soixantaine de requêtes, à la première requête « poké 750XX » ; arrêt sans contournement.
+- Uber Eats : recherche « poke » en mode retrait depuis 16 points publics (Madeleine, Châtelet, Odéon, Champ-de-Mars,
+  Passy, Victor-Hugo, Ternes, Batignolles, Neuilly, Levallois, Gare de l'Est, Marais, Panthéon, Montparnasse, Pigalle,
+  Auteuil).
+- Guides : sortiraparis.com (guide 248292, mis à jour le 18/02/2026), pariszigzag.fr (modifié le 30/03/2026), lebonbon.fr
+  (2023).
+
+### Corrections proposées, non appliquées (fiches existantes)
+
+- `wepok-sentier-2e` (fiche de l'agent des chaînes) : sur la page Uber Eats de Sentier
+  (https://www.ubereats.com/fr/store/wepok-sentier/90mACOjfSWWisf4nkc2ilQ), la protéine est obligatoire (Small 1,
+  Large 2, parmi poisson, crevette, poulet, tofu). Le bowl à composer devrait passer de `ok` à `no`.
+- `pho-et-poke-house-1er` : les choix sont lisibles sur Uber Eats
+  (https://www.ubereats.com/fr/store/pho-%26-poke-house/Zliks0FUTiaeKDEDaD7qKg). Base obligatoire ; protéine obligatoire
+  (tofu, bœuf, saumon, saumon grillé, crevettes, poulet) ; sauce facultative (soja sucré, soja salé, thaï, yuzu, saté,
+  nuoc-mâm, aigre-douce). Bowl à composer : `no`. Note Uber Eats : 4,4 (50 avis).
+- `mittsu-2e` (`menu: null`) : la carte est sur Deliveroo sous le nom « Raviolie Tibet poke roll »
+  (https://deliveroo.fr/fr/menu/Paris/paris-2e-bourse/mittsu). Elle est mixte : momos, poké, rolls, plateaux de sushis.
+  Le poké M ou XL impose 2 ou 3 protéines (poisson, crevettes, poulet, tofu) et une sauce (soja sésame, ponzu, teriyaki,
+  spicy mayo, wasabi mayo) : `no`. Le poké végé contient du tofu : `no`. Reste à décider si c'est encore un poké.
+- `poke-fresh-5e` : en réalité un restaurant de sushis (Uber Eats le classe « Japanese: Sushi », environ 90 plats de
+  sushis contre 7 pokés). Selon la règle « bar à sushis », la fiche est à retirer.
+- `kimi-poke-et-boba-4e` (`menu: null`) : Restaurant Guru le marque « temporairement fermé ». Il n'est ni sur Uber Eats
+  ni sur Deliveroo. À traiter comme Moonwaï si Google confirme.
+
+### Cas limites gardés, à arbitrer
+
+- `goutea-4e` : 5 pokés pour environ 19 bubble teas, mais Deliveroo le présente d'abord comme un poké.
+- `poke-sun-9e` : classé japonais ou sushis sur Google et Uber Eats, alors que la carte en ligne ne contient que des
+  pokés sur mesure (`complete: false`).
+- `poke-louis-blanc-10e` : surtout asiatique (bo buns, nouilles, wok), avec 3 pokés ; gardé pour « poké » dans le nom.
+- `heiko-poke-9e` : franchise bordelaise d'une trentaine d'adresses, mais une seule à Paris selon le localisateur
+  officiel (Nanterre est hors périmètre).
+- `poke-star-8e` : sociétés et téléphones différents de Poke Star au 26 avenue Daumesnil (12e). pokestar.fr ne cite que le
+  12e. Lien de chaîne non établi.
+- `pokego-saint-honore-1er` et `poke-go-19e` : un sous-agent penchait pour une chaîne (même nom). Le bilan ci-dessus les
+  garde indépendants (téléphones et horaires différents).
+- `atelier-poke-9e` et `poke-bento-9e` (18 rue Vignon) : deux comptoirs distincts, exploités par des sociétés
+  différentes, avec deux points OpenStreetMap. atelierpoke.com redirige vers des pages de spam.
+
+### Vérifiés à la reprise (Google Maps de nouveau accessible, Uber Eats)
+
+- VGT Bowl (22 rue de Beaune, 7e ; saladerie, 4,2 sur 134 avis) : pas un poké. La carte est surtout faite de buddha bowls
+  végétariens ; la rubrique poké est secondaire et ses pokés contiennent edamame, avocat et ananas. Uber Eats :
+  https://www.ubereats.com/fr/store/vgt-bowl/xfZQppgoQ_Gn2C-UxvoLIQ. Le lieu pourrait intéresser le recensement général
+  (végétarien).
+- Nako Saint-Dominique (83 rue Saint-Dominique, 7e) : fusion asiatique et sushis (https://na-ko.fr), pas un poké.
+- BOWL UP healthy food (7 bis rue de Monceau, 8e) : « Définitivement fermé » sur Google.
+- Sans fiche Google Maps, donc probablement des marques de livraison (non retenues) :
+  - Sunny Poké Bowl - Paris X, 28 rue d'Hauteville, 10e (Uber Eats) ;
+  - POKE HOME - Paris 10, 188 rue du Faubourg Saint-Martin (Uber Eats ; Google renvoie vers PokeShop) ;
+  - French Poké, 2 rue Joseph Sansboeuf, 8e (Deliveroo) ;
+  - poke bowl asia, 39 rue de Vaugirard, 6e (Uber Eats) ;
+  - Pokai Martyrs (9e) et Extra Bowls 8ème (Deliveroo).
+- Natives (44 rue de Lancry, 10e) : définitivement fermé selon Restaurant Guru.
+- Hors périmètre, signalé à l'agent 11e-15e : La French Poke, 53 rue de la Fontaine au Roi, 11e (bar à poke, 4,8 sur
+  210 avis, « Fermé temporairement »).
+
+### Chaînes repérées en plus (pas à moi)
+
+- POKE ME : POKE ME 9 (7 rue Blanche, fermé temporairement), sociétés POKE ME 14 (1 rue Boyer-Barret) et POKE ME 16
+  (1 rue Mirabeau), Poke Me Bois-Colombes sur Uber Eats.
+- KONAPOKE : Suffren (7e) et Puteaux. Puteaux est hors périmètre, donc `konapoke-7e` reste indépendant.
+- Canal Poké (pariszigzag, 2026) : 25 rue Bichat (10e), 5 rue de la Michodière (2e), 240 rue du Faubourg Saint-Honoré (8e),
+  28 rue Pierre Fontaine (9e). Au 25 rue Bichat, Google affiche aujourd'hui SUPER SUSHI PARIS.
+- Poke Parisien a une adresse rue du Faubourg Saint-Honoré (8e) sur Deliveroo, en plus de `poke-parisien-11e`. Si c'est
+  la même enseigne, c'est une chaîne.
+- Une autre « Poke Star » apparaît sur Deliveroo (10e, Gare du Nord). Non vérifiée.

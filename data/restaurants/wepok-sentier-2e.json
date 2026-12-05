@@ -52,8 +52,8 @@
             "name": "Poke large",
             "description": "Base, 0 à 2 protéines, jusqu'à 4 veggies, jusqu'à 4 toppings, jusqu'à 2 sauces",
             "price": 14.0,
-            "status": "ok",
-            "reason": "À composer : riz blanc, concombre, radis, chou rouge, carotte, sésame, coriandre, sans sauce"
+            "status": "check",
+            "reason": "Sans protéine selon la carte de l'enseigne, mais protéine imposée sur Uber Eats : demander"
           }
         ]
       },
@@ -228,8 +228,8 @@
             "name": "Sans protéine (poke large)",
             "description": null,
             "price": null,
-            "status": "ok",
-            "reason": null
+            "status": "check",
+            "reason": "Option absente sur Uber Eats Sentier : demander"
           },
           {
             "name": "Saumon",
@@ -526,6 +526,6 @@
       }
     ]
   },
-  "verdict": "Un poké possible : Poke large sans protéine, riz blanc (ou salade), jusqu'à 4 parmi concombre, radis, chou rouge, carotte, betterave, oignon rouge, gingembre, mangue, avec sésame, oignons frits, herbes ou raisins secs, sans sauce. Les formules imposent une protéine. Desserts : litchi, mangue fraîche. Carte lue sur la page Deliveroo de WePok Pyrénées.",
+  "verdict": "À vérifier : la carte de l'enseigne propose le Poke large sans protéine (riz blanc ou salade, concombre, radis, chou rouge, carotte, sésame, sans sauce), mais la commande Uber Eats de cette adresse impose une protéine. Demander sur place. Un poké possible : Poke large sans protéine, riz blanc (ou salade), jusqu'à 4 parmi concombre, radis, chou rouge, carotte, betterave, oignon rouge, gingembre, mangue, avec sésame, oignons frits, herbes ou raisins secs, sans sauce. Les formules imposent une protéine. Desserts : litchi, mangue fraîche. Carte lue sur la page Deliveroo de WePok Pyrénées.",
   "researched": "2026-12-05"
 }

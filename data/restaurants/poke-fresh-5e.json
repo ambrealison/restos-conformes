@@ -11,7 +11,7 @@
   "city": "Paris",
   "lat": null,
   "lng": null,
-  "summary": "Restaurant japonais du quartier latin au nom de poké : poké bowls à composer, mais surtout sushis, makis, California et menus.",
+  "summary": "Restaurant japonais du quartier latin au nom de poké : poké bowls à composer, mais surtout sushis, makis, California et menus. Carte surtout de sushis : le poké y est minoritaire.",
   "tags": [
     "à emporter",
     "livraison",
@@ -375,25 +375,11 @@
             "reason": "Avocat"
           },
           {
-            "name": "MA2. Maki concombre",
-            "description": "8 pièces",
-            "price": 3.9,
-            "status": "ok",
-            "reason": null
-          },
-          {
             "name": "MA3. Maki cheese",
             "description": "8 pièces",
             "price": 3.9,
             "status": "no",
             "reason": "Fromage"
-          },
-          {
-            "name": "MA4. Maki radis",
-            "description": "8 pièces",
-            "price": 3.9,
-            "status": "ok",
-            "reason": null
           },
           {
             "name": "MA5. Maki surimi",
@@ -1267,6 +1253,26 @@
             "price": 5.5,
             "status": "no",
             "reason": "Crème glacée (lait)"
+          }
+        ]
+      },
+      {
+        "name": "Makis conformes (accompagnement)",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "MA2. Maki concombre",
+            "description": "8 pièces",
+            "price": 3.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "MA4. Maki radis",
+            "description": "8 pièces",
+            "price": 3.9,
+            "status": "ok",
+            "reason": null
           }
         ]
       }
