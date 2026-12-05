@@ -177,3 +177,73 @@ o31paris.fr affiché par Google pour Washington ne répond plus ; le site actif 
 Bonne : chaque adresse a été vérifiée sur sa fiche Google (statut, note, horaires) et recoupée avec le site de l'enseigne,
 Uber Eats ou le registre. Limites : carte de Washington réduite au bowl sur Uber Eats ; carte de KIBO NO KI Provence
 connue seulement par Rankeat (agrégateur, légumes non listés) ; l'adresse OMP NEUILLY reste un doute.
+
+## Toutes dernières pistes (5 décembre)
+
+Reprise des quatre pistes laissées par l'agent des indépendants 1er-10e, 16e, 17e, Neuilly, Levallois (« Chaînes
+repérées en plus » et « Vérifiés à la reprise »). Google Maps (navigateur intégré, sans connexion, pas de blocage 429),
+Deliveroo et Uber Eats (données des pages publiques), registre des entreprises (`recherche-entreprises.api.gouv.fr`),
+Paris Zigzag. **Aucune fiche écrite, aucune fiche existante modifiée** (pas de `chain` ajouté à `poke-parisien-11e`).
+WebSearch : 2 utilisées (sans résultat utile).
+
+### Canal Poké : les 4 adresses sont fermées
+
+Source du recensement : Paris Zigzag https://www.pariszigzag.fr/bar-restaurant/restaurant/poke-bowl-paris/ (modifié le
+30/03/2026, « désormais 4 adresses dans Paris »). Les quatre fiches Google Maps disent « Définitivement fermé » :
+
+- Canal Poké - Canal Saint-Martin, 25 rue Bichat (10e), 4,7 sur 1 066 avis (Google y affiche aujourd'hui SUPER SUSHI
+  PARIS, déjà noté par l'autre agent) ;
+- Canal Poké - Opera, 5 rue de la Michodière (2e), 4,8 sur 203 avis ;
+- Canal Poké - Saint-Honoré, 240 rue du Faubourg Saint-Honoré (8e), 4,7 sur 223 avis ;
+- Canal Poké - Pigalle, 28 rue Pierre Fontaine (9e), 4,8 sur 463 avis.
+
+Le site cité par l'article, canalpoke.com, redirige vers un domaine sans rapport ; canalpoke.fr n'existe pas ; aucune
+société « Canal Poké » au registre. Pas de fiche.
+
+### Poke Parisien, Faubourg Saint-Honoré : pas la même enseigne
+
+- La page Deliveroo « Poké Parisien » (https://deliveroo.fr/fr/menu/paris/paris-8eme-faubourg-saint-honore/poke-parisien)
+  est rattachée au quartier Faubourg Saint-Honoré, mais son adresse est le **42 rue de Berri (8e)**. Catégories « Bo Buns,
+  Poke », un seul article en ligne (« Plat + boisson », 10 €), ouverture à 9h.
+- Au 42 rue de Berri, Google Maps montre **Sushi Parisien** (restaurant de sushis, 3,9 sur 194 avis, ouvert) et aucun poké ;
+  le registre y donne T&F COMPAGNIE, enseigne SUSHI PARISIEN (active). C'est donc une marque de livraison du restaurant de
+  sushis, sans salle à ce nom.
+- Poke Parisien du 11e : société SSK (nom commercial POKE PARISIEN), seule au registre à porter ce nom, 16 bd Beaumarchais ;
+  le site https://pokeparisien.fr/ ne cite que cette adresse ; Google Maps ne montre qu'un Poke parisien.
+- Conclusion : pas une chaîne. Pas de fiche pour le 8e, `poke-parisien-11e` laissée telle quelle.
+
+### Poke Star du 10e : marque de livraison sans lien avec `poke-star-8e`
+
+- Page Deliveroo « Poké Star » (https://deliveroo.fr/fr/menu/paris/10eme-gare-du-nord/poke-star) : active (fermée à
+  l'heure de lecture, « Ouvre à 18:30 »), adresse **28 rue d'Hauteville (10e)**. Carte : 7 pokés à 13,90 € (saumon et/ou
+  thon rouge, avocat, edamame, et ananas ou mangue ou grenade), deux formules, un cookie au beurre. Pas de poké à composer.
+- Google Maps : aucun Poke Star à cette adresse (la recherche ne renvoie que ceux du 26 av. Daumesnil et du 29 rue du
+  Rocher) ; le 28 rue d'Hauteville est occupé par OTORO Omakase (4,7 sur 127 avis). Registre à cette adresse : OTORO
+  (créée en 2025) et CHAM D'HAUTEVILLE (enseigne SAE CHAM), aucune enseigne POKE STAR. L'agent ouest-centre avait déjà vu au
+  même numéro la marque Uber Eats « Sunny Poké Bowl - Paris X », sans salle.
+- Pas la même enseigne que Poke Star du 8e (ROYAL YUN) ni du 12e (H.Y. RESTO) : société différente, carte différente de
+  https://pokestar.fr/ (bowls « Saumon », « Thon », « Daurade », « Star »), aucun identifiant de marque commun sur Deliveroo.
+- Pas de fiche (marque de livraison, et de toute façon aucun plat possible pour JT : poisson, avocat et edamame dans
+  chaque poké). Pas de `chain` sur `poke-star-8e`.
+
+### VGT Bowl : même lieu que celui écarté, aucun plat principal possible
+
+- Une seule adresse : Google Maps « VGT Bowl », 22 rue de Beaune (7e, dans le Carré Rive Gauche), saladerie, 4,2 sur
+  134 avis, ouvert. La page Uber Eats où les buddha bowls végétariens ont été repérés
+  (https://www.ubereats.com/fr/store/vgt-bowl/xfZQppgoQ_Gn2C-UxvoLIQ) porte la même adresse (22 rue de Beaune, 75007).
+  C'est donc le lieu écarté par l'audit de la zone A, pas un autre.
+- Carte Uber Eats (lue ce jour) : 6 buddha bowls « Printemps » à 12,90 €, 7 pokés, 3 toasts, 5 desserts. Classique :
+  « Toast jambon de serrano », « Toast saumon fumé », pokés au saumon, au thon, au tarama. Pas un poké (rubrique poké
+  secondaire).
+- Aucun plat principal possible : chaque buddha bowl contient un exclu dans un élément principal (Le sud bowl : fenouil au
+  citron, navets à la sauce soja ; Le tonic : carottes au citron ; Le végétal : tomate, asperge, pamplemousse ; Le
+  gourmand : courgettes au citron, tomates ; Soft spicy : tomates cerises, poivrons ; L'Asian bowl : fèves de soja) ; les
+  pokés ont tous edamame, avocat et ananas ; les toasts ont fromage, avocat, jambon ou saumon. Seuls desserts plausibles :
+  compote de pommes à la vanille, perles de chia au lait de coco (coulis de fruits rouges à vérifier).
+- Décision de l'audit confirmée : pas de fiche.
+
+### Confiance
+
+Bonne sur ces quatre pistes : chaque adresse a été lue sur sa fiche Google Maps et recoupée avec le registre et la page
+de livraison. Seule limite : les marques de livraison (Poké Parisien du 8e, Poké Star du 10e) changent vite, mais aucune
+n'a de salle à son nom.
