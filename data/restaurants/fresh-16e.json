@@ -1,0 +1,543 @@
+{
+  "id": "fresh-16e",
+  "name": "Fresh",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "1 rue Mesnil, 75116 Paris",
+  "postcode": "75116",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de quartier (Victor Hugo) : salade bar à composer (base, 3 à 6 ingrédients, sauce), salades composées, bagels, quiches, soupes et pâtes.",
+  "tags": [
+    "à emporter",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.0,
+      "scale": 5,
+      "count": 153,
+      "url": "https://www.google.com/maps/search/?api=1&query=Fresh+1+rue+Mesnil+75116+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://fresh-restaurant.fr",
+    "menu": "https://commande.fresh-restaurant.fr/home/198/2/menu",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Fresh+1+rue+Mesnil+75116+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://commande.fresh-restaurant.fr/home/198/2/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Salade bar",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade bar 3",
+            "description": "Base salade et 3 ingrédients au choix, sauce",
+            "price": 8.95,
+            "status": "ok",
+            "reason": "À composer : quinoa, lentilles, brocolis, haricots verts, huile d'olive basilic"
+          },
+          {
+            "name": "Salade bar 4",
+            "description": "Base salade et 4 ingrédients au choix, sauce",
+            "price": 9.95,
+            "status": "ok",
+            "reason": "À composer : quinoa, lentilles, brocolis, haricots verts, huile d'olive basilic"
+          },
+          {
+            "name": "Salade bar 5",
+            "description": "Base salade et 5 ingrédients au choix, sauce",
+            "price": 11.45,
+            "status": "ok",
+            "reason": "À composer : quinoa, lentilles, brocolis, haricots verts, huile d'olive basilic"
+          },
+          {
+            "name": "Salade bar 6",
+            "description": "Base salade et 6 ingrédients au choix, sauce",
+            "price": 12.95,
+            "status": "ok",
+            "reason": "À composer : quinoa, lentilles, brocolis, haricots verts, huile d'olive basilic"
+          }
+        ]
+      },
+      {
+        "name": "Salades composées",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade Zero",
+            "description": "Base laitue ; haricot vert, brocolis, courgette",
+            "price": 8.95,
+            "status": "check",
+            "reason": "Sauce non précisée"
+          },
+          {
+            "name": "Salade Detox",
+            "description": "Base mesclun ; courgette, aubergine, quinoa",
+            "price": 8.95,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Salade Italienne",
+            "description": null,
+            "price": 11.45,
+            "status": "no",
+            "reason": "Tomate, maïs"
+          },
+          {
+            "name": "Salade Roma",
+            "description": null,
+            "price": 10.95,
+            "status": "no",
+            "reason": "Jambon, parmesan, tomate confite"
+          },
+          {
+            "name": "Salade Grecque",
+            "description": null,
+            "price": 10.95,
+            "status": "no",
+            "reason": "Tomate, feta"
+          },
+          {
+            "name": "Salade Océane",
+            "description": null,
+            "price": 9.95,
+            "status": "no",
+            "reason": "Thon, emmental, tomate"
+          },
+          {
+            "name": "Salade Forestière",
+            "description": null,
+            "price": 11.45,
+            "status": "no",
+            "reason": "Œuf, tomate"
+          },
+          {
+            "name": "Salade Automne",
+            "description": null,
+            "price": 13.95,
+            "status": "no",
+            "reason": "Jambon, œuf, feta, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Bagels",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bagels (New Yorkais, Parisien, Norvégien, Texan, Océan, Fresh, Italien, Foie gras, Provençal, Mexicain)",
+            "description": null,
+            "price": 7.9,
+            "status": "no",
+            "reason": "Viande, poisson ou fromage dans chaque recette"
+          }
+        ]
+      },
+      {
+        "name": "Quiches",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Quiches (3 fromages, lorraine, saumon-brocolis, poireaux)",
+            "description": null,
+            "price": 9.2,
+            "status": "no",
+            "reason": "Œufs, crème"
+          }
+        ]
+      },
+      {
+        "name": "Pâtes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Fusilli, Penne",
+            "description": null,
+            "price": 8.9,
+            "status": "check",
+            "reason": "Sauce non précisée ; œufs possibles"
+          }
+        ]
+      },
+      {
+        "name": "Soupes",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Soupe velouté potiron",
+            "description": null,
+            "price": 4.9,
+            "status": "check",
+            "reason": "Crème possible"
+          },
+          {
+            "name": "Soupe velouté poireaux",
+            "description": null,
+            "price": 4.9,
+            "status": "check",
+            "reason": "Crème possible"
+          },
+          {
+            "name": "Soupe velouté légume",
+            "description": null,
+            "price": 4.9,
+            "status": "check",
+            "reason": "Crème possible"
+          },
+          {
+            "name": "Soupe champignon",
+            "description": null,
+            "price": 4.9,
+            "status": "check",
+            "reason": "Crème possible"
+          },
+          {
+            "name": "Soupe du jour",
+            "description": null,
+            "price": 4.9,
+            "status": "check",
+            "reason": "Recette du jour"
+          },
+          {
+            "name": "Soupe velouté tomate",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Tomate"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu salade bar",
+            "description": "1 salade bar, 1 boisson et 1 dessert",
+            "price": 12.95,
+            "status": "ok",
+            "reason": "Salade bar comme ci-dessus ; dessert : compote de pommes"
+          },
+          {
+            "name": "Menu soupe",
+            "description": "1 soupe, 1 salade bar (2 ingrédients) et 1 dessert",
+            "price": 13.9,
+            "status": "check",
+            "reason": "Soupes à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Lentille",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mesclun",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Laitue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Romaine",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mâche - épinard",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâte",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles"
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Betterave",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Courgette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carotte râpée",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignon",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Haricot vert",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Brocolis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Petit pois",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Croûtons",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Beurre possible"
+          },
+          {
+            "name": "Coleslaw",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Sauce mayonnaise habituelle"
+          },
+          {
+            "name": "Tomate, tomate confite",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Aubergine",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Poulet, jambon, thon, surimi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          },
+          {
+            "name": "Œuf",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Emmental, feta, mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Huile d'olive basilic",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Vinaigrette nature",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Moutarde possible"
+          },
+          {
+            "name": "Vinaigrette balsamique",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Moutarde possible"
+          },
+          {
+            "name": "Huile d'olive citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Sauce miel moutarde",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel, moutarde"
+          },
+          {
+            "name": "Sauce César",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, œuf"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Compote de pommes",
+            "description": null,
+            "price": 2.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade de fruit",
+            "description": null,
+            "price": 2.9,
+            "status": "check",
+            "reason": "Fruits du jour non précisés"
+          },
+          {
+            "name": "Fromages blancs (nature, fruits rouges, muesli, cookie, crème de marron, spéculos, miel noix)",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Muffin, cookie, tartelette",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Beurre, œufs (recette classique)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "4 plats possibles : la salade bar (3 à 6 ingrédients), par exemple quinoa, lentilles, brocolis, haricots verts, betterave avec l'huile d'olive basilic (les vinaigrettes sont à vérifier). Compote de pommes en dessert.",
+  "researched": "2026-12-05"
+}

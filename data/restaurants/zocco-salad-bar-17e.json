@@ -1,0 +1,448 @@
+{
+  "id": "zocco-salad-bar-17e",
+  "name": "Zocco Salad Bar",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "12 rue des Dames, 75017 Paris",
+  "postcode": "75017",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à salades des Batignolles : salade à composer (4 ou 6 ingrédients, topping, sauce), salades signatures, plats du jour, soupes et wraps.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 77,
+      "url": "https://www.google.com/maps/search/?api=1&query=Zocco+Salad+Bar+12+rue+des+Dames+75017+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/zocco/fyLonaErTYeqpgpVca5oiQ",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Zocco+Salad+Bar+12+rue+des+Dames+75017+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven, 11h-17h30 (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/zocco/fyLonaErTYeqpgpVca5oiQ",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Bar à salades",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Compose ta salade",
+            "description": "Base au choix, 4 ingrédients (ou 6) + un topping, sauce au choix",
+            "price": 14.7,
+            "status": "ok",
+            "reason": "À composer : pommes de terre, patate douce, brocolis, haricots verts, sans sauce"
+          }
+        ]
+      },
+      {
+        "name": "Salades signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "La César",
+            "description": "Romaine, poulet grillé, parmesan, croûtons, sauce César",
+            "price": 16.8,
+            "status": "no",
+            "reason": "Poulet, parmesan, sauce César"
+          },
+          {
+            "name": "La Grecque",
+            "description": "Tomates, concombre, olives noires, feta, origan",
+            "price": 14.0,
+            "status": "no",
+            "reason": "Tomate, feta"
+          },
+          {
+            "name": "La Saumon gourmande",
+            "description": null,
+            "price": 18.3,
+            "status": "no",
+            "reason": "Saumon, avocat, tomate, fromage frais"
+          },
+          {
+            "name": "La Veggie",
+            "description": "Quinoa, poivrons marinés, tomates séchées, pois chiches rôtis, olives",
+            "price": 15.0,
+            "status": "no",
+            "reason": "Poivrons, tomates séchées"
+          }
+        ]
+      },
+      {
+        "name": "Plats du jour",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Le poulet forestier",
+            "description": null,
+            "price": 16.7,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Le poisson et douceur de carottes",
+            "description": null,
+            "price": 18.2,
+            "status": "no",
+            "reason": "Poisson, beurre"
+          },
+          {
+            "name": "Le saumon miel et soja",
+            "description": null,
+            "price": 19.2,
+            "status": "no",
+            "reason": "Saumon, miel, soja"
+          }
+        ]
+      },
+      {
+        "name": "Sandwichs et wraps",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poulet César wrap",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poulet, parmesan, tomate"
+          },
+          {
+            "name": "Club sandwich poulet",
+            "description": null,
+            "price": 10.7,
+            "status": "no",
+            "reason": "Poulet, tomate"
+          },
+          {
+            "name": "Club sandwich tuna",
+            "description": null,
+            "price": 10.7,
+            "status": "no",
+            "reason": "Thon, œuf, fromage"
+          },
+          {
+            "name": "Thon wrap",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Thon, œuf, fromage, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Soupes maison",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Courgette et carotte",
+            "description": null,
+            "price": 5.5,
+            "status": "check",
+            "reason": "Recette onctueuse non détaillée (crème ?)"
+          },
+          {
+            "name": "Lentilles corail",
+            "description": null,
+            "price": 7.4,
+            "status": "check",
+            "reason": "Recette non détaillée (tomate, crème ?)"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Green Deal",
+            "description": null,
+            "price": 16.9,
+            "status": "ok",
+            "reason": "À composer : salade 4 ingrédients comme ci-dessus + boisson"
+          },
+          {
+            "name": "Green Select",
+            "description": null,
+            "price": 17.9,
+            "status": "ok",
+            "reason": "À composer : salade 6 ingrédients + boisson, dessert à choisir (compote ?)"
+          },
+          {
+            "name": "Green Roll",
+            "description": null,
+            "price": 19.5,
+            "status": "no",
+            "reason": "Wraps au poulet ou au thon"
+          },
+          {
+            "name": "Le 17ème bowl",
+            "description": null,
+            "price": 25.5,
+            "status": "no",
+            "reason": "Plats du jour et salades signatures non conformes"
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients (salade à composer)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Carottes râpées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Betteraves",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fenouil",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Échalotes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Brocolis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pommes de terre ail et persil",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Olives noires ou vertes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Patate douce rôtie",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Haricots verts",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons marinés",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Courgettes marinées",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Oignons pickles",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Saumure non précisée"
+          },
+          {
+            "name": "Tomates cerises, tomates séchées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Aubergine marinée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Poivrons grillés",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Asperges",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Asperge"
+          },
+          {
+            "name": "Guacamole",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Mozzarella, feta, gruyère, parmesan",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Persil, coriandre, ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons crispy",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Raisins secs",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mélange de graines",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Mélange non précisé"
+          }
+        ]
+      },
+      {
+        "name": "Desserts maison",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Compote maison",
+            "description": null,
+            "price": 4.7,
+            "status": "check",
+            "reason": "Fruits de saison non précisés"
+          },
+          {
+            "name": "Fromage blanc et coulis",
+            "description": null,
+            "price": 4.7,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Mousse au chocolat intense maison",
+            "description": null,
+            "price": 4.7,
+            "status": "no",
+            "reason": "Œufs (recette classique)"
+          },
+          {
+            "name": "Cupcake",
+            "description": null,
+            "price": 4.7,
+            "status": "no",
+            "reason": "Beurre, œufs (recette classique)"
+          },
+          {
+            "name": "Cake du jour",
+            "description": null,
+            "price": 4.7,
+            "status": "no",
+            "reason": "Beurre, œufs (recette classique)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat possible : la salade à composer (ou les formules Green Deal et Green Select), avec par exemple pommes de terre ail et persil, patate douce, brocolis et haricots verts, sans sauce. Bases et sauces ne sont pas listées en ligne : les demander sur place.",
+  "researched": "2026-12-05"
+}

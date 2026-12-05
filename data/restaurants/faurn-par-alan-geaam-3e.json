@@ -1,0 +1,354 @@
+{
+  "id": "faurn-par-alan-geaam-3e",
+  "name": "Faurn par Alan Geaam",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise",
+    "Street food"
+  ],
+  "address": "212 rue Saint-Martin, 75003 Paris",
+  "postcode": "75003",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Four libanais du chef Alan Geaam : man'ouchés, galettes sâj et mezzés. La man'ouché et la galette sâj au zaatar sont conformes.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "brunch"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Uber Eats",
+      "score": 4.4,
+      "scale": 5,
+      "count": null,
+      "url": "https://www.ubereats.com/fr/store/faurn-par-alan-geaam/Vjl1NrrLU_-6MU-BJEddjA",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/faurn-par-alan-geaam/Vjl1NrrLU_-6MU-BJEddjA",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours, 8h30-22h (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/faurn-par-alan-geaam/Vjl1NrrLU_-6MU-BJEddjA",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Man'ouché",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Man'ouché Traditionnelle",
+            "description": "zaatar",
+            "price": 4.8,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Man'ouché Keshek",
+            "description": "blé fermenté",
+            "price": 9.1,
+            "status": "no",
+            "reason": "Kechek : blé fermenté au yaourt"
+          },
+          {
+            "name": "Man'ouché Royale",
+            "description": "double man'ouché halloumi-mozzarella et zaatar",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Man'ouché Halloumi, graines de nigelle",
+            "description": null,
+            "price": 8.4,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Man'ouché mixte Halloumi, Zaatar",
+            "description": null,
+            "price": 9.8,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Man'ouché Akkawi",
+            "description": "fromage au lait de vache",
+            "price": 9.1,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Man'ouché Labneh, crudités",
+            "description": "labneh, concombre, tomates cerises, olives, menthe",
+            "price": 10.8,
+            "status": "no",
+            "reason": "Labneh (yaourt)"
+          },
+          {
+            "name": "Man'ouché Zaatar, labneh & crudités",
+            "description": null,
+            "price": 10.8,
+            "status": "no",
+            "reason": "Labneh (yaourt)"
+          },
+          {
+            "name": "Man'ouché Mouhamara & kashkaval",
+            "description": "crème de noix et poivrons, fromage",
+            "price": 11.8,
+            "status": "no",
+            "reason": "Noix, poivron, fromage"
+          },
+          {
+            "name": "Man'ouché 4 fromages",
+            "description": null,
+            "price": 18.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Man'ouché Lahme Bi Ajin",
+            "description": "viande",
+            "price": 11.7,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Man'ouché Soujouk & fromage",
+            "description": null,
+            "price": 15.6,
+            "status": "no",
+            "reason": "Saucisse, fromage"
+          },
+          {
+            "name": "Awarma",
+            "description": "viande d'agneau",
+            "price": 11.8,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Awarma & œuf",
+            "description": null,
+            "price": 13.8,
+            "status": "no",
+            "reason": "Agneau, oeuf"
+          }
+        ]
+      },
+      {
+        "name": "Galettes Sâj",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Galette Sâj au Zaatar",
+            "description": "zaatar, herbes et épices du Levant",
+            "price": 7.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Galette Sâj au Labneh et Zaatar",
+            "description": null,
+            "price": 7.9,
+            "status": "no",
+            "reason": "Labneh (yaourt)"
+          },
+          {
+            "name": "Galette Sâj au Labneh",
+            "description": "labneh, concombre, tomates, olives",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Labneh (yaourt)"
+          },
+          {
+            "name": "Galette Sâj au Halloumi et Mozzarella",
+            "description": null,
+            "price": 9.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Galette Sâj au Halloumi, Mozzarella et Soujouk",
+            "description": null,
+            "price": 10.5,
+            "status": "no",
+            "reason": "Fromage, saucisse"
+          },
+          {
+            "name": "Galette Sâj à la Kefta d'agneau épicée",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Galette Sâj à la Kefta de poulet épicée",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Spécialités et kaake",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Fatayer géant",
+            "description": "épinard et feta",
+            "price": 8.4,
+            "status": "no",
+            "reason": "Feta"
+          },
+          {
+            "name": "Kaake Akawi & sumac",
+            "description": null,
+            "price": 10.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Kaake Labneh & crudités",
+            "description": null,
+            "price": 10.5,
+            "status": "no",
+            "reason": "Labneh"
+          },
+          {
+            "name": "Kaake Chèvre, miel et noix",
+            "description": null,
+            "price": 11.5,
+            "status": "no",
+            "reason": "Chèvre, miel, noix"
+          },
+          {
+            "name": "Kaake Kashkaval & Dinde",
+            "description": null,
+            "price": 11.5,
+            "status": "no",
+            "reason": "Dinde, fromage"
+          }
+        ]
+      },
+      {
+        "name": "Mezzés",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Houmous",
+            "description": "pois chiches, huile d'olive, herbes",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Baba-Ganoush",
+            "description": "aubergine, sésame, citron, grenade",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Aubergine, citron"
+          },
+          {
+            "name": "Labneh et olives",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Labneh"
+          },
+          {
+            "name": "Salade Fattouche",
+            "description": "crudités et herbes, pain pita croustillant",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Fattouche : tomate et citron dans la recette"
+          },
+          {
+            "name": "Taboulé",
+            "description": "persil, tomate, boulgour, citron",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Tomate, citron"
+          },
+          {
+            "name": "Moussaka Végétarienne",
+            "description": "aubergines, tomates, béchamel",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Aubergine, tomate, béchamel"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Sachet pain pita",
+            "description": "5 tranches",
+            "price": 2.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Crudités",
+            "description": "pot de crudités",
+            "price": 2.5,
+            "status": "check",
+            "reason": "Crudités non précisées (tomate ?)"
+          },
+          {
+            "name": "Pickles",
+            "description": "assortiment de légumes picklés",
+            "price": 3.0,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Meghli",
+            "description": "riz et cannelle",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Meghli souvent garni de noix et pistaches"
+          },
+          {
+            "name": "Mouhalabieh",
+            "description": "flan à la fleur d'oranger",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Custard",
+            "description": "crème vanille et chocolat",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Lait, oeuf"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats conformes : la man'ouché traditionnelle au zaatar (4,80 €) et la galette sâj au zaatar (7,90 €). Tout le reste a fromage, labneh, viande, citron ou tomate.",
+  "researched": "2026-12-05"
+}

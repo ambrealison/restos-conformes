@@ -1,0 +1,40 @@
+{
+  "id": "poke-street-paris-18e",
+  "name": "Poké Street Paris",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "78 rue Lamarck, 75018 Paris",
+  "postcode": "75018",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de la rue Lamarck, au pied de Montmartre. Seule une page Instagram est indiquée, sans carte lisible.",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.2,
+      "scale": 5,
+      "count": 111,
+      "url": "https://www.google.com/maps/search/POK%C3%89+STREET+PARIS+78+Rue+Lamarck+75018+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/POK%C3%89+STREET+PARIS+78+Rue+Lamarck+75018+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Samedi 11h-23h (Google ; autres jours non relevés)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne (Instagram seulement, pas de page Uber Eats ni Deliveroo trouvée) : impossible de dire si un poké conforme est possible. À voir sur place ou par téléphone (01 46 06 71 70).",
+  "researched": "2026-12-05"
+}

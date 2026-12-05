@@ -1,0 +1,617 @@
+{
+  "id": "papilles-16e",
+  "name": "Papilles",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "37 avenue de la Grande Armée, 75116 Paris",
+  "postcode": "75116",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Salad bar : bowls à composer chauds ou froids (2 bases, 4 ingrédients, topping, sauce), bowls signatures, pâtes à composer, tartes et soupes.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.2,
+      "scale": 5,
+      "count": 56,
+      "url": "https://www.google.com/maps/search/?api=1&query=Papilles+37+avenue+de+la+Grande+Armee+75116+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://saladbarpapilles.com",
+    "menu": "https://papilles.commandes.io/home/5502/2/menu",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Papilles+37+avenue+de+la+Grande+Armee+75116+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/saladbarpapilles/",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://papilles.commandes.io/home/5502/2/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Composez votre Bowl",
+            "description": "2 bases + 4 ingrédients + 1 topping + 1 sauce, chaud ou froid",
+            "price": 11.5,
+            "status": "ok",
+            "reason": "À composer : quinoa, lentilles, pois chiches, patate douce, brocolis, sans sauce"
+          },
+          {
+            "name": "Bowl Veggie",
+            "description": "Quinoa et mâche, choux rouges, carottes, édamame, falafels, omega sprinkles, sauce sésame",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Edamame, sauce sésame (soja ?)"
+          },
+          {
+            "name": "Bowl Caesar",
+            "description": null,
+            "price": 11.5,
+            "status": "no",
+            "reason": "Poulet, fromage, œuf, tomate"
+          },
+          {
+            "name": "Bowl Pasta",
+            "description": null,
+            "price": 11.5,
+            "status": "no",
+            "reason": "Jambon, mozzarella, tomate, pesto"
+          },
+          {
+            "name": "Bowl Equilibre",
+            "description": null,
+            "price": 11.5,
+            "status": "no",
+            "reason": "Poulet, avocat, sauce citronnée"
+          },
+          {
+            "name": "Bowl Provençal",
+            "description": null,
+            "price": 11.5,
+            "status": "no",
+            "reason": "Thon, tomates"
+          },
+          {
+            "name": "Bowl Energie",
+            "description": null,
+            "price": 11.5,
+            "status": "no",
+            "reason": "Œuf poché, tomates confites, moutarde"
+          },
+          {
+            "name": "Bowl Crousty Poulet",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Pâtes et tartes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pâtes fraîches à composer",
+            "description": "1 base + 1 sauce (ou 3 ingrédients)",
+            "price": 7.9,
+            "status": "check",
+            "reason": "Pâtes fraîches (œufs ?) et sauces non détaillées"
+          },
+          {
+            "name": "Tarte salée",
+            "description": null,
+            "price": 5.9,
+            "status": "no",
+            "reason": "Œufs, crème (recette classique)"
+          }
+        ]
+      },
+      {
+        "name": "Soupes",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Soupe du jour",
+            "description": null,
+            "price": 4.9,
+            "status": "check",
+            "reason": "Recette du jour"
+          },
+          {
+            "name": "Gaspacho du jour",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Tomate (recette classique)"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles (froides ou chaudes)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz (froid ou chaud)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Boulgour",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Blé",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mélange 5 graines (chaud)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mâche, jeunes pousses d'épinard, roquette, batavia, romaine",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Taboulé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron dans la recette du taboulé"
+          },
+          {
+            "name": "Pâtes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles"
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Pois chiches",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Falafels de pois chiches (chaud)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Patate douce rôtie (chaud)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pommes de terre rôties (chaud)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Brocolis vapeur (chaud)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou-fleur rôti au curry (chaud)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Courgette rôtie (chaud)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons mélange forestier (chaud)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons de Paris émincés",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Betterave",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Choux rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes râpées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Courgettes râpées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges émincés",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Olives vertes et kalamata",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Courgettes marinées, carottes marinées au cumin, artichauts marinés",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Tartare de concombre",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non précisé"
+          },
+          {
+            "name": "Tomates (tranchées, cerises, confites, tartare)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Fèves d'édamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Poivrons marinés",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Houmous",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron dans la recette"
+          },
+          {
+            "name": "Ananas rôti",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Fromages",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Œufs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Viandes, poissons, crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mix de graines et raisins secs",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pickles d'oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cornichons aigres-doux",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Omega sprinkles",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Mélange non détaillé"
+          },
+          {
+            "name": "Croûtons",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Beurre possible"
+          },
+          {
+            "name": "Cerneaux de noix",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Noix"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Balsamique",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Moutarde possible"
+          },
+          {
+            "name": "Traditionnelle",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Moutarde probable"
+          },
+          {
+            "name": "Citronnée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Ancienne",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde"
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Soja probable"
+          },
+          {
+            "name": "Pesto vert",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Miel moutarde",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel, moutarde"
+          },
+          {
+            "name": "Caesar",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, œuf"
+          },
+          {
+            "name": "Andalouse",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise, tomate, poivron"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Compote de fruits",
+            "description": null,
+            "price": 3.0,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          },
+          {
+            "name": "Salade de fruits frais",
+            "description": null,
+            "price": 3.0,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          },
+          {
+            "name": "Pudding lait de coco et perles de chia",
+            "description": null,
+            "price": 3.0,
+            "status": "check",
+            "reason": "Coulis ou garniture non précisés"
+          },
+          {
+            "name": "Fromage blanc, panna cotta, riz au lait, mousse, cheesecakes, tiramisus, fondant",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Produits laitiers ou œufs"
+          },
+          {
+            "name": "Muffins, cookies, cakes, flan, tartes",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Beurre, œufs (recettes classiques)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat possible : le bowl à composer, par exemple quinoa et lentilles, pois chiches, patate douce rôtie, brocolis, chou-fleur au curry, oignons frits, sans sauce (sauces à vérifier ou exclues). Bowls signatures tous non conformes.",
+  "researched": "2026-12-05"
+}

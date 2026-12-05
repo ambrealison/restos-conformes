@@ -1,0 +1,203 @@
+{
+  "id": "poke-bowl-9e",
+  "name": "Poké Bowl Paris 9ème",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "62 rue de la Chaussée d'Antin, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké du midi près de la Trinité (« Poke Bowl - Chaussée d'Antin 9 ème » sur Uber Eats) : quatre pokés signature, pokés à composer M et L, desserts maison.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "midi seulement",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 282,
+      "url": "https://www.google.com/maps/search/Pok%C3%A9+Bowl+Paris+9%C3%A8me+62+rue+de+la+Chauss%C3%A9e+d%27Antin+75009+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/poke-bowl-chaussee-dantin-9-eme/7FHosWVsSSqnI9DiSqbEgA",
+    "google_maps": "https://www.google.com/maps/search/Pok%C3%A9+Bowl+Paris+9%C3%A8me+62+rue+de+la+Chauss%C3%A9e+d%27Antin+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h15-15h, fermé le dimanche (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/poke-bowl-chaussee-dantin-9-eme/7FHosWVsSSqnI9DiSqbEgA",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokés bowls à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké bowl M à composer",
+            "description": "1 base, 3 protéines (obligatoires, 3 différentes), 1 sauce maison facultative, 1 topping, 1 accompagnement",
+            "price": 11.9,
+            "status": "no",
+            "reason": "3 protéines différentes obligatoires ; seul le falafel est végétal"
+          },
+          {
+            "name": "Poké bowl L à composer",
+            "description": "1 base, 5 protéines (obligatoires, 5 différentes), 1 sauce maison facultative, 1 topping, 1 accompagnement",
+            "price": 15.9,
+            "status": "no",
+            "reason": "5 protéines différentes obligatoires ; seul le falafel est végétal"
+          }
+        ]
+      },
+      {
+        "name": "Pokés signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké bowl Brian",
+            "description": "Riz brun de Camargue, poulet cuisiné, coleslaw, concombre, houmous maison, coriandre, graines de tournesol, sauce thaï (sriracha, huile de sésame, citron vert)",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, houmous, citron vert"
+          },
+          {
+            "name": "Poké bowl",
+            "description": "Riz brun de Camargue, saumon frais, coleslaw, concombre, avocat, cébette, sésame, sauce bowl (huile de sésame, citron, gingembre)",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, avocat, citron"
+          },
+          {
+            "name": "Poké bowl Rosa",
+            "description": "Riz brun de Camargue, thon mariné, carottes-courgettes-citron, edamame, mangue, oignons frais, sésame, sauce sweety (soja sucré, huile d'olive, citron)",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Thon, edamame, soja, citron"
+          },
+          {
+            "name": "Poké bowl veggie",
+            "description": "Quinoa d'Anjou, falafel maison, coleslaw, edamame, avocat, coriandre, graines, sauce india (crème liquide, curry, soja)",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Edamame, avocat, crème, soja"
+          }
+        ]
+      },
+      {
+        "name": "Formules pokés",
+        "course": "formule",
+        "items": [
+          { "name": "Formule medium", "description": "1 poké bowl M, 1 dessert et 1 boisson au choix", "price": 14.9, "status": "no", "reason": "Poké M : protéines animales obligatoires" },
+          { "name": "Formule large", "description": "1 poké bowl L, 1 dessert et 1 boisson au choix", "price": 18.9, "status": "no", "reason": "Poké L : protéines animales obligatoires" }
+        ]
+      },
+      {
+        "name": "Bases (1 obligatoire)",
+        "course": "autre",
+        "items": [
+          { "name": "Riz brun de Camargue", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Quinoa d'Anjou", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Mixte riz", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Quinoa", "description": null, "price": null, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Protéines (3 ou 5 obligatoires)",
+        "course": "autre",
+        "items": [
+          { "name": "Falafel maison", "description": null, "price": null, "status": "check", "reason": "Recette maison non détaillée" },
+          { "name": "Saumon frais", "description": null, "price": null, "status": "no", "reason": "Poisson" },
+          { "name": "Daurade marin", "description": null, "price": null, "status": "no", "reason": "Poisson" },
+          { "name": "Thon mariné", "description": null, "price": null, "status": "no", "reason": "Poisson" },
+          { "name": "Poulet cuisiné", "description": null, "price": null, "status": "no", "reason": "Poulet" },
+          { "name": "Mozzarella", "description": null, "price": null, "status": "no", "reason": "Fromage" },
+          { "name": "Œufs bio", "description": null, "price": null, "status": "no", "reason": "Œuf" }
+        ]
+      },
+      {
+        "name": "Accompagnement (1 obligatoire)",
+        "course": "autre",
+        "items": [
+          { "name": "Concombre", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Choux rouge", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Betterave", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Pomme", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Lentilles verte du berry", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Radis", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Courgettes", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Mangue (+1 €)", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Carottes (+1 €)", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Légumes de saison", "description": null, "price": null, "status": "check", "reason": "Légumes non précisés" },
+          { "name": "Algues (+1 €)", "description": null, "price": null, "status": "check", "reason": "Algues souvent assaisonnées au soja" },
+          { "name": "Coleslaw", "description": null, "price": null, "status": "check", "reason": "Coleslaw souvent à la mayonnaise (œuf, moutarde)" },
+          { "name": "Edamame", "description": null, "price": null, "status": "no", "reason": "Soja" },
+          { "name": "Avocat", "description": null, "price": null, "status": "no", "reason": "Avocat" },
+          { "name": "Citron", "description": null, "price": null, "status": "no", "reason": "Citron" },
+          { "name": "Houmous maison (+1 €)", "description": null, "price": null, "status": "no", "reason": "Houmous : citron dans la recette" }
+        ]
+      },
+      {
+        "name": "Topping (1 obligatoire)",
+        "course": "autre",
+        "items": [
+          { "name": "Coriandre", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Gingembre", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Cébette", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Oignons crispy", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Sésame bio", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Ciboulette", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Tournesol bio", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Mixte graines bio", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Piment", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Cacahuètes", "description": null, "price": null, "status": "no", "reason": "Arachide" }
+        ]
+      },
+      {
+        "name": "Sauce (1 au plus, facultative)",
+        "course": "autre",
+        "items": [
+          { "name": "Spicy (piments frais, huile d'olive et menthe)", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Bowl (huile de sésame, citron et ginger)", "description": null, "price": null, "status": "no", "reason": "Citron" },
+          { "name": "India (crème liquide, curry et sésame)", "description": null, "price": null, "status": "no", "reason": "Crème" },
+          { "name": "Thaï (sriracha, huile de sésame et citron vert)", "description": null, "price": null, "status": "no", "reason": "Citron vert" },
+          { "name": "Sweety (soja sucré, huile d'olive et citron)", "description": null, "price": null, "status": "no", "reason": "Soja, citron" },
+          { "name": "Nature (huile d'olive, citron)", "description": null, "price": null, "status": "no", "reason": "Citron" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Pudding de chia et coulis", "description": "Pudding de graines de chia, nappé de coulis", "price": 3.2, "status": "check", "reason": "Lait du pudding et coulis non précisés" },
+          { "name": "Salade de fruits frais", "description": "Assortiment de fruits frais coupés", "price": 3.2, "status": "check", "reason": "Fruits non précisés" },
+          { "name": "Dessert du moment", "description": "Recette variable", "price": 2, "status": "check", "reason": "Recette non précisée" },
+          { "name": "Fromage blanc et coulis", "description": null, "price": 3.2, "status": "no", "reason": "Fromage blanc" },
+          { "name": "Fromage blanc et muesli", "description": null, "price": 3.2, "status": "no", "reason": "Fromage blanc, muesli (avoine)" },
+          { "name": "Fromage grec figue miel", "description": null, "price": 3.2, "status": "no", "reason": "Fromage, miel" },
+          { "name": "Fromage blanc spéculoos", "description": null, "price": 3.2, "status": "no", "reason": "Fromage blanc" },
+          { "name": "Panna cotta", "description": "Crème dessert italienne", "price": 3.2, "status": "no", "reason": "Crème" },
+          { "name": "Gâteau maison", "description": "Part de gâteau maison", "price": 2, "status": "no", "reason": "Gâteau : œufs et beurre (recette classique)" },
+          { "name": "Cake pomme cannelle", "description": null, "price": 2, "status": "no", "reason": "Cake : œufs et beurre (recette classique)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun poké conforme sur la carte écrite : les bowls à composer imposent 3 protéines différentes (5 en L) et la seule végétale est le falafel. Demander sur place un bowl M au falafel seul : riz brun ou quinoa, concombre, chou rouge, sésame, sauce Spicy (piment, huile d'olive, menthe).",
+  "researched": "2026-12-05"
+}

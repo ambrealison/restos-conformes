@@ -1,0 +1,335 @@
+{
+  "id": "tashi-delek-5e",
+  "name": "Tashi Delek",
+  "type": "classique",
+  "cuisine": [
+    "Asiatique"
+  ],
+  "address": "4 rue des Fossés Saint-Jacques, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant tibétain du Quartier latin, ouvert depuis plus de 30 ans, cuisine faite maison. La carte propose un momo vegan aux épinards et champignons sauvages.",
+  "tags": [
+    "réservation"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 777,
+      "url": "https://www.google.com/maps/search/Tashi+Delek+4+rue+des+Foss%C3%A9s+Saint-Jacques+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://menufans.com/place/tashi-delek-019b6226d5b6722e9a8211fee177103e",
+    "google_maps": "https://www.google.com/maps/search/Tashi+Delek+4+rue+des+Foss%C3%A9s+Saint-Jacques+Paris",
+    "thefork": null,
+    "tripadvisor": "https://www.tripadvisor.fr/Restaurant_Review-g187147-d719930-Reviews-Tashi_Delek-Paris_Ile_de_France.html",
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://menufans.com/place/tashi-delek-019b6226d5b6722e9a8211fee177103e",
+    "source_kind": "autre",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pour commencer (Les soupes)",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Dalithang",
+            "description": "5 lentilles aux épices himalayennes",
+            "price": 6,
+            "status": "check",
+            "reason": "Soupe de lentilles : tomate ou beurre possibles"
+          },
+          {
+            "name": "Tsamthuk",
+            "description": "tsampa bio (farine d'orge grillée), orties de l'Himalaya et chèvre frais",
+            "price": 6,
+            "status": "no",
+            "reason": "Chèvre frais"
+          },
+          {
+            "name": "Tselthang",
+            "description": "légumes du jardin, bouillon maison",
+            "price": 5,
+            "status": "check",
+            "reason": "Bouillon maison non précisé"
+          }
+        ]
+      },
+      {
+        "name": "Entrées (seul ou à partager)",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Churapakdril",
+            "description": "boulettes croustillantes au fromage fondu, sauce Manali",
+            "price": 8,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Tselpakdril",
+            "description": "beignets de légumes, sauce Kathmandu",
+            "price": 8,
+            "status": "check",
+            "reason": "Sans la sauce Kathmandu ; pâte des beignets à vérifier (œuf ?)"
+          },
+          {
+            "name": "Japakdril",
+            "description": "bouchées de poulet frit, sauce Kathmandu",
+            "price": 8,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Assortiment d'entrées",
+            "description": "beignets de légumes, poulet frit, boulette de fromage",
+            "price": 12,
+            "status": "no",
+            "reason": "Poulet et fromage"
+          }
+        ]
+      },
+      {
+        "name": "Les momos (vapeur, frits +1 € ; sauce pimentée sur demande)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Momo au bœuf",
+            "description": "farce de bœuf haché assaisonné",
+            "price": 7,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Momo végétariens",
+            "description": "aux légumes et au fromage",
+            "price": 7,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Momo vegan",
+            "description": "aux épinards frais et aux champignons sauvages",
+            "price": 7,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Plats veggies",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Tselril",
+            "description": "boulettes de légumes aux herbes, sauce tomate aigre douce, accompagnées d'un bol de riz nature",
+            "price": 14,
+            "status": "no",
+            "reason": "Sauce tomate"
+          },
+          {
+            "name": "Tugnoe",
+            "description": "nouilles à la farine de blé bio, faites à la main, sautées au wok dans une sauce soja avec des légumes variés",
+            "price": 11,
+            "status": "no",
+            "reason": "Sauce soja"
+          },
+          {
+            "name": "Tselbalé",
+            "description": "galettes traditionnelles façon « empanadas », farce aux légumes et au fromage",
+            "price": 12,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Boe Thuk",
+            "description": "grand bol de soupe, nouilles à la farine de blé bio, œuf, légumes et pousses de soja",
+            "price": 12,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Druchur Lhamo",
+            "description": "légumes frais sautés au wok, petit bouillon, chèvre frais fondant et orge bio aux épinards",
+            "price": 14,
+            "status": "no",
+            "reason": "Chèvre frais"
+          }
+        ]
+      },
+      {
+        "name": "Les plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Sharil Gobtseu",
+            "description": "boulettes de bœuf assaisonnées, sauce tomate aigre douce, riz blanc",
+            "price": 14,
+            "status": "no",
+            "reason": "Bœuf, sauce tomate"
+          },
+          {
+            "name": "Jasha Curry",
+            "description": "curry de poulet doux, servi avec du riz",
+            "price": 14,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Salade Tashi Delek",
+            "description": "poulet croustillant, mâche, agrumes, raisin sec, pousses de soja, menthe",
+            "price": 10,
+            "status": "no",
+            "reason": "Poulet, agrumes"
+          },
+          {
+            "name": "Shasek",
+            "description": "émincé de bœuf sauté au wok, oignons, bok choy, riz",
+            "price": 14,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Tenthuk",
+            "description": "soupe, pâtes tirées à la main, légumes, émincé de bœuf et chèvre frais",
+            "price": 12,
+            "status": "no",
+            "reason": "Bœuf, chèvre"
+          },
+          {
+            "name": "Sharil Tsel",
+            "description": "boulettes de bœuf, légumes vapeur dans un bouillon épicé, riz blanc",
+            "price": 14,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Thukpa",
+            "description": "soupe, nouilles de blé bio, bœuf ou poulet fermier, œuf, légumes et pousses de soja",
+            "price": 14,
+            "status": "no",
+            "reason": "Bœuf ou poulet, œuf"
+          }
+        ]
+      },
+      {
+        "name": "Les accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Trinmok",
+            "description": "pain tibétain brioché cuit à la vapeur",
+            "price": 3,
+            "status": "check",
+            "reason": "Pain brioché : lait ou beurre possibles"
+          },
+          {
+            "name": "Riz nature",
+            "description": null,
+            "price": 2.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz sauté",
+            "description": "riz parfumé, légumes et œuf cuisinés au wok",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Bol d'orge grillé orge bio aux épinards",
+            "description": null,
+            "price": 3.5,
+            "status": "check",
+            "reason": "Matière grasse non précisée (beurre ?)"
+          },
+          {
+            "name": "Tsel légumes variés et tofu grillé sauté au wok",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Phing tsel vermicelles sautés, champignons noirs",
+            "description": null,
+            "price": 6,
+            "status": "check",
+            "reason": "Sauté souvent à la sauce soja"
+          }
+        ]
+      },
+      {
+        "name": "Les desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Cheesecake Matcha",
+            "description": "cheesecake maison au thé vert, tsampa grillé, glace vanille",
+            "price": 7,
+            "status": "no",
+            "reason": "Fromage, glace"
+          },
+          {
+            "name": "Mendha",
+            "description": "riz au lait vanille, noix de coco, pignons de pin et fruits secs",
+            "price": 5,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Sho",
+            "description": "yaourt nature, miel ou coulis de mangue",
+            "price": 5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Khabsé",
+            "description": "beignets nature, caramel beurre salé",
+            "price": 4,
+            "status": "no",
+            "reason": "Caramel au beurre salé"
+          },
+          {
+            "name": "Baktsa Markou",
+            "description": "boulettes de pâte sucrées au tsampa, fromage de chèvre",
+            "price": 6,
+            "status": "no",
+            "reason": "Fromage de chèvre"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu Himalaya",
+            "description": "entrée, plat servi avec pain vapeur, dessert",
+            "price": 26,
+            "status": "check",
+            "reason": "Plats inclus non précisés ; aucun dessert sans produit animal"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal conforme : le momo vegan (épinards frais, champignons sauvages), à partir de 7 € selon la portion ; la sauce pimentée n'est servie que sur demande. Carte lue sur menufans (reprise de la carte du restaurant, non datée) : à confirmer sur place.",
+  "researched": "2026-12-05"
+}

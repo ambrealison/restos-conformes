@@ -88,6 +88,7 @@ const state = {
     minOk: 1,
     strict: false,
     showAll: false,
+    noChains: false,
     inView: false,
   },
   sort: store.get("lacarte.sort", "score"),
@@ -199,6 +200,7 @@ function matches(r) {
   const f = state.f;
   if (!f.showAll && score(r) < f.minOk) return false;
   if (f.type && r.type !== f.type) return false;
+  if (f.noChains && r.chain) return false;
   if (f.cuisines.size && !r.cuisine.some((c) => f.cuisines.has(c))) return false;
   if (f.arrs.size && !f.arrs.has(r.arr.key)) return false;
   if (f.prices.size && !f.prices.has(r.price_level)) return false;
@@ -250,6 +252,7 @@ function activeFilterCount() {
     (f.minOk !== 1 ? 1 : 0) +
     (f.strict ? 1 : 0) +
     (f.showAll ? 1 : 0) +
+    (f.noChains ? 1 : 0) +
     (f.inView ? 1 : 0)
   );
 }
@@ -394,6 +397,7 @@ function renderFilters() {
   $("#minOk").textContent = f.minOk;
   $("#strict").checked = f.strict;
   $("#showAll").checked = f.showAll;
+  $("#noChains").checked = f.noChains;
   $("#inView").checked = f.inView;
   $$("#typeSeg button").forEach((b) => b.classList.toggle("is-on", b.dataset.type === f.type));
 }
@@ -1321,7 +1325,7 @@ function bind() {
     renderFilters();
     render();
   });
-  for (const id of ["strict", "showAll", "inView"]) {
+  for (const id of ["strict", "showAll", "noChains", "inView"]) {
     $(`#${id}`).addEventListener("change", (e) => {
       state.f[id] = e.target.checked;
       render();
@@ -1329,7 +1333,7 @@ function bind() {
     });
   }
   const reset = () => {
-    Object.assign(state.f, { q: "", type: "", mine: "", minGoogle: null, minOk: 1, strict: false, showAll: false, inView: false });
+    Object.assign(state.f, { q: "", type: "", mine: "", minGoogle: null, minOk: 1, strict: false, showAll: false, noChains: false, inView: false });
     for (const k of ["cuisines", "arrs", "prices", "tags"]) state.f[k].clear();
     $("#q").value = "";
     zone.shape = null;

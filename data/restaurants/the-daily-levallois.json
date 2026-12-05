@@ -1,0 +1,535 @@
+{
+  "id": "the-daily-levallois",
+  "name": "The Daily",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "6 rue Baudin, 92300 Levallois-Perret",
+  "postcode": "92300",
+  "city": "Levallois-Perret",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké du centre de Levallois, ouvert le midi en semaine : bowl sur mesure (avec option sans protéine), six bowls signature et sauces maison à la composition affichée.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "midi seulement",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 188,
+      "url": "https://www.google.com/maps/search/The+Daily+6+rue+Baudin+92300+Levallois-Perret",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.7,
+      "scale": 5,
+      "count": null,
+      "url": "https://www.ubereats.com/fr/store/the-daily/s3JKkeoLQ42---nq7h73aw",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://thedaily.fr/fr",
+    "menu": "https://www.ubereats.com/fr/store/the-daily/s3JKkeoLQ42---nq7h73aw",
+    "google_maps": "https://www.google.com/maps/search/The+Daily+6+rue+Baudin+92300+Levallois-Perret",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h30-14h30, fermé le week-end",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/the-daily/s3JKkeoLQ42---nq7h73aw",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Bowls sur mesure",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bowl sur mesure",
+            "description": "1 ou 2 bases, 1 protéine (ou « sans protéine »), 3 ou 4 ingrédients, 2 toppings, 1 sauce ; taille mini ou great (+3 €)",
+            "price": 12.9,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, concombre, radis, carotte, brocoli, sans protéine, sauce mangue sésame"
+          }
+        ]
+      },
+      {
+        "name": "Bowls signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Daily",
+            "description": "Saumon, daikon, avocat, concombre, radis rose, oignons verts, sésame ; sauce suggérée crème de soja",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, avocat, sauce soja"
+          },
+          {
+            "name": "Honi",
+            "description": "Poulet teriyaki, avocat, ananas, brocoli, chou blanc mariné, oignons verts, sésame ; sauce suggérée teriyaki",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, teriyaki (soja), avocat, ananas"
+          },
+          {
+            "name": "Spicy",
+            "description": "Saumon, edamame, concombre, carotte, chou blanc mariné, oignons verts, sésame ; sauce suggérée tomyam crémeuse",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, edamame"
+          },
+          {
+            "name": "Karē",
+            "description": "Poulet épicé, edamame, maïs, chou blanc, wakamé, sésame ; sauce suggérée soja salée",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, edamame, maïs, sauce soja"
+          },
+          {
+            "name": "Veggie",
+            "description": "Tofu, edamame, radis rose, maïs, wakamé, oignons verts, sésame ; sauce suggérée beurre de cacahuète",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Tofu, edamame, maïs, cacahuète"
+          },
+          {
+            "name": "Avocado",
+            "description": "Avocat, mangue, edamame, cream cheese, carottes, oignons verts, sésame ; sauce suggérée soja sésame épicée",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Avocat, edamame, cream cheese, soja"
+          }
+        ]
+      },
+      {
+        "name": "Bases (1 ou 2)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir signature",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Nouilles soba",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients (3 ou 4 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Avocat (+1,50 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis rose",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Mangue (+1,00 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Wakame (+1,00 €)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou blanc mariné",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Brocoli",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Daikon",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cream cheese (+1,00 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Champignon de Paris",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tomate cerise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          }
+        ]
+      },
+      {
+        "name": "Protéines (1 obligatoire, « sans protéine » possible)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Saumon mariné (soja sésame épicée)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson, soja"
+          },
+          {
+            "name": "Avocat protéine",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Poulet teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, teriyaki (soja)"
+          },
+          {
+            "name": "Poulet épicé coréen",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Sans protéine",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces maison (1 obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Crème de soja",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (soja salée, soja sucrée, gingembre)"
+          },
+          {
+            "name": "Mangue sésame",
+            "description": "Mangue, huile de sésame, coco",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Beurre de cacahuète",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide, soja"
+          },
+          {
+            "name": "Tomyam crémeuse",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf), tomyam"
+          },
+          {
+            "name": "Leche de tigre",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron vert"
+          },
+          {
+            "name": "Avocat citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat, citron"
+          },
+          {
+            "name": "Soja sésame épicée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Teriyaki (soja sucrée)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Huile d'olive citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Spicy coréen",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée (gochujang souvent au soja)"
+          }
+        ]
+      },
+      {
+        "name": "Toppings (2 maximum)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon frit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon nouveau",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Wasabi",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Poudre de piment rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Salade de fruits du jour",
+            "description": "Ananas et grenade",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Cookie brownie",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Beurre et œuf (recette classique)"
+          },
+          {
+            "name": "Fromage blanc coulis de mangue",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Fromage blanc coulis de fruits rouges",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Daifuku",
+            "description": "Mochi fourré au haricot rouge ou crème",
+            "price": 3.0,
+            "status": "check",
+            "reason": "Fourré au haricot rouge ou à la crème : préciser haricot rouge"
+          },
+          {
+            "name": "Cake framboise pistache",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Pistache"
+          },
+          {
+            "name": "Salade de mangue aux éclats de coco",
+            "description": "Mangue, éclats de coco",
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un bowl sur mesure conforme : riz vinaigré (ou quinoa, salade, soba), 3 ou 4 ingrédients parmi concombre, radis rose, carotte, brocoli, grenade, daikon, champignons, mangue, option « sans protéine », sauce mangue sésame (mangue, huile de sésame, coco), sésame et oignon frit. Les six signatures sont non conformes. Dessert : salade de mangue coco.",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,802 @@
+{
+  "id": "mister-garden-montmartre-2e",
+  "name": "Mister Garden Montmartre",
+  "chain": "Mister Garden",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "155 rue Montmartre, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à salades de chaîne, à composer : 1 base, 4 ingrédients, 1 sauce et 1 bonus parmi une soixantaine d'ingrédients chauds et froids. Seules l'huile d'olive et la sauce balsamique évitent les exclus.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": null,
+  "ratings": [],
+  "links": {
+    "website": "https://restaurants.mister-garden.com/paris-2-grands-boulevards/",
+    "menu": "https://www.mister-garden.com/notre-carte/",
+    "google_maps": "https://www.google.com/maps/search/Mister+Garden+155+rue+Montmartre+75002+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/mistergardenofficiel/",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.mister-garden.com/notre-carte/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-04",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Votre salade à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade à composer",
+            "description": "1 base + 4 ingrédients + 1 sauce + 1 bonus",
+            "price": null,
+            "status": "ok",
+            "reason": "À composer : riz, falafels, chou-fleur, carottes, champignons, balsamique"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Carottes râpées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coquillettes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles dans les pâtes"
+          },
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Nouilles soba",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles dans les pâtes"
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz basmati",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade (iceberg, batavia, feuilles de chêne, mâche, pousses d'épinards)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients chauds",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Aiguillettes de poulet pané",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Boulettes de chair à saucisse",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Carottes rôties à l'origan",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons rôtis ail et persil",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chèvre chaud pané",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Chou-fleur rôti au cumin",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Falafels",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gésiers de poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Halloumi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Oignons confits",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Matière grasse non précisée (beurre ?)"
+          },
+          {
+            "name": "Patates douces rôties aux herbes de Provence",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pommes de terre herbes de Provence et moutarde à l'ancienne",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde"
+          },
+          {
+            "name": "Poulet miel sésame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, miel"
+          },
+          {
+            "name": "Poulet rôti",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Pulled pork",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Ravioles grillées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients froids",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Bacon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Betterave",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Bleu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Brocoli",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou blanc au sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (soja ?)"
+          },
+          {
+            "name": "Champignons crus",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombres",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Crème de féta ciboulette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Crevettes citron et persil",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes, citron"
+          },
+          {
+            "name": "Edamames",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Emmental",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Endives",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fêta",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Haricots verts",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Houmous",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron dans la recette"
+          },
+          {
+            "name": "Jambon blanc",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Jambon sec",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Œuf dur",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Œuf poché",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Olives de Kalamata",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pickles d'oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pois-chiches",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Poivrons piquillos",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Quattrocento",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Radis blue meat",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Saumon gravelax",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Tartare de tomates",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Tofu soja et sésame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Tomates confites",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Smoky Mayo Chipotle",
+            "description": "Mayonnaise, paprika fumé & piment chipotle.",
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf)"
+          },
+          {
+            "name": "Ponzu sésame",
+            "description": "Huile de sésame, Sauce soja, mandarine, saké & yuzu.",
+            "price": null,
+            "status": "no",
+            "reason": "Soja, mandarine, yuzu"
+          },
+          {
+            "name": "Balsamique",
+            "description": "Huile d'olive & Vinaigre balsamique.",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "French Garden",
+            "description": "Huile de colza, vinaigre de vin, échalote & moutarde.",
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde"
+          },
+          {
+            "name": "Miel-Moutarde",
+            "description": "Huile de colza, vinaigre de cidre, miel & moutarde à l'ancienne.",
+            "price": null,
+            "status": "no",
+            "reason": "Miel, moutarde"
+          },
+          {
+            "name": "Citron",
+            "description": "Huile d'Olive & Jus de citron.",
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Exotique garden",
+            "description": "Fruit de la passion, avocat & piment jalapeno.",
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Caesarita",
+            "description": "Huile de colza, Yaourt, parmesan & sauce Worcestershire.",
+            "price": null,
+            "status": "no",
+            "reason": "Yaourt, parmesan"
+          },
+          {
+            "name": "Pesto Garden",
+            "description": "Huile d'olive, huile de colza, roquette, noisette, basilic & parmesan.",
+            "price": null,
+            "status": "no",
+            "reason": "Noisette, parmesan"
+          },
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Bonus",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Herbes : basilic, ciboulette, coriandre, persil",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Brisures de noix",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Noix"
+          },
+          {
+            "name": "Cacahuètes wasabi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Cornichon",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Croûtons",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Beurre possible"
+          },
+          {
+            "name": "Graines de sésame doré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mix de graines",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Piments jalapeños",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Soupes",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Soupe potiron, lait de coco & citronnelle",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non détaillée (beurre ou crème possibles)"
+          },
+          {
+            "name": "Soupe petits-pois, ricotta & basilic",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ricotta"
+          }
+        ]
+      },
+      {
+        "name": "Salades signatures (uniquement sur Uber Eats et Deliveroo)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Rav'party",
+            "description": "Base Mâche. Ravioles grillées, Jambon sec, Champignons, Tomates confites, Quattrocento et Brisures de noix",
+            "price": null,
+            "status": "no",
+            "reason": "Jambon, fromage, tomate, noix"
+          },
+          {
+            "name": "Pasta la vista",
+            "description": "Base Pâtes et Salade du moment. Aiguillettes panées, Bacon, Avocat, Oeuf dur, Quattrocento et Croutons",
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, bacon, œuf, avocat"
+          },
+          {
+            "name": "Shrimply the best",
+            "description": "Base Riz. Crevettes, Chou blanc sésame, Edamame, Radis blue meat, Avocat et Oignons frits",
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes, edamame, avocat"
+          },
+          {
+            "name": "Falafeel good",
+            "description": "Base Quinoa. Epinards, Falafels, Tartare de tomates, Concombre, Oignons rouges, Crème de féta et Persil",
+            "price": null,
+            "status": "no",
+            "reason": "Tartare de tomates et crème de féta"
+          },
+          {
+            "name": "Green flag",
+            "description": "Base Lentilles. Epinards, Poulet miel sésame, Patates douces, Avocat, Fêta, Pickles d'oignons et Ciboulette",
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, miel, avocat, feta"
+          },
+          {
+            "name": "Grill me baby",
+            "description": "Base Pâtes et mâche. Halloumi, Jambon sec, Concombre, Tomates confites, Pois-chiches et Persil (à partir de janvier)",
+            "price": null,
+            "status": "no",
+            "reason": "Halloumi, jambon, tomate"
+          },
+          {
+            "name": "Sésame ouvre-toi",
+            "description": "Base Nouilles soba. Poulet miel sésame, Carottes râpées, Chou rouge, Edamame, Concombre et Coriandre",
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, miel, edamame"
+          },
+          {
+            "name": "Hot biquette",
+            "description": "Base Salade du moment. Chèvre chaud, Bacon, Pommes de terre, Tomates cerises, Oignons rouges et Brisures de noix",
+            "price": null,
+            "status": "no",
+            "reason": "Chèvre, bacon, tomate, noix"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Yaourt grec & crème de marrons",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Yaourt grec, coulis de fruits rouges & muesli",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Yaourt ; muesli (avoine ?)"
+          },
+          {
+            "name": "Riz au lait, caramel beurre salé & noisettes grillées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait, beurre, noisette"
+          },
+          {
+            "name": "Crumble pommes caramélisées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Beurre (crumble classique)"
+          },
+          {
+            "name": "Cookie dulce de leche de La Fabrique Cookies",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait, beurre"
+          },
+          {
+            "name": "Cookie chocolat noir de La Fabrique Cookies",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Beurre, œufs (recette classique)"
+          },
+          {
+            "name": "Brassé coco, graines de chia et purée de mangue",
+            "description": "Un dessert végétal aux saveurs exotiques",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fruits frais de saison",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          },
+          {
+            "name": "Banana bread maison",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Salade de fruits XXL",
+            "description": "Ananas, kiwi, fruit de la passion (tableau des allergènes)",
+            "price": null,
+            "status": "no",
+            "reason": "Ananas, kiwi"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal conforme, la salade à composer : base riz, quinoa, lentilles, soba ou salade, quatre ingrédients parmi chou-fleur rôti, carottes rôties, champignons, patate douce, falafels, pois chiches, betterave, haricots verts, et sauce balsamique ou huile d'olive. Toutes les autres sauces contiennent un exclu. Carte de la chaîne, commune à toutes les adresses ; prix non publiés.",
+  "researched": "2026-12-05"
+}

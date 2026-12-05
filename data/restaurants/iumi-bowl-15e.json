@@ -1,0 +1,573 @@
+{
+  "id": "iumi-bowl-15e",
+  "name": "Iumi Bowl",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "14 rue Nélaton, 75015 Paris",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké du midi près de Bir-Hakeim : pokés à composer (petit ou grand, « sans sauce » proposé) et cinq bowls signature.",
+  "tags": [
+    "à emporter",
+    "midi seulement",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 87,
+      "url": "https://www.google.com/maps/search/IUMI+BOWL+14+Rue+N%C3%A9laton+75015+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://clicks.tastycloud.fr/432f7e74f8f4584098d5989602a93bd4d4d4a3096e5ca8618d03a4228b57b87f/",
+    "menu": "https://clicks.tastycloud.fr/432f7e74f8f4584098d5989602a93bd4d4d4a3096e5ca8618d03a4228b57b87f/",
+    "google_maps": "https://www.google.com/maps/search/IUMI+BOWL+14+Rue+N%C3%A9laton+75015+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 10h-14h30, fermé le week-end (site de commande)",
+  "menu": {
+    "source": "https://clicks.tastycloud.fr/432f7e74f8f4584098d5989602a93bd4d4d4a3096e5ca8618d03a4228b57b87f/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poké à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Petit POKÉ",
+            "description": "Base, protéine, sauce, fruits ou légumes, toppings au choix",
+            "price": 11.9,
+            "status": "ok",
+            "reason": "À composer : riz japonais, betterave, carotte et chou rouge vinaigrés, mangue, sésame, sans sauce"
+          },
+          {
+            "name": "Grand POKÉ",
+            "description": "1 base, 1 protéine, 1 sauce, 4 fruits ou légumes, toppings, graines, extras",
+            "price": 13.9,
+            "status": "ok",
+            "reason": "À composer : riz japonais, betterave, carotte et chou rouge vinaigrés, mangue, sésame, sans sauce"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz japonais",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz complet",
+            "description": null,
+            "price": 1,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": 1,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Tofu mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Thon mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Saumon mariné épicé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": 1,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Poulet frit karaage (extra)",
+            "description": null,
+            "price": 1.9,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Légumes et fruits",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": 1,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Ananas frais",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Betterave",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carotte vinaigrée",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Courgettes marinées",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Chou blanc mariné",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Mangue fraîche",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tomate",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Kimchi (épicé)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Kimchi souvent à la sauce de poisson"
+          },
+          {
+            "name": "Wakamé",
+            "description": "salade d'algues",
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Cream cheese",
+            "description": null,
+            "price": 1,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Cébette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre mariné",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Daïkon (radis japonais)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Algue nori",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Piments frais",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Graines et poudres",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Poudre de piment",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée (moutarde ?)"
+          },
+          {
+            "name": "Éclats d'amande",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Amande"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Soja salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Pacifique",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce maison non détaillée"
+          },
+          {
+            "name": "Gingembre / mangue / framboise",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non détaillée (agrume, soja ?)"
+          },
+          {
+            "name": "Miel / moutarde",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel, moutarde"
+          },
+          {
+            "name": "Spicy / mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Mangue / soja / wasabi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Poké signature",
+        "course": "plat",
+        "items": [
+          {
+            "name": "California Bowl",
+            "description": "Base au choix, saumon cru, avocat, mangue, carotte vinaigrée, edamame, cébette, gingembre mariné, sésame, sauce Pacifique",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame"
+          },
+          {
+            "name": "Ahi Poké",
+            "description": "Base au choix, thon cru, avocat, edamame, chou mariné, concombre, cébette, gingembre mariné, sésame, sauce soja",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Thon, avocat, edamame, soja"
+          },
+          {
+            "name": "Hot California Bowl",
+            "description": "Base au choix, saumon cru, avocat, mangue, kimchi, edamame, oignons rouges, gingembre mariné, piments, sauce spicy mayo",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame, mayo"
+          },
+          {
+            "name": "Moa Poké",
+            "description": "Base au choix, poulet karaage, sauce yakitori, avocat, carotte vinaigrée, chou mariné, maïs, cébette, oignons frits, sésame",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poulet, avocat, maïs"
+          },
+          {
+            "name": "Buddha Bowl",
+            "description": "Quinoa, tofu, sauce soja, avocat, concombre, tomate, wakamé, daïkon, cébette, gingembre mariné (100 % vegan)",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Tofu et sauce soja, avocat, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Wakamé",
+            "description": "Salade d'algues",
+            "price": 2.9,
+            "status": "check",
+            "reason": "Souvent assaisonnée au soja"
+          },
+          {
+            "name": "Salade de choux",
+            "description": null,
+            "price": 2.9,
+            "status": "check",
+            "reason": "Assaisonnement non précisé"
+          },
+          {
+            "name": "Kimchi",
+            "description": "Chou mariné épicé fait maison",
+            "price": 2.9,
+            "status": "check",
+            "reason": "Kimchi souvent à la sauce de poisson"
+          },
+          {
+            "name": "Tartare de saumon",
+            "description": null,
+            "price": 7.9,
+            "status": "no",
+            "reason": "Saumon"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Fruits frais - Mangue",
+            "description": null,
+            "price": 4.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fruits frais - Ananas",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Crème de coco - Mangue",
+            "description": "Perles de tapioca, lait de coco, mangue, sésame",
+            "price": 2.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Panna cotta - Framboise",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Crème (recette classique)"
+          },
+          {
+            "name": "Panna cotta - Mangue",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Crème (recette classique)"
+          },
+          {
+            "name": "Tartelette coco",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Pâte au beurre, œufs (recette classique)"
+          },
+          {
+            "name": "Mochi",
+            "description": null,
+            "price": 2.9,
+            "status": "check",
+            "reason": "Parfum et recette non précisés"
+          },
+          {
+            "name": "Gâteau banane",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Banane"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké possible : à composer avec riz japonais (ou complet, salade, quinoa), betterave, carotte vinaigrée, concombre, chou rouge vinaigré, mangue, cébette, coriandre, oignons frits, sésame, « sans sauce », sans protéine (toutes les protéines sont exclues). Desserts : mangue fraîche, crème de coco mangue.",
+  "researched": "2026-12-05"
+}

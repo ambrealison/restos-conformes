@@ -1,0 +1,250 @@
+{
+  "id": "locma-1er",
+  "name": "Locma",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise",
+    "Street food"
+  ],
+  "address": "22 rue Montorgueil, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir libanais de galettes (man'ouchés) et de crêpes, rue Montorgueil. La galette au zaatar est conforme.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 209,
+      "url": "https://www.google.com/maps/search/man'ouch%C3%A9+zaatar+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 3.6,
+      "scale": 5,
+      "count": 17,
+      "url": "https://www.ubereats.com/fr/store/locma/_-Ub7aOWTnu8qHy3e-Lccw",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/locma/_-Ub7aOWTnu8qHy3e-Lccw",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours, 11h30-2h (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/locma/_-Ub7aOWTnu8qHy3e-Lccw",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Galettes traditionnelles",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Zaatar",
+            "description": "thym, sumac, sésame et huile d'olive",
+            "price": 8.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Labné et Zaatar",
+            "description": "labné, zaatar",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Labné (yaourt)"
+          },
+          {
+            "name": "Fromage et Zaatar",
+            "description": "fromage libanais, olive, menthe, concombre",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Jebné",
+            "description": "trois fromages libanais",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Lahmé B'ajine",
+            "description": "bœuf haché, tomates, oignons, persil",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Boeuf, tomate"
+          },
+          {
+            "name": "Soujouk Fromage",
+            "description": "saucisse épicée, fromage",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saucisse, fromage"
+          }
+        ]
+      },
+      {
+        "name": "Galettes signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Végé Garden",
+            "description": "falafels, herbes fraîches, oignons marinés, sauce spéciale du chef",
+            "price": 10.9,
+            "status": "check",
+            "reason": "Sauce du chef non précisée"
+          },
+          {
+            "name": "Épinards et Fromage",
+            "description": "épinards citronnés, fromage libanais, sumac",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Fromage, citron"
+          },
+          {
+            "name": "Aubergine et Fromage",
+            "description": "aubergines rôties, tomate, fromage, sauce aïoli",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Aubergine, fromage"
+          },
+          {
+            "name": "Kefta Locma",
+            "description": "kefta de bœuf, fromage",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Boeuf, fromage"
+          },
+          {
+            "name": "Halloumi Pesto",
+            "description": "pesto, halloumi, tomate, olive, menthe, concombre",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Mighty Taouk",
+            "description": "fromage, poulet mariné, sauce aïoli",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, fromage"
+          }
+        ]
+      },
+      {
+        "name": "Mezzes",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Houmous",
+            "description": "pois chiches, tahini, citron, huile d'olive",
+            "price": 5.9,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Labné \"Ail\"",
+            "description": "fromage blanc fouetté, ail",
+            "price": 5.9,
+            "status": "no",
+            "reason": "Laitage"
+          },
+          {
+            "name": "Labné Grenade",
+            "description": "fromage blanc fouetté, grenade",
+            "price": 5.9,
+            "status": "no",
+            "reason": "Laitage"
+          },
+          {
+            "name": "Frites maison",
+            "description": "avec sa sauce maison",
+            "price": 5.0,
+            "status": "adapt",
+            "reason": "Sans la sauce maison"
+          }
+        ]
+      },
+      {
+        "name": "Formule",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule Locma",
+            "description": "formule au choix regroupant plusieurs éléments du menu",
+            "price": 17.9,
+            "status": "check",
+            "reason": "Composition non précisée"
+          }
+        ]
+      },
+      {
+        "name": "Crêpes et gaufres",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Crêpe nature",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Pâte à crêpe : oeufs et lait"
+          },
+          {
+            "name": "Gaufre nature",
+            "description": null,
+            "price": 5.9,
+            "status": "no",
+            "reason": "Pâte à gaufre : oeufs et lait"
+          },
+          {
+            "name": "Erable & Pécan",
+            "description": "sirop d'érable, noix de pécan",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Pâte à crêpe : oeufs et lait"
+          },
+          {
+            "name": "Confiture",
+            "description": "fraise, abricot ou fruits rouges",
+            "price": 5.9,
+            "status": "no",
+            "reason": "Pâte à crêpe : oeufs et lait"
+          },
+          {
+            "name": "Beurre - Sucre Citron",
+            "description": null,
+            "price": 5.9,
+            "status": "no",
+            "reason": "Beurre, citron"
+          },
+          {
+            "name": "Choco-Noisette",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Noisette"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat conforme : la galette Zaatar (8,90 €). Végé Garden (falafels) : demander la sauce du chef. Frites sans la sauce maison.",
+  "researched": "2026-12-05"
+}

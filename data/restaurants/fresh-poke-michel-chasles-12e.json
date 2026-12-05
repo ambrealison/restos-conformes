@@ -1,0 +1,496 @@
+{
+  "id": "fresh-poke-michel-chasles-12e",
+  "name": "Fresh Poke Michel Chasles",
+  "chain": "Fresh Poke",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "2 rue Michel Chasles, 75012 Paris",
+  "postcode": "75012",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de la petite enseigne Fresh Poke (4e, 8e, 12e) : pokés signature au poisson ou au poulet et poké à composer.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 65,
+      "url": "https://www.google.com/maps/search/FRESH+POKE+2+Rue+Michel+Chasles+75012+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/paris/4eme-hotel-de-ville/fresh-poke-poke-and-sandwichs/",
+    "google_maps": "https://www.google.com/maps/search/FRESH+POKE+2+Rue+Michel+Chasles+75012+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/paris/4eme-hotel-de-ville/fresh-poke-poke-and-sandwichs/",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Composez votre bowl",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke à composé",
+            "description": "Taille S 14,20 €, M +4,50 €, L +6 € ; base, un fruit, 5 accompagnements ; protéine et sauce en supplément",
+            "price": 14.2,
+            "status": "ok",
+            "reason": "À composer : riz blanc, mangue, oignon rouge, carotte, chou rouge, concombre, gingembre, sans sauce"
+          }
+        ]
+      },
+      {
+        "name": "Poke signature",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke crevettes",
+            "description": "Base au choix, crevettes marinées, avocat, carottes, chou rouge, edamame, concombre, fruit, garniture et sauce",
+            "price": 13.4,
+            "status": "no",
+            "reason": "Crevettes, avocat, edamame (soja)"
+          },
+          {
+            "name": "Poke teryaki",
+            "description": "Base au choix, poulet teriyaki, avocat, edamame, concombre, chou rouge, carotte, fruit, garniture et sauce",
+            "price": 13.4,
+            "status": "no",
+            "reason": "Poulet, teriyaki (soja), avocat"
+          },
+          {
+            "name": "The veggie poke",
+            "description": "Base au choix, falafel, avocat, concombre, chou rouge, edamames, carottes, fruits, topping et sauce",
+            "price": 13.4,
+            "status": "no",
+            "reason": "Avocat, edamame (soja)"
+          },
+          {
+            "name": "Poke thon",
+            "description": "Base au choix, thon mariné, avocat, edamame, carottes, concombre, chou rouge, fruit, garniture et sauce",
+            "price": 13.4,
+            "status": "no",
+            "reason": "Thon, avocat, edamame (soja)"
+          },
+          {
+            "name": "POKE SAUMON",
+            "description": "Base au choix, saumon frais, avocat, edamames, concombre, chou rouge, carottes, fruits, garnitures et sauce",
+            "price": 14.2,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame (soja)"
+          },
+          {
+            "name": "CHIRASHI HAWAIEN",
+            "description": "Saumon frais, avocat, mangue, sésame, riz blanc, sauce au choix",
+            "price": 16.4,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "ALOHA POKE",
+            "description": "Saumon frais, thon mariné, radis, avocat, Philadelphia, fruits et garnitures",
+            "price": 16.4,
+            "status": "no",
+            "reason": "Saumon, thon, avocat, fromage"
+          },
+          {
+            "name": "SAUMON AVOCAT",
+            "description": "Base au choix, saumon frais, avocat, sauce et topping au choix",
+            "price": 17.4,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule Poke et boisson",
+            "description": "Un poké signature (dont veggie ou green poke) et une boisson",
+            "price": 16.2,
+            "status": "no",
+            "reason": "Pokés signature tous non conformes"
+          },
+          {
+            "name": "Formule Poke boisson et dessert",
+            "description": "Un poké signature, un dessert maison et une boisson",
+            "price": 24.9,
+            "status": "no",
+            "reason": "Pokés signature tous non conformes"
+          }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Salade d'algues wakamé",
+            "description": "Wakamé, concombre, grenade, sésame",
+            "price": 4.9,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Side végétarien",
+            "description": "4 falafels, sauce Veggie, coriandre",
+            "price": 4.9,
+            "status": "check",
+            "reason": "Sauce Veggie non détaillée"
+          },
+          {
+            "name": "Quinoa",
+            "description": "Quinoa blanc citronné, zestes d'agrumes",
+            "price": 3.7,
+            "status": "no",
+            "reason": "Citron, agrumes"
+          },
+          {
+            "name": "Riz complet",
+            "description": "Riz complet sauvage et rouge mariné",
+            "price": 4.1,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz blanc",
+            "description": "Riz blanc japonais mariné",
+            "price": 3.1,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade d'Edamame et grenade",
+            "description": "Edamame, grenade, sésame, sauce au choix",
+            "price": 4.9,
+            "status": "no",
+            "reason": "Edamame (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Crumbel pomme et framboise",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Beurre (recette habituelle)"
+          },
+          {
+            "name": "Cookie pépite chocolat",
+            "description": "Chocolat blanc, noir et au lait",
+            "price": 2.9,
+            "status": "no",
+            "reason": "Beurre, lait"
+          },
+          {
+            "name": "Donuts fourré au caramel",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Œufs, lait (recette habituelle)"
+          },
+          {
+            "name": "Salade de fruits",
+            "description": "Fruits de saison",
+            "price": 3.5,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          },
+          {
+            "name": "Cookie chocolat blanc et noix de macadamia",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Chocolat blanc (lait), beurre"
+          },
+          {
+            "name": "Muffin fourré au chocolat",
+            "description": "Chocolat noir et noisettes",
+            "price": 3.2,
+            "status": "no",
+            "reason": "Noisettes"
+          },
+          {
+            "name": "Dès de mangue",
+            "description": "Morceaux de mangue fraîche (« avoin » écrit sur la carte)",
+            "price": 3.7,
+            "status": "check",
+            "reason": "Mention « avoin » à vérifier (avoine ?)"
+          },
+          {
+            "name": "Dès de ananas",
+            "description": null,
+            "price": 3.7,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Donuts fourré au chocolat",
+            "description": "Chocolat noir et noisettes",
+            "price": 2.9,
+            "status": "no",
+            "reason": "Noisettes"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz complet (+1 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa citronné (+1 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Carottes râpées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Fruits",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements (5)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignon rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Avocat (+2 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Edamames",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Algues wakamé (+1 €)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          }
+        ]
+      },
+      {
+        "name": "Protéines (en supplément)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Poulet teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, teriyaki (soja)"
+          },
+          {
+            "name": "Falafel (+3 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces (en supplément)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Gingembre au miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel"
+          },
+          {
+            "name": "Moutarde au miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, miel"
+          },
+          {
+            "name": "Soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Spicy mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Ponzu agrume",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Agrumes, soja"
+          },
+          {
+            "name": "Huile d'olive citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Sauce Veggie",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Sauce hawaïenne mongo",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké possible : Poke à composé avec riz blanc (ou complet, ou carottes râpées), mangue, oignon rouge, carotte, chou rouge, concombre, gingembre, sans protéine ni sauce (les falafels en supplément sont aussi possibles). Toutes les sauces sont exclues ou incertaines ; les signatures contiennent avocat ou edamame.",
+  "researched": "2026-12-05"
+}

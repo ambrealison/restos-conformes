@@ -1,0 +1,386 @@
+{
+  "id": "poke-louis-blanc-10e",
+  "name": "Poke Louis Blanc",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Asiatique"
+  ],
+  "address": "226 rue du Faubourg Saint-Martin, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir asiatique près de Louis Blanc : trois pokés signature, bo buns, nouilles sautées, plats au wok et nems.",
+  "tags": [
+    "livraison"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 42,
+      "url": "https://www.google.com/maps/search/Pok%C3%A9+Louis+Blanc+226+rue+du+Faubourg+Saint-Martin+75010+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/paris/paris-10eme-gare-de-lest/poke-louis-blanc",
+    "google_maps": "https://www.google.com/maps/search/Pok%C3%A9+Louis+Blanc+226+rue+du+Faubourg+Saint-Martin+75010+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/paris/paris-10eme-gare-de-lest/poke-louis-blanc",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokés signature",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke crevette (L)",
+            "description": "Base riz vinaigré, avocat, maïs, carotte, salade de chou, mangue, oignons frits",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Crevette, avocat, maïs"
+          },
+          {
+            "name": "Poke poulet caramel (L)",
+            "description": "Base riz vinaigré, avocat, maïs, carotte, salade de chou, mangue, oignons frits",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, avocat, maïs"
+          },
+          {
+            "name": "Poke tofu végétarien (L)",
+            "description": "Base riz vinaigré, avocat, maïs, carotte, salade de chou, mangue, oignons frits",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Tofu (soja), avocat, maïs"
+          }
+        ]
+      },
+      {
+        "name": "Bo buns",
+        "course": "plat",
+        "items": [
+          {
+            "name": "B1 - Bo bun bœuf sauté aux oignons et nems",
+            "description": "Vermicelles, bœuf, 2 nems poulet, pousses de soja, cacahuète, oignons frits, carotte, menthe, citron vert, concombre",
+            "price": 14.95,
+            "status": "no",
+            "reason": "Bœuf, nems poulet, cacahuète, citron vert"
+          },
+          {
+            "name": "B2 - Bo bun poulet grillé à la citronnelle et nems",
+            "description": "Vermicelles, poulet citronnelle, 2 nems poulet, pousses de soja, cacahuète, oignons frits, carotte, menthe, citron vert, concombre",
+            "price": 14.95,
+            "status": "no",
+            "reason": "Poulet, cacahuète, citron vert"
+          },
+          {
+            "name": "B3 - Bo bun crevettes sautées aux oignons et nems crevettes",
+            "description": "Vermicelles, crevettes, 2 nems crevettes, pousses de soja, cacahuète, oignons frits, carotte, menthe, citron vert, concombre",
+            "price": 14.95,
+            "status": "no",
+            "reason": "Crevettes, cacahuète, citron vert"
+          },
+          {
+            "name": "B4 - Bo bun légumes sautés et nems légumes",
+            "description": "Vermicelles, brocolis sautés, 2 nems légumes, pousses de soja, cacahuète, oignons frits, carotte, menthe, citron vert, concombre",
+            "price": 14.95,
+            "status": "no",
+            "reason": "Cacahuète et citron vert ; sauce bo bun souvent au nuoc-mâm"
+          }
+        ]
+      },
+      {
+        "name": "Ateliers de nouilles",
+        "course": "plat",
+        "items": [
+          {
+            "name": "N1 - Nouilles chinoises sautées au bœuf",
+            "description": "Nouilles de blé, bœuf, pousses de soja, carotte, oignons, sauce salée maison",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "N2 - Nouilles chinoises sautées au poulet",
+            "description": "Nouilles de blé, poulet, pousses de soja, carotte, oignons, sauce salée maison",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "N3 - Nouilles chinoises sautées aux crevettes",
+            "description": "Nouilles de blé, crevettes, pousses de soja, carotte, oignons, sauce salée maison",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "N4 - Pad thaï sauté au bœuf",
+            "description": "Nouilles de riz, bœuf, brocolis, pousses de soja, carotte, oignons, sauce thaïe maison",
+            "price": 14.95,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "N5 - Pad thaï sauté au poulet",
+            "description": "Nouilles de riz, poulet, brocolis, pousses de soja, carotte, oignons, sauce thaïe maison",
+            "price": 14.95,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "N6 - Pad thaï sauté aux crevettes",
+            "description": "Nouilles de riz, crevettes, brocolis, pousses de soja, carotte, oignons, sauce thaïe maison",
+            "price": 14.95,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "N11 - Nouilles chinoises sautées au bœuf, piment",
+            "description": null,
+            "price": 14.95,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "N22 - Nouilles chinoises sautées au poulet, piment",
+            "description": null,
+            "price": 14.95,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "N33 - Nouilles chinoises sautées aux crevettes, piment",
+            "description": null,
+            "price": 14.95,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "N44 - Pad thaï sauté au bœuf, piment",
+            "description": null,
+            "price": 14.95,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "N55 - Pad thaï sauté au poulet, piment",
+            "description": null,
+            "price": 14.95,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "N66 - Pad thaï sauté aux crevettes",
+            "description": null,
+            "price": 14.95,
+            "status": "no",
+            "reason": "Crevettes"
+          }
+        ]
+      },
+      {
+        "name": "Panda wok (avec riz blanc)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "C1 - Poulet caramel et riz blanc",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "C2 - Poulet sauce piquante et riz blanc",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "C3 - Poulet croustillant et riz blanc",
+            "description": "Sauce sweet chili",
+            "price": 16.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "C4 - Poulet chef citronnelle et riz blanc",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "C8 - Bœuf sauté aux oignons et riz blanc",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "C10 - Crevettes sautées sauce piquante et riz blanc",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "C16 - Loc-lac bœuf avec œuf",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Bœuf, œuf"
+          },
+          {
+            "name": "Riz thaïlandais au poulet",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Riz cantonais au poulet",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet (riz cantonais souvent à l'œuf)"
+          }
+        ]
+      },
+      {
+        "name": "Entrées et salades",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "F1 - Nems poulet (4 p.)",
+            "description": null,
+            "price": 7.2,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "F2 - Nems porc (4 p.)",
+            "description": null,
+            "price": 7.2,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Nems crevettes (4 p.)",
+            "description": null,
+            "price": 7.2,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Nems légumes (4 p.)",
+            "description": null,
+            "price": 7.2,
+            "status": "check",
+            "reason": "Farce non détaillée (œuf fréquent), sauce nuoc-mâm ?"
+          },
+          {
+            "name": "F6 - Raviolis japonais poulet (6 p.)",
+            "description": null,
+            "price": 7.2,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tempura crevettes (4 p.)",
+            "description": null,
+            "price": 7.2,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "S1 - Rouleaux de printemps aux crevettes (2 p.)",
+            "description": null,
+            "price": 8.2,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "S2 - Salade d'algue",
+            "description": null,
+            "price": 6.9,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "S3 - Salade chinoise au poulet",
+            "description": null,
+            "price": 7.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "S4 - Salade chinoise aux crevettes",
+            "description": null,
+            "price": 7.9,
+            "status": "no",
+            "reason": "Crevettes"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": 6.9,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Litchi au sirop",
+            "description": null,
+            "price": 4.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Perle de chocolat (2 p.)",
+            "description": null,
+            "price": 5.8,
+            "status": "check",
+            "reason": "Recette non détaillée"
+          },
+          {
+            "name": "Nems chocolat (4 p.)",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Chocolat et pâte non précisés (lait ?)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat principal conforme : les trois pokés contiennent avocat et maïs (et crevette, poulet ou tofu), le reste de la carte est à la viande ou aux crevettes. Seuls le riz blanc et les litchis au sirop sont conformes.",
+  "researched": "2026-12-05"
+}

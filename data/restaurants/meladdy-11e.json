@@ -1,0 +1,402 @@
+{
+  "id": "meladdy-11e",
+  "name": "MELADDY",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "82 rue Oberkampf, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à salades (ex S4ISONS) : petite ou grande salade à composer (1 ou 2 bases, 4 ou 5 ingrédients, sauce, toppings), petits déjeuners.",
+  "tags": [
+    "midi seulement",
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 104,
+      "url": "https://www.google.com/maps/search/?api=1&query=MELADDY+82+rue+Oberkampf+75011+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://meladdy.fr",
+    "menu": "https://www.ubereats.com/fr/store/meladdy/UJ57bxqHQduGL6kZVaBXkw",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=MELADDY+82+rue+Oberkampf+75011+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "http://instagram.com/meladdyfr",
+    "reservation": null
+  },
+  "hours": "Lundi 11h-15h, mar-ven 8h-15h (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/meladdy/UJ57bxqHQduGL6kZVaBXkw",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Déjeuners à la carte",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Petite Salade",
+            "description": "1 ou 2 bases, 4 ingrédients, une sauce, 1 topping",
+            "price": 12.8,
+            "status": "ok",
+            "reason": "À composer : quinoa, lentilles, falafel, patate douce, chou-fleur, huile d'olive"
+          },
+          {
+            "name": "Grande Salade",
+            "description": "1 ou 2 bases, 5 ingrédients, une sauce, 2 toppings",
+            "price": 14.8,
+            "status": "ok",
+            "reason": "À composer : quinoa, lentilles, falafel, patate douce, chou-fleur, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Menus déjeuners",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menus petite ou grande salade (boisson et ou dessert)",
+            "description": null,
+            "price": 15.0,
+            "status": "ok",
+            "reason": "Salade à composer comme ci-dessus ; desserts non conformes"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Jeune pousse d'épinard",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Endives",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mâche",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles"
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Falafel maison",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pois chiche grillé au paprika",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Haricots rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Patate douce grillée au thym",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Potiron grillé",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou-fleur",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignon frais",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Betterave",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carotte râpée",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fondue de poireaux",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Beurre ou crème possibles"
+          },
+          {
+            "name": "Céleri rémoulade",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise, moutarde"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Jambon, poulet, thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          },
+          {
+            "name": "Œuf dur",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Emmental, gouda",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignon rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de tournesol",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Croûtons",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Beurre possible"
+          },
+          {
+            "name": "Noix",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Noix"
+          },
+          {
+            "name": "Cacahuètes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Huile d'olive et vinaigre balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Huile d'olive citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Vinaigrette moutarde à l'ancienne",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde"
+          },
+          {
+            "name": "Miel moutarde",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel, moutarde"
+          },
+          {
+            "name": "Sauce yaourt",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Pesto poireaux amandes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Amande"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mélange de fruits frais de saison",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "En ce moment : mandarine et banane"
+          },
+          {
+            "name": "Cake marbré, cookie",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Beurre, œufs ; noisettes dans le cookie"
+          },
+          {
+            "name": "Mousse au chocolat",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Œufs (recette classique)"
+          },
+          {
+            "name": "Fromage blanc 0 %",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Fromage blanc"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats possibles : petite et grande salade à composer, par exemple quinoa, lentilles, falafel maison, patate douce, chou-fleur, potiron, oignons frits, huile d'olive et balsamique. Desserts non conformes.",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,306 @@
+{
+  "id": "rannouch-place-9e",
+  "name": "Rannouch Place",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise",
+    "Street food"
+  ],
+  "address": "20 rue de Bruxelles, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Snack libanais de man'ouchés cuites sur le saj, sandwichs et mezzés. Le sandwich au zaatar est conforme.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "bon rapport qualité-prix"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 183,
+      "url": "https://www.google.com/maps/search/man'ouch%C3%A9+zaatar+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.8,
+      "scale": 5,
+      "count": 23,
+      "url": "https://www.ubereats.com/fr/store/rannouch-place/6a68FJM_XB2_XVKokSRV2g",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/rannouch-place/6a68FJM_XB2_XVKokSRV2g",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/rannouch-place/6a68FJM_XB2_XVKokSRV2g",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu Vert",
+            "description": "1 sandwich végétarien ou végétalien au choix, avec 1 baklawa ou 1 boisson",
+            "price": 8.0,
+            "status": "ok",
+            "reason": "À composer : sandwich zaatar et boisson"
+          },
+          {
+            "name": "Menu Feuilleté",
+            "description": "1 sandwich et 2 feuilletés au choix, avec 1 baklawa ou 1 boisson",
+            "price": 11.0,
+            "status": "ok",
+            "reason": "À composer : sandwich zaatar, 2 falafels, boisson"
+          },
+          {
+            "name": "Menu Rouge",
+            "description": "1 sandwich viande au choix, avec 1 baklawa ou 1 boisson",
+            "price": 8.5,
+            "status": "no",
+            "reason": "Viande"
+          }
+        ]
+      },
+      {
+        "name": "Sandwichs végétariens et végétaliens",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Zaatar",
+            "description": "thym",
+            "price": 6.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Falafel",
+            "description": "boulettes croquantes aux pois chiches",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Garniture non précisée (sauce tahini souvent au citron, tomate ?)"
+          },
+          {
+            "name": "Batata Harra",
+            "description": "pommes de terre sautées, ail, tomates et salade",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Sans les tomates ; batata harra souvent au citron"
+          },
+          {
+            "name": "Hommos et Zaatar",
+            "description": "purée de pois chiche, crème de sésame et thym",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Labné",
+            "description": "fromage blanc",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Laitage"
+          },
+          {
+            "name": "Fromages",
+            "description": "mélange de 3 fromages",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Sandwichs viande",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poulet",
+            "description": "poulet mariné au citron et à l'huile d'olive",
+            "price": 7.0,
+            "status": "no",
+            "reason": "Poulet, citron"
+          },
+          {
+            "name": "Kafta",
+            "description": "viande hachée, tomates, salade",
+            "price": 7.0,
+            "status": "no",
+            "reason": "Viande"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Plat vert Falafel",
+            "description": "4 falafels, hommos et salade",
+            "price": 12.0,
+            "status": "no",
+            "reason": "Houmous (citron) servi avec"
+          },
+          {
+            "name": "Plat vert Végétarien",
+            "description": "assortiment de 6 variétés végétariennes chaudes et froides",
+            "price": 13.0,
+            "status": "check",
+            "reason": "Composition non précisée (houmous, moutabal fréquents)"
+          },
+          {
+            "name": "Plat rouge Poulet",
+            "description": "salade, hommos, moutabal, batata harra",
+            "price": 15.0,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Plat rouge Kafta",
+            "description": "salade, hommos, moutabal, batata harra",
+            "price": 15.0,
+            "status": "no",
+            "reason": "Viande"
+          }
+        ]
+      },
+      {
+        "name": "Feuilletés",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Falafel",
+            "description": "boulette de pois chiche et coriandre, 1 pièce",
+            "price": 1.6,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fatayer",
+            "description": "feuilleté aux épinards, oignons et thym rouge, 1 pièce",
+            "price": 1.6,
+            "status": "check",
+            "reason": "Fatayer souvent au citron"
+          },
+          {
+            "name": "Sambousek Fromage",
+            "description": "fromage de brebis, persil",
+            "price": 1.6,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Rikakat",
+            "description": "fromage de brebis, persil",
+            "price": 1.6,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Sambousek Bœuf",
+            "description": null,
+            "price": 1.6,
+            "status": "no",
+            "reason": "Boeuf"
+          }
+        ]
+      },
+      {
+        "name": "Mezzés",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Batata Harra",
+            "description": "pommes de terre sautées à l'ail",
+            "price": 6.0,
+            "status": "check",
+            "reason": "Batata harra souvent au citron"
+          },
+          {
+            "name": "Boulgour",
+            "description": "blé",
+            "price": 5.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade Fattouche",
+            "description": "tomates, salade, concombre, menthe, citron, pain grillé",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Tomate, citron"
+          },
+          {
+            "name": "Hommos",
+            "description": "purée de pois chiche et crème de sésame",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Feuille de Vigne",
+            "description": "riz, tomates, persil, citron, jus de grenade",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Tomate, citron"
+          },
+          {
+            "name": "Labné",
+            "description": "fromage frais au yaourt",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Baba Ghanouj",
+            "description": "aubergines, crème de sésame, citron",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Aubergine, citron"
+          },
+          {
+            "name": "Halloumi",
+            "description": "fromage de brebis grillé",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Hommos et Viande",
+            "description": null,
+            "price": 7.0,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Baba Ghanouj et Sejouk",
+            "description": null,
+            "price": 7.0,
+            "status": "no",
+            "reason": "Aubergine, viande"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat conforme : le sandwich Zaatar (6 €), aussi en Menu Vert (8 €, avec une boisson ; éviter le baklawa). En plus : falafels à la pièce et boulgour. Sandwich falafel : demander la garniture (sauce tahini, tomate).",
+  "researched": "2026-12-05"
+}

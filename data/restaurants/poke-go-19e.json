@@ -1,0 +1,460 @@
+{
+  "id": "poke-go-19e",
+  "name": "Poké Go",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "24 rue Eugène Jumin, 75019 Paris",
+  "postcode": "75019",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké et bubble tea près de la porte de Pantin : pokés à composer (avec ou sans protéine), pokés signature et soupes saimin.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 370,
+      "url": "https://www.google.com/maps/search/Pok%C3%A9+Go+24+Rue+Eug%C3%A8ne+Jumin+75019+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.8,
+      "scale": 5,
+      "count": 61,
+      "url": "https://www.ubereats.com/fr/store/pokego/hs1hsu5oUgGHIVndebSgUQ",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/pokego/hs1hsu5oUgGHIVndebSgUQ",
+    "google_maps": "https://www.google.com/maps/search/Pok%C3%A9+Go+24+Rue+Eug%C3%A8ne+Jumin+75019+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "11h30-22h (horaires Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/pokego/hs1hsu5oUgGHIVndebSgUQ",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokes à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke veggie",
+            "description": "Base, 4 légumes, 1 fruit, 2 toppings, 2 graines, sauce facultative, taille moyen ou grand (+3 €)",
+            "price": 12.5,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, carottes, radis, chou rouge, concombre, mangue, sésame, sans sauce"
+          },
+          {
+            "name": "Poke",
+            "description": "Base, 1 protéine, 4 légumes, 1 fruit, 2 toppings, 2 graines, 1 sauce",
+            "price": 13.9,
+            "status": "check",
+            "reason": "Protéines au choix non relevées : prendre plutôt le Poke veggie"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz nature",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Légumes",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Choux rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pousses de soja",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Concombres",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Brocolis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Fruits",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": 1.5,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Fruits du jour",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Œufs masago",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œufs de poisson"
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Menthe",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Pâte de wasabi souvent à la moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Graines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Amandes hachées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Amande"
+          },
+          {
+            "name": "Algues frisées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Noisettes hachées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Noisette"
+          }
+        ]
+      },
+      {
+        "name": "Sauces (facultatives)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Signée go",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce maison non détaillée"
+          },
+          {
+            "name": "Soy",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sucrée soy",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Moutarde miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, miel"
+          },
+          {
+            "name": "Spicy mayonnaise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Vinaigrette",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Vinaigrette souvent citron ou moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Pokes signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke saumon",
+            "description": "Riz vinaigré, saumon, wakamé, chou rouge, concombre, carottes, mangue, gingembre, ciboulette, oignons frits, sésame, sauce signée",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Poke poulet",
+            "description": "Riz blanc, poulet, brocoli, tomates cerises, edamame, pousses de soja, mangue, coriandre, ciboulette, oignons frits, cacahuètes, sauce moutarde miel",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, tomate, edamame, arachide, moutarde"
+          },
+          {
+            "name": "Poke crevettes",
+            "description": "Riz vinaigré, crevettes, edamame, oignons rouges, carottes, maïs, ananas, menthe, coriandre, oignons frits, sésame, sauce soy",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Crevettes, edamame, maïs, ananas, soja"
+          },
+          {
+            "name": "Poke veggie (signature)",
+            "description": "Riz vinaigré, tofu, avocat, edamame, wakamé, carottes, mangue, ciboulette, coriandre, sésame, cacahuètes, sauce soy",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Tofu, edamame et sauce soja, avocat, arachide"
+          }
+        ]
+      },
+      {
+        "name": "Soupes de saimin",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Saimin aux crevettes",
+            "description": "Fil d'œuf, pousses de bambou, légumes, kamaboko, crevettes",
+            "price": 16.8,
+            "status": "no",
+            "reason": "Nouilles aux œufs, crevettes, poisson"
+          },
+          {
+            "name": "Saimin végétarien",
+            "description": "Fil d'œuf, pousses de bambou, légumes, pousses de soja, maïs",
+            "price": 13.8,
+            "status": "no",
+            "reason": "Nouilles aux œufs, maïs"
+          },
+          {
+            "name": "Saimin au porc chashu",
+            "description": "Fil d'œuf, pousses de bambou, légumes, naruto, porc chashu",
+            "price": 15.8,
+            "status": "no",
+            "reason": "Porc, nouilles aux œufs"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Salade wakamé",
+            "description": "Algues wakamé assaisonnées",
+            "price": 5.9,
+            "status": "check",
+            "reason": "Assaisonnement souvent au soja"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mochi glacé",
+            "description": "2 pièces",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Glace souvent lactée, parfum non précisé"
+          },
+          {
+            "name": "Cheesecake",
+            "description": "Base biscuitée, vermicelles colorés",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Fromage frais, beurre"
+          },
+          {
+            "name": "Salade de fruits",
+            "description": "Fruits variés",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Fruits non précisés (ananas, agrumes ?)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké possible : Poke veggie avec riz vinaigré (ou riz nature, salade), carottes, radis, chou rouge, concombre ou brocolis, mangue, coriandre ou menthe, sésame ou oignons frits, sans sauce (la sauce est facultative). Aucun poké signature conforme.",
+  "researched": "2026-12-05"
+}

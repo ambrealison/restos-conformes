@@ -1,0 +1,530 @@
+{
+  "id": "poke-n-chill-15e",
+  "name": "Poke n Chill",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "83 rue Leblanc, 75015 Paris",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit comptoir de pokés et bubble teas près de Balard : poké à composer (taille M ou L), sushi rolls, onigiris, inaris et crousty tacos.",
+  "tags": [
+    "à emporter",
+    "ouvert le dimanche",
+    "ouvert le lundi",
+    "bon rapport qualité-prix"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 26,
+      "url": "https://www.google.com/maps/search/POKE+n+CHILL+83+Rue+Leblanc+75015+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://poke-n-chill-paris.fr",
+    "menu": "https://poke-n-chill-paris.fr/fr/services",
+    "google_maps": "https://www.google.com/maps/search/POKE+n+CHILL+83+Rue+Leblanc+75015+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours 11h30-21h30 (site officiel)",
+  "menu": {
+    "source": "https://poke-n-chill-paris.fr/fr/services",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poke bowl",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke bowl (M ou L)",
+            "description": "Base, protéine (1 ou 2), 4 ou 5 légumes, 1 topping, sauce ; 11,90 € M, 14,90 € L",
+            "price": 11.9,
+            "status": "ok",
+            "reason": "À composer : riz blanc, haricots rouges, lentilles, brocolis, betterave, sésame, sans sauce"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Crevette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Poulet citronnelle",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          }
+        ]
+      },
+      {
+        "name": "Légumes",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Tomate cerise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Brocolis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Betterave",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade de choux",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non précisé"
+          },
+          {
+            "name": "Wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Haricot rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentille",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Artichauts",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignon",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Olives",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cacahuètes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent au soja"
+          },
+          {
+            "name": "Wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Pâte de wasabi souvent à la moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Sushi roll",
+        "course": "plat",
+        "items": [
+          {
+            "name": "California Roll",
+            "description": "Saumon, avocat, concombre, daïkon mariné, sésame",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Salmon Roll",
+            "description": "Saumon, avocat, concombre, cream cheese, masago",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Crousty Roll",
+            "description": "Saumon, avocat, cream cheese, concombre, oignons frits",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Tuna Roll",
+            "description": "Thon cuit, avocat, concombre, mayonnaise",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Kazan Roll",
+            "description": "Surimi, avocat, concombre, masago",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Veggie Roll",
+            "description": "Avocat, concombre, daïkon mariné, sésame",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Tempura Roll",
+            "description": "Crevette tempura, avocat, nori",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Avocat"
+          }
+        ]
+      },
+      {
+        "name": "Crousty taco",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Crousty taco (anguille, saumon, surimi, thon cuit ou tempura)",
+            "description": "Riz vinaigré, sauce unagi et mayo, salade, carottes, concombre, sésame, masago",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Poisson ou crevette, mayonnaise"
+          }
+        ]
+      },
+      {
+        "name": "Onigiri",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Onigiri (bœuf fromage, poulet, saumon, thon, surimi, tamago ou crevette)",
+            "description": "Riz blanc ou complet",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Viande, poisson, œuf ou crevette"
+          },
+          {
+            "name": "Onigiri tofu frit",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Inari",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Inari tofu grillé",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Poche de tofu (soja)"
+          },
+          {
+            "name": "Inari tamago",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Tofu (soja), œuf"
+          },
+          {
+            "name": "Inari (protéine ou toppings au choix)",
+            "description": "Poche de tofu marinée, riz vinaigré, tobiko, sésame",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Tofu (soja), tobiko"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Poulet karaage (5 pièces)",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Gyoza au poulet (5 pièces)",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soupe miso",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Miso (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mousse au chocolat",
+            "description": null,
+            "price": 3,
+            "status": "no",
+            "reason": "Œufs (recette classique)"
+          },
+          {
+            "name": "Tiramisu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mascarpone, œufs"
+          },
+          {
+            "name": "Cookie & cream chocolat caramel fraise",
+            "description": null,
+            "price": 3,
+            "status": "no",
+            "reason": "Crème, cookie (beurre, œuf)"
+          },
+          {
+            "name": "Gâteau cœur coulant au chocolat",
+            "description": null,
+            "price": 3,
+            "status": "no",
+            "reason": "Œufs et beurre (recette classique)"
+          },
+          {
+            "name": "Mochi",
+            "description": "Thé vert, myrtille, yuzu, cerise, sakura, chocolat, sésame ou mangue",
+            "price": 3,
+            "status": "check",
+            "reason": "Mochi glacé probable (lait ?) ; parfums yuzu et cerise exclus"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké possible : à composer avec riz blanc (ou riz noir, salade), haricots rouges, lentilles, brocolis, betterave, carotte, champignon ou chou rouge, sésame ou oignons frits, sans protéine et sans sauce (sauces au soja, sésame ou wasabi à vérifier).",
+  "researched": "2026-12-05"
+}

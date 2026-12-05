@@ -1,0 +1,433 @@
+{
+  "id": "goutea-4e",
+  "name": "GOÜTEA",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "43 rue du Temple, 75004 Paris",
+  "postcode": "75004",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir du Marais centré sur le poké bowl (signatures et poké à composer), avec bubble tea et desserts maison.",
+  "tags": [
+    "livraison"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 475,
+      "url": "https://www.google.com/maps/search/GOUTEA+43+rue+du+Temple+75004+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Deliveroo",
+      "score": 4.9,
+      "scale": 5,
+      "count": 34,
+      "url": "https://deliveroo.fr/fr/menu/paris/paris-4e-hotel-de-ville/goutea",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/paris/paris-4e-hotel-de-ville/goutea",
+    "google_maps": "https://www.google.com/maps/search/GOUTEA+43+rue+du+Temple+75004+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/paris/paris-4e-hotel-de-ville/goutea",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poké à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké personnalisé",
+            "description": "Petit ou grand (+2 €) ; 1 base, 1 protéine (ou sans protéine), 3 à 5 accompagnements, 1 ou 2 toppings, 1 sauce (ou sans sauce)",
+            "price": 13.9,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, carotte, concombre, chou rouge, mangue, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Pokés signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Saumon bowl",
+            "description": "Base au choix, saumon frais, mangue, avocat, edamame, carotte, chou rouge et graines de sésame",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame"
+          },
+          {
+            "name": "Chicken bowl",
+            "description": "Base au choix, poulet rôti au thym et au romarin, radis jaune, tomates cerise, edamame, carotte, radis et maïs, oignons frits",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Poulet, tomates cerise, edamame, maïs"
+          },
+          {
+            "name": "Veggie bowl",
+            "description": "Base au choix, tofu mariné au soja et au sésame, edamame, avocat, concombre, chou rouge, radis maïs, sésame, nori",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Tofu mariné au soja, edamame, avocat, maïs"
+          },
+          {
+            "name": "Creamy bowl",
+            "description": "Base au choix, cream cheese ou houmous, edamame, avocat, concombre, chou rouge, carottes, trio de graines",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Cream cheese ou houmous (citron), edamame, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule Poke + Dessert + Boisson",
+            "description": "Poké signature (saumon, chicken ou tofu), dessert, boisson",
+            "price": 16.9,
+            "status": "no",
+            "reason": "Poké signature au choix : saumon, poulet ou tofu"
+          },
+          {
+            "name": "Formule Poke + Boisson",
+            "description": "Poké signature (saumon, chicken ou tofu), boisson",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poké signature au choix : saumon, poulet ou tofu"
+          },
+          {
+            "name": "Formule Poke + Bubble tea",
+            "description": "Poké signature (saumon, chicken ou tofu), bubble tea",
+            "price": 16.9,
+            "status": "no",
+            "reason": "Poké signature au choix : saumon, poulet ou tofu"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz vinaigré japonais",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Base carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Trio de quinoa bio (+1 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon frais, huile d'olive et aneth",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poulet rôti, huile d'olive, thym et romarin",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tofu mariné au soja et sésame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu, soja"
+          },
+          {
+            "name": "Sans protéine",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements (3 à 5)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis et maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Algues wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Cream cheese maison (+1 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Toppings (1 ou 2)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Algues nori",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mélange de 3 graines (lin, courge, tournesol)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces (1 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Soja salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Wasabi yuzu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Yuzu (agrume)"
+          },
+          {
+            "name": "Passion",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Piquante",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Huile de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Wasaki mayo (formules)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Tiramisu café",
+            "description": "Tiramisu au café",
+            "price": 4,
+            "status": "no",
+            "reason": "Mascarpone, œufs"
+          },
+          {
+            "name": "Pudding coco chia avec coulis de mangue",
+            "description": "Lait de coco, perles de chia bio, coulis de mangue (indiqué vegan)",
+            "price": 4,
+            "status": "check",
+            "reason": "Coulis de mangue : citron parfois ajouté"
+          },
+          {
+            "name": "Cheesecake",
+            "description": "Cheesecake, coulis aux fruits rouges",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Fromage frais"
+          },
+          {
+            "name": "Mochi daifuku",
+            "description": "Pâte de riz gluant ; azuki, sésame, matcha, cacahuète ou taro au choix",
+            "price": 3,
+            "status": "check",
+            "reason": "Pâte souvent roulée dans la fécule de maïs ; éviter cacahuète"
+          },
+          {
+            "name": "Mochi glacé",
+            "description": "Vanille, passion, caramel amande (vegan), yuzu, fraise cheesecake ou matcha",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Crème glacée (lait) ; caramel amande : amande"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Poké personnalisé conforme : riz vinaigré (ou base carotte, quinoa), sans protéine, carotte, concombre, chou rouge, mangue, sésame ou oignons frits, huile d'olive ou de sésame (ou sans sauce). Toutes les signatures sont exclues.",
+  "researched": "2026-12-05"
+}

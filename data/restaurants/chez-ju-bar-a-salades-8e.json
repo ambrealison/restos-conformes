@@ -1,0 +1,597 @@
+{
+  "id": "chez-ju-bar-a-salades-8e",
+  "name": "Chez Ju' - Bar à Salades",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "14 rue La Boétie, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à salades de bureau : salade à composer (1 ou 2 bases, 4 ingrédients, 1 sauce, 2 toppings) et salades signatures.",
+  "tags": [
+    "midi seulement",
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 52,
+      "url": "https://www.google.com/maps/search/?api=1&query=Chez+Ju+Bar+a+Salades+14+rue+La+Boetie+75008+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/chez-ju-bar-a-salades/vzXMUA0wRGmT3jRgNa_wow",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Chez+Ju+Bar+a+Salades+14+rue+La+Boetie+75008+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven, 9h-15h (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/chez-ju-bar-a-salades/vzXMUA0wRGmT3jRgNa_wow",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Salades à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade à composer",
+            "description": "Une base ou deux demi-bases + 4 ingrédients + une sauce et 2 toppings",
+            "price": 14.4,
+            "status": "ok",
+            "reason": "À composer : quinoa, riz, falafels, pois chiches, champignons, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "La Burrata",
+            "description": null,
+            "price": 14.4,
+            "status": "no",
+            "reason": "Burrata, tomates, citron"
+          },
+          {
+            "name": "La Saumon fumé",
+            "description": null,
+            "price": 14.4,
+            "status": "no",
+            "reason": "Saumon, feta, edamame, citron"
+          },
+          {
+            "name": "L'Espagnole",
+            "description": null,
+            "price": 14.4,
+            "status": "no",
+            "reason": "Chorizo, feta, poivrons, soja"
+          },
+          {
+            "name": "La Légère",
+            "description": null,
+            "price": 14.4,
+            "status": "no",
+            "reason": "Thon, edamame, maïs, citron"
+          },
+          {
+            "name": "La Mixte",
+            "description": null,
+            "price": 14.4,
+            "status": "no",
+            "reason": "Poulet, feta, miel-moutarde, cacahuètes"
+          },
+          {
+            "name": "L'Italienne",
+            "description": null,
+            "price": 14.4,
+            "status": "no",
+            "reason": "Jambon, tomates, grana padano, pesto"
+          },
+          {
+            "name": "La Niçoise",
+            "description": null,
+            "price": 14.4,
+            "status": "no",
+            "reason": "Thon, œuf, maïs, tomates"
+          },
+          {
+            "name": "La César",
+            "description": null,
+            "price": 14.4,
+            "status": "no",
+            "reason": "Poulet, emmental, œuf, sauce César"
+          },
+          {
+            "name": "La Grand-Mère",
+            "description": null,
+            "price": 14.4,
+            "status": "no",
+            "reason": "Porc, œuf, ratatouille"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu Petite Faim - Salade et Boisson",
+            "description": null,
+            "price": 16.9,
+            "status": "ok",
+            "reason": "Salade à composer comme ci-dessus"
+          },
+          {
+            "name": "Menu Petite Faim - Salade et Dessert",
+            "description": null,
+            "price": 16.9,
+            "status": "ok",
+            "reason": "Salade à composer comme ci-dessus ; dessert à vérifier"
+          },
+          {
+            "name": "Menu Gourmand - Salade, Dessert et Boisson",
+            "description": null,
+            "price": 18.9,
+            "status": "ok",
+            "reason": "Salade à composer comme ci-dessus ; dessert à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz basmati",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade de jeunes pousses",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Feuilles d'épinards",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mâche",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes râpées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Haricots verts",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles dans les pâtes"
+          },
+          {
+            "name": "Pommes de terre rôties avec tomates cerises et oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Falafels",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pois chiches",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignon cuit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Haricots verts",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes râpées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grains de grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Olives vertes et noires",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Artichaut",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Jalapeños",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz basmati",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Choux-fleurs au cumin (supplément)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coleslaw",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Sauce mayonnaise habituelle"
+          },
+          {
+            "name": "Poivron mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Tomate séchée, tomate cerise, tartare de tomate",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Demi-avocat, guacamole maison",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Concombre au tzatziki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Ratatouille",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate, aubergine, poivron"
+          },
+          {
+            "name": "Grana Padano, emmental, burrata, mozzarella, feta, cream-cheese",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Poulet, jambon, chorizo, bœuf, porc, saumon, thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          },
+          {
+            "name": "Œuf dur, œuf poché",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Pommes de terre avec tomates cerises et oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Vinaigre balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sauce sriracha",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Huile d'olive citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Miel moutarde",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel, moutarde"
+          },
+          {
+            "name": "Sauce au basilic, miel et gingembre",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel"
+          },
+          {
+            "name": "Sauce César",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, œuf"
+          },
+          {
+            "name": "Sauce pesto",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Sésame soja",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cranberries",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mix de graines (courge, tournesol, goji, cranberries)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Feuilles de basilic, de coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Croûtons à l'ail",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Beurre possible"
+          },
+          {
+            "name": "Cacahuètes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Coupe de fruits du moment",
+            "description": null,
+            "price": 3.0,
+            "status": "check",
+            "reason": "Fruits de saison non précisés"
+          },
+          {
+            "name": "Graines de chia au lait de coco, fruit rouge et chocolat",
+            "description": null,
+            "price": 3.0,
+            "status": "check",
+            "reason": "Chocolat (lait ?) à vérifier"
+          },
+          {
+            "name": "Graines de chia au lait de coco, banane et chocolat",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Compote de pommes et crumble aux amandes",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Amande"
+          },
+          {
+            "name": "Compote de pommes et brisures d'Oreo",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Oreo : lécithine de soja"
+          },
+          {
+            "name": "Fromage blanc, coulis de fruits rouges et myrtilles",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Fromage blanc et granola",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Fromage blanc, noisette, amande"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat possible (et ses menus) : la salade à composer, par exemple quinoa et riz basmati, falafels, pois chiches, champignons, haricots verts, huile d'olive, oignons frits et sésame. Toutes les salades signatures ont un exclu.",
+  "researched": "2026-12-05"
+}

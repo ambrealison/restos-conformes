@@ -1,0 +1,457 @@
+{
+  "id": "poketea-factory-mermoz-8e",
+  "name": "Poketea Factory Mermoz",
+  "chain": "Poketea Factory",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "23 rue Jean Mermoz, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké et bubble tea de l'enseigne Poketea Factory (8e et 12e) : pokés à composer, dont un bowl végétarien.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 72,
+      "url": "https://www.google.com/maps/search/Poketea+Factory+23+Rue+Jean+Mermoz+75008+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/Paris/paris-8eme-faubourg-saint-honore/poketea-factory-mermoz",
+    "google_maps": "https://www.google.com/maps/search/Poketea+Factory+23+Rue+Jean+Mermoz+75008+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/Paris/paris-8eme-faubourg-saint-honore/poketea-factory-mermoz",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokebowl",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pokebowl à composer",
+            "description": "Base, 1 protéine, 4 légumes ou fruits, 1 topping, 1 sauce",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Protéine obligatoire : animale ou tofu (soja)"
+          },
+          {
+            "name": "Pokebowl végétarien à composer",
+            "description": "Base, protéine végé facultative (tofu, œuf), 4 légumes ou fruits, 1 topping, sauce facultative",
+            "price": 13.9,
+            "status": "ok",
+            "reason": "À composer : riz blanc, radis, carotte, concombre, mangue, sésame, sans sauce"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Tapioca au lait de coco",
+            "description": null,
+            "price": 4.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cookie au pépite chocolat",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Beurre, œufs (recette habituelle)"
+          },
+          {
+            "name": "Salades de fruits",
+            "description": "Selon la saison",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz brun complet",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade verte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sans protéine (bowl végétarien)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Œuf au plat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Saumon, saumon mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Poulet aux épices italiennes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Légumes ou fruits (4)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignon rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignon de Paris",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade verte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre mariné",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chitaké",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou mariné",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non détaillée"
+          },
+          {
+            "name": "Radis mariné",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non détaillée"
+          },
+          {
+            "name": "Algue marinée",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Algues souvent assaisonnées au soja"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Tomate cerise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Algues souvent assaisonnées au soja"
+          },
+          {
+            "name": "Courgette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Soja",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Graines ou pousses de soja ?"
+          },
+          {
+            "name": "Champignon noir mariné",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non détaillée"
+          },
+          {
+            "name": "Kimchi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Sauce de poisson (recette habituelle)"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          }
+        ]
+      },
+      {
+        "name": "Toppings (1)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignon frit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Raisin sec",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cacahuète",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          }
+        ]
+      },
+      {
+        "name": "Sauces (facultative)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Vinaigre balsamique et huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Piment sriracha",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Sauce soja salée (soja)"
+          },
+          {
+            "name": "Sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Sauce soja sucrée (soja)"
+          },
+          {
+            "name": "Aigre douce",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Souvent ketchup (tomate) ou ananas"
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent au soja"
+          },
+          {
+            "name": "Mangue passion",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Wasabi citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Sauce citronnelle",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée (agrumes ?)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké possible : Pokebowl végétarien à composer, sans protéine, riz blanc (ou brun, ou salade), 4 parmi radis, carotte, concombre, mangue, grenade, oignon rouge, champignons, salade, sésame ou oignon frit, sans sauce (ou vinaigre balsamique et huile d'olive, ou sriracha).",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "so-fresh-15e",
+  "name": "So Fresh poke bowl",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "41 rue Lecourbe, 75015 Paris",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké et bubble tea de la rue Lecourbe. Même nom que So Fresh poke (21 rue aux Ours, 3e), mais téléphone différent et aucun lien d'enseigne trouvé.",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 90,
+      "url": "https://www.google.com/maps/search/SO+FRESH+poke+bowl+41+Rue+Lecourbe+75015+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/SO+FRESH+poke+bowl+41+Rue+Lecourbe+75015+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": null,
+  "verdict": "Carte de cette adresse introuvable en ligne (pas de site, pas de page Uber Eats ou Deliveroo trouvée) : impossible de dire si un poké conforme est possible. La carte Uber Eats du So Fresh du 3e n'est pas reprise faute de lien prouvé. À voir sur place ou par téléphone (09 53 39 02 85).",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,181 @@
+{
+  "id": "pret-a-manger-avenue-de-france-13e",
+  "name": "Pret A Manger Avenue de France",
+  "chain": "Pret A Manger",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "110 avenue de France, 75013 Paris",
+  "postcode": "75013",
+  "city": "Paris",
+  "lat": 48.830453,
+  "lng": 2.377123,
+  "summary": "Sandwicherie et cantine de chaîne britannique : sandwichs, salades, soupes et plats chauds, avec la liste complète des ingrédients publiée. Une seule soupe vegan évite tous les exclus.",
+  "tags": [
+    "à emporter",
+    "ouvert le lundi",
+    "ouvert le dimanche",
+    "livraison"
+  ],
+  "price_level": null,
+  "ratings": [],
+  "links": {
+    "website": "https://www.pretamanger.fr/fr-FR/shop-finder",
+    "menu": "https://www.pretamanger.fr/fr-FR/products/categories/recettes-chaudes-et-soupes",
+    "google_maps": "https://www.google.com/maps/search/Pret+A+Manger+110+avenue+de+France+75013+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 7h-21h ; sam-dim 8h-20h",
+  "menu": {
+    "source": "https://assets.ctfassets.net/4zu8gvmtwqss/4cv3S4RuYHCxLhq8N2gSbT/42449f2c2ab1a9e8d843d820d76554b4/459df037-eeda-4a66-86b9-a7cb5900bfc3.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Soupes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Soupe façon Bouillon Japonais au Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Soupe façon Mexicaine Poulet & Tomate",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, tomate, crème"
+          },
+          {
+            "name": "Soupe vegan Carotte & Coriandre",
+            "description": "carotte, lait de coco, oignon, coriandre, pâte de curry rouge (piment, citronnelle, échalote, ail, galanga), gingembre",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Soupe vegan Petit Pois & Menthe",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron doux dans la recette"
+          },
+          {
+            "name": "Soupe vegan à la Tomate",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Soupe veloutée Champignons de Paris",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Végétarienne, pas vegan"
+          }
+        ]
+      },
+      {
+        "name": "Plats chauds",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Dahl de Lentilles Veggie",
+            "description": "dahl de lentilles corail au lait de coco et tomate, riz, pousses d'épinard",
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Fusilloni & sauce à la truffe aromatisée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Végétarien, pas vegan"
+          },
+          {
+            "name": "Fusilloni Sauce Bolognaise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande, tomate"
+          },
+          {
+            "name": "Pad Thaï Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Curry Coco & Riz Basmati",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Korma & Duo de Riz",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet Tikka Masala, Riz Basmati & Sauvage",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet, Poelée de Légumes à la Coriandre & Quinoa",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Produits vegan (hors soupes)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bowl Falafel Mezze & Quinoa",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Houmous et quinoa au citron, poivron dans le falafel"
+          },
+          {
+            "name": "Wrap Vegan Aubergine Satay",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine, citron, soja"
+          },
+          {
+            "name": "Baguette Avocat, Concassé d'olives noires de Kalamata & Pignons de pin",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal conforme, la soupe vegan Carotte & Coriandre (quand elle est à la carte du jour). Les autres plats vegan contiennent un exclu : poivron (soupe petit pois menthe), tomate, houmous et quinoa au citron, aubergine, avocat. Ingrédients lus dans le guide des allergènes et ingrédients France du 18 novembre 2026 ; prix non affichés.",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,421 @@
+{
+  "id": "exki-avenue-de-france-13e",
+  "name": "EXKi Avenue de France",
+  "chain": "EXKi",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "116 avenue de France, 75013 Paris",
+  "postcode": "75013",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine healthy de chaîne belge : soupes, salades, bowls, quiches et sandwichs, avec les ingrédients de chaque produit sur le site. Trois soupes vegan évitent tous les exclus.",
+  "tags": [
+    "ouvert le lundi",
+    "ouvert le dimanche"
+  ],
+  "price_level": null,
+  "ratings": [],
+  "links": {
+    "website": "https://www.exki.com/fr/restaurants",
+    "menu": "https://www.exki.com/fr/menu",
+    "google_maps": "https://www.google.com/maps/search/EXKi+116+avenue+de+France+75013+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 8h-19h ; sam 9h-19h ; dim 11h30-16h30",
+  "menu": {
+    "source": "https://www.exki.com/fr/menu",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Soupes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Soupe tomate mascarpone",
+            "description": "concentré de tomate, mascarpone",
+            "price": null,
+            "status": "no",
+            "reason": "Tomate, mascarpone"
+          },
+          {
+            "name": "Soupe poireau et pois cassé",
+            "description": "eau, poireau, pois cassés, oignon, pomme de terre, bouillon de légumes (céleri), sel",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Soupe butternut",
+            "description": "butternut, carottes, pomme de terre, oignons, céleri rave, bouillon de légumes, sel, poivre",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Soupe Tom Kha épicée",
+            "description": "curry rouge, lait de coco, mélange de légumes",
+            "price": null,
+            "status": "no",
+            "reason": "Combava dans la pâte de curry"
+          },
+          {
+            "name": "Soupe au cerfeuil",
+            "description": "cerfeuil, oignon, pomme de terre, poireau, huile de colza, bouillon de légumes, sel, ail",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Salades et bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade linguini jambon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Jambon, fromage"
+          },
+          {
+            "name": "White Energy",
+            "description": "riz rouge, houmous nature, concombre, amande grillée, graine de lin",
+            "price": null,
+            "status": "no",
+            "reason": "Houmous (citron), amandes"
+          },
+          {
+            "name": "Salade de chèvre",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, noix"
+          },
+          {
+            "name": "Gold energy",
+            "description": "riz rouge, houmous de carotte, brocoli, fèves de soja",
+            "price": null,
+            "status": "no",
+            "reason": "Fèves de soja"
+          },
+          {
+            "name": "Rigatoni Bowl",
+            "description": "rigatoni, tomates séchées, céleri rave, champignon, carotte",
+            "price": null,
+            "status": "no",
+            "reason": "Tomates séchées"
+          },
+          {
+            "name": "Chicken Bowl",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, edamame"
+          },
+          {
+            "name": "Black Sesame Energy",
+            "description": "houmous de sésame noir, riz rouge, pickles de légumes",
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde et citron dans la recette"
+          },
+          {
+            "name": "Salade poulet et lentilles",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Petit taboulé saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Brouillade d'oeufs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œufs, saumon"
+          },
+          {
+            "name": "Salade poulet rôti",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, tomate confite"
+          }
+        ]
+      },
+      {
+        "name": "Petites salades",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Petite salade quinoa et butternut",
+            "description": "butternut rôti, quinoa, radis, raisin, céleri, huile de colza, vinaigre, graines de tournesol et de sésame, cumin (150 g)",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Petite Salade Lentille",
+            "description": "lentilles vertes, pickles de légumes, artichauts, oignons rouges, huile de colza (180 g)",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Plats chauds",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Quiche Lorraine",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lardons, fromage"
+          },
+          {
+            "name": "Quiche Brie Epinard",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, sauce tomate"
+          },
+          {
+            "name": "Pastilla poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, poivron"
+          },
+          {
+            "name": "Tortellini citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ricotta, citron"
+          },
+          {
+            "name": "Feuilleté jambon-oeuf",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Dinde, œufs"
+          },
+          {
+            "name": "Lasagne de légumes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate, fromage"
+          },
+          {
+            "name": "Empanadas boeuf",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Feuilleté thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon, tomate"
+          },
+          {
+            "name": "Quiche saumon brocoli",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Poulet curry",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Sandwiches",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Sandwich Brie",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, noix"
+          },
+          {
+            "name": "Sandwich mozzarella-tomates séchées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, tomate"
+          },
+          {
+            "name": "Sandwich Jambon Mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Jambon, fromage"
+          },
+          {
+            "name": "Sandwich Oeuf Mimosa",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Sandwich poulet roquette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Sandwich américain",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Sandwich poulet moutarde",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, moutarde"
+          },
+          {
+            "name": "Sandwich jambon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Jambon"
+          },
+          {
+            "name": "Sandwich mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Sandwich poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, moutarde"
+          },
+          {
+            "name": "Bagel saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Compote Pomme",
+            "description": "pommes, cannelle",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Croissant vegan",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non affichée"
+          },
+          {
+            "name": "Overnight Oats",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avoine, lait de soja"
+          },
+          {
+            "name": "Coco Granola",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Granola non détaillé (avoine ?)"
+          },
+          {
+            "name": "Moelleux au chocolat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Recette végétarienne (œufs, beurre)"
+          },
+          {
+            "name": "Banana Bread",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Banane, noix"
+          },
+          {
+            "name": "Crumble pomme",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Amande, noisette"
+          },
+          {
+            "name": "Cookie",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Recette végétarienne (beurre, œufs)"
+          },
+          {
+            "name": "Mousse au chocolat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Recette végétarienne (œufs)"
+          },
+          {
+            "name": "Cake Marbré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Bergamote"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "3 plats principaux conformes, les soupes poireau et pois cassé, butternut et cerfeuil (selon la soupe du jour), plus deux petites salades conformes (quinoa butternut, lentilles). Tout le reste contient un exclu : houmous, soja, tomate, moutarde. Ingrédients lus sur les fiches produits du site ; prix non affichés.",
+  "researched": "2026-12-05"
+}

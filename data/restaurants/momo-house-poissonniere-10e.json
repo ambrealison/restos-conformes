@@ -1,0 +1,216 @@
+{
+  "id": "momo-house-poissonniere-10e",
+  "name": "MoMo House Poissonnière",
+  "chain": "MoMo House",
+  "type": "classique",
+  "cuisine": [
+    "Népalaise"
+  ],
+  "address": "46 rue Poissonnière, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petite adresse népalaise consacrée aux momos (8 pièces), à la vapeur, poêlés, en soupe ou épicés, au choix végétarien, bœuf ou poulet. La farce végétarienne est aux champignons et au chou.",
+  "tags": [
+    "à emporter",
+    "bon rapport qualité-prix",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 1116,
+      "url": "https://www.google.com/maps/search/MoMo+House+46+rue+Poissonni%C3%A8re+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://momo-house.fr/",
+    "menu": "https://momo-house.fr/fr/services",
+    "google_maps": "https://www.google.com/maps/search/MoMo+House+46+rue+Poissonni%C3%A8re+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours, 12h-14h30 et 18h-22h",
+  "menu": {
+    "source": "https://momo-house.fr/fr/services",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Mo:Mo à la vapeur (8 pièces)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Mo:Mo à la vapeur, végétarien",
+            "description": "champignons, chou, oignon, ciboulette, coriandre et épices traditionnelles du Népal",
+            "price": 9.5,
+            "status": "adapt",
+            "reason": "Sans la sauce (tomates, oignons, coriandre, sésame)"
+          },
+          {
+            "name": "Mo:Mo à la vapeur, bœuf",
+            "description": "bœuf, oignon, ciboulette, coriandre et épices traditionnelles du Népal",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Mo:Mo à la vapeur, poulet",
+            "description": "poulet, oignon, ciboulette, coriandre et épices traditionnelles du Népal",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Kothey Mo:Mo (sautés à la poêle, 8 pièces)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Kothey Mo:Mo, végétarien",
+            "description": "champignons, chou, oignon, ciboulette, coriandre et épices traditionnelles du Népal",
+            "price": 10,
+            "status": "adapt",
+            "reason": "Sans la sauce (tomates, oignons, coriandre, sésame)"
+          },
+          {
+            "name": "Kothey Mo:Mo, bœuf",
+            "description": "bœuf, oignon, ciboulette, coriandre et épices",
+            "price": 10,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Kothey Mo:Mo, poulet",
+            "description": "poulet, oignon, ciboulette, coriandre et épices",
+            "price": 10,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Jhol Mo:Mo (soupe, 8 pièces)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Jhol Mo:Mo, végétarien",
+            "description": "champignons, chou, oignon, ciboulette, coriandre et épices traditionnelles du Népal",
+            "price": 11,
+            "status": "no",
+            "reason": "Servis dans la soupe (sauce à la tomate)"
+          },
+          {
+            "name": "Jhol Mo:Mo, bœuf",
+            "description": null,
+            "price": 11,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Jhol Mo:Mo, poulet",
+            "description": null,
+            "price": 11,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Mo:Mo épicés (servis dans une soupe sucrée relevée aux poivrons et oignons, 8 pièces)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Mo:Mo épicés, végétarien",
+            "description": "champignons, chou, oignon, ciboulette, coriandre et épices traditionnelles du Népal",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Soupe aux poivrons"
+          },
+          {
+            "name": "Mo:Mo épicés, bœuf",
+            "description": null,
+            "price": 11.5,
+            "status": "no",
+            "reason": "Bœuf, poivrons"
+          },
+          {
+            "name": "Mo:Mo épicés, poulet",
+            "description": null,
+            "price": 11.5,
+            "status": "no",
+            "reason": "Poulet, poivrons"
+          }
+        ]
+      },
+      {
+        "name": "Formules midi (en semaine, 11h30-15h, avec salade, riz et boisson 33 cl)",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu annapurna - Végétarien",
+            "description": "Mo:Mo végétarien à la vapeur ou Kothey (sauté à la poêle)",
+            "price": 11.5,
+            "status": "check",
+            "reason": "Sans la sauce ; assaisonnement de la salade à vérifier"
+          },
+          {
+            "name": "Menu annapurna 2 - Végétarien",
+            "description": "Jhol Momo végétarien (soupe) ou Mo:Mo végétarien épicé",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Soupe à la tomate ou aux poivrons"
+          },
+          {
+            "name": "Menu Makalu",
+            "description": "Mo:Mo bœuf à la vapeur ou Kothey",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Menu Makalu 2",
+            "description": "Jhol Momo au bœuf ou Mo:Mo au bœuf épicé",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Menu Langtang",
+            "description": "Mo:Mo au poulet à la vapeur ou Kothey",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Menu Langtang 2",
+            "description": "Jhol Momo au poulet ou Mo:Mo épicé",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poulet ou bœuf"
+          },
+          {
+            "name": "Menu Yak 12 Mo:Mo",
+            "description": "12 Mo:Mo au choix (végétarien, bœuf ou poulet), vapeur ou Kothey",
+            "price": 15,
+            "status": "check",
+            "reason": "Version végétarienne sans la sauce ; salade à vérifier"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats principaux adaptables : Mo:Mo végétariens à la vapeur ou poêlés (kothey), farce champignons, chou, oignon, sans la sauce maison à la tomate. Menus midi végétariens à vérifier (salade).",
+  "researched": "2026-12-05"
+}

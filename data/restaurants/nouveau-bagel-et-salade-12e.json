@@ -1,0 +1,331 @@
+{
+  "id": "nouveau-bagel-et-salade-12e",
+  "name": "Nouveau Bagel & Salade",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy",
+    "Américaine"
+  ],
+  "address": "51 rue de Lyon, 75012 Paris",
+  "postcode": "75012",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bagels et salades à composer près de Bastille (base, 3 ou 4 ingrédients, sauce), en menus avec boisson et dessert.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 100,
+      "url": "https://www.google.com/maps/search/?api=1&query=Nouveau+Bagel+et+Salade+51+rue+de+Lyon+75012+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/nouveau-bagel-%26-salade/Kjq3UbUCRkyx-uOvgOmjGA",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Nouveau+Bagel+et+Salade+51+rue+de+Lyon+75012+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "8h30-21h30 (Uber Eats, jours non précisés)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/nouveau-bagel-%26-salade/Kjq3UbUCRkyx-uOvgOmjGA",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Menus salades",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu salade 1",
+            "description": "Base, 3 ingrédients, 1 sauce et 1 boisson",
+            "price": 9.5,
+            "status": "ok",
+            "reason": "À composer : riz basmati, lentilles, pois chiches, champignons, huile d'olive"
+          },
+          {
+            "name": "Menu salade 2",
+            "description": "Base, 4 ingrédients, 1 sauce et 1 boisson",
+            "price": 10.5,
+            "status": "ok",
+            "reason": "À composer : riz basmati, lentilles, pois chiches, champignons, huile d'olive"
+          },
+          {
+            "name": "Menu salade 3",
+            "description": "Base, 3 ingrédients, 1 sauce, 1 dessert et 1 boisson",
+            "price": 12.5,
+            "status": "ok",
+            "reason": "Salade comme ci-dessus ; dessert non conforme"
+          },
+          {
+            "name": "Menu salade 4",
+            "description": "Base, 4 ingrédients, 1 sauce, 1 dessert et 1 boisson",
+            "price": 13.5,
+            "status": "ok",
+            "reason": "Salade comme ci-dessus ; dessert non conforme"
+          }
+        ]
+      },
+      {
+        "name": "Bagels végétariens",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bagel vegan",
+            "description": null,
+            "price": 9.5,
+            "status": "no",
+            "reason": "Houmous, avocats, tomates séchées"
+          },
+          {
+            "name": "Bagel le retour de fetamas",
+            "description": null,
+            "price": 9.0,
+            "status": "no",
+            "reason": "Feta, tomates séchées"
+          },
+          {
+            "name": "Le bagel est dans le pré",
+            "description": null,
+            "price": 9.0,
+            "status": "no",
+            "reason": "Cream cheese, cheddar, avocat, moutarde-miel"
+          },
+          {
+            "name": "Bagel basic instant",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Cream cheese"
+          },
+          {
+            "name": "Bagel the big chevrowski",
+            "description": null,
+            "price": 9.0,
+            "status": "no",
+            "reason": "Chèvre, miel, noix"
+          },
+          {
+            "name": "Bagel l'affranchi",
+            "description": null,
+            "price": 9.0,
+            "status": "no",
+            "reason": "Mozzarella, tomates, pesto"
+          }
+        ]
+      },
+      {
+        "name": "Bagels viandes et poissons",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bagels au pastrami, poulet, dinde, saumon ou thon",
+            "description": null,
+            "price": 9.5,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          }
+        ]
+      },
+      {
+        "name": "Menu pâtes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Penne au pesto vert, au saumon, carbonara",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Fromage, saumon ou lardons"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz basmati",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mâche",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Roquette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Iceberg",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles"
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pois chiches",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes râpées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombres",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Aubergines grillées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Avocats",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Tomates cerises, tomates séchées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Mozzarella, cheddar, emmental, roquefort",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Œufs durs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Crevettes, poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sauce coriandre basilic",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non précisée"
+          },
+          {
+            "name": "Balsamique miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel"
+          },
+          {
+            "name": "Citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Sauce avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "4 menus possibles : la salade à composer, par exemple riz basmati, lentilles, pois chiches, champignons, carottes, huile d'olive. Tous les bagels contiennent un exclu.",
+  "researched": "2026-12-05"
+}

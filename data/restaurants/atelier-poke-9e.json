@@ -1,0 +1,271 @@
+{
+  "id": "atelier-poke-9e",
+  "name": "Atelier Poké",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "18 rue Vignon, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de poké de la Madeleine, au 18 rue Vignon (voisin de Poke Bento, autre enseigne à la même adresse) : pokés signature, poké à composer, hot bowls d'hiver et desserts maison.",
+  "tags": [
+    "livraison",
+    "réservation",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 521,
+      "url": "https://www.google.com/maps/search/Atelier+Pok%C3%A9+18+rue+Vignon+75009+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Deliveroo",
+      "score": 4.4,
+      "scale": 5,
+      "count": 10,
+      "url": "https://deliveroo.fr/fr/menu/Paris/9eme-opera/atelier-poke",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/Paris/9eme-opera/atelier-poke",
+    "google_maps": "https://www.google.com/maps/search/Atelier+Pok%C3%A9+18+rue+Vignon+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h30-14h30, sam 12h-15h, fermé le dimanche (selon PagesJaunes)",
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/Paris/9eme-opera/atelier-poke",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Vos Créations",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Composez votre poké",
+            "description": "Petit ou grand bowl (+3 €) ; base ; protéine ou « pas de protéine » ; 4 fruits et légumes ; toppings ; sauce ou « pas de sauce »",
+            "price": 10.8,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, brocoli, chou rouge, carotte, sésame, sans sauce"
+          }
+        ]
+      },
+      {
+        "name": "Nos Compositions",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Saumon craquant",
+            "description": "Saumon, sauce ponzu-gingembre, edamame, carotte, brocoli, chou blanc vinaigré ou chou rouge, oignon frit, citron vert",
+            "price": 10.8,
+            "status": "no",
+            "reason": "Saumon, ponzu (soja, agrume), edamame"
+          },
+          {
+            "name": "Crevettes marinées",
+            "description": "Crevettes marinées et cuites, sauce huile d'olive-citron, carotte, radis, concombre, edamame, citron vert, sésame",
+            "price": 10.8,
+            "status": "no",
+            "reason": "Crevettes, citron, edamame"
+          },
+          {
+            "name": "Thon classique",
+            "description": "Thon, vinaigrette japonaise au wasabi, concombre, edamame, wakame, chou blanc vinaigré ou chou rouge, cébette, sésame",
+            "price": 10.8,
+            "status": "no",
+            "reason": "Thon, edamame"
+          },
+          {
+            "name": "Poulet onctueux",
+            "description": "Poulet mariné, sauce sésame onctueuse, cream cheese, edamame, carotte, patate douce, sésame, gingembre",
+            "price": 10.8,
+            "status": "no",
+            "reason": "Poulet, cream cheese, edamame, sauce au soja"
+          },
+          {
+            "name": "Bœuf tataki",
+            "description": "Cœur de rumsteck mariné (sésame et teriyaki), vinaigrette japonaise au wasabi, edamame, radis jaune, carotte, chou, sésame, coriandre",
+            "price": 10.8,
+            "status": "no",
+            "reason": "Bœuf, teriyaki (soja), edamame"
+          },
+          {
+            "name": "Végétarien",
+            "description": "Base au choix, sauce sésame onctueuse, edamame, wakame, avocat, mangue, houmous du moment, patate douce, coriandre, sésame",
+            "price": 10.8,
+            "status": "no",
+            "reason": "Sauce au soja, edamame, avocat, houmous (citron)"
+          },
+          {
+            "name": "Daurade royale",
+            "description": "Daurade, sauce wasabi teriyaki, houmous du moment, carotte, concombre, chou rouge, pois wasabi, coriandre",
+            "price": 10.8,
+            "status": "no",
+            "reason": "Daurade, teriyaki (soja), houmous"
+          }
+        ]
+      },
+      {
+        "name": "Nos Hot Bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poulet karaage",
+            "description": "Poulet frit à la japonaise, riz sauté aux légumes, sauce sésame onctueuse, 2 légumes chauds, 2 toppings",
+            "price": 11.8,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Saumon mi-cuit",
+            "description": "Pavé de saumon, marinade soja-teriyaki, 2 légumes chauds, 2 toppings",
+            "price": 11.8,
+            "status": "no",
+            "reason": "Saumon, soja"
+          },
+          {
+            "name": "Joue de porc",
+            "description": "Joue de porc maison, 2 légumes du jour, 2 toppings",
+            "price": 11.8,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Souris d'agneau",
+            "description": "Effiloché de souris d'agneau, 2 légumes chauds du jour, 2 toppings",
+            "price": 11.8,
+            "status": "no",
+            "reason": "Agneau"
+          }
+        ]
+      },
+      {
+        "name": "Nos Soupes",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Soupe miso",
+            "description": "Soupe maison",
+            "price": 3,
+            "status": "no",
+            "reason": "Miso (soja)"
+          },
+          {
+            "name": "Soupe butternut - Lait de coco",
+            "description": "Soupe maison",
+            "price": 3.8,
+            "status": "check",
+            "reason": "Bouillon et assaisonnement non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          { "name": "Riz blanc vinaigré", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Riz rouge bio (+1 €)", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Nouilles soba", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Quinoa 3 grains", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Spaghetti de courgettes", "description": null, "price": null, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          { "name": "Pas de protéine", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Saumon, thon, dorade royale, saumon gravelax, tartare de thon épicé", "description": null, "price": null, "status": "no", "reason": "Poisson" },
+          { "name": "Crevettes marinées cuites", "description": null, "price": null, "status": "no", "reason": "Crevettes" },
+          { "name": "Poulet (marinade huile de sésame et sauce soja)", "description": null, "price": null, "status": "no", "reason": "Poulet, soja" },
+          { "name": "Bœuf tataki (marinade huile de sésame, teriyaki)", "description": null, "price": null, "status": "no", "reason": "Bœuf, teriyaki (soja)" }
+        ]
+      },
+      {
+        "name": "Fruits et légumes (4 au choix)",
+        "course": "autre",
+        "items": [
+          { "name": "Brocoli à l'anglaise", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Chou rouge", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Carotte", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Concombre", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Mangue (+1 €)", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Patate douce rôtie au four (+0,50 €)", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Oignons rouges", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Radis japonais", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Chou blanc vinaigré", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Brocolis rôtis (un peu de curry)", "description": null, "price": null, "status": "check", "reason": "Mélange curry : graines de moutarde possibles" },
+          { "name": "Salade d'algues wakame", "description": null, "price": null, "status": "check", "reason": "Salade d'algues souvent assaisonnée au soja" },
+          { "name": "Edamame", "description": null, "price": null, "status": "no", "reason": "Soja" },
+          { "name": "Avocat (+1 €)", "description": null, "price": null, "status": "no", "reason": "Avocat" },
+          { "name": "Ananas", "description": null, "price": null, "status": "no", "reason": "Ananas" },
+          { "name": "Tomate cerise", "description": null, "price": null, "status": "no", "reason": "Tomate" },
+          { "name": "Pamplemousse rose (+0,50 €)", "description": null, "price": null, "status": "no", "reason": "Agrume" },
+          { "name": "Hoummous du moment", "description": null, "price": null, "status": "no", "reason": "Houmous : citron dans la recette" },
+          { "name": "Cream cheese", "description": null, "price": null, "status": "no", "reason": "Fromage" },
+          { "name": "Ricotta aux petits pois, zeste de citron vert (+0,50 €)", "description": null, "price": null, "status": "no", "reason": "Ricotta, citron vert" }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          { "name": "Oignon frit (sans gluten)", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Graines de sésame grillées", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Gingembre mariné", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Coriandre", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Cébette", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Petits pois au wasabi", "description": null, "price": null, "status": "check", "reason": "Pois wasabi : enrobage souvent à la moutarde et à l'amidon de maïs" },
+          { "name": "Spicy mayo", "description": null, "price": null, "status": "no", "reason": "Mayonnaise (œuf, moutarde)" },
+          { "name": "Citron vert (supplément)", "description": null, "price": null, "status": "no", "reason": "Citron vert" }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          { "name": "Pas de sauce", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Atelier (vinaigrette japonaise au wasabi, sucrée)", "description": null, "price": null, "status": "check", "reason": "Vinaigrette japonaise souvent à la sauce soja" },
+          { "name": "Sésame onctueuse (avec sauce soja)", "description": null, "price": null, "status": "no", "reason": "Soja" },
+          { "name": "Sésame épicée (avec sauce soja)", "description": null, "price": null, "status": "no", "reason": "Soja" },
+          { "name": "Ponzu-gingembre (sauce soja, jus de yuzu, gingembre)", "description": null, "price": null, "status": "no", "reason": "Soja, yuzu" },
+          { "name": "Huile d'olive citron", "description": null, "price": null, "status": "no", "reason": "Citron" }
+        ]
+      },
+      {
+        "name": "Nos Desserts Maison",
+        "course": "dessert",
+        "items": [
+          { "name": "Salade de mangue et fruit de la passion", "description": "Mangue avion et fruit de la passion", "price": 5.2, "status": "ok", "reason": null },
+          { "name": "Cheesecake citron vert", "description": "Base de spéculoos, cheesecake au citron vert cuit", "price": 4.4, "status": "no", "reason": "Fromage, citron vert" },
+          { "name": "Mousse au chocolat", "description": "Mousse au chocolat maison, éclats d'amande", "price": 4, "status": "no", "reason": "Œufs (recette classique), amande" },
+          { "name": "Salade d'ananas", "description": "Ananas frais en dés", "price": 3.2, "status": "no", "reason": "Ananas" },
+          { "name": "Financier", "description": "Au pavot et à la fleur d'oranger", "price": 3, "status": "no", "reason": "Beurre, œufs, amande (recette classique)" },
+          { "name": "Cookie chocolat noir", "description": "Chocolat noir, amandes et noix", "price": 2.7, "status": "no", "reason": "Amandes, noix" },
+          { "name": "Cookie chocolat blanc", "description": "Chocolat blanc, matcha, amandes et noix", "price": 2.7, "status": "no", "reason": "Chocolat blanc (lait), amandes, noix" },
+          { "name": "Fromage blanc fruits rouges", "description": "Fromage blanc 0 %, coulis de fruits rouges, granola maison", "price": 3.5, "status": "no", "reason": "Fromage blanc, granola" },
+          { "name": "Fromage blanc mangue", "description": "Fromage blanc 0 %, coulis de mangue, granola maison", "price": 3.5, "status": "no", "reason": "Fromage blanc, granola" },
+          { "name": "Fromage blanc 0% - crème de marrons - granola maison", "description": null, "price": 3.5, "status": "no", "reason": "Fromage blanc, granola" },
+          { "name": "Carrot Cake", "description": "Carrot cake maison et son glaçage", "price": 5, "status": "no", "reason": "Œufs et glaçage au fromage (recette classique)" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Poké à composer conforme : riz blanc vinaigré (ou riz rouge, quinoa, soba, spaghetti de courgettes), « pas de protéine », 4 légumes parmi brocoli, chou rouge, carotte, concombre, mangue, patate douce, radis, chou blanc vinaigré, toppings oignon frit, sésame, gingembre mariné, « pas de sauce ». Aucune sauce conforme (toutes au soja ou au citron). Signatures et hot bowls non conformes ; dessert possible : salade de mangue et passion.",
+  "researched": "2026-12-05"
+}

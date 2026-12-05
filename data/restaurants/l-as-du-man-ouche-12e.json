@@ -1,0 +1,265 @@
+{
+  "id": "l-as-du-man-ouche-12e",
+  "name": "L'As du Man'ouché",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise",
+    "Street food"
+  ],
+  "address": "13 rue d'Aligre, 75012 Paris",
+  "postcode": "75012",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir libanais du marché d'Aligre : man'ouchés, wraps et mezzés. La galette au zaatar simple est conforme.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 21,
+      "url": "https://www.google.com/maps/search/man'ouch%C3%A9+zaatar+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.5,
+      "scale": 5,
+      "count": null,
+      "url": "https://www.ubereats.com/fr/store/las-du-manouche/fOtaJQXfVcWIY-WQ7HzXhQ",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/las-du-manouche/fOtaJQXfVcWIY-WQ7HzXhQ",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Mar-dim, 9h30-15h et 18h-22h30 (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/las-du-manouche/fOtaJQXfVcWIY-WQ7HzXhQ",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Man'ouché",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Zaatar",
+            "description": "galette libanaise au zaatar, graines de sésame et huile d'olive",
+            "price": 7.95,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Zaatar et Labné",
+            "description": "galette au zaatar, labné frais",
+            "price": 7.95,
+            "status": "no",
+            "reason": "Labné (yaourt)"
+          },
+          {
+            "name": "Jebné",
+            "description": "galette aux fromages fondants",
+            "price": 7.95,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Duo Zaatar & Fromage",
+            "description": "moitié zaatar, moitié fromage",
+            "price": 7.95,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Lahmé",
+            "description": "bœuf haché, tomates, oignons",
+            "price": 8.95,
+            "status": "no",
+            "reason": "Boeuf, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Man'ouché 2.0 (wraps)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Le Falafel Wrap",
+            "description": "falafel, sauce tahini, tomates, navets marinés, cornichons libanais, persil",
+            "price": 10.95,
+            "status": "no",
+            "reason": "Sauce tahini souvent au citron, et tomates"
+          },
+          {
+            "name": "Le Spicy wrap",
+            "description": "poulet mariné, fromage fondu, poivrons, oignons, roquette, sauce épicée",
+            "price": 12.95,
+            "status": "no",
+            "reason": "Poulet, fromage, poivrons"
+          },
+          {
+            "name": "Le Famous",
+            "description": "poulet rôti, fromage fondu, laitue, tomates, mayonnaise à l'ail",
+            "price": 10.95,
+            "status": "no",
+            "reason": "Poulet, fromage"
+          },
+          {
+            "name": "Le Kafta wrap",
+            "description": "bœuf haché, tomates, fromage, mayonnaise",
+            "price": 11.95,
+            "status": "no",
+            "reason": "Boeuf, fromage"
+          },
+          {
+            "name": "Le Shawarma Chicken",
+            "description": "poulet, laitue, cornichons, frites, mayonnaise à l'ail",
+            "price": 10.95,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Le Turkey & Cheese",
+            "description": "dinde fumée, fromage fondu, mayonnaise à la moutarde",
+            "price": 10.95,
+            "status": "no",
+            "reason": "Dinde, fromage"
+          },
+          {
+            "name": "Le Shawarma Beef",
+            "description": "viande marinée, tomates, sauce tahini",
+            "price": 11.95,
+            "status": "no",
+            "reason": "Viande"
+          }
+        ]
+      },
+      {
+        "name": "Salades",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Fattoush",
+            "description": "laitue, radis, tomates, oignons, concombres, citron, poivrons verts, mélasse de grenade, pain croustillant, sumac",
+            "price": 7.95,
+            "status": "no",
+            "reason": "Tomate, citron, poivron"
+          },
+          {
+            "name": "Tabouleh",
+            "description": "persil, quinoa, oignons, tomates, jus de tomate citronné",
+            "price": 7.95,
+            "status": "no",
+            "reason": "Tomate, citron"
+          }
+        ]
+      },
+      {
+        "name": "Moyen-Orient",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Hommos",
+            "description": "pois chiches, tahini, citron, huile d'olive",
+            "price": 7.95,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Baba Ghannouj",
+            "description": "aubergines grillées, ail, tahini, jus de citron",
+            "price": 7.95,
+            "status": "no",
+            "reason": "Aubergine, citron"
+          },
+          {
+            "name": "Labneh",
+            "description": "fromage frais",
+            "price": 5.95,
+            "status": "no",
+            "reason": "Laitage"
+          },
+          {
+            "name": "Feuilles de vignes",
+            "description": "farcies au riz, aux épices et au jus de citron",
+            "price": 5.95,
+            "status": "no",
+            "reason": "Jus de citron"
+          },
+          {
+            "name": "Samboussek",
+            "description": "chaussons farcis à la viande ou au fromage",
+            "price": 5.95,
+            "status": "no",
+            "reason": "Viande ou fromage"
+          },
+          {
+            "name": "Rakakat au fromage",
+            "description": "rouleaux au fromage",
+            "price": 5.95,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Fatayer",
+            "description": "chaussons aux épinards, oignons, citron et sumac",
+            "price": 5.95,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Falafels (3 pièces)",
+            "description": "boulettes de pois chiches, sauce tahini",
+            "price": 5.95,
+            "status": "adapt",
+            "reason": "Sans la sauce tahini"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Speculos Banane",
+            "description": "crème de spéculoos, bananes",
+            "price": 5.95,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Chocolat Banane",
+            "description": "Nutella, bananes",
+            "price": 5.95,
+            "status": "no",
+            "reason": "Banane, noisette, lait"
+          },
+          {
+            "name": "Chocolat Blanc Fraise",
+            "description": "chocolat blanc, fraises",
+            "price": 5.95,
+            "status": "no",
+            "reason": "Chocolat blanc (lait)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat conforme : la man'ouché Zaatar (7,95 €). En plus, 3 falafels sans la sauce tahini. Wraps, salades et mezzés : citron, tomate ou laitages.",
+  "researched": "2026-12-05"
+}

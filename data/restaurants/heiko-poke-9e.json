@@ -1,0 +1,724 @@
+{
+  "id": "heiko-poke-9e",
+  "name": "Heiko Poké",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "76 rue La Fayette, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Poké bowls de la franchise bordelaise Heiko (une trentaine d'adresses en France, une seule à Paris) : signatures, chirashis et poké à composer, avec terrasse.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "terrasse",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 842,
+      "url": "https://www.google.com/maps/search/Heiko+Pok%C3%A9+bowl+Paris+Lafayette+76+rue+La+Fayette+75009+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.5,
+      "scale": 5,
+      "count": 900,
+      "url": "https://www.ubereats.com/fr/store/heiko-poke-paris-lafayette/ic03ZDn0Wj6l8iFLz7NiLg",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://www.heiko-poke.com/paris-lafayette/",
+    "menu": "https://commander.heiko-poke.com/fr/shops/poke/heiko-parislafayette",
+    "google_maps": "https://www.google.com/maps/search/Heiko+Pok%C3%A9+bowl+Paris+Lafayette+76+rue+La+Fayette+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours, 11h-22h30",
+  "menu": {
+    "source": "https://commander.heiko-poke.com/fr/shops/poke/heiko-parislafayette",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poké à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Compose ton poké",
+            "description": "Taille S, M (+2 €) ou L (+4 €) ; 1 base, jusqu'à 4 ingrédients, 1 protéine obligatoire, 1 sauce (ou sans), 2 toppings (ou sans)",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Protéine obligatoire : poisson, viande ou Happyvore (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Pokés signature",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Delhi",
+            "description": "Riz vinaigré, poulet au curry maison, oignons frits, citron vert ; S 12,90 €, M +2 €, L +4 €",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, citron vert"
+          },
+          {
+            "name": "Original Krispy",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), demi filet de poulet frit, guacamole, concombre, pickles de chou rouge, oignons frits, sauce sweet chili mayo",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet frit, guacamole, sauce mayo"
+          },
+          {
+            "name": "Molokai",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), saumon, avocat, cream cheese citron et oignons rouges, concombre, carottes, oignons frits, sauce spicy passion, sauce soja Heiko",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, avocat, cream cheese, sauce soja"
+          },
+          {
+            "name": "Daizu",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), saumon mariné au soja, avocat, mangue, edamame, carottes, oignons frits, sésame, sauce soja Heiko",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon au soja, avocat, edamame"
+          },
+          {
+            "name": "Wahika",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), saumon, avocat, feta, pickles de chou rouge, pousses d'épinard, mélange de graines, vinaigrette citron et miel",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, avocat, feta, miel, vinaigrette citron"
+          },
+          {
+            "name": "Mahalo",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), cream cheese au thon cuit, saumon mariné au soja, chou, concombre, avocat, oignons frits, mélange de graines, sauce sweet chili mayo",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon au soja, cream cheese au thon, avocat"
+          },
+          {
+            "name": "Halea",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), thon albacore, guacamole, edamame, concombre, carottes, oignons frits, citron vert, sauce spicy mayo",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Thon, guacamole, edamame, mayo"
+          },
+          {
+            "name": "Krevet",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), crevettes, cream cheese citron, salade de chou, concombre, avocat, grenade, mélange de graines, vinaigrette citron",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Crevettes, cream cheese, avocat, vinaigrette citron"
+          },
+          {
+            "name": "Waimea",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), cream cheese au thon cuit, poulet mayo citronnée, poivron, edamame, chou, guacamole, oignons frits, sauce spicy mayo",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, cream cheese au thon, poivron, edamame"
+          },
+          {
+            "name": "Copal",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), poulet mayo citronnée, guacamole, mangue, edamame, carottes, grenade, noix de cajou, vinaigrette citron",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, guacamole, edamame, vinaigrette citron"
+          },
+          {
+            "name": "Kalua",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), cream cheese au thon cuit, effiloché de porc, poivron, edamame, chou, guacamole, oignons frits, sauce spicy mayo",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Porc, cream cheese au thon, poivron, edamame"
+          },
+          {
+            "name": "Vegan Copal",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), aiguillettes végétales Happyvore, guacamole, mangue, edamame, grenade, noix de cajou, vinaigrette citron",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Happyvore (soja), guacamole, edamame, citron"
+          },
+          {
+            "name": "Vegan Daizu",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), aiguillettes végétales Happyvore, avocat, mangue, edamame, carottes, oignons frits, sésame, sauce soja Heiko",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Happyvore (soja), avocat, edamame, sauce soja"
+          },
+          {
+            "name": "Poulet Katsu",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), filet de poulet frit, coleslaw, avocat, citron vert, sauce soja mayo",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poulet frit, avocat, sauce soja mayo"
+          },
+          {
+            "name": "Aloha",
+            "description": "Base au choix (riz vinaigré, épinards, quinoa mariné, carottes et chou mariné, carottes râpées), cream cheese citron, saumon, thon albacore, avocat, pickles de chou rouge, edamame, oignons frits, sauce soja Heiko",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Saumon, thon, avocat, edamame, sauce soja"
+          },
+          {
+            "name": "Chirashi Classic",
+            "description": "Riz vinaigré, saumon, avocat, cream cheese citron et oignons rouges, sésame, citron vert, sauce soja",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Saumon, avocat, cream cheese, sauce soja"
+          },
+          {
+            "name": "Chirashi Honolulu",
+            "description": "Riz vinaigré, saumon mariné huile d'olive citron ciboulette, oignons rouges, avocat, sésame, vinaigrette citron",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Saumon, avocat, citron"
+          }
+        ]
+      },
+      {
+        "name": "Bases (1 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz vinaigré maison",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pousses d'épinard",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa mariné",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée (citron ?)"
+          },
+          {
+            "name": "Carottes et chou blanc mariné (vinaigre de riz, mayonnaise et sésame)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf au tableau des allergènes)"
+          },
+          {
+            "name": "Carottes râpées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients (jusqu'à 4)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coleslaw",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf et soja (tableau des allergènes)"
+          },
+          {
+            "name": "Salade de chou mariné à la japonaise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf (tableau des allergènes)"
+          },
+          {
+            "name": "Pickles de chou rouge",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Pousses d'épinard",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Feta",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Poivrons",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Guacamole maison",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Cream cheese thon cuit et oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon, fromage frais"
+          },
+          {
+            "name": "Cream cheese citron et oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage frais, citron"
+          }
+        ]
+      },
+      {
+        "name": "Protéines (1 obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Saumon mariné minute (huile d'olive, citron, ciboulette, oignons rouges)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson, citron"
+          },
+          {
+            "name": "Thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crustacé"
+          },
+          {
+            "name": "Poulet mariné au citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, citron"
+          },
+          {
+            "name": "Poulet curry coco",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Demi poulet frit",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Effiloché de porc",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Aiguillettes végétales Happyvore",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (tableau des allergènes)"
+          }
+        ]
+      },
+      {
+        "name": "Sauces (1 au choix ou sans)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sauce spicy mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf (tableau des allergènes)"
+          },
+          {
+            "name": "Sauce sweet chili mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf (tableau des allergènes)"
+          },
+          {
+            "name": "Sauce soja mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja, œuf"
+          },
+          {
+            "name": "Sauce spicy passion",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée (agrumes ?)"
+          },
+          {
+            "name": "Sauce vinaigrette citronnée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Sauce soja Heiko au sésame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          }
+        ]
+      },
+      {
+        "name": "Toppings (2 au choix ou sans)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mélange de graines",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Noix de cajou",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Citron vert",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron vert"
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mélange ciboulette et oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Crispy chili oil (supplément à part)",
+            "description": null,
+            "price": 1.5,
+            "status": "no",
+            "reason": "Soja (tableau des allergènes)"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Bol de riz vinaigré",
+            "description": null,
+            "price": 2.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade de chou japonaise",
+            "description": "Chou au sésame mariné à la japonaise",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Œuf (tableau des allergènes)"
+          },
+          {
+            "name": "Salade d'edamame",
+            "description": "Edamame, sésame, grenade",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Nachos & guacamole",
+            "description": "Chips tortilla de maïs, guacamole",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Maïs, avocat"
+          },
+          {
+            "name": "Nachos & cream cheese citron",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Maïs, fromage frais, citron"
+          },
+          {
+            "name": "3 gyozas légumes",
+            "description": "Servis avec sauce soja",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Soja (tableau), sauce soja"
+          },
+          {
+            "name": "3 gyozas au poulet",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Poulet, soja"
+          },
+          {
+            "name": "Poulet sticks",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Bao poulet frit",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Poulet, mayo"
+          },
+          {
+            "name": "Bao à l'effiloché de porc",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Porc, cream cheese au thon"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Pudding chia coco et fruits rouges",
+            "description": "Graines de chia, lait de coco, coulis de fruits rouges",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Coulis de fruits rouges : citron possible"
+          },
+          {
+            "name": "Pudding chia coco et fruits exotiques",
+            "description": "Graines de chia, lait de coco, coulis de fruits exotiques, coco râpée",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Coulis exotique non précisé (ananas, banane ?)"
+          },
+          {
+            "name": "Compose ton bowl sucré",
+            "description": "Base, 2 fruits, 1 granola, 1 topping, beurre de cacahuète à part",
+            "price": 8.9,
+            "status": "no",
+            "reason": "Granola obligatoire (arachide, fruits à coque)"
+          },
+          {
+            "name": "Berry bowl",
+            "description": "Base au choix, framboise, myrtilles, granola, beurre de cacahuète à part",
+            "price": 7.9,
+            "status": "no",
+            "reason": "Granola (arachide, fruits à coque)"
+          },
+          {
+            "name": "Daily bowl",
+            "description": "Base au choix, banane, framboise, granola, beurre de cacahuète à part",
+            "price": 7.9,
+            "status": "no",
+            "reason": "Banane, granola (arachide)"
+          },
+          {
+            "name": "Sunny bowl",
+            "description": "Base au choix, banane, mangue, granola, beurre de cacahuète à part",
+            "price": 7.9,
+            "status": "no",
+            "reason": "Banane, granola (arachide)"
+          },
+          {
+            "name": "Salade d'ananas",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Tiramisu Oréo",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Œuf, lait"
+          },
+          {
+            "name": "Banoffee caramel speculoos",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Banane, mascarpone"
+          },
+          {
+            "name": "Coeur coulant chocolat",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Œufs et beurre (recette classique)"
+          },
+          {
+            "name": "Cake citron pavot",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Cake marbré chocolat",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Œufs et beurre (recette classique)"
+          },
+          {
+            "name": "Carrot cake",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Œufs (recette classique)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun poké conforme sur la carte : le poké à composer impose une protéine (poisson, viande ou Happyvore au soja) et chaque signature contient poisson, viande, soja ou avocat. À demander : un poké sans protéine (riz vinaigré, carotte, concombre, chou blanc, mangue, oignons frits, sésame, sans sauce). Bol de riz conforme, puddings chia coco à vérifier.",
+  "researched": "2026-12-05"
+}

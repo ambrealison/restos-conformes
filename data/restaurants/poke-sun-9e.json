@@ -1,0 +1,368 @@
+{
+  "id": "poke-sun-9e",
+  "name": "Poke Sun",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Japonaise"
+  ],
+  "address": "55 rue du Faubourg Poissonnière, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit comptoir japonais du faubourg Poissonnière dont la carte en livraison ne propose que des pokés sur mesure (deux tailles).",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 64,
+      "url": "https://www.google.com/maps/search/Poke+Sun+55+rue+du+Faubourg+Poissonni%C3%A8re+75009+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/poke-sun/ZGGz5RptUSaubfdvpGS30g",
+    "google_maps": "https://www.google.com/maps/search/Poke+Sun+55+rue+du+Faubourg+Poissonni%C3%A8re+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun 11h30-16h30 selon Uber Eats (autres jours non lus)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/poke-sun/ZGGz5RptUSaubfdvpGS30g",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Pokés sur mesure",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké sur mesure (à composer)",
+            "description": "1 base, 1 à 4 accompagnements, 1 protéine, 1 topping, 1 sauce au choix ; second poké en option",
+            "price": 19.9,
+            "status": "no",
+            "reason": "Protéine obligatoire : saumon ou poulet"
+          },
+          {
+            "name": "Poké sur mesure (Grand)",
+            "description": "1 base, 1 à 5 accompagnements, 1 protéine, 2 toppings, 1 sauce au choix",
+            "price": 17.9,
+            "status": "no",
+            "reason": "Protéine obligatoire : saumon ou poulet"
+          }
+        ]
+      },
+      {
+        "name": "Bases (1 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz sushi",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade composée",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          }
+        ]
+      },
+      {
+        "name": "Protéines (1 obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon frais",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Saumon frais mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poulet croustillant (légèrement épicé)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements (1 à 4 ou 5)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Artichaut",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Artichaut en conserve : citron ou acide citrique fréquents"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Edamamé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Tomate",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Salade wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Salade de choux mariné",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Tomates séchées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Cube fromage",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Petites crevettes roses",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crustacé"
+          },
+          {
+            "name": "Thon cuit nature",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          }
+        ]
+      },
+      {
+        "name": "Sauces (1 au plus, facultative)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sauce ponzu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Agrumes, soja"
+          },
+          {
+            "name": "Sauce sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent au soja"
+          },
+          {
+            "name": "Moutarde miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, miel"
+          },
+          {
+            "name": "Sauce Caesar",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Anchois, parmesan, œuf (recette classique)"
+          },
+          {
+            "name": "Spicy mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Vinaigre balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          }
+        ]
+      },
+      {
+        "name": "Toppings offerts (1 ou 2)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignon frit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Algue nori",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de tournesol",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre rose mariné",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Croûtons de pain",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Croûtons : beurre possible"
+          },
+          {
+            "name": "Cacahouète",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun poké conforme : les deux pokés sur mesure imposent une protéine (saumon ou poulet). À demander : un poké sans protéine (riz sushi ou riz noir, mangue, concombre, radis, carotte, huile d'olive, sésame, oignon frit). Carte sur place non lue.",
+  "researched": "2026-12-05"
+}

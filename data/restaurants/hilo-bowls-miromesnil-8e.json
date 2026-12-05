@@ -1,0 +1,423 @@
+{
+  "id": "hilo-bowls-miromesnil-8e",
+  "name": "Hilo Bowls Miromesnil",
+  "chain": "Hilo Bowls",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Cantine healthy"
+  ],
+  "address": "24 rue La Boétie, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bowls de l'enseigne Hilo Bowls (Saint-Lazare et Miromesnil) : pokés, bols chauds, chirashis et salades à composer.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 47,
+      "url": "https://www.google.com/maps/search/Hilo+Bowls+%28Miromesnil%29+24+Rue+La+Bo%C3%A9tie+75008+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/hilo-bowls-saint-lazare/hnjAidPKQO-5DApVZKvK1w",
+    "google_maps": "https://www.google.com/maps/search/Hilo+Bowls+%28Miromesnil%29+24+Rue+La+Bo%C3%A9tie+75008+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/hilo-bowls-saint-lazare/hnjAidPKQO-5DApVZKvK1w",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poké Hilo",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bowl Sur-Mesure",
+            "description": "Base au choix, 4 légumes marinés dans 1 sauce au choix, 1 crunch, 2 toppings",
+            "price": 10.95,
+            "status": "check",
+            "reason": "À composer : légumes à l'huile d'olive ; liste des choix non lue (magasin fermé)"
+          },
+          {
+            "name": "Teriyaki Salmon",
+            "description": "Saumon cru, edamame, chou chinois, gingembre, guacamole, chips de maïs, cébette, sauce teriyaki sésame",
+            "price": 14.95,
+            "status": "no",
+            "reason": "Saumon, guacamole, maïs, soja"
+          },
+          {
+            "name": "Sesame Tofu",
+            "description": "Tofu mariné soja sucrée, carotte, concombre, chou rouge, houmous, oignons frits, persil, sauce sésame",
+            "price": 13.95,
+            "status": "no",
+            "reason": "Tofu et sauce soja, houmous"
+          },
+          {
+            "name": "Chicken Curry",
+            "description": "Poulet, carottes, chou chinois, piment vert, chips de patate douce, cream cheese, cébette, sauce curry",
+            "price": 13.95,
+            "status": "no",
+            "reason": "Poulet, cream cheese"
+          },
+          {
+            "name": "Tuna Detox",
+            "description": "Thon cru mariné, edamame, concombre, chou rouge, mangue, gingembre, grenade, sauce citron et soja",
+            "price": 13.95,
+            "status": "no",
+            "reason": "Thon, citron, soja"
+          }
+        ]
+      },
+      {
+        "name": "Hot (grand bol)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Sesame Chicken",
+            "description": "Riz, patates douces, aubergines frites, sauce sésame, poulet pané, cream cheese, oignons frits",
+            "price": 13.95,
+            "status": "no",
+            "reason": "Poulet, aubergine, cream cheese"
+          },
+          {
+            "name": "Curry Falafel",
+            "description": "Riz, falafels, courgettes frites, patate douce, houmous, oignons frits, sauce curry doux",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Houmous : citron (recette habituelle)"
+          },
+          {
+            "name": "Donburi au Poulet Pané",
+            "description": "Riz, poulet pané, cream cheese, cébette, sésame, sauce teriyaki à part",
+            "price": 14.95,
+            "status": "no",
+            "reason": "Poulet, cream cheese"
+          },
+          {
+            "name": "Soy Beef",
+            "description": "Riz, boulettes de bœuf, haricots verts, patate douce, feta, sauce soja, sésame",
+            "price": 13.95,
+            "status": "no",
+            "reason": "Bœuf, feta, soja"
+          }
+        ]
+      },
+      {
+        "name": "Chirashis et donburis",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Chirashi / Donburi Sur-Mesure",
+            "description": "C'est vous le chef ; choix non lus",
+            "price": 14.95,
+            "status": "check",
+            "reason": "Liste des choix non lue (magasin fermé)"
+          },
+          {
+            "name": "Chirashi saumon cru",
+            "description": "Riz vinaigré, saumon cru, gingembre, cébette",
+            "price": 15.95,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Donburi Saumon Cuit",
+            "description": "Riz, saumon grillé mariné, cream cheese, sauce teriyaki",
+            "price": 15.95,
+            "status": "no",
+            "reason": "Saumon, cream cheese"
+          }
+        ]
+      },
+      {
+        "name": "Salades",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade Sur-Mesure",
+            "description": "Base au choix, 4 légumes marinés dans 1 sauce au choix, 1 crunch, 2 toppings",
+            "price": 11.45,
+            "status": "check",
+            "reason": "À composer : légumes à l'huile d'olive ; liste des choix non lue (magasin fermé)"
+          },
+          {
+            "name": "Veggie Sesame Salad",
+            "description": "Patate douce, pousses de soja, pois chiches au cumin, chou rouge, cream cheese, menthe, oignons frits, sauce sésame",
+            "price": 12.95,
+            "status": "no",
+            "reason": "Cream cheese, sauce sésame (soja)"
+          },
+          {
+            "name": "Chicken Balsamic Salad",
+            "description": "Poulet pané, carotte, courgette, tomate, pois chiche, grenade, parmesan, graines, balsamique",
+            "price": 13.75,
+            "status": "no",
+            "reason": "Poulet, tomate, parmesan"
+          },
+          {
+            "name": "Wasabi Falafel",
+            "description": "Falafels, chou rouge, chou chinois, oignon rouge, tomate, concombre, houmous, persil, sauce wasabi yuzu",
+            "price": 13.75,
+            "status": "no",
+            "reason": "Tomate, houmous, yuzu"
+          },
+          {
+            "name": "Plat enfant",
+            "description": "Base, une protéine et deux légumes au choix, sauce",
+            "price": 9.95,
+            "status": "check",
+            "reason": "Choix des protéines non lus"
+          }
+        ]
+      },
+      {
+        "name": "Apéro et coin traiteur",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Pain Pita onctueux",
+            "description": null,
+            "price": 2.85,
+            "status": "check",
+            "reason": "Recette non détaillée (lait possible)"
+          },
+          {
+            "name": "Salade d'algues wakame",
+            "description": "Algues assaisonnées",
+            "price": 4.95,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Pot de Houmous maison",
+            "description": null,
+            "price": 4.95,
+            "status": "no",
+            "reason": "Houmous : citron (recette habituelle)"
+          },
+          {
+            "name": "Salade d'edamame",
+            "description": null,
+            "price": 3.75,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Bol de chips de patate douce maison",
+            "description": null,
+            "price": 5.95,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chips & dips",
+            "description": "Chips et dip non précisés",
+            "price": 6.95,
+            "status": "check",
+            "reason": "Chips et dip non précisés"
+          },
+          {
+            "name": "Falafels maison (6 pièces) sur lit de Houmous et piment vert",
+            "description": null,
+            "price": 8.65,
+            "status": "no",
+            "reason": "Houmous : citron (recette habituelle)"
+          },
+          {
+            "name": "Burrata des pouilles et pita",
+            "description": null,
+            "price": 6.95,
+            "status": "no",
+            "reason": "Burrata (lait)"
+          },
+          {
+            "name": "Falafels maison (6 pièces)",
+            "description": null,
+            "price": 7.95,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Patates douces rôties épicées",
+            "description": "Paprika et tandoori",
+            "price": 4.95,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Bol de riz",
+            "description": "Riz blanc, filet de sauce, sésame",
+            "price": 3.95,
+            "status": "check",
+            "reason": "Sauce non précisée"
+          },
+          {
+            "name": "Dés de concombre",
+            "description": null,
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes rapées",
+            "description": null,
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Bol de quinoa",
+            "description": null,
+            "price": 3.95,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Pudding de chia, coco & mangue",
+            "description": "Chia, lait de coco, mangue, coco",
+            "price": 3.95,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue en morceaux",
+            "description": null,
+            "price": 3.75,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Yaourt, fraises & granola",
+            "description": null,
+            "price": 3.95,
+            "status": "no",
+            "reason": "Yaourt, muesli (avoine)"
+          },
+          {
+            "name": "Cookie maison",
+            "description": "Chocolat au lait et blanc",
+            "price": 3.95,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Carrot cake maison",
+            "description": null,
+            "price": 4.0,
+            "status": "no",
+            "reason": "Œufs (recette habituelle)"
+          },
+          {
+            "name": "Tiramisu Speculoos",
+            "description": null,
+            "price": 3.95,
+            "status": "no",
+            "reason": "Mascarpone"
+          },
+          {
+            "name": "Cake amandes & thé vert",
+            "description": null,
+            "price": 3.95,
+            "status": "no",
+            "reason": "Amandes"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": 1.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sauce curry maison",
+            "description": null,
+            "price": 1.95,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Sauce sweet chili",
+            "description": null,
+            "price": 1.5,
+            "status": "check",
+            "reason": "Sauce industrielle non détaillée"
+          },
+          {
+            "name": "Sauce sésame",
+            "description": "Sésame et soja",
+            "price": 1.95,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce teriyaki maison",
+            "description": null,
+            "price": 1.75,
+            "status": "no",
+            "reason": "Teriyaki (soja)"
+          },
+          {
+            "name": "Sauce spicy mayo",
+            "description": "Mayonnaise japonaise, sriracha",
+            "price": 2.5,
+            "status": "no",
+            "reason": "Mayonnaise (œuf)"
+          },
+          {
+            "name": "Sauce soja salé",
+            "description": null,
+            "price": 1.0,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce wasabi yuzu",
+            "description": null,
+            "price": 1.5,
+            "status": "no",
+            "reason": "Yuzu"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un bowl à vérifier : Bowl ou Salade Sur-Mesure avec légumes marinés à l'huile d'olive (seule sauce conforme) ; la liste des bases, légumes et toppings n'était pas lisible (magasin fermé sur Uber Eats). Côté traiteur : falafels maison, patates douces rôties, concombre, carottes, quinoa, chou rouge ; desserts : pudding chia coco mangue, mangue.",
+  "researched": "2026-12-05"
+}

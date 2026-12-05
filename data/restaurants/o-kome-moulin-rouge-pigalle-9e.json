@@ -1,0 +1,213 @@
+{
+  "id": "o-kome-moulin-rouge-pigalle-9e",
+  "name": "O-Komé Moulin Rouge - Pigalle",
+  "type": "classique",
+  "cuisine": [
+    "Japonaise",
+    "Street food"
+  ],
+  "address": "31 rue Pierre Fontaine, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Seconde adresse de l'enseigne d'onigiris O-Komé, près du Moulin Rouge. Carte lue sur le site commun aux deux boutiques.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": "€",
+  "ratings": [],
+  "links": {
+    "website": "https://o-kome-onigiri.com/",
+    "menu": "https://o-kome-onigiri.com/2360/carte/0",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Mar-sam, 12h-16h et 17h-19h30",
+  "menu": {
+    "source": "https://o-kome-onigiri.com/2360/carte/0",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Onigiri",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Onigiri trois algues (végétarien)",
+            "description": "algues wakamé, aonori et dulse",
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Onigiri umé shiso (végétarien)",
+            "description": "umé (prune salée japonaise), shiso vert et shiso violet",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Umé (prune)"
+          },
+          {
+            "name": "Onigiri thon oignon frit",
+            "description": "miettes de thon, oignon frit, mayonnaise",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Thon, mayonnaise"
+          },
+          {
+            "name": "Onigiri boeuf \"Sukiyaki\"",
+            "description": "boeuf, shitakés et gingembre",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Boeuf"
+          },
+          {
+            "name": "Onigiri édition spéciale \"Ebi Fry\"",
+            "description": "crevette panée, tartare dashi kombu, ciboule, shitakés",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Crevette"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Soba (chaud ou froid)",
+            "description": "nouilles de sarrasin, tofu frit, algues nori-kombu, ciboule",
+            "price": 9,
+            "status": "no",
+            "reason": "Tofu frit (soja), bouillon souvent à la sauce soja"
+          },
+          {
+            "name": "Plat chaud \"Curry rice\"",
+            "description": "curry japonais végétarien : racines de lotus, edamame, pommes grenailles, okura, sauce carottes oignon",
+            "price": 17,
+            "status": "no",
+            "reason": "Edamame (soja) parmi les légumes"
+          },
+          {
+            "name": "Plat chaud \"Gyudon\"",
+            "description": "riz, fines tranches de boeuf mijotées",
+            "price": 17,
+            "status": "no",
+            "reason": "Boeuf"
+          },
+          {
+            "name": "Plat chaud \"Karaage Don\"",
+            "description": "poulet frit japonais, omelette, algues nori, chou kale",
+            "price": 17,
+            "status": "no",
+            "reason": "Poulet, omelette"
+          },
+          {
+            "name": "Plat chaud \"Ebi Fry Don\"",
+            "description": "crevettes panées, sauce miso, chou kale, feuilles de moutarde",
+            "price": 17,
+            "status": "no",
+            "reason": "Crevettes, miso (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Soupe miso",
+            "description": "bouillon de dashi et miso, petits légumes, tofu soyeux",
+            "price": 6,
+            "status": "no",
+            "reason": "Miso et tofu (soja), dashi"
+          },
+          {
+            "name": "Salade de soba",
+            "description": "soba et ses petits légumes",
+            "price": 3,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (souvent sauce soja)"
+          },
+          {
+            "name": "Flan chawanmushi",
+            "description": "flan japonais salé, shitaké, ciboule",
+            "price": 3,
+            "status": "no",
+            "reason": "Oeuf"
+          },
+          {
+            "name": "Kabotcha",
+            "description": "potimarron mijoté au sésame",
+            "price": 3,
+            "status": "check",
+            "reason": "Mijoté souvent au dashi et à la sauce soja"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mochi sésame noir",
+            "description": "sésame noir, farine de riz, anko (pâte de haricot rouge)",
+            "price": 6,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mochi matcha",
+            "description": "matcha, farine de riz, anko (pâte de haricot rouge)",
+            "price": 6,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mochi marron",
+            "description": "crème de marron, éclats de châtaigne, farine de riz, anko",
+            "price": 6,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mousse chocolat noir",
+            "description": "mousse au chocolat noir au tofu soyeux",
+            "price": 3,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Chiffon cake",
+            "description": "gâteau léger à base de farine de riz",
+            "price": 6,
+            "status": "no",
+            "reason": "Chiffon cake : oeufs dans la recette"
+          },
+          {
+            "name": "Pannacotta sésame noir",
+            "description": "crème au sésame noir",
+            "price": 3,
+            "status": "no",
+            "reason": "Panna cotta : crème"
+          },
+          {
+            "name": "Blanc manger matcha",
+            "description": "crème au matcha et anko",
+            "price": 3,
+            "status": "no",
+            "reason": "Blanc-manger : lait"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Carte lue sur le site commun (boutique de Saint-Germain) : 1 plat conforme, l'onigiri trois algues (4,50 €), à prendre par deux. Choix sans doute plus court ici : demander s'il est disponible.",
+  "researched": "2026-12-05",
+  "chain": "O-Komé"
+}

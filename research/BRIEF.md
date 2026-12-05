@@ -70,7 +70,7 @@ abricot, pomme, poire, fraise, framboise, myrtille, raisin, mangue, melon, past�
   ingrédient du nom), ou il faudrait retirer plus d'un élément ou un élément important, ou le plat contient
   un produit animal.
 
-`reason` : obligatoire sauf pour `ok` (permise pour un plat à composer), 80 caractères maximum, en français. Exemples :
+`reason` : obligatoire sauf pour `ok` (permise pour un plat à composer), 80 caractères maximum (100 pour « À composer : … »), en français. Exemples :
 « Tofu (soja) », « Sauce tomate », « Houmous : citron dans la recette », « Vinaigrette souvent citron ou moutarde »,
 « Sans le quartier de citron », « Lait végétal non précisé (soja, avoine ou amande ?) », « Poulet ».
 

@@ -1,0 +1,401 @@
+{
+  "id": "o-9-poke-4e",
+  "name": "O'9 Poké",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "9 rue de la Verrerie, 75004 Paris",
+  "postcode": "75004",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké près de l'Hôtel de Ville : poké bowls et salades à composer, bubble tea. L'enseigne a deux autres adresses hors de Paris (Gif-sur-Yvette, Clamart).",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 313,
+      "url": "https://www.google.com/maps/search/O%279+Pok%C3%A9+9+rue+de+la+Verrerie+75004+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://www.o9poke.fr/",
+    "menu": "https://www.o9poke.fr/fr/carte-poke-bowls",
+    "google_maps": "https://www.google.com/maps/search/O%279+Pok%C3%A9+9+rue+de+la+Verrerie+75004+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/o9poke/",
+    "reservation": null
+  },
+  "hours": "Tous les jours, 11h-20h",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/o9-poke-paris-4/etJsNCtxXxW4FObF-xRJqA",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokés bowl à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Composez-votre petit poké bowl",
+            "description": "Base, 4 ingrédients, 1 protéine obligatoire et 1 sauce au choix",
+            "price": 13,
+            "status": "no",
+            "reason": "Protéine obligatoire : poisson, poulet, crevettes ou tofu"
+          },
+          {
+            "name": "Composez-votre grand poké bowl",
+            "description": "Base, 5 ingrédients, 2 protéines obligatoires et 1 sauce au choix",
+            "price": 16,
+            "status": "no",
+            "reason": "2 protéines obligatoires : poisson, poulet, crevettes ou tofu"
+          }
+        ]
+      },
+      {
+        "name": "Salades à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Composez-votre grande salade",
+            "description": "Salade, 6 ingrédients et sauce au choix (sauce facultative)",
+            "price": 11.5,
+            "status": "ok",
+            "reason": "À composer : salade, mangue, grenade, radis, carottes, brocolis, huile d'olive"
+          },
+          {
+            "name": "Composez-votre petite salade",
+            "description": "Salade, 4 ingrédients et sauce au choix (sauce facultative)",
+            "price": 9.5,
+            "status": "ok",
+            "reason": "À composer : salade, mangue, radis rouges, concombre, brocolis, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu grande salade à composer",
+            "description": "Salade, 6 ingrédients et sauce au choix, dessert et boisson 33 cl",
+            "price": 12.9,
+            "status": "check",
+            "reason": "Salade conforme possible ; dessert au choix non précisé"
+          },
+          {
+            "name": "Menu petit poké bowl à composer",
+            "description": "Petit poké bowl, dessert et boisson 33 cl",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Protéine obligatoire non conforme"
+          },
+          {
+            "name": "Menu grand poké bowl à composer",
+            "description": "Grand poké bowl, dessert et boisson 33 cl",
+            "price": 17.5,
+            "status": "no",
+            "reason": "Protéines obligatoires non conformes"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon cru",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Saumon cru mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poulet rôti",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Crevettes natures",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Tofu mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Thon cuit",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients (4 ou 5 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Radis rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Olives vertes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tomates séchées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis marinés",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Poivrons",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Brocolis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces des pokés (1 au choix, facultative)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Spicy mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Moutarde miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, miel"
+          }
+        ]
+      },
+      {
+        "name": "Sauces des salades (1 au choix, facultative)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sauce maison",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Moutarde miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, miel"
+          },
+          {
+            "name": "César",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Sauce César (œuf, fromage, anchois)"
+          },
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Vinaigre balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Pas de poké conforme : la protéine est obligatoire (poisson, poulet, crevettes ou tofu). Une salade à composer conforme : salade, mangue, grenade, radis rouges, carottes, concombre, brocolis, huile d'olive ou vinaigre balsamique.",
+  "researched": "2026-12-05"
+}

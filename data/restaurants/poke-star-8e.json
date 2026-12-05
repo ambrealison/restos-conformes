@@ -1,0 +1,42 @@
+{
+  "id": "poke-star-8e",
+  "name": "Poke Star",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "29 rue du Rocher, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant de poké du quartier de l'Europe, sans lien établi avec Poke Star du 12e (société, gérant et téléphone différents). OpenStreetMap le signale avec des options vegan ; carte introuvable en ligne.",
+  "tags": [
+    "ouvert le lundi"
+  ],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 87,
+      "url": "https://www.google.com/maps/search/Poke+Star+29+rue+du+Rocher+75008+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Poke+Star+29+rue+du+Rocher+75008+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h-21h, fermé le week-end (selon PagesJaunes)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : ni site, ni page Uber Eats ou Deliveroo pour cette adresse. Options vegan signalées par OpenStreetMap ; sur place, demander un bowl avec riz et légumes conformes, sans tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

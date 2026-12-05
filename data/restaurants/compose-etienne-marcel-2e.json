@@ -1,0 +1,799 @@
+{
+  "id": "compose-etienne-marcel-2e",
+  "name": "Compose Etienne Marcel",
+  "chain": "Compose",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "22 rue Etienne Marcel, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine de chaîne où l'on compose son plat : une base, quatre ingrédients, un topping et une sauce. Une composition sans exclu est possible avec la sauce Balsa (huile et vinaigre balsamique).",
+  "tags": [
+    "à emporter",
+    "ouvert le lundi",
+    "livraison",
+    "midi seulement"
+  ],
+  "price_level": null,
+  "ratings": [],
+  "links": {
+    "website": "https://composeparis.fr/compose-etienne-marcel",
+    "menu": "https://composeparis.fr/wp-content/uploads/2026/10/carte-automne-hiver-2026-2027.pdf",
+    "google_maps": "https://www.google.com/maps/search/Compose+22+rue+Etienne+Marcel+75002+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 9h-14h30 ; sam 11h-16h",
+  "menu": {
+    "source": "https://composeparis.fr/wp-content/uploads/2026/10/carte-automne-hiver-2026-2027.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Composez votre plat",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Base + 4 ingrédients + topping + sauce",
+            "description": "une base, quatre ingrédients, un topping et une sauce au choix",
+            "price": null,
+            "status": "ok",
+            "reason": "À composer : riz basmati, pois chiches, champignons crus, chou rouge, concombre, olives, sauce Balsa"
+          },
+          {
+            "name": "Maxi base + 5 ingrédients + topping + sauce",
+            "description": "une grande base, cinq ingrédients, un topping et une sauce au choix",
+            "price": null,
+            "status": "ok",
+            "reason": "À composer : quinoa, pois chiches, fèves, champignons crus, chou rouge, concombre, sauce Balsa"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Courgettes râpées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gnocchetti sardi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et moutarde (tableau des allergènes)"
+          },
+          {
+            "name": "Gnocchis",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et moutarde (tableau des allergènes)"
+          },
+          {
+            "name": "Haricots verts",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mâche",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mélange de pousses",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Nouilles udon",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes al dente",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œufs (tableau des allergènes)"
+          },
+          {
+            "name": "Pousses d'épinards",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa bio",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz basmati",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Roquette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Semoule",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sucrine",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Aubergines",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Avocats",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Betteraves",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Billes de mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Bleu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Brocolis",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde (tableau des allergènes)"
+          },
+          {
+            "name": "Butternut rôti au cumin",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde (tableau des allergènes)"
+          },
+          {
+            "name": "Carottes cuisinées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde (tableau des allergènes, carottes cuisinées curry)"
+          },
+          {
+            "name": "Carottes râpées",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (citron ?)"
+          },
+          {
+            "name": "Champignons crus",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons marinés",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée (citron ?)"
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cœurs d'artichaut",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombres",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Courgettes marinées",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée (citron ?)"
+          },
+          {
+            "name": "Cream cheese ciboulette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Emmental",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Falafel",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non détaillée"
+          },
+          {
+            "name": "Feta",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Fèves",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fondue de poireaux",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait (tableau des allergènes)"
+          },
+          {
+            "name": "Grana Padano",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Halloumi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Haricots verts",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde (tableau des allergènes, haricots verts marinés)"
+          },
+          {
+            "name": "Houmous",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Jambon blanc",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Jambon sec",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Mimolette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Œuf dur",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Pamplemousse",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Pamplemousse (agrume)"
+          },
+          {
+            "name": "Petits pois",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pois chiches",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Poivrons marinés",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Pommes de terre",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde (tableau des allergènes, pommes de terre épicées)"
+          },
+          {
+            "name": "Poulet karaage",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet rôti",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet satay",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, arachide"
+          },
+          {
+            "name": "Poulet tandoori",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Saumon fumé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Tomates coupées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Tomates séchées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Asia",
+            "description": "huile de sésame, sauce soja",
+            "price": null,
+            "status": "no",
+            "reason": "Sauce soja"
+          },
+          {
+            "name": "Balsa",
+            "description": "huile d'olive et colza, vinaigre balsamique",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Caesar",
+            "description": "huile d'olive et colza, moutarde, jaune d'œuf, parmesan",
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, œuf, parmesan"
+          },
+          {
+            "name": "Curry (chaud)",
+            "description": "crème, curry",
+            "price": null,
+            "status": "no",
+            "reason": "Crème"
+          },
+          {
+            "name": "Light au basilic",
+            "description": "huile d'olive et colza, fromage blanc, vinaigre balsamique et basilic",
+            "price": null,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Marinade",
+            "description": "huile d'olive et citron",
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Marinade à la thaï",
+            "description": "huile de sésame, huile d'olive et colza, miel, coriandre, ail semoule, sauce soja sucrée, oignons rouges",
+            "price": null,
+            "status": "no",
+            "reason": "Miel, sauce soja"
+          },
+          {
+            "name": "Mayonnaise au piment d'Espelette",
+            "description": "mayonnaise, huile d'olive et colza, vinaigre, moutarde, piment d'Espelette",
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise, moutarde"
+          },
+          {
+            "name": "Miel & Moutarde",
+            "description": "huile d'olive et colza, moutarde, miel, vinaigre balsamique",
+            "price": null,
+            "status": "no",
+            "reason": "Miel, moutarde"
+          },
+          {
+            "name": "Old School",
+            "description": "huile d'olive et colza, moutarde ancienne, vinaigre balsamique",
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde"
+          },
+          {
+            "name": "Pesto Rosso",
+            "description": "huile d'olive et colza, basilic, pignons de pin, parmesan, tomates confites",
+            "price": null,
+            "status": "no",
+            "reason": "Parmesan, tomates confites"
+          },
+          {
+            "name": "Pesto Verde",
+            "description": "huile d'olive et colza, basilic, pignons de pin, parmesan",
+            "price": null,
+            "status": "no",
+            "reason": "Parmesan"
+          },
+          {
+            "name": "Sweet Chili",
+            "description": "huile de sésame, nuoc mam, citron, piment",
+            "price": null,
+            "status": "no",
+            "reason": "Nuoc mam, citron"
+          },
+          {
+            "name": "Tahini",
+            "description": "huile d'olive et colza, crème de sésame, fromage blanc, citron",
+            "price": null,
+            "status": "no",
+            "reason": "Fromage blanc, citron"
+          },
+          {
+            "name": "Tomates (chaud)",
+            "description": "huile d'olive, tomates, oignons",
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Coriandre & ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Croûtons",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait et soja (tableau des allergènes)"
+          },
+          {
+            "name": "Graines de courges",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide et fruits à coque (tableau des allergènes)"
+          },
+          {
+            "name": "Jalapeños",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Olives noires",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons pickles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges frais",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Raisins secs",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Soupes (200 ou 360 ml)",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Soupe de patates douces, poireaux et lait de coco",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Aucun allergène au tableau des allergènes ; bouillon non détaillé"
+          },
+          {
+            "name": "Soupe de courgettes et cream cheese",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Velouté de champignons",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait (tableau des allergènes)"
+          }
+        ]
+      },
+      {
+        "name": "Pinsettas et pitas",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pinsetta pesto rosso",
+            "description": "pesto rosso, aubergines, jambon sec, Grana Padano, roquette",
+            "price": null,
+            "status": "no",
+            "reason": "Jambon, fromage, aubergine"
+          },
+          {
+            "name": "Pinsetta pesto vert",
+            "description": "pesto vert, courgettes, tomates séchées, billes de mozzarella, roquette",
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, tomates séchées"
+          },
+          {
+            "name": "Pinsetta guacamole",
+            "description": "guacamole, poulet, billes de mozzarella, tomates, roquette",
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, avocat, fromage"
+          },
+          {
+            "name": "Pita tahini falafel",
+            "description": "tahini, falafel, feta, courgettes, coriandre, roquette",
+            "price": null,
+            "status": "no",
+            "reason": "Feta, tahini au citron"
+          },
+          {
+            "name": "Pita poulet",
+            "description": "cream cheese, poulet, tomates, concombres, mozzarella, coriandre, roquette",
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, fromage"
+          },
+          {
+            "name": "Pita thon",
+            "description": "cream cheese, thon, chou rouge, feta, oignons rouges, roquette",
+            "price": null,
+            "status": "no",
+            "reason": "Thon, fromage"
+          },
+          {
+            "name": "Pita guacamole",
+            "description": "guacamole, maïs, emmental, coriandre, roquette",
+            "price": null,
+            "status": "no",
+            "reason": "Avocat, maïs, fromage"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Bircher végan",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Banane (bircher coco banane)"
+          },
+          {
+            "name": "Pudding de chia",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (tableau des allergènes)"
+          },
+          {
+            "name": "Fondant au chocolat, caramel au beurre salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Beurre, œufs"
+          },
+          {
+            "name": "Tiramisu poire spéculoos",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mascarpone, œufs"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal possible, le plat à composer : base riz basmati, quinoa ou lentilles, ingrédients parmi pois chiches, fèves, petits pois, champignons crus, chou rouge, concombre, betteraves, et sauce Balsa. Éviter brocolis, butternut, pommes de terre et haricots verts (moutarde au tableau des allergènes) et toutes les autres sauces. Prix non publiés sur la carte.",
+  "researched": "2026-12-05"
+}

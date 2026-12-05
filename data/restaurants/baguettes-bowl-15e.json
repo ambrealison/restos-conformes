@@ -1,0 +1,40 @@
+{
+  "id": "baguettes-bowl-15e",
+  "name": "Baguettes Bowl",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "108 rue Brancion, 75015 Paris",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké et café près du parc Georges-Brassens (« Baguettes Bowl Restaurant Café » sur Google), très bien noté. Pas de site ni de page de livraison trouvés.",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 506,
+      "url": "https://www.google.com/maps/search/Baguettes+Bowl+108+Rue+Brancion+75015+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Baguettes+Bowl+108+Rue+Brancion+75015+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Samedi 11h-21h30 (Google ; autres jours non relevés)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne (ni site, ni Uber Eats, ni Deliveroo) : impossible de dire si un poké conforme est possible. À voir sur place ou par téléphone (09 82 74 33 97).",
+  "researched": "2026-12-05"
+}

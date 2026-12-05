@@ -1,0 +1,40 @@
+{
+  "id": "pokebo-14e",
+  "name": "Pokébo",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "39 rue Daguerre, 75014 Paris",
+  "postcode": "75014",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de la rue Daguerre, très bien noté sur Google. Pas de site ni de page de livraison trouvés.",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 146,
+      "url": "https://www.google.com/maps/search/Pok%C3%A9bo+39+Rue+Daguerre+75014+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Pok%C3%A9bo+39+Rue+Daguerre+75014+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lundi 11h30-15h et 18h-20h (Google ; autres jours non relevés)",
+  "menu": null,
+  "verdict": "Carte introuvable en ligne (ni site, ni Uber Eats, ni Deliveroo) : impossible de dire si un poké conforme est possible. À voir sur place ou par téléphone (09 81 29 79 90).",
+  "researched": "2026-12-05"
+}

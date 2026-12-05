@@ -1,0 +1,127 @@
+{
+  "id": "omusubi-gonbei-1er",
+  "name": "Omusubi Gonbei",
+  "type": "classique",
+  "cuisine": [
+    "Japonaise",
+    "Street food"
+  ],
+  "address": "27 rue des Petits Champs, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Enseigne japonaise d'omusubi (onigiris) à emporter, avec une partie des garnitures végétales. L'omusubi au sel évite tous les exclus.",
+  "tags": [
+    "à emporter",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 2616,
+      "url": "https://www.google.com/maps/search/onigiri+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Spinach",
+      "score": 4.7,
+      "scale": 5,
+      "count": null,
+      "url": "https://spinach.guide/venues/omusubi-gonbei-2854/",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "http://www.omusubi-gonbei.com/en",
+    "menu": "https://spinach.guide/venues/omusubi-gonbei-2854/",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/omusubi-gonbei-paris-181874",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours, 11h-20h (selon Spinach)",
+  "menu": {
+    "source": "https://spinach.guide/venues/omusubi-gonbei-2854/",
+    "source_kind": "autre",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Omusubi (partie végétale de la carte)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salt",
+            "description": "riz blanc, sel, graines de sésame",
+            "price": 1.1,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Yukari",
+            "description": "feuille de shiso, morceaux de takuan (radis mariné sucré)",
+            "price": 2.8,
+            "status": "no",
+            "reason": "Yukari : shiso mariné au vinaigre d'umé (prune)"
+          },
+          {
+            "name": "Umeboshi",
+            "description": "prune salée japonaise",
+            "price": 3.0,
+            "status": "no",
+            "reason": "Umé (prune)"
+          },
+          {
+            "name": "Kombu",
+            "description": "algue marinée à la sauce soja sucrée-salée",
+            "price": 2.7,
+            "status": "no",
+            "reason": "Sauce soja"
+          },
+          {
+            "name": "Takana",
+            "description": "feuilles de moutarde japonaises marinées",
+            "price": 3.1,
+            "status": "no",
+            "reason": "Feuilles de moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Bento",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Vegan Bento",
+            "description": "deux omusubi au choix, korokke au potiron, edamame, shiitakés marinés",
+            "price": null,
+            "status": "no",
+            "reason": "Edamame (soja), shiitakés marinés (soja probable)"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Edamame",
+            "description": "fèves de soja vapeur, fleur de sel",
+            "price": 2.0,
+            "status": "no",
+            "reason": "Soja"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat conforme : l'omusubi au sel et au sésame (1,10 € pièce), petit : en prendre trois ou quatre ; pas de sauce soja. Carte lue sur Spinach (vérifiée le 21/09/2026), partie végétale seulement ; le bento vegan impose edamame et shiitakés marinés.",
+  "researched": "2026-12-05"
+}

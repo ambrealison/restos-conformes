@@ -1,0 +1,622 @@
+{
+  "id": "poke-house-forum-des-halles-1er",
+  "name": "Poke House Forum des Halles",
+  "chain": "Poke House",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "Forum des Halles, niveau -3, rue Berger, 75001 Paris",
+  "postcode": "75001",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de la chaîne italienne Poke House au Forum des Halles : poke bowls signature, bowl à composer, toasts et açaí bowls.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 3.9,
+      "scale": 5,
+      "count": 1104,
+      "url": "https://www.google.com/maps/search/Poke+House+-+Forum+des+Halles+Rue+Berger+75001+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://www.westfield.com/fr/france/forumdeshalles/restaurants/poke-house/78069",
+    "menu": "https://poke-house.com/fr-fr/menu/",
+    "google_maps": "https://www.google.com/maps/search/Poke+House+-+Forum+des+Halles+Rue+Berger+75001+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/Paris/paris-1-louvre/poke-house-les-halles-2",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Crée ton propre bowl",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Crée Ton Propre Bowl (Small / Medium / Large)",
+            "description": "Small 12,95 €, Medium 15,95 €, Large 18,95 € ; bases, protéines, greens, 1 sauce, 1 crispy (choix lus dans la liste des allergènes du site)",
+            "price": 12.95,
+            "status": "ok",
+            "reason": "À composer : riz blanc, falafel, pois chiches, carotte, concombre, mangue, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Poke bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Chicken",
+            "description": "Riz blanc, poulet teriyaki, courgette, tomates cerises, chou rouge, teriyaki, spicy mayo, amandes",
+            "price": 12.45,
+            "status": "no",
+            "reason": "Poulet, soja, tomate, amandes"
+          },
+          {
+            "name": "Sunny Salmon",
+            "description": "Riz blanc, saumon, avocat, edamame, chou rouge, house ponzu, crème d'avocat",
+            "price": 12.45,
+            "status": "no",
+            "reason": "Saumon, avocat, soja"
+          },
+          {
+            "name": "Spicy Tuna",
+            "description": "Riz blanc, thon, goma wakame, chou rouge, carotte, concombre, ponzu, sauce cacahuète épicée",
+            "price": 12.45,
+            "status": "no",
+            "reason": "Thon, arachide, soja"
+          },
+          {
+            "name": "Shrimp",
+            "description": "Riz blanc, crevettes citron vert, mangue, concombre, tomates cerises, ponzu, spicy mayo, nori",
+            "price": 12.45,
+            "status": "no",
+            "reason": "Crevettes, tomate, soja"
+          },
+          {
+            "name": "Hot & Spicy",
+            "description": "Riz blanc, saumon sriracha, avocat, edamame, piment, sriracha drizzle, oignons frits, citron vert",
+            "price": 12.45,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame"
+          },
+          {
+            "name": "Hummus & Avo",
+            "description": "Riz basmati, avocat, tomates cerises, concombre, olives, houmous, huile menthe basilic, amandes",
+            "price": 12.45,
+            "status": "no",
+            "reason": "Avocat, tomate, houmous, amandes"
+          },
+          {
+            "name": "Brain Booster",
+            "description": "Épinards, riz basmati, œuf dur, feta, avocat, tomates cerises, maïs, huile au citron, house mayo",
+            "price": 12.45,
+            "status": "no",
+            "reason": "Œuf, feta, avocat, maïs"
+          },
+          {
+            "name": "The Caesar",
+            "description": "Laitue, grana padano, avocat, tomates cerises, poulet, sauce caesar, citron vert",
+            "price": 14.45,
+            "status": "no",
+            "reason": "Poulet, fromage, avocat"
+          },
+          {
+            "name": "Super Protein",
+            "description": "Épinards, quinoa, poulet teriyaki, edamame, avocat, tomates cerises, huile au citron, grana padano, amandes",
+            "price": 14.45,
+            "status": "no",
+            "reason": "Poulet, soja, avocat"
+          }
+        ]
+      },
+      {
+        "name": "House combos",
+        "course": "formule",
+        "items": [
+          {
+            "name": "House Combo",
+            "description": "Composition non écrite",
+            "price": 20.85,
+            "status": "check",
+            "reason": "Composition non écrite"
+          },
+          {
+            "name": "Healthy Combo",
+            "description": "Composition non écrite",
+            "price": 18.35,
+            "status": "check",
+            "reason": "Composition non écrite"
+          },
+          {
+            "name": "Combo Cinnamon Toast avec Nutella",
+            "description": "2 poke bowls signature et un cinnamon toast",
+            "price": 30.9,
+            "status": "no",
+            "reason": "Signatures non conformes, Nutella (noisette)"
+          }
+        ]
+      },
+      {
+        "name": "Sides et toasts",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Eggs & Spinach",
+            "description": "Œufs durs, épinards, huile d'olive",
+            "price": 4.0,
+            "status": "no",
+            "reason": "Œufs"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": 4.0,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Hummus & Pois Chiches",
+            "description": "Houmous, pois chiches, huile d'olive",
+            "price": 4.0,
+            "status": "no",
+            "reason": "Houmous : citron (recette habituelle)"
+          },
+          {
+            "name": "Goma Wakame",
+            "description": "Allergène déclaré : sésame",
+            "price": 4.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Avo & Salmon Toast",
+            "description": null,
+            "price": 8.0,
+            "status": "no",
+            "reason": "Saumon, avocat, cream cheese"
+          },
+          {
+            "name": "Avocado Toast Simple",
+            "description": "Pain grillé, avocat, sésame",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Avocado House Toast",
+            "description": "Pain grillé, avocat, feta, piment, sésame",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Avocat, feta"
+          },
+          {
+            "name": "Avo & Egg Toast",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Avocat, œuf"
+          }
+        ]
+      },
+      {
+        "name": "Sweet bowls et desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mangue et Citron Vert",
+            "description": "Salade de fruits",
+            "price": 4.0,
+            "status": "no",
+            "reason": "Citron vert (dans le nom du plat)"
+          },
+          {
+            "name": "Ananas",
+            "description": "Salade de fruits",
+            "price": 4.0,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Açaí House Bowl",
+            "description": "Açaí, banane, pépites de chocolat, amandes, beurre de noix",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Banane, amandes"
+          },
+          {
+            "name": "Açaí Sunset Bowl",
+            "description": "Açaí, fraise, mangue, granola, noix de coco, menthe",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Granola (avoine)"
+          },
+          {
+            "name": "Hawaïen Mochi (1, 2 ou 3)",
+            "description": "Petites glaces enveloppées de pâte de riz",
+            "price": 2.5,
+            "status": "no",
+            "reason": "Glace (lait), sauf mangue : traces"
+          },
+          {
+            "name": "Cookie",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Beurre, œufs (recette habituelle)"
+          },
+          {
+            "name": "Brownie",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Œufs, beurre (recette habituelle)"
+          },
+          {
+            "name": "Cinnamon Toast avec Nutella",
+            "description": "Pain grillé, Nutella végétal, noix au sirop d'érable, cannelle, zestes d'orange",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Noisette, noix, orange"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz brun",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade fraîche",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz basmati",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait (tableau des allergènes)"
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Falafel bio",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tofu grillé bio",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Saumon (toutes versions)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Thon (toutes versions)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Poulet, poulet teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Roast beef",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Bœuf"
+          }
+        ]
+      },
+      {
+        "name": "Greens",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Mangue Kent",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Goma wakame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Courgette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pois chiches",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre mariné",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Jalapeño",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pousses de soja",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Soja coché au tableau des allergènes"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Fromage à la crème",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Feta",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait"
+          }
+        ]
+      },
+      {
+        "name": "Sauces (1)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Huile d'olive vierge extra",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Huile aromatique de gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Soja, teriyaki, ponzu, spéciale, hawaii",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Spicy mayo, wasabi mayo, house mayo, tartare mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œufs, moutarde"
+          },
+          {
+            "name": "Crème d'avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Moutarde et miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, miel"
+          },
+          {
+            "name": "Arachides épicées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide, soja"
+          },
+          {
+            "name": "Yuzu wasabi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Yuzu, soja, moutarde"
+          },
+          {
+            "name": "Sriracha drizzle",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          }
+        ]
+      },
+      {
+        "name": "Crispy (1)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Allumettes de patates douces",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Algues nori",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Amandes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Amande"
+          },
+          {
+            "name": "Tobiko",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œufs de poisson"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un bowl possible : Crée Ton Propre Bowl avec riz blanc (ou brun, quinoa, salade), falafel bio, pois chiches, carotte, concombre, mangue, chou rouge, courgette, huile d'olive et un crispy (oignons frits, patate douce, nori ou sésame). Liste des choix lue dans le tableau des allergènes https://poke-house.com/fr-fr/allergenes/ (riz basmati au lait, pousses de soja cochées soja). Goma wakame conforme selon ce tableau.",
+  "researched": "2026-12-05"
+}

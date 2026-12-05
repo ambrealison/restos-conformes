@@ -18,7 +18,8 @@ for (const f of files) {
       const why = it.reason || "";
       const problems = [];
       if (!/^sans\b/i.test(why.trim())) problems.push("ne commence pas par « Sans »");
-      if (/\bni\b|,| et |;/i.test(why)) problems.push("plusieurs retraits ou ajout");
+      const bare = why.replace(/\([^)]*\)/g, ""); // details in parentheses are not extra removals
+      if (/\bni\b|,| et |;/i.test(bare)) problems.push("plusieurs retraits ou ajout");
       if (/vérifier|\?|demander/i.test(why)) problems.push("reste incertain");
       if (problems.length) {
         flagged++;

@@ -1,0 +1,512 @@
+{
+  "id": "le-squab-5e",
+  "name": "Le Squab",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Vietnamienne"
+  ],
+  "address": "32 rue des Fossés Saint-Bernard, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké près de Jussieu : poké à composer (bases, protéine dont falafel, légumes, herbes et graines, sauces) et bo-bun.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 431,
+      "url": "https://www.google.com/maps/search/Le+Squab+32+rue+des+Foss%C3%A9s+Saint-Bernard+75005+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://le-squab-restaurant-paris.eatbu.com/",
+    "menu": "https://www.ubereats.com/fr/store/le-squab/SseVr8IaQYWKA6ewC9sd0A",
+    "google_maps": "https://www.google.com/maps/search/Le+Squab+32+rue+des+Foss%C3%A9s+Saint-Bernard+75005+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h30-14h30 et 18h-22h, sam 11h30-17h, fermé le dimanche",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/le-squab/SseVr8IaQYWKA6ewC9sd0A",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poke bowl",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke Bowl",
+            "description": "Petit ou grand (+2,50 €) ; 1 ou 2 bases, 4 légumes, 1 protéine, 1 ou 2 sauces, 1 à 3 herbes et graines (légumes listés en suppléments sur Uber Eats)",
+            "price": 12.9,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, falafel, concombre, mangue, radis, huile d'olive"
+          },
+          {
+            "name": "Poké-Poulet",
+            "description": "Poulet, avocat, radis, edamame, mangue, chou rouge, salade d'algues",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, avocat, edamame"
+          },
+          {
+            "name": "Poké-Boeuf",
+            "description": "Base au choix, bœuf, quatre légumes, une ou deux sauces, trois herbes et graines",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Poké- Végétarien",
+            "description": "Légumes et garnitures, base et sauce au choix",
+            "price": 13.9,
+            "status": "check",
+            "reason": "Composition non détaillée : légumes et sauce à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Formules poké",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Petit poké + 1 Soft Drink",
+            "description": "1 ou 2 bases, 3 légumes, 1 protéine, 1 ou 2 sauces, 3 herbes et graines, boisson",
+            "price": 11.9,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, falafel, concombre, mangue, radis, huile d'olive"
+          },
+          {
+            "name": "grand poké + 1 Soft Drink",
+            "description": "1 ou 2 bases, 4 légumes, 1 protéine, 1 ou 2 sauces, 3 herbes et graines, boisson",
+            "price": 13.9,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, falafel, concombre, mangue, radis, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Bo-bun",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bo-bun Poulet",
+            "description": "Vermicelles de riz, poulet mariné, nems poulet, carotte marinée, pousses de soja, concombre, cacahuète, coriandre, menthe, oignons grillés",
+            "price": 11,
+            "status": "no",
+            "reason": "Poulet, nems poulet, cacahuète"
+          },
+          {
+            "name": "Bo-bun Végétarien",
+            "description": "Vermicelles de riz, falafel, nems aux légumes, carotte marinée, pousses de soja, concombre, cacahuète, coriandre, menthe, oignons grillés",
+            "price": 11,
+            "status": "no",
+            "reason": "Cacahuète ; sauce nuoc-mâm (poisson) selon le site de commande"
+          },
+          {
+            "name": "Bo-bun Bœuf",
+            "description": "Vermicelles de riz, bœuf sauté, nems poulet, carotte marinée, pousses de soja, concombre, cacahuète, coriandre, menthe, oignons grillés",
+            "price": 12,
+            "status": "no",
+            "reason": "Bœuf, nems poulet, cacahuète"
+          }
+        ]
+      },
+      {
+        "name": "Bases (1 ou 2)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Roquette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz chaud",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Petit épeautre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines (1 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon nature",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Saumon mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Bœuf mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Falafel",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Poulet mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Légumes (suppléments +0,50 € sur Uber Eats)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Aubergine",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Betterave",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carotte marinée",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Chou rouge mariné",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Poivron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Radis rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Tomate cerise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Avocat (+1,50 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          }
+        ]
+      },
+      {
+        "name": "Herbes et graines (1 à 3)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pois de wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Enrobage souvent à la fécule de maïs ou à la moutarde"
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cacahuète",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Menthe",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graine de tournesol",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mélange de graines",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Graines non précisées"
+          }
+        ]
+      },
+      {
+        "name": "Sauces (1 ou 2)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Wasabi Citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Exotique",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Soja salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Spicy",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Spicy mayo (œuf, moutarde)"
+          },
+          {
+            "name": "Goma (sésame)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent au soja"
+          },
+          {
+            "name": "Vinaigre balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Salade de fruits",
+            "description": "Grenade, mangue et ananas",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Maxi cookie double chocolat",
+            "description": "Pâte cacaotée et pépites de chocolat",
+            "price": 3,
+            "status": "no",
+            "reason": "Beurre et œufs (recette classique)"
+          },
+          {
+            "name": "Maxi cookie macadamia chocolat blanc",
+            "description": "Noix de macadamia et pépites de chocolat blanc",
+            "price": 3,
+            "status": "no",
+            "reason": "Chocolat blanc (lait), beurre"
+          },
+          {
+            "name": "Muffin choco-noisette",
+            "description": "Pépites de chocolat et noisettes",
+            "price": 3.3,
+            "status": "no",
+            "reason": "Noisettes"
+          },
+          {
+            "name": "Muffin myrtille",
+            "description": "Muffin aux myrtilles",
+            "price": 3.3,
+            "status": "no",
+            "reason": "Œufs et lait (recette classique)"
+          },
+          {
+            "name": "Fruit seul",
+            "description": null,
+            "price": 1,
+            "status": "check",
+            "reason": "Fruit non précisé"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Poke Bowl conforme : riz vinaigré (ou petit épeautre, lentilles, riz noir), falafel, concombre, mangue, grenade, radis rouge, betterave, sésame, menthe, huile d'olive ou vinaigre balsamique. Signatures et bo-bun exclus.",
+  "researched": "2026-12-05"
+}

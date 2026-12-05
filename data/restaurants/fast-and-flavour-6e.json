@@ -1,0 +1,162 @@
+{
+  "id": "fast-and-flavour-6e",
+  "name": "Fast & Flavour",
+  "type": "classique",
+  "cuisine": [
+    "Népalaise",
+    "Indienne"
+  ],
+  "address": "56 boulevard Saint-Michel, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit restaurant népalais et indien du boulevard Saint-Michel : momos faits maison (vapeur, poêlés, en soupe ou sautés) et currys servis avec du riz. Les momos végétariens vapeur sont farcis de chou, courgettes et carottes.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "bon rapport qualité-prix"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 742,
+      "url": "https://www.google.com/maps/search/Fast+%26+Flavour+56+boulevard+Saint-Michel+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/paris/paris-6eme-quartier-odeon/fast-and-flavour-56-boulevard-saint-michel",
+    "google_maps": "https://www.google.com/maps/search/Fast+%26+Flavour+56+boulevard+Saint-Michel+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/paris/paris-6eme-quartier-odeon/fast-and-flavour-56-boulevard-saint-michel",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Mo:Mo (8 raviolis népalais)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Steam à la vapeur végétarien Mo:Mo",
+            "description": "8 raviolis faits maison garnis de choux, coriandre, courgettes, carottes, ail, gingembre, cuits à la vapeur ; servis avec une sauce tomate aux épices du Népal",
+            "price": 10.9,
+            "status": "adapt",
+            "reason": "Sans la sauce tomate servie avec"
+          },
+          {
+            "name": "Kothey stir fried végétarien Mo:Mo",
+            "description": "8 raviolis farcis, vapeur puis poêlés à l'huile ; servis avec une sauce tomate aux épices du Népal",
+            "price": 12.9,
+            "status": "check",
+            "reason": "Sans la sauce tomate ; farce non détaillée (celle des momos vapeur ?)"
+          },
+          {
+            "name": "Soupe jhol végétarien Mo:Mo",
+            "description": "8 raviolis garnis de légumes, servis avec une soupe à base de tomate",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Soupe à la tomate"
+          },
+          {
+            "name": "Wok c hot végétarien Mo:Mo",
+            "description": "8 Mo:Mo enrobés d'une sauce épicée à la tomate, ail, gingembre, oignons et poivrons",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Sauce tomate et poivrons"
+          },
+          {
+            "name": "Steam à la vapeur poulet Mo:Mo",
+            "description": "poulet, coriandre, oignons, ciboulette, ail, gingembre ; sauce tomate",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Kothey stir fried poulet Mo:Mo",
+            "description": "poêlés au beurre ; sauce tomate",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, beurre"
+          },
+          {
+            "name": "Soupe jhol poulet Mo:Mo",
+            "description": "soupe à base de tomate",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, tomate"
+          },
+          {
+            "name": "Wok c hot poulet Mo:Mo",
+            "description": "sauce tomate et poivrons",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poulet, poivrons"
+          }
+        ]
+      },
+      {
+        "name": "Plats indiens (servis avec riz)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poulet tikka masala",
+            "description": "sauce à la tomate, crème et épices",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, crème, tomate"
+          },
+          {
+            "name": "Butter chicken",
+            "description": "sauce à la tomate, beurre et épices douces",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, beurre, tomate"
+          },
+          {
+            "name": "Paneer tikka masala",
+            "description": "paneer, sauce épicée à la tomate et aux oignons",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Paneer, tomate"
+          },
+          {
+            "name": "Palak Paneer",
+            "description": "paneer, sauce aux épinards",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Paneer"
+          },
+          {
+            "name": "Curry pois chiches",
+            "description": "sauce épicée à la tomate, aux oignons et aux épices",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Sauce tomate"
+          },
+          {
+            "name": "Curry haricots rouges",
+            "description": "sauce épicée à la tomate, aux oignons et aux épices",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Sauce tomate"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable : Mo:Mo végétariens à la vapeur (chou, coriandre, courgettes, carottes, ail, gingembre), sans la sauce tomate qui les accompagne. Kothey végétariens à vérifier (farce). Carte lue sur Deliveroo.",
+  "researched": "2026-12-05"
+}

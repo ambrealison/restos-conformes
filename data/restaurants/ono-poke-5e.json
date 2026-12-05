@@ -1,0 +1,317 @@
+{
+  "id": "ono-poke-5e",
+  "name": "Ono Poké",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "167 rue Saint-Jacques, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké ouvert en 2016 rue Saint-Jacques (une autre adresse à Bayonne), ouvert le midi : six bowls signatures à personnaliser.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "midi seulement",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [],
+  "links": {
+    "website": "https://www.onopoke.fr/",
+    "menu": "https://www.ubereats.com/fr/store/ono-poke/mUDGP-uAWje3FOn48_5Yww",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/onopoke.france/",
+    "reservation": null
+  },
+  "hours": "Lun-sam 12h-15h30, fermé le dimanche",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/ono-poke/mUDGP-uAWje3FOn48_5Yww",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Poke bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke Tuna",
+            "description": "Petit ou grand (+3 €) ; base riz rond et chou ou chou chinois ; sauce de base et sauce du dessus au choix ; composition non publiée",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Poke Salmon",
+            "description": "Petit ou grand (+3 €) ; base riz rond et chou ou chou chinois ; sauce de base et sauce du dessus au choix ; composition non publiée",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Poke Soy Tofu Boy",
+            "description": "Petit ou grand (+3 €) ; base riz rond et chou ou chou chinois ; sauce de base et sauce du dessus au choix ; composition non publiée",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Poke Huli Huli",
+            "description": "Petit ou grand (+3 €) ; base riz rond et chou ou chou chinois ; sauce de base et sauce du dessus au choix ; composition non publiée",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Poulet huli huli (recette hawaïenne classique)"
+          },
+          {
+            "name": "Poke White",
+            "description": "Petit ou grand (+3 €) ; base riz rond et chou ou chou chinois ; sauce de base et sauce du dessus au choix ; composition non publiée",
+            "price": 9.9,
+            "status": "check",
+            "reason": "Composition non publiée : protéine et garnitures à demander"
+          },
+          {
+            "name": "Poke Smoky",
+            "description": "Petit ou grand (+3 €) ; base riz rond et chou ou chou chinois ; sauce de base et sauce du dessus au choix ; composition non publiée",
+            "price": 9.9,
+            "status": "check",
+            "reason": "Composition non publiée : protéine et garnitures à demander"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz rond et chou",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou chinois",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces (base et dessus)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Classic",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée (souvent soja)"
+          },
+          {
+            "name": "Yuzu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Yuzu (agrume)"
+          },
+          {
+            "name": "Coco (creamy coco)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Wasabi (wasabi mayo)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Soja salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Suppléments",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Mangue (+1 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Avocat (+1 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Edamame (+0,50 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Courgette (+1 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade (+1 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas (+1 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Radis (+0,50 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coriandre, persil, menthe, cébette thaï (+0,30 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ail frit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Piment rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de lin",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de tournesol",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de courge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sésame au wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Poudre de wasabi souvent avec moutarde"
+          },
+          {
+            "name": "Noisette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Noisette"
+          },
+          {
+            "name": "Cacahuètes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Noix de cajou (+0,30 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Poke SWEET Chocolat Banane",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Banane"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Pas de bowl à composer : Tuna, Salmon, Soy Tofu Boy et Huli Huli sont exclus. White et Smoky : composition non publiée, à demander (on peut retirer des ingrédients, prendre sans sauce et sans noisette ni cacahuète).",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,608 @@
+{
+  "id": "maikai-10e",
+  "name": "Maikai",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "49 rue du Faubourg du Temple, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké du faubourg du Temple : pokés à composer en deux tailles, dont des versions végétariennes sans protéine, plus onigiris et bouchées vapeur.",
+  "tags": [
+    "livraison"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 100,
+      "url": "https://www.google.com/maps/search/MAIKAI+49+rue+du+Faubourg+du+Temple+75010+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Deliveroo",
+      "score": 4.6,
+      "scale": 5,
+      "count": 25,
+      "url": "https://deliveroo.fr/fr/menu/paris/paris-10eme-gare-de-lest/maikai",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/paris/paris-10eme-gare-de-lest/maikai",
+    "google_maps": "https://www.google.com/maps/search/MAIKAI+49+rue+du+Faubourg+du+Temple+75010+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h30-21h, fermé le dimanche (Restaurant Guru)",
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/paris/paris-10eme-gare-de-lest/maikai",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokés à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Petit poke végétarien",
+            "description": "1 base, 5 fruits ou légumes, 1 sauce, 1 topping (obligatoires)",
+            "price": 13.9,
+            "status": "ok",
+            "reason": "À composer : riz, carotte, radis, concombre, mangue, sésame, huile d'olive"
+          },
+          {
+            "name": "Grand poke végétarien",
+            "description": "1 base, 6 fruits ou légumes, 2 sauces, 2 toppings (obligatoires)",
+            "price": 15.9,
+            "status": "check",
+            "reason": "2 sauces obligatoires : huile d'olive + vinaigre chinois à vérifier"
+          },
+          {
+            "name": "Petit poke",
+            "description": "1 base, 1 protéine, 4 fruits ou légumes, 1 sauce, 1 topping",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Protéine obligatoire : poisson, poulet ou canard"
+          },
+          {
+            "name": "Grand poke",
+            "description": "1 base, 2 protéines, 5 fruits ou légumes, 2 sauces, 2 toppings",
+            "price": 17.9,
+            "status": "no",
+            "reason": "2 protéines obligatoires : poisson, poulet ou canard"
+          }
+        ]
+      },
+      {
+        "name": "Bases (1 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines (pokés non végétariens)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Tempura",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tempura non précisé (crevette, pâte à l'œuf ?)"
+          },
+          {
+            "name": "Blanc de poulet citronnelle",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Canard laqué",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Canard"
+          },
+          {
+            "name": "Karaage (cuisse de poulet marinée)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Boulette de saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          }
+        ]
+      },
+      {
+        "name": "Fruits ou légumes (4 à 6 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons de Paris",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons noirs",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Souvent servis assaisonnés (soja ?)"
+          },
+          {
+            "name": "Mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Daikon (radis mariné)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Wakame (algues)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Choux blancs",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pousses de soja",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Shiitake (salade de champignons)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade de champignons souvent au soja"
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Olive noire",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Brocolis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Aubergine (supplément)",
+            "description": null,
+            "price": 1.5,
+            "status": "no",
+            "reason": "Aubergine"
+          }
+        ]
+      },
+      {
+        "name": "Toppings (1 ou 2 obligatoires)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Spécialité maison",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cacahuète",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Oignon frit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces (1 ou 2 obligatoires)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sauce sésames",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent au soja"
+          },
+          {
+            "name": "Sauce vinaigre chinois",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Vinaigre noir souvent mêlé de soja"
+          },
+          {
+            "name": "Sauce huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sauce soya sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce soya salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce aigre-douce",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Souvent tomate, ananas ou fécule de maïs"
+          },
+          {
+            "name": "Sauce wasabi citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Sauce pimentée",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          }
+        ]
+      },
+      {
+        "name": "Onigiris",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Onigiri wakame",
+            "description": null,
+            "price": 3.2,
+            "status": "check",
+            "reason": "Wakamé souvent assaisonné au soja"
+          },
+          {
+            "name": "Onigiri saumon",
+            "description": null,
+            "price": 3.2,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Onigiri poulet citronnelle",
+            "description": null,
+            "price": 3.2,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Vapeurs (la pièce)",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Raviolis aux crevettes",
+            "description": null,
+            "price": 1.2,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Raviolis aux choux blanc",
+            "description": null,
+            "price": 1.2,
+            "status": "check",
+            "reason": "Farce non détaillée (porc ou soja fréquents)"
+          },
+          {
+            "name": "Raviolis aux épinards",
+            "description": null,
+            "price": 1.2,
+            "status": "check",
+            "reason": "Farce non détaillée (porc ou soja fréquents)"
+          },
+          {
+            "name": "Raviolis pékinois",
+            "description": null,
+            "price": 1.2,
+            "status": "no",
+            "reason": "Volaille"
+          },
+          {
+            "name": "Bouchée aux crevettes",
+            "description": null,
+            "price": 1.2,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Nem au porc",
+            "description": null,
+            "price": 1.2,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Nem au poulet",
+            "description": null,
+            "price": 1.2,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Bouchée au porc",
+            "description": null,
+            "price": 1.2,
+            "status": "no",
+            "reason": "Crevette et dinde"
+          },
+          {
+            "name": "Raviolis shanghai",
+            "description": null,
+            "price": 1.2,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Gyoza légumes",
+            "description": null,
+            "price": 1.2,
+            "status": "check",
+            "reason": "Farce et pâte non détaillées (soja fréquent)"
+          },
+          {
+            "name": "Gyoza poulet et légumes",
+            "description": null,
+            "price": 1.2,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Gyoza porc",
+            "description": null,
+            "price": 1.2,
+            "status": "no",
+            "reason": "Porc"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Perle de coco nature",
+            "description": null,
+            "price": 1.5,
+            "status": "check",
+            "reason": "Recette non détaillée"
+          },
+          {
+            "name": "Perle de coco thé vert",
+            "description": null,
+            "price": 1.5,
+            "status": "check",
+            "reason": "Recette non détaillée"
+          },
+          {
+            "name": "Perle de coco chocolat",
+            "description": null,
+            "price": 1.5,
+            "status": "check",
+            "reason": "Recette non détaillée (chocolat au lait ?)"
+          },
+          {
+            "name": "Mochi non glacé",
+            "description": null,
+            "price": 2.9,
+            "status": "check",
+            "reason": "Farce non précisée"
+          },
+          {
+            "name": "Mochi glacé",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Glace au lait (recette habituelle)"
+          },
+          {
+            "name": "Salade de fruits",
+            "description": "Mangue, grenade, ananas",
+            "price": 4.55,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Panna cotta",
+            "description": "Panna cotta à la purée de mangue",
+            "price": 4.55,
+            "status": "no",
+            "reason": "Crème"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Petit poke végétarien conforme à composer : riz blanc ou noir, carottes, radis, concombre, mangue, grenade (ou chou blanc, brocolis, champignons de Paris), sésame ou oignon frit, sauce huile d'olive. Le grand végétarien impose une seconde sauce à vérifier ; les pokés avec protéine sont exclus.",
+  "researched": "2026-12-05"
+}

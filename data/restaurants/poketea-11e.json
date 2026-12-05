@@ -1,0 +1,652 @@
+{
+  "id": "poketea-11e",
+  "name": "Poketea",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "5 rue Popincourt, 75011 Paris",
+  "postcode": "75011",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké et bubble tea de la rue Popincourt (« Poke tea » sur Uber Eats) : pokés à composer, bobuns, gyozas. Nom proche de Poketea Factory, mais société, téléphone et carte différents, et absent des adresses de l'enseigne.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.4,
+      "scale": 5,
+      "count": 184,
+      "url": "https://www.google.com/maps/search/Poketea+5+rue+Popincourt+75011+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.7,
+      "scale": 5,
+      "count": null,
+      "url": "https://www.ubereats.com/fr/store/poke-tea/Lkxrbx08RK69_9D-KNv15Q",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/poke-tea/Lkxrbx08RK69_9D-KNv15Q",
+    "google_maps": "https://www.google.com/maps/search/Poketea+5+rue+Popincourt+75011+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": "https://www.happycow.net/reviews/poketea-paris-162389",
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours 11h30-22h (selon HappyCow et Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/poke-tea/Lkxrbx08RK69_9D-KNv15Q",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poke bowl",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke bowl M",
+            "description": "Base au choix, 3 légumes, 2 protéines max (facultatives en ligne), 1 sauce ou « sans sauce », 1 topping",
+            "price": 12.9,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, carottes, concombre, mangue, sésame, sans sauce"
+          },
+          {
+            "name": "Poke bowl L",
+            "description": "Base au choix, 5 légumes, 2 protéines max (facultatives en ligne), 2 sauces max ou « sans sauce », 2 toppings",
+            "price": 14.9,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, carottes, concombre, champignons, mangue, sésame, sans sauce"
+          },
+          {
+            "name": "Poke bowl végétarien L",
+            "description": "5 légumes au choix et tofu (6 choix max parmi légumes, tofu, œuf), 1 sauce ou « sans sauce », 2 toppings",
+            "price": 13.9,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, carottes, concombre, champignons, mangue, sésame, sans tofu ni sauce"
+          },
+          {
+            "name": "Poké Saumon",
+            "description": "saumon, carotte, chou rouge, avocat, edamame, wakamé, grenade",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame"
+          }
+        ]
+      },
+      {
+        "name": "Menu",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu poke bowl",
+            "description": "Poke bowl L et soda",
+            "price": 16.4,
+            "status": "ok",
+            "reason": "À composer : Poke bowl L sans protéine ni sauce, et un soda"
+          }
+        ]
+      },
+      {
+        "name": "Bobun",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bobun au bœuf",
+            "description": "vermicelle de riz, salade, carotte, concombre, chou rouge, cacahuètes, sésame, oignons frits, sésame wasabi, sauce nuoc-mam",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Bœuf, nuoc-mam, cacahuètes"
+          },
+          {
+            "name": "Bobun au poulet",
+            "description": "vermicelle de riz, salade, carotte, concombre, chou rouge, cacahuètes, sésame, oignons frits, sésame wasabi, sauce nuoc-mam",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poulet, nuoc-mam, cacahuètes"
+          },
+          {
+            "name": "Bobun aux crevettes",
+            "description": "vermicelle de riz, salade, carotte, concombre, chou rouge, cacahuètes, sésame, oignons frits, sésame wasabi, sauce nuoc-mam",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Crevettes, nuoc-mam, cacahuètes"
+          },
+          {
+            "name": "Bobun saumon mariné",
+            "description": "vermicelle de riz, salade, carotte, concombre, chou rouge, cacahuètes, sésame, oignons frits, sésame wasabi, sauce nuoc-mam",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Saumon, nuoc-mam, cacahuètes"
+          },
+          {
+            "name": "Avocat bun (végétarien)",
+            "description": "vermicelle de riz, salade, carotte, concombre, chou rouge, cacahuètes, sésame, oignons frits, sésame wasabi, sauce nuoc-mam",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Avocat, nuoc-mam (poisson), cacahuètes"
+          },
+          {
+            "name": "Tofu-bun (végétarien)",
+            "description": "vermicelle de riz, salade, carotte, concombre, chou rouge, cacahuètes, sésame, oignons frits, sésame wasabi, sauce nuoc-mam",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Tofu (soja), nuoc-mam, cacahuètes"
+          },
+          {
+            "name": "Gyoza-bun",
+            "description": "3 gyozas japonais, cacahuètes, sésame, oignons frits, sésame wasabi, sauce nuoc-mam",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Nuoc-mam, cacahuètes"
+          },
+          {
+            "name": "Bobun composé",
+            "description": "vermicelle de riz, salade, sauce nuoc-mam ; garniture au choix (viande, poisson, tofu, avocat), 3 légumes, 2 toppings",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Sauce nuoc-mam (poisson) imposée"
+          }
+        ]
+      },
+      {
+        "name": "Entrées et plats chauds",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Gyoza végé aux légumes (6 p.)",
+            "description": "raviolis japonais végé garnis de légumes",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Farce non précisée (tofu possible)"
+          },
+          {
+            "name": "Gyoza végé aux légumes à la vapeur",
+            "description": "6 pièces",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Farce non précisée (tofu possible)"
+          },
+          {
+            "name": "Gyoza japonais au poulet (6 p.)",
+            "description": "ravioli japonais au poulet grillé",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Gyoza au poulet à la vapeur",
+            "description": "gyoza poulet aux légumes, 6 pièces",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Œuf mollet mariné (1 pièce)",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Œuf"
+          }
+        ]
+      },
+      {
+        "name": "Dessert",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mangue fraîche extra sweet",
+            "description": "Mangue",
+            "price": 3.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Perles de coco (2 pcs)",
+            "description": "boules de riz gluant enrobées de noix de coco râpée",
+            "price": 3.5,
+            "status": "check",
+            "reason": "Garniture non précisée (souvent cacahuète ou haricot)"
+          },
+          {
+            "name": "Mochi (2 pièces)",
+            "description": "gâteau japonais fourré",
+            "price": 3.5,
+            "status": "check",
+            "reason": "Garniture non précisée"
+          },
+          {
+            "name": "Mochi glacé x2",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Glace (lait, recette habituelle)"
+          },
+          {
+            "name": "Nougat",
+            "description": "nougat aux cacahuètes, enrobé de sésame",
+            "price": 2.9,
+            "status": "no",
+            "reason": "Cacahuètes"
+          },
+          {
+            "name": "Ananas frais extra sweet",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Salade de fruits mangue ananas",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Cheese cake",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz nature",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz brun",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz nature et riz brun",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade et riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Yakisoba « nouilles japonaises » (+0,50 €)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Nouilles non précisées (parfois aux œufs)"
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Pas de protéine (choix facultatif en ligne)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Poulet frit karaage, bœuf aux oignons",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Crevettes cuites, saumon frais, saumon frit, saumon mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson, crevettes"
+          },
+          {
+            "name": "Cheese, œuf mollet mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, œuf"
+          }
+        ]
+      },
+      {
+        "name": "Légumes",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis rose",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pois chiche",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue (+0,20 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis blanc mariné",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade d'algue",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Tomate",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Avocat (+0,20 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Fromage kiri (1 p.)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Kimchi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Kimchi : sauce de poisson ou crevettes dans la recette habituelle"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sans topping",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sésame wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Enrobage wasabi souvent à la moutarde"
+          },
+          {
+            "name": "Wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Wasabi souvent au raifort et à la moutarde"
+          },
+          {
+            "name": "Grain mélangé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Graines non précisées"
+          },
+          {
+            "name": "Cacahuètes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Huile d'olive vinaigrée",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sriracha (en supplément)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non précisée"
+          },
+          {
+            "name": "Sauce sésame (+0,20 €)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent au soja"
+          },
+          {
+            "name": "Sauce mangue passion",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Sauce thaï",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Souvent sauce de poisson ou citron vert"
+          },
+          {
+            "name": "Sauce aigre-douce épicée",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Souvent tomate ou ananas"
+          },
+          {
+            "name": "Soja sucrée, soja salée, soja épicé vinaigré, soja wasabi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce yuzu soja (+0,20 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja, yuzu"
+          },
+          {
+            "name": "Sauce saté barbecue (+0,20 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saté : arachide"
+          },
+          {
+            "name": "Sauce nuoc-mam « nêm »",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Sauce de poisson"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Poké conforme à composer : Poke bowl M, L ou végétarien L sans protéine (facultative en ligne), riz vinaigré ou nature, carottes, concombre, champignons, radis rose, chou rouge, grenade, pois chiche, mangue, sésame ou oignons frits, sans sauce (ou huile d'olive vinaigrée dans le L). Bobuns non conformes (nuoc-mam, cacahuètes). Dessert : mangue fraîche.",
+  "researched": "2026-12-05"
+}

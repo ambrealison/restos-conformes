@@ -1,0 +1,504 @@
+{
+  "id": "pokebel-6e",
+  "name": "PokeBel",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Moyen-Orient"
+  ],
+  "address": "40 rue Jacob, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à pokés d'inspiration méditerranéenne à Saint-Germain-des-Prés : pokés signature, poké à personnaliser avec falafel ou halloumi, salades et desserts maison.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 505,
+      "url": "https://www.google.com/maps/search/PokeBel+Paris+40+rue+Jacob+75006+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.8,
+      "scale": 5,
+      "count": null,
+      "url": "https://www.ubereats.com/fr/store/pokebel-bowls-mediterraneens/IDi-zvwyQNO-n9XngTEYng",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/pokebel-bowls-mediterraneens/IDi-zvwyQNO-n9XngTEYng",
+    "google_maps": "https://www.google.com/maps/search/PokeBel+Paris+40+rue+Jacob+75006+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h30-15h, sam 11h30-19h (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/pokebel-bowls-mediterraneens/IDi-zvwyQNO-n9XngTEYng",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poké à personnaliser",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké à personnaliser",
+            "description": "Taille (small 10,90 €, medium +2 €, big +4 €), 1 base, 1 protéine, 2 à 5 fraîcheurs, 1 à 7 toppings, 1 sauce",
+            "price": 10.9,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré, falafel, mangue, brocolis, radis, carotte, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Nos pokés signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké Salmon",
+            "description": "Riz blanc, saumon mariné, mangue, avocat, edamame, radis, carotte, concombre, wakamé",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame"
+          },
+          {
+            "name": "Poké Fafa",
+            "description": "Boulgour, falafel, patates douces marinées, cranberries, avocat, brocolis, épinard, feta, tomates cerises",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Avocat, feta, tomates cerises"
+          },
+          {
+            "name": "Poké Peps",
+            "description": "Riz blanc, saumon et thon marinés, mangue, avocat, edamame, radis, carotte, concombre",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, thon, avocat, edamame"
+          },
+          {
+            "name": "Poké Healthy",
+            "description": "Riz, thon mariné, grenade, pamplemousse, champignons marinés, betterave, tomates cerises, carotte, épinard",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Thon, pamplemousse, tomates cerises"
+          },
+          {
+            "name": "Poké French Riviera",
+            "description": "Riz, saumon mariné, avocat, chips au zaatar, framboises, olives noires, tomates cerises, radis, chèvre",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, avocat, tomates, chèvre"
+          },
+          {
+            "name": "Poké Batata-Halloumix",
+            "description": "Boulgour, halloumi grillé, pommes de terre marinées, coco, poivrons, tomates cerises, olives noires, feta, épinard",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Halloumi, poivrons, tomates, feta"
+          }
+        ]
+      },
+      {
+        "name": "Salades & Co",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Avocado Toast",
+            "description": "Avocat, grenades, roquette, radis, paprika, huile d'olive",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Chirashi",
+            "description": "Riz, saumon mariné, mangue, avocat, oignons verts",
+            "price": 10.0,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "L'énergique",
+            "description": "Pommes de terre grenaille, brocolis bio, tomates séchées, parmesan, thym frais",
+            "price": 9.0,
+            "status": "no",
+            "reason": "Tomates séchées, parmesan"
+          },
+          {
+            "name": "La YaYa",
+            "description": "Mesclun, tomates cerises, feta, olives noires, concombre, oignons verts, poivrons",
+            "price": 9.0,
+            "status": "no",
+            "reason": "Tomates, feta, poivrons"
+          },
+          {
+            "name": "Roll Saumon fumé, avocat",
+            "description": "Wrap au saumon fumé et à l'écrasé d'avocat",
+            "price": 6.0,
+            "status": "no",
+            "reason": "Saumon fumé, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule Complète",
+            "description": "Poké signature, dessert et boisson",
+            "price": 17.4,
+            "status": "no",
+            "reason": "Aucun poké signature conforme"
+          },
+          {
+            "name": "Formule Sucrée Salée",
+            "description": "Poké signature et dessert",
+            "price": 16.9,
+            "status": "no",
+            "reason": "Aucun poké signature conforme"
+          },
+          {
+            "name": "Formule Soft",
+            "description": "Poké signature et boisson",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Aucun poké signature conforme"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Base riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Base boulgour",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Base pousses d'épinard",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Base salade mixte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines (1 obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Thon mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Falafel maison",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Halloumi grillé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage (lait)"
+          }
+        ]
+      },
+      {
+        "name": "Fraîcheurs (2 à 5)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Avocat (+1,00 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Houmous maison (+1,00 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Houmous : citron (recette habituelle)"
+          },
+          {
+            "name": "Mangue (+0,50 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Brocolis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Patate douce au thym",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons verts",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Feta (+1,00 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage (lait)"
+          }
+        ]
+      },
+      {
+        "name": "Toppings (1 à 7)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Chips de zaatar (+0,50 €)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Chips non détaillées"
+          },
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fines herbes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de courge (+0,50 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Noix de cajou bio (+1,50 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Noix de pécan bio (+1,50 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits (+0,50 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sans topping",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces (1 obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sauce vinaigrette FRAMBOISE",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Vinaigrette souvent à la moutarde"
+          },
+          {
+            "name": "Sauce Mélasse de GRENADE",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Mélasse de grenade : citron ou acide citrique possibles"
+          },
+          {
+            "name": "Sauce Thym frais & BALSAMIQUE",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Vinaigrette souvent à la moutarde"
+          },
+          {
+            "name": "Sauce YAOURT & Aneth",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Yaourt (lait)"
+          },
+          {
+            "name": "Sauce Soja SALÉE",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce Soja SUCRÉE",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Nos desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Salade de fruits frais",
+            "description": null,
+            "price": 5.0,
+            "status": "check",
+            "reason": "Fruits de saison non précisés"
+          },
+          {
+            "name": "Graines de chia au lait de coco, mangue",
+            "description": null,
+            "price": 5.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Banana Spéculos & Yaourt Grec Vanille",
+            "description": "Spéculos, yaourt grec vanillé, banane, noix",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Banane, yaourt, noix"
+          },
+          {
+            "name": "Mouhalabieh",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Lait (recette habituelle)"
+          },
+          {
+            "name": "Riz Coco Passion",
+            "description": "Riz au lait de coco, fruit de la passion",
+            "price": 5.0,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké conforme possible : Poké à personnaliser avec riz vinaigré (ou boulgour, épinard, salade), falafel maison, mangue, brocolis, radis, carotte, grenade ou oignons verts, sésame, cajou ou pécan, huile d'olive. Desserts conformes : chia coco mangue, riz coco passion. Signatures toutes non conformes.",
+  "researched": "2026-12-05"
+}

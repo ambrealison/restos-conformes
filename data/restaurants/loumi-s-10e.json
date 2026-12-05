@@ -1,0 +1,89 @@
+{
+  "id": "loumi-s-10e",
+  "name": "Loumi's",
+  "type": "classique",
+  "cuisine": ["Cantine healthy"],
+  "address": "11 rue des Petites-Écuries, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": 48.8731993,
+  "lng": 2.352941,
+  "summary": "Bar à salades du quartier des Petites-Écuries, ouvert en semaine : salades signatures avec viande, poisson ou fromage, et salades à composer. Les salades toutes faites contiennent toutes un exclu, mais les deux formules à composer permettent une salade conforme.",
+  "tags": ["midi seulement", "à emporter", "livraison"],
+  "price_level": "€",
+  "ratings": [],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/loumis-ecuries/jB_NqO2QTmeH4Eo_oGit-A",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven, 9h-15h30 (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/loumis-ecuries/jB_NqO2QTmeH4Eo_oGit-A",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Nos formules salades à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Formule A",
+            "description": "3 ingrédients, 1 topping offert, 1 sauce au choix ; base au choix (batavia, roquette, pousses d'épinard, mesclun, pâtes, riz long blanc, quinoa, lentilles corail) ; ingrédients au choix dont concombre, champignons de Paris, olives noires ou vertes, carottes râpées ; condiments dont persil plat, ciboulette, coriandre, basilic, oignons rouges ; assaisonnement au choix dont huile d'olive nature",
+            "price": 9.9,
+            "status": "ok",
+            "reason": "À composer : quinoa, concombre, champignons, olives, persil, huile d'olive"
+          },
+          {
+            "name": "Formule B",
+            "description": "5 ingrédients, 2 condiments ou herbes, 1 ou 2 bases et 1 assaisonnement au choix, mêmes listes que la formule A",
+            "price": 12.9,
+            "status": "ok",
+            "reason": "À composer : quinoa, lentilles corail, concombre, champignons, olives, huile"
+          }
+        ]
+      },
+      {
+        "name": "Nos salades coups de cœur",
+        "course": "plat",
+        "items": [
+          { "name": "La favorite", "description": "pâtes, roquette, mozzarella, jambon fumé, olives noires, basilic, croûtons, sauce huile d'olive balsamique", "price": 12.9, "status": "no", "reason": "Jambon fumé, mozzarella" },
+          { "name": "La césar", "description": "batavia, tomates, poulet rôti, parmesan, œuf dur, croûtons, ciboulette, sauce césar", "price": 12.9, "status": "no", "reason": "Poulet, parmesan, œuf, sauce césar" },
+          { "name": "La Niçoise", "description": "batavia, riz blanc, olives noires, tomates cerises, œuf dur, thon, basilic, oignon rouge, sauce huile d'olive balsamique", "price": 12.9, "status": "no", "reason": "Thon, œuf, tomates cerises" },
+          { "name": "La veggie", "description": "quinoa, pousses d'épinard, tomates cerise, avocat, artichauts grillés, féta, oignons rouges, coriandre, sauce huile d'olive balsamique", "price": 12.9, "status": "no", "reason": "Avocat, tomates cerise, feta" },
+          { "name": "La grosse fringale", "description": "pâtes, œuf dur, avocat, mozzarella, poulet rôti, pastrami, oignons frits, vinaigrette moutarde", "price": 14.5, "status": "no", "reason": "Poulet, pastrami, œuf, vinaigrette moutarde" },
+          { "name": "La Tomate Mozza", "description": "roquette, pâtes, mozzarella, jambon fumé, tomates séchées, poivrons grillés, pesto, basilic, sauce tomate basilic", "price": 12.9, "status": "no", "reason": "Jambon, mozzarella, tomate, poivron" },
+          { "name": "La gourmande", "description": "pâtes, avocat, tomates cerise, mozzarella, poulet rôti, croûtons, sauce huile d'olive balsamique", "price": 12.9, "status": "no", "reason": "Poulet, mozzarella, avocat" }
+        ]
+      },
+      {
+        "name": "Pain",
+        "course": "accompagnement",
+        "items": [
+          { "name": "Pain tradition", "description": null, "price": 0.5, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Compote de pommes", "description": "pommes cuites réduites en compote", "price": 3.9, "status": "ok", "reason": null },
+          { "name": "Fruits coupés", "description": "assortiment de fruits découpés", "price": 3.9, "status": "check", "reason": "Fruits non précisés (ananas, kiwi ou agrumes possibles)" },
+          { "name": "Yaourt fermier framboise", "description": null, "price": 3.9, "status": "no", "reason": "Yaourt" },
+          { "name": "Yaourt fermier vanille", "description": null, "price": 3.9, "status": "no", "reason": "Yaourt" },
+          { "name": "Fromage blanc 0%", "description": null, "price": 3.9, "status": "no", "reason": "Fromage blanc" },
+          { "name": "Crème au chocolat", "description": null, "price": 3.9, "status": "no", "reason": "Crème dessert au lait" },
+          { "name": "Panacotta fruits rouges", "description": null, "price": 3.9, "status": "no", "reason": "Crème" }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats principaux possibles, tous deux à composer (formule A ou B) : quinoa, riz ou lentilles corail, crudités (concombre, champignons, olives, carottes râpées), herbes et huile d'olive nature. Éviter maïs, tomates, avocat, aubergines, poivrons, pesto, et les sauces moutarde, citron, tomate ou César. Dessert : compote de pommes.",
+  "researched": "2026-12-05"
+}

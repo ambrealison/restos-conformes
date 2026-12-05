@@ -1,0 +1,916 @@
+{
+  "id": "pokawa-commerce-15e",
+  "name": "Pokawa Commerce",
+  "chain": "Pokawa",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "97 rue des Entrepreneurs, 75015 Paris",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant de la chaîne Pokawa : poké à composer, pokés signature, chirashis et pokés chauds ; tableau des allergènes publié.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 1865,
+      "url": "https://www.google.com/maps/search/POKAWA+Pok%C3%A9+bowls+Paris+15+Commerce+97+Rue+des+Entrepreneurs+75015+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://restaurants.pokawa.com/france/ile-de-france/paris/paris/paris-15-commerce",
+    "menu": "https://pokawa.com/notre-carte/",
+    "google_maps": "https://www.google.com/maps/search/POKAWA+Pok%C3%A9+bowls+Paris+15+Commerce+97+Rue+des+Entrepreneurs+75015+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/pokawaworld/",
+    "reservation": null
+  },
+  "hours": "Tlj 10h-23h",
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/Paris/villiers/pokawa-17eme",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokés création",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké Création",
+            "description": "Base, 4 à 5 ingrédients, une protéine obligatoire, 0 à 2 toppings, sauce ou sans sauce",
+            "price": 13.9,
+            "status": "check",
+            "reason": "À composer : riz vinaigré, falafels (œuf ?), concombre, radis, mangue, sans sauce"
+          },
+          {
+            "name": "Hot Poké Création",
+            "description": "Base, sauce chaude obligatoire (massaman, gochujang, teriyaki, satay), 3 ingrédients, protéine",
+            "price": 13.9,
+            "status": "no",
+            "reason": "3 ingrédients imposés, 2 seulement possibles ; sauces exclues ou incertaines"
+          }
+        ]
+      },
+      {
+        "name": "Pokés signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké Thon Mariné",
+            "description": "Base au choix, thon mariné, fruit, radis, concombre, carottes, avocat, edamame, chou rouge, sésame, framboise",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Thon, avocat, edamame (soja)"
+          },
+          {
+            "name": "Poké Poulet rôti teriyaki",
+            "description": "Base au choix, poulet teriyaki, fruit, radis, concombre, carottes, avocat, edamame, chou rouge, sésame",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, teriyaki (soja), avocat"
+          },
+          {
+            "name": "Veggie Poké",
+            "description": "Base au choix, aiguillettes végétales Happyvore, avocat, mangue, edamame, concombre, noix de cajou, cébette, sésame",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Aiguillettes au soja, avocat, edamame"
+          },
+          {
+            "name": "Poké Saumon/Thon",
+            "description": "Base au choix, saumon et thon marinés, fruit, légumes, avocat, edamame, sésame, framboise",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, thon, avocat"
+          },
+          {
+            "name": "Poké Crevettes",
+            "description": "Base au choix, crevettes, avocat, fruit, radis, carotte, concombre, chou rouge, edamame, sésame",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Crevettes, avocat, edamame (soja)"
+          },
+          {
+            "name": "Poké Falafels",
+            "description": "Base au choix, falafels, fruit, radis, concombre, carottes, avocat, edamame, chou rouge, sésame, framboise",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Avocat, edamame (soja)"
+          },
+          {
+            "name": "Poké Saumon",
+            "description": "Base au choix, saumon frais, fruit, avocat, edamame, carotte, radis, concombre, chou rouge, sésame",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame (soja)"
+          },
+          {
+            "name": "Poké Aiguillettes Végétales",
+            "description": "Base au choix, aiguillettes Happyvore, radis, concombre, carottes, avocat, edamame, chou rouge, sésame",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Aiguillettes au soja, avocat, edamame"
+          },
+          {
+            "name": "Poké Poulet Katsu",
+            "description": "Base au choix, poulet katsu, fruit, radis, carottes, concombre, avocat, edamame, sésame, chou rouge",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, avocat, edamame (soja)"
+          },
+          {
+            "name": "Poké super signature Poulet Teriyaki",
+            "description": "Riz vinaigré, poulet teriyaki, carottes, edamames, mangue, avocat, concombres, cream cheese",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Poulet, avocat, cream cheese"
+          },
+          {
+            "name": "Poké super signature Falafels",
+            "description": "Riz vinaigré, falafels, carottes, edamames, mangue, avocat, concombres, cream cheese, chou rouge",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Avocat, edamame, cream cheese"
+          },
+          {
+            "name": "Poké super signature Saumon",
+            "description": "Riz vinaigré, saumon, carottes, edamames, mangue, avocat, concombres, cream cheese, chou rouge",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Saumon, avocat, cream cheese"
+          },
+          {
+            "name": "Poké Hyper Protéiné",
+            "description": "Lentilles beluga, protéine au choix, edamame, tartare légumes et mangue, cream cheese, cébette, sésame",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Edamame, cream cheese, tartare aux cacahuètes"
+          },
+          {
+            "name": "Smart poké",
+            "description": "Riz vinaigré, protéine au choix, edamames, carotte, radis, concombre, cébette, sésame",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Edamame (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Chirashis",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Chirashi Hawaien",
+            "description": "Base au choix, poisson mariné au choix, avocat, mangue, cébette, sésame",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "Green Chirashi",
+            "description": "Base au choix, poisson mariné au choix, avocat, edamame, sésame, cébette",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poisson, avocat, edamame"
+          },
+          {
+            "name": "Chirashi Avocat",
+            "description": "Base au choix, poisson mariné au choix, avocat, cébette, sésame",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "Spicy Chirashi",
+            "description": "Base et protéine au choix, tartare de mangue, concombre, oignon rouge, carottes, sauce spicy",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Sauce spicy (moutarde)"
+          }
+        ]
+      },
+      {
+        "name": "Gamme chaude",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Exotic Hot Satay",
+            "description": "Base et protéine au choix, ananas ou mangue, cacahuètes, cébette, oignons frits, citron vert, sauce satay",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Sauce satay (arachide), citron vert"
+          },
+          {
+            "name": "Hot Poké Curry Massaman Aiguillettes végétales",
+            "description": "Carottes rôties au miel, pois gourmands, noix de cajou, sauce massaman",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Aiguillettes au soja, carottes au miel"
+          },
+          {
+            "name": "Hot Poké Curry Massaman Poulet Katsu",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, carottes au miel"
+          },
+          {
+            "name": "Hot Poké Curry Massaman Falafels",
+            "description": "Falafels, carottes rôties au miel, pois gourmands, noix de cajou, sauce massaman",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Carottes rôties au miel"
+          },
+          {
+            "name": "Hot Poké Curry Massaman Gyozas légumes",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Gyozas au soja, carottes au miel"
+          },
+          {
+            "name": "Hot Poké Curry Massaman Gyozas poulet",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, carottes au miel"
+          },
+          {
+            "name": "Hot Poké Curry Massaman Crevettes",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Crevettes, carottes au miel"
+          },
+          {
+            "name": "Hot Poké Curry Massaman Poulet Teriyaki",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, teriyaki (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule Poké + Boisson + Dessert",
+            "description": "Un poké, une boisson, un dessert",
+            "price": 18.9,
+            "status": "check",
+            "reason": "Seul le Poké Création peut convenir (falafels à vérifier)"
+          },
+          {
+            "name": "Formule Poké + Boisson",
+            "description": "Un poké, une boisson",
+            "price": 15.9,
+            "status": "check",
+            "reason": "Seul le Poké Création peut convenir (falafels à vérifier)"
+          },
+          {
+            "name": "Formule Poké + Side",
+            "description": "Un poké, un side",
+            "price": 16.9,
+            "status": "check",
+            "reason": "Seul le Poké Création peut convenir ; aucun side conforme"
+          },
+          {
+            "name": "Formule DUO",
+            "description": null,
+            "price": 29.99,
+            "status": "check",
+            "reason": "Composition non détaillée"
+          },
+          {
+            "name": "Formule 2 bowls",
+            "description": null,
+            "price": 21.9,
+            "status": "check",
+            "reason": "Composition non détaillée"
+          },
+          {
+            "name": "Poka Box Enfant",
+            "description": "Mini poké au poulet, boisson, dessert",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Formule 2 Onigiris + 1 Boisson",
+            "description": null,
+            "price": 10.9,
+            "status": "no",
+            "reason": "Aucun onigiri conforme"
+          },
+          {
+            "name": "HAWAIIAN BREAK",
+            "description": "Une boisson fruitée et un sweet bowl ou un dessert",
+            "price": 7.9,
+            "status": "ok",
+            "reason": "Avec Mango Ninja ou Mango Sticky Rice"
+          }
+        ]
+      },
+      {
+        "name": "Sides",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Gyozas aux légumes",
+            "description": "Pois, chou, soja, carotte, radis blanc",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Falafels & son tzatziki",
+            "description": "Falafels de pois chiche et tzatziki",
+            "price": 5.9,
+            "status": "no",
+            "reason": "Tzatziki (lait)"
+          },
+          {
+            "name": "Gyozas au poulet",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Mini Salmon Poké",
+            "description": "Riz blanc, saumon, avocat, cream cheese",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Saumon, avocat, cream cheese"
+          },
+          {
+            "name": "Box de gyozas mixtes",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poulet, soja"
+          },
+          {
+            "name": "Mini Tuna Poké",
+            "description": "Riz blanc, thon, avocat, cream cheese",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Thon, avocat, cream cheese"
+          },
+          {
+            "name": "Avocado Toast",
+            "description": "Tartine, guacamole, grenade, graines de courge, sésame",
+            "price": 5.9,
+            "status": "no",
+            "reason": "Guacamole (avocat)"
+          },
+          {
+            "name": "Salmon Avocado Toast",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Saumon, guacamole (avocat)"
+          },
+          {
+            "name": "Mini Katsu Poké",
+            "description": "Riz vinaigré, poulet katsu, sésame",
+            "price": 5.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Onigiri Saumon",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Onigiri Thon Spicy",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Onigiri Guacamole",
+            "description": "Riz vinaigré, guacamole, grenade, ciboulette thaï",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Guacamole (avocat)"
+          },
+          {
+            "name": "Salade Thaï",
+            "description": "Carotte, mangue, concombre, cébette, citron vert, oignon rouge, sauce massaman ou gochujang",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Citron vert"
+          },
+          {
+            "name": "Bowl à partager",
+            "description": "Gyozas et falafels, sauces",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Gyozas (poulet ou soja)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Fruit Ninja",
+            "description": "Mangue, grenade, ananas",
+            "price": 4.99,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Coulant au chocolat",
+            "description": null,
+            "price": 4.99,
+            "status": "no",
+            "reason": "Œufs, lait"
+          },
+          {
+            "name": "Cheesecake",
+            "description": null,
+            "price": 4.99,
+            "status": "no",
+            "reason": "Œuf, lait"
+          },
+          {
+            "name": "Original Sweet Bowl",
+            "description": "Granola au chocolat, graines de courge, coco, grenade, base et fruit au choix",
+            "price": 4.99,
+            "status": "no",
+            "reason": "Granola (avoine)"
+          },
+          {
+            "name": "Smart Sweet Bowl",
+            "description": "Base au choix (Alpro vanille, pudding, skyr) et granola ou coulis",
+            "price": 3.99,
+            "status": "check",
+            "reason": "Pudding de chia : fruits à coque cochés, lesquels ?"
+          },
+          {
+            "name": "Sweet bowl Création",
+            "description": "Base, 2 toppings, 2 fruits, un twist",
+            "price": 6.99,
+            "status": "check",
+            "reason": "À composer : pudding (fruits à coque ?), courge, cajou, mangue, framboise"
+          },
+          {
+            "name": "Ananas Ninja",
+            "description": null,
+            "price": 3.99,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Mango Ninja",
+            "description": "100 % mangue",
+            "price": 3.99,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Creamy mochi Choco Coco",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Lait, soja"
+          },
+          {
+            "name": "Creamy mochi Mangue Coco",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Creamy mochi mix",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Pudding graines de chia",
+            "description": "Coulis au choix",
+            "price": 3.99,
+            "status": "check",
+            "reason": "Fruits à coque cochés au tableau, lesquels ?"
+          },
+          {
+            "name": "Cookies",
+            "description": null,
+            "price": 2.99,
+            "status": "no",
+            "reason": "Œuf, lait"
+          },
+          {
+            "name": "Mango Sticky Rice",
+            "description": "Riz gluant, lait de coco, mangue",
+            "price": 5.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Barre de Granola BIO Chocolat & Graines",
+            "description": null,
+            "price": 2.99,
+            "status": "no",
+            "reason": "Avoine"
+          },
+          {
+            "name": "Sweet bowl Hyper Protéiné",
+            "description": "Base skyr, fruit, coco, cajou, courge, grenade",
+            "price": 5.99,
+            "status": "no",
+            "reason": "Skyr (lait)"
+          }
+        ]
+      },
+      {
+        "name": "Bases (Poké Création)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir (+1 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa (+1,20 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles beluga (+1,80 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz spicy, riz noir spicy, quinoa spicy",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (tableau des allergènes)"
+          },
+          {
+            "name": "Bases mixtes (riz, riz noir, quinoa, carottes)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients (4 à 5)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Concombres",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pois gourmands",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis blue meat",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombres au sel",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cream cheese",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Guacamole",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Tzatziki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Edamames",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Tartare de légumes et mangue",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide (tableau des allergènes)"
+          },
+          {
+            "name": "Carottes rôties",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel"
+          }
+        ]
+      },
+      {
+        "name": "Protéines (une obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Falafels",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Falafels : œuf selon Deliveroo, vegan selon le tableau Pokawa"
+          },
+          {
+            "name": "Aiguillettes végétales Happyvore",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Saumon mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Thon mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Poulet katsu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet rôti teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, soja"
+          }
+        ]
+      },
+      {
+        "name": "Toppings (0 à 2)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cébette thaï",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de courge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Noix de cajou (+1 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coco râpée",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tranche de citron vert",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron vert"
+          },
+          {
+            "name": "Cacahuètes wasabi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Cacahuètes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Ponzu lime",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja, citron"
+          },
+          {
+            "name": "Thaï passion",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Tropicale",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Teriyaki (soja)"
+          },
+          {
+            "name": "Spicy",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde"
+          },
+          {
+            "name": "Sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké à vérifier : Poké Création avec riz vinaigré (ou riz noir, quinoa, lentilles, carottes), concombre, carotte, radis, mangue, grenade, pois gourmands, sésame, courge, cajou ou oignons frits, sans sauce (toutes les sauces contiennent soja ou moutarde). La protéine est obligatoire : seuls les falafels peuvent convenir, à vérifier (œuf selon Deliveroo, vegan selon le tableau des allergènes https://pokawa.com/wp-content/uploads/2026/02/Tableau-des-allergenes-FRANCE-C3-2025.pdf). Desserts : Mango Ninja, Mango Sticky Rice.",
+  "researched": "2026-12-05"
+}

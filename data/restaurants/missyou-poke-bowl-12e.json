@@ -1,0 +1,432 @@
+{
+  "id": "missyou-poke-bowl-12e",
+  "name": "Missyou Poké Bowl",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "2 place Maurice de Fontenay, 75012 Paris",
+  "postcode": "75012",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké près du jardin de Reuilly : une vingtaine de pokés signature (pas de poké à composer), quelques makis, californias et entrées.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "bon rapport qualité-prix"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 173,
+      "url": "https://www.google.com/maps/search/Missyou+Pok%C3%A9+Bowl+Place+Maurice+de+Fontenay+75012+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.8,
+      "scale": 5,
+      "count": 430,
+      "url": "https://www.ubereats.com/fr/store/missyou-poke-bowl/ZjlI1cfSTXehf0TRkiT1kA",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/missyou-poke-bowl/ZjlI1cfSTXehf0TRkiT1kA",
+    "google_maps": "https://www.google.com/maps/search/Missyou+Pok%C3%A9+Bowl+Place+Maurice+de+Fontenay+75012+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "11h-14h30 et 18h-21h20 (horaires Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/missyou-poke-bowl/ZjlI1cfSTXehf0TRkiT1kA",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokés bowls signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké Saumon",
+            "description": "Saumon, riz vinaigré, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon ; Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Poké Tartare Saumon",
+            "description": "Riz vinaigré, saumon, avocat, sésame, wasabi, gingembre, sauce salée",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "Poké Végétarien",
+            "description": "Riz vinaigré, tofu, salade, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Tofu (soja), Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Chirashi Saumon",
+            "description": "Saumon sur riz vinaigré, sésame, wasabi, gingembre, sauce salée",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Poké Poulet",
+            "description": "Riz nature, poulet croustillant, concombre, tomate cerise, sésame, sauce sucrée maison",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, tomate cerise"
+          },
+          {
+            "name": "Poké Thon",
+            "description": "Riz vinaigré, thon, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Thon ; Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Poké Salade Daurade",
+            "description": "Daurade, salade batavia, wakamé, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Daurade ; Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Poké Daurade",
+            "description": "Riz japonais, daurade, wakamé, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Daurade ; Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Poké Nems",
+            "description": "Riz vinaigré, 2 nems au poulet, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison, sauce nem",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Nems au poulet ; Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Poké Salade Saumon",
+            "description": "Saumon, salade batavia, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon ; Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Poké Salade Végétarien",
+            "description": "Salade batavia, tofu, oignon frit, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Tofu (soja), Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Poké Salade Crevettes",
+            "description": "Crevettes, salade batavia, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Crevettes ; Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Poké Salade Thon",
+            "description": "Thon, salade batavia, oignon frit, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Thon ; Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Poké Crevette",
+            "description": "Riz japonais, crevettes, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Crevettes ; Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Poké Gyoza",
+            "description": "Riz vinaigré, 3 raviolis poulet, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Raviolis au poulet ; Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Poké Tempura",
+            "description": "Riz vinaigré, 2 tempuras de crevettes, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison, sauce chili",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Crevettes ; Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Poké Boeuf",
+            "description": "Riz vinaigré, bœuf, avocat, fruit, chou rouge, radis, carotte, concombre, tomate cerise, edamame, sésame, sauce poké maison",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Bœuf ; Avocat, tomate cerise, edamame"
+          },
+          {
+            "name": "Chirashi Saumon Avocat",
+            "description": "Saumon sur riz vinaigré, avocat, sésame, wasabi, gingembre, sauce salée",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Nos plats japonais",
+        "course": "plat",
+        "items": [
+          {
+            "name": "California Poulet Avocat Cheese",
+            "description": "8 pièces",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Poulet, avocat, fromage"
+          },
+          {
+            "name": "Sushi Saumon",
+            "description": "2 pièces",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Brochettes de poulet",
+            "description": "2 brochettes",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Brochettes de boulettes de poulet",
+            "description": "2 brochettes",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Maki Saumon",
+            "description": "8 pièces",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "California Saumon Avocat",
+            "description": "8 pièces",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "California Croustillant",
+            "description": "8 pièces",
+            "price": 8.5,
+            "status": "check",
+            "reason": "Garniture non précisée (emoji avocat sur la carte)"
+          },
+          {
+            "name": "California Oignon Frit",
+            "description": "8 pièces",
+            "price": 8.5,
+            "status": "check",
+            "reason": "Garniture non précisée (emoji avocat sur la carte)"
+          },
+          {
+            "name": "California Las Vegas",
+            "description": "8 pièces",
+            "price": 9,
+            "status": "check",
+            "reason": "Garniture non précisée"
+          },
+          {
+            "name": "California Saumon Cheese",
+            "description": "8 pièces",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Saumon, fromage"
+          },
+          {
+            "name": "Sashimi Saumon",
+            "description": "6 pièces",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Maki Avocat Cheese",
+            "description": "8 pièces",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Avocat, fromage"
+          },
+          {
+            "name": "Maki Concombre",
+            "description": "8 pièces",
+            "price": 6.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "California Avocat Concombre",
+            "description": "8 pièces",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Avocat"
+          }
+        ]
+      },
+      {
+        "name": "Nos entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Gyoza raviolis poulet",
+            "description": "5 raviolis, sauce salée",
+            "price": 7.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Nems au poulet",
+            "description": "4 nems, sauce nems maison",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Riz nature",
+            "description": null,
+            "price": 2.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz vinaigré",
+            "description": "Vinaigre de riz blanc assaisonné",
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade choux",
+            "description": "Chou blanc, carottes, sésame",
+            "price": 5,
+            "status": "check",
+            "reason": "Assaisonnement non précisé"
+          },
+          {
+            "name": "Salade Wakamé",
+            "description": "Wakamé et sésame",
+            "price": 5,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Tempura aux crevettes",
+            "description": "4 tempuras, sauce chili",
+            "price": 9.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Nems aux crevettes",
+            "description": "4 nems, sauce nem maison",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Samoussa au bœuf",
+            "description": "4 samoussas, sauce maison",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Soupe miso",
+            "description": "Bouillon de miso et dashi",
+            "price": 5,
+            "status": "no",
+            "reason": "Miso (soja), dashi (poisson)"
+          }
+        ]
+      },
+      {
+        "name": "Nos sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sauce sucrée",
+            "description": null,
+            "price": 0.5,
+            "status": "check",
+            "reason": "Composition non précisée (soja ?)"
+          },
+          {
+            "name": "Sauce salée",
+            "description": null,
+            "price": 0.5,
+            "status": "no",
+            "reason": "Sauce soja"
+          },
+          {
+            "name": "Wasabi",
+            "description": null,
+            "price": 0.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": 0.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sauce poké",
+            "description": null,
+            "price": 0.5,
+            "status": "check",
+            "reason": "Sauce maison non détaillée (soja ?)"
+          }
+        ]
+      },
+      {
+        "name": "Nos desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Nougats",
+            "description": "7 à 8 morceaux",
+            "price": 4.9,
+            "status": "check",
+            "reason": "Nougat : cacahuètes probables (emoji arachide), miel ?"
+          },
+          {
+            "name": "Gingembre confit",
+            "description": null,
+            "price": 4.9,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun poké conforme ni adaptable : tous ont avocat, tomate cerise ou edamame, et pas de poké à composer. Possible : maki concombre, riz vinaigré, salade de chou (assaisonnement à vérifier).",
+  "researched": "2026-12-05"
+}

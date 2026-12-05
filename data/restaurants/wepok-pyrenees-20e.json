@@ -1,0 +1,531 @@
+{
+  "id": "wepok-pyrenees-20e",
+  "name": "WePok Pyrénées",
+  "chain": "WePok",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "33 rue des Pyrénées, 75020 Paris",
+  "postcode": "75020",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké de la petite enseigne WePok (Sentier et Pyrénées) : poké sur mesure et signatures.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 80,
+      "url": "https://www.google.com/maps/search/WePok+33+Rue+des+Pyr%C3%A9n%C3%A9es+75020+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://deliveroo.fr/fr/menu/Paris/paris-20eme-porte-vincennes/lx-food",
+    "google_maps": "https://www.google.com/maps/search/WePok+33+Rue+des+Pyr%C3%A9n%C3%A9es+75020+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/Paris/paris-20eme-porte-vincennes/lx-food",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poké sur-mesure",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke large",
+            "description": "Base, 0 à 2 protéines, jusqu'à 4 veggies, jusqu'à 4 toppings, jusqu'à 2 sauces",
+            "price": 14.0,
+            "status": "ok",
+            "reason": "À composer : riz blanc, concombre, radis, chou rouge, carotte, sésame, coriandre, sans sauce"
+          }
+        ]
+      },
+      {
+        "name": "Poké signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Kalia",
+            "description": "Riz blanc, crevette, concombre, wakamé, oignon rouge, edamame, ciboulette, sésame",
+            "price": 14.0,
+            "status": "no",
+            "reason": "Crevette, edamame (soja)"
+          },
+          {
+            "name": "Kai",
+            "description": "Riz blanc, poulet teriyaki, edamame, chou rouge, concombre, radis, sésame (indisponible)",
+            "price": 15.0,
+            "status": "no",
+            "reason": "Poulet, teriyaki (soja)"
+          },
+          {
+            "name": "Lilo",
+            "description": "Riz blanc, saumon, edamame, avocat, chou rouge, radis, oignons frits, sésame",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame"
+          },
+          {
+            "name": "Leilani (Veggie)",
+            "description": "Riz blanc, avocat, ananas, radis, oignon rouge, edamame, wakamé, carottes, sésame, coriandre",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Avocat, ananas, edamame"
+          },
+          {
+            "name": "Alani Tuna",
+            "description": "Riz blanc, thon rouge, radis, ananas, carottes, edamame, avocat, coriandre, sésame (indisponible)",
+            "price": 15.0,
+            "status": "no",
+            "reason": "Thon, ananas, avocat"
+          },
+          {
+            "name": "Akela (Veggie)",
+            "description": "Riz blanc, tofu, radis, chou rouge, edamame, concombre, poivron, sésame",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Tofu, edamame (soja), poivron"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule Petit Poke",
+            "description": "Petit bol (1 protéine obligatoire, 3 veggies, 3 toppings, 2 sauces), boisson, dessert",
+            "price": 17.5,
+            "status": "no",
+            "reason": "Protéine obligatoire : animale, œuf ou tofu"
+          },
+          {
+            "name": "Formule Grand Poke",
+            "description": "Bol (1 à 2 protéines, 4 veggies, 4 toppings, 2 sauces), boisson, dessert",
+            "price": 19.5,
+            "status": "no",
+            "reason": "Protéine obligatoire : animale, œuf ou tofu"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Salade d'algues",
+            "description": null,
+            "price": 4.0,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Cacahuètes Grillées Salées",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Cacahuètes Au Wasabi",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Arachide"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Litchi",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade de fruits frais",
+            "description": null,
+            "price": 3.5,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          },
+          {
+            "name": "Fromage Blanc Coulis Mangue",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Fromage blanc (lait)"
+          },
+          {
+            "name": "Fromage blanc coulis fraise",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Fromage blanc (lait)"
+          },
+          {
+            "name": "Mangue fraîche",
+            "description": "Indisponible lors de la lecture",
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz brun (indisponible)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sans protéine (poke large)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Thon, thon spicy",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Tamago",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Poulet teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, soja"
+          }
+        ]
+      },
+      {
+        "name": "Veggies",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis mariné (takuan)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Betterave",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue (+0,50 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade d'algues",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Poivron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Tomate cerise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Algues séchées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Raisins secs",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Shichimi (7 épices)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Zeste d'agrume (recette habituelle)"
+          },
+          {
+            "name": "Cacahuètes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Cacahuètes au wasabi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          }
+        ]
+      },
+      {
+        "name": "Sauces (0 à 2)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chili sauce",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Ginger vinaigrette",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Sweet chili",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce industrielle non détaillée"
+          },
+          {
+            "name": "Soja salée, soja sucrée, soja spicy",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja salée citronnée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja, citron"
+          },
+          {
+            "name": "Spicy mayo, mayonnaise aïoli, mayonnaise wasabi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf)"
+          },
+          {
+            "name": "Huile d'olive citronnée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké possible : Poke large sans protéine, riz blanc (ou salade), jusqu'à 4 parmi concombre, radis, chou rouge, carotte, betterave, oignon rouge, gingembre, mangue, avec sésame, oignons frits, herbes ou raisins secs, sans sauce. Les formules imposent une protéine. Desserts : litchi, mangue fraîche. Carte lue sur la page Deliveroo de WePok Pyrénées.",
+  "researched": "2026-12-05"
+}

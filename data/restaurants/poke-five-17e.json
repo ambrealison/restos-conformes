@@ -1,0 +1,325 @@
+{
+  "id": "poke-five-17e",
+  "name": "Poke Five",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "3 rue des Acacias, 75017 Paris",
+  "postcode": "75017",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit bar à poké des Ternes : sept pokés signature (taille medium ou large), quelques entrées asiatiques et desserts.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 148,
+      "url": "https://www.google.com/maps/search/POKE+FIVE+3+rue+des+Acacias+75017+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://poke5.fr/",
+    "menu": "https://poke5.fr/fr/carte?mode=a-emporter",
+    "google_maps": "https://www.google.com/maps/search/POKE+FIVE+3+rue+des+Acacias+75017+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://poke5.fr/fr/carte?mode=a-emporter",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokebowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Saumon grillé",
+            "description": "Base mix, saumon grillé, chou rouge, avocat, tomates cerises, carotte, mangue, coriandre, sésame",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Saumon, avocat, tomates cerises"
+          },
+          {
+            "name": "Signature bœuf",
+            "description": "Riz vinaigré, bœuf, carottes, avocat, edamame, ananas, oignons croustillants, chou mariné, sésame",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Bœuf, avocat, edamame, ananas"
+          },
+          {
+            "name": "Signature poulet",
+            "description": "Riz vinaigré, poulet, carottes, avocat, edamame, ananas, oignons croustillants, chou mariné, sésame",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poulet, avocat, edamame, ananas"
+          },
+          {
+            "name": "Tofu végé",
+            "description": "Base mix, tofu japonais, oignon rouge, radis, edamame, concombre, salade d'algue, coriandre, sésame",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Tofu (soja), edamame"
+          },
+          {
+            "name": "Classic daurade",
+            "description": "Base mix, daurade, edamame, avocat, mangue, grenade, concombre, coriandre, sésame",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Daurade, avocat, edamame"
+          },
+          {
+            "name": "Style thon",
+            "description": "Base mix, thon, edamame, avocat, grenade, brocoli, tomates cerises, oignons croustillants, ciboulette, sésame, sauce au choix ; large +2 €",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Thon, avocat, edamame, tomates cerises"
+          },
+          {
+            "name": "Style saumon",
+            "description": "Base mix, saumon, edamame, avocat, grenade, brocoli, tomates cerises, oignons croustillants, ciboulette, sésame, sauce au choix ; large +2 €",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame, tomates cerises"
+          }
+        ]
+      },
+      {
+        "name": "Sauces des bowls Style (1 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sriracha mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Wasabi mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Chili mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sweet chili",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce industrielle : fécule ou acide citrique fréquents"
+          },
+          {
+            "name": "Sriracha pimentée",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce industrielle : acide citrique fréquent"
+          },
+          {
+            "name": "Vinaigrette au sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Souvent soja ou citron"
+          },
+          {
+            "name": "Sauce mangue",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Tzatziki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Soja salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Yuzu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Agrume"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Salade d'algue et sésame",
+            "description": null,
+            "price": 2.5,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Soupe miso",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Miso (soja)"
+          },
+          {
+            "name": "Salade de chou",
+            "description": null,
+            "price": 2.5,
+            "status": "check",
+            "reason": "Assaisonnement non précisé"
+          },
+          {
+            "name": "Gyoza raviolis grillés (3 pièces)",
+            "description": null,
+            "price": 3.0,
+            "status": "check",
+            "reason": "Farce non précisée (viande ?)"
+          },
+          {
+            "name": "Nêm aux crevettes (3 pièces)",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Tempura crevettes (3 pièces)",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Bouchée aux crevettes (3 pièces)",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Ravioli vapeur crevette (3 pièces)",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Crevettes"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Brownies aux noix (1 pièce)",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Noix, beurre et œuf (recette classique)"
+          },
+          {
+            "name": "Dessert ananas",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Perle de coco (2 pièces)",
+            "description": null,
+            "price": 2.5,
+            "status": "check",
+            "reason": "Farce non précisée"
+          },
+          {
+            "name": "Dessert lychee",
+            "description": null,
+            "price": 2.5,
+            "status": "check",
+            "reason": "Recette non précisée"
+          },
+          {
+            "name": "Cookies choco (1 pièce)",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Beurre et œuf (recette classique)"
+          },
+          {
+            "name": "Nougat au sésame",
+            "description": null,
+            "price": 2.5,
+            "status": "check",
+            "reason": "Recette industrielle non précisée (arachide ?)"
+          },
+          {
+            "name": "Mochi nature (2 pièces)",
+            "description": null,
+            "price": 2.5,
+            "status": "check",
+            "reason": "Garniture non précisée"
+          },
+          {
+            "name": "Mochi sésame (2 pièces)",
+            "description": null,
+            "price": 2.5,
+            "status": "check",
+            "reason": "Garniture non précisée"
+          },
+          {
+            "name": "Mochi thé vert (2 pièces)",
+            "description": null,
+            "price": 2.5,
+            "status": "check",
+            "reason": "Garniture non précisée (lait ?)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun poké conforme : pas de bowl à composer sur la carte du site, et les sept pokés contiennent poisson, viande, tofu, edamame ou avocat. Seuls quelques desserts et entrées à vérifier.",
+  "researched": "2026-12-05"
+}

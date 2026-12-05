@@ -1,0 +1,269 @@
+{
+  "id": "s-et-j-honore-8e",
+  "name": "S&J Honoré (Soup & Juice)",
+  "chain": "S&J (Soup & Juice)",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "38 rue de Berri, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine de chaîne pour le déjeuner : soupes, jus, salades, plats chauds et sandwichs. La plupart des soupes contiennent du soja ; seule la soupe potimarron évite tous les exclus.",
+  "tags": [
+    "midi seulement",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [],
+  "links": {
+    "website": "https://www.soup-juice.com/restaurants",
+    "menu": "https://www.soup-juice.com/produits",
+    "google_maps": "https://www.google.com/maps/search/S%26J+Soup+and+Juice+38+rue+de+Berri+75008+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 9h-15h",
+  "menu": {
+    "source": "https://www.soup-juice.com/produits",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Soupes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Carotte Pavot",
+            "description": "chou-fleur, carottes, oignons, crème, graines de pavot, cumin, poivre",
+            "price": null,
+            "status": "no",
+            "reason": "Crème et soja (tableau des allergènes)"
+          },
+          {
+            "name": "Lentilles à l'indienne",
+            "description": "carotte, lentilles vertes, pois cassés, oignons, jus de citron, coriandre, ail, curry, cumin, poivre",
+            "price": null,
+            "status": "no",
+            "reason": "Jus de citron, soja"
+          },
+          {
+            "name": "Champignons",
+            "description": "champignons de Paris, pommes de terre, vin blanc, persil",
+            "price": null,
+            "status": "no",
+            "reason": "Soja (tableau des allergènes)"
+          },
+          {
+            "name": "Carottes pommes et curry",
+            "description": "carottes, pommes, oignons, curry",
+            "price": null,
+            "status": "no",
+            "reason": "Soja (tableau des allergènes)"
+          },
+          {
+            "name": "Épinard feta",
+            "description": "épinards, feta, lait",
+            "price": null,
+            "status": "no",
+            "reason": "Feta, lait"
+          },
+          {
+            "name": "Potimarron",
+            "description": "potimarron (céleri seul au tableau des allergènes)",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Plats chauds",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poulet Tikka",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poulet, tomate, yaourt"
+          },
+          {
+            "name": "Couscous Poulet",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Quiche Chèvre Épinards",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Fromage, œuf"
+          },
+          {
+            "name": "Quiche Saumon Épinards",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Saumon, œuf"
+          },
+          {
+            "name": "Poulet Quinoa Tandoori",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poulet, aubergine"
+          },
+          {
+            "name": "Cabillaud Teriyaki",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poisson, soja"
+          },
+          {
+            "name": "Rigatoni Sauce Arrabiata",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Tomate, gorgonzola"
+          },
+          {
+            "name": "Risoni Riste d'Aubergines Féta",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Aubergine, feta, tomate"
+          },
+          {
+            "name": "Poulet Tandoori Semoule d'Orge",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poulet, yaourt"
+          }
+        ]
+      },
+      {
+        "name": "Salades",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Mega Salade",
+            "description": null,
+            "price": 10.5,
+            "status": "no",
+            "reason": "Fromage et protéines animales"
+          },
+          {
+            "name": "Grande Buddha Bowl",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Feta, amandes"
+          },
+          {
+            "name": "Salade Choux Rouge",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Poulet, jambon, fromage, noix"
+          },
+          {
+            "name": "Salade Lentille Œuf Poché",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Œuf, moutarde, tomate"
+          },
+          {
+            "name": "Salade Risoni",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Poulet, parmesan, poivron"
+          },
+          {
+            "name": "Quinoa & Écrevisses",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Écrevisses, avocat"
+          },
+          {
+            "name": "Salade Riz Noir Tapenade de Thon",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Thon, poivron"
+          }
+        ]
+      },
+      {
+        "name": "Sandwichs",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Wrap Cajun",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Poulet, avocat, poivron"
+          },
+          {
+            "name": "Wrap Chaud Houmous Falafel",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Houmous, avocat, aubergine"
+          },
+          {
+            "name": "Wrap Saumon",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Saumon, moutarde"
+          },
+          {
+            "name": "Bagel Dinde & Cheddar",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Dinde, fromage"
+          },
+          {
+            "name": "Batbout Thon",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Batbout Poulet Curry",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Wrap Chaud Mexicain",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Bacon, fromage, avocat, tomate"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal conforme, la soupe potimarron (quand elle est proposée). Les autres soupes contiennent du soja, du citron ou du fromage selon le tableau des allergènes ; salades, plats chauds et sandwichs ont tous un exclu. Prix des soupes non affichés.",
+  "researched": "2026-12-05"
+}

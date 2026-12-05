@@ -1,0 +1,413 @@
+{
+  "id": "karma-12e",
+  "name": "Karma",
+  "type": "classique",
+  "cuisine": [
+    "Asiatique"
+  ],
+  "address": "24 rue Traversière, 75012 Paris",
+  "postcode": "75012",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant tibétain près de la gare de Lyon : momos, soupes de pâtes fraîches, sautés et currys, plats servis avec riz ou pain tibétain. Un momo végétarien au chou, carottes, oignons et ail.",
+  "tags": [
+    "réservation",
+    "à emporter"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 719,
+      "url": "https://www.google.com/maps/search/Restaurant+tib%C3%A9tain+Karma+24+rue+Traversi%C3%A8re+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://restaurant-karma.fr/fr",
+    "menu": "https://restaurant-karma.fr/fr/services",
+    "google_maps": "https://www.google.com/maps/search/Restaurant+tib%C3%A9tain+Karma+24+rue+Traversi%C3%A8re+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://restaurant-karma.fr/fr/services",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Tsam Thuk",
+            "description": "soupe de farine d'orge grillée avec du bœuf haché",
+            "price": 6,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Soupe lentilles noires",
+            "description": null,
+            "price": 5,
+            "status": "check",
+            "reason": "Recette non précisée (beurre, tomate ?)"
+          },
+          {
+            "name": "Ping soupe",
+            "description": "soupe aux vermicelles et champignons noirs, coriandre",
+            "price": 5,
+            "status": "check",
+            "reason": "Bouillon non précisé"
+          },
+          {
+            "name": "Salade Tibétaine",
+            "description": "salade de soja, chou, carottes, sauce maison",
+            "price": 5,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Salade Poulet",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Salade karma",
+            "description": "salade verte, vermicelle, carotte, chou blanc, tomate et bœuf grillé",
+            "price": 12,
+            "status": "no",
+            "reason": "Bœuf, tomate"
+          },
+          {
+            "name": "Beignets de pommes de terre",
+            "description": "avec oignons et ail, parfumés à la coriandre",
+            "price": 10,
+            "status": "check",
+            "reason": "Pâte des beignets non précisée (œuf ?)"
+          }
+        ]
+      },
+      {
+        "name": "Grandes soupes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Gya thuk",
+            "description": "soupe de nouilles au bœuf et aux légumes",
+            "price": 10,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Then Thuk",
+            "description": "pâtes fraîches maison au bœuf",
+            "price": 11,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Tsel then thuk",
+            "description": "soupe de pâtes fraîches faites maison aux légumes et aux épices",
+            "price": 11,
+            "status": "check",
+            "reason": "Bouillon non précisé ; pâtes fraîches (œuf ?)"
+          },
+          {
+            "name": "Mok thuk",
+            "description": "soupe de raviolis bœuf, poulet ou légumes, aux légumes et aux épices",
+            "price": 12,
+            "status": "check",
+            "reason": "Version légumes : farce et bouillon non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Spécialités",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Dja sha momo - 8 pièces",
+            "description": "vapeur, poulet haché",
+            "price": 12,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Sha momo - 8 pièces",
+            "description": "vapeur, bœuf haché",
+            "price": 12,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Tsel momo - 8 pièces",
+            "description": "vapeur, légumes et fromage frais",
+            "price": 13,
+            "status": "no",
+            "reason": "Fromage frais"
+          },
+          {
+            "name": "Dja Sha momo trakpa - 8 pièces",
+            "description": "frits, poulet haché",
+            "price": 13,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Momo trakpa - 8 pièces",
+            "description": "frits, bœuf haché",
+            "price": 13,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Dja sha thouk gnoe",
+            "description": "nouilles sautées au poulet et légumes",
+            "price": 12,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Lang sha thouk gnoe",
+            "description": "nouilles sautées au bœuf et légumes",
+            "price": 12,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Dja sha dre gnoe",
+            "description": "riz sauté aux légumes (poulet, bœuf)",
+            "price": 12,
+            "status": "no",
+            "reason": "Poulet ou bœuf"
+          }
+        ]
+      },
+      {
+        "name": "Plats (servis avec riz ou pain tibétain)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Dja sha tsel",
+            "description": "poulet sauté aux légumes",
+            "price": 12,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Lang sha tsel",
+            "description": "bœuf sauté aux légumes",
+            "price": 12,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Shabtrag",
+            "description": "bœuf grillé à la coriandre",
+            "price": 14,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Dja sha khatsa",
+            "description": "curry de poulet",
+            "price": 12,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Lang sha khatsa",
+            "description": "curry de bœuf",
+            "price": 13,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Lug sha khatsa",
+            "description": "curry d'agneau",
+            "price": 15,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Lug sha gnopa",
+            "description": "agneau grillé à la coriandre",
+            "price": 17,
+            "status": "no",
+            "reason": "Agneau"
+          }
+        ]
+      },
+      {
+        "name": "Plats végétariens (servis avec riz ou pain tibétain)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Momo végétarien - 8 pièces",
+            "description": "chou blanc, carottes, oignons et ail",
+            "price": 13,
+            "status": "adapt",
+            "reason": "Sans la sauce servie à côté (non précisée)"
+          },
+          {
+            "name": "Tsel zom",
+            "description": "sauté de légumes",
+            "price": 12,
+            "status": "check",
+            "reason": "Sauté souvent à la sauce soja"
+          },
+          {
+            "name": "Tofu tsel",
+            "description": "sauté de tofu aux légumes",
+            "price": 13,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Tsel thuk gnoe",
+            "description": "sauté de nouilles aux légumes",
+            "price": 12,
+            "status": "check",
+            "reason": "Sauté souvent à la sauce soja ; nouilles aux œufs ?"
+          },
+          {
+            "name": "3 Omelette",
+            "description": "oignons, ail, coriandre",
+            "price": 8,
+            "status": "no",
+            "reason": "Œufs"
+          },
+          {
+            "name": "Spécialités bhoutanaises",
+            "description": "légumes avec fromage et piment",
+            "price": 13,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Dre",
+            "description": "riz blanc",
+            "price": 2,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tringmo",
+            "description": "pain tibétain cuit à la vapeur",
+            "price": 2,
+            "status": "check",
+            "reason": "Pâte non précisée (lait ?)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Dresil",
+            "description": "riz safrané, raisins secs et miel",
+            "price": 5,
+            "status": "no",
+            "reason": "Miel"
+          },
+          {
+            "name": "Dhara",
+            "description": "yaourt liquide battu, salé ou au miel",
+            "price": 3,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Youldrog",
+            "description": "fromage blanc, fruits secs, crème de marron",
+            "price": 5,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Shingtog",
+            "description": "salade de fruits",
+            "price": 5,
+            "status": "check",
+            "reason": "Fruits non précisés (agrumes, banane ?)"
+          },
+          {
+            "name": "Tchakpa",
+            "description": "2 boules de glace : chocolat, vanille, café",
+            "price": 5,
+            "status": "no",
+            "reason": "Glace au lait (recette habituelle)"
+          },
+          {
+            "name": "Sorbet",
+            "description": "2 boules : fruit de la passion, cassis, citron vert",
+            "price": 5,
+            "status": "check",
+            "reason": "Sauf citron vert ; sorbets industriels (acide citrique ?)"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu midi et soir",
+            "description": "entrée + plat + dessert (plats : currys de poulet ou bœuf, tsel zom)",
+            "price": 17,
+            "status": "check",
+            "reason": "Seul plat sans viande : tsel zom (soja ?) ; desserts au yaourt ou au miel"
+          },
+          {
+            "name": "Menu midi express",
+            "description": "plat + café (currys, sautés à la viande)",
+            "price": 12,
+            "status": "no",
+            "reason": "Plats à la viande"
+          },
+          {
+            "name": "Menu momo frits",
+            "description": "12 raviolis mixtes : 4 bœuf, 4 poulet, 4 pomme de terre ; dessert",
+            "price": 17,
+            "status": "no",
+            "reason": "Bœuf et poulet"
+          },
+          {
+            "name": "Menu vapeur 1",
+            "description": "8 raviolis mixtes bœuf, poulet, légumes au fromage ; dessert",
+            "price": 14,
+            "status": "no",
+            "reason": "Viande, fromage"
+          },
+          {
+            "name": "Menu vapeur 2",
+            "description": "entrée + plat + dessert + thé (momos viande ou au fromage)",
+            "price": 24,
+            "status": "no",
+            "reason": "Momos à la viande ou au fromage"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable : momo végétarien (chou blanc, carottes, oignons, ail), servi avec riz, sans la sauce d'accompagnement. Attention : le « Tsel momo » est au fromage frais. Sautés végétariens à vérifier (sauce soja).",
+  "researched": "2026-12-05"
+}

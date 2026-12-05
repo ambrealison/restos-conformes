@@ -1,0 +1,593 @@
+{
+  "id": "nirvana-dream-9e",
+  "name": "Nirvana Dream",
+  "type": "classique",
+  "cuisine": [
+    "Népalaise",
+    "Indienne"
+  ],
+  "address": "42 rue Saint-Georges, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant népalais de Saint-Georges : momos maison (8 pièces) à la vapeur, chowmin, thukpa, daal bhat et currys. Les momos aux légumes sont farcis de chou, oignons, ciboulette et coriandre.",
+  "tags": [
+    "à emporter",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 468,
+      "url": "https://www.google.com/maps/search/Nirvana+Dream+42+rue+Saint-Georges+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://www.nirvanadream.fr/",
+    "menu": "https://wiicmenu-qrcode.com/app/index.php?r=3457&c=65401",
+    "google_maps": "https://www.google.com/maps/search/Nirvana+Dream+42+rue+Saint-Georges+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Tous les jours 12h-23h, sauf dimanche midi et lundi soir",
+  "menu": {
+    "source": "https://wiicmenu-qrcode.com/app/offre.php?r=3457",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pour commencer",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Chicken Choyla",
+            "description": "poulet grillé au cumin et poivre timut",
+            "price": 9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Raita",
+            "description": "crudités émincées au yaourt et herbes",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Mixed Pakoda",
+            "description": "beignets mixtes de légumes de saison à la farine de pois chiches",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Légumes de saison non précisés (aubergine, poivron ?) ; sauce servie ?"
+          },
+          {
+            "name": "Khasi ko Sekuwa",
+            "description": "gigot d'agneau grillé au tandoor",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Samaye Baji",
+            "description": "assortiment d'hors-d'œuvre des cérémonies népalaises",
+            "price": 15,
+            "status": "check",
+            "reason": "Composition non précisée (viande, œuf ?)"
+          },
+          {
+            "name": "Chicken Tandoori",
+            "description": "cuisse de poulet, épices tandoori et yaourt",
+            "price": 7,
+            "status": "no",
+            "reason": "Poulet, yaourt"
+          },
+          {
+            "name": "Samossa Veg (3 pcs)",
+            "description": "friands farcis aux légumes et épices",
+            "price": 8.5,
+            "status": "check",
+            "reason": "Pâte et farce non détaillées (beurre ?)"
+          },
+          {
+            "name": "Samossa Meat (3 pcs)",
+            "description": "viande hachée d'agneau",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Chicken Chilli",
+            "description": "poulet sauté sauce piment",
+            "price": 9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Daal",
+            "description": "soupe de lentilles au cumin et coriandre fraîche",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Dal : tomate ou ghee possibles"
+          },
+          {
+            "name": "Panipuri",
+            "description": "boules croustillantes garnies de légumes, servies avec leurs sauces",
+            "price": 6,
+            "status": "check",
+            "reason": "Sauces souvent au citron ou au tamarin ; garniture à vérifier"
+          },
+          {
+            "name": "Crispy Spring Rolls (3 pcs)",
+            "description": "poulet ou crevettes",
+            "price": 9.5,
+            "status": "no",
+            "reason": "Poulet ou crevettes"
+          },
+          {
+            "name": "Machha - Saumon Sadheko",
+            "description": "saumon grillé",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Saumon"
+          }
+        ]
+      },
+      {
+        "name": "Nos Mo:Mo (8 pièces, à la vapeur ; base chou, oignons, ciboulette, coriandre et épices, servis avec une sauce tomate)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Mo:Mo Légumes",
+            "description": "chou, oignons, ciboulette, coriandre et épices",
+            "price": 10.5,
+            "status": "adapt",
+            "reason": "Sans la sauce tomate servie avec"
+          },
+          {
+            "name": "Mo:Mo Champignons",
+            "description": "champignons, sur la même base de chou et d'oignons",
+            "price": 14,
+            "status": "adapt",
+            "reason": "Sans la sauce tomate servie avec"
+          },
+          {
+            "name": "Mo:Mo Épinards et fromage",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Mo:Mo Poulet",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Mo:Mo Bœuf",
+            "description": null,
+            "price": 14,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Mo:Mo Agneau",
+            "description": null,
+            "price": 16,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Mo:Mo Fruits de mer",
+            "description": null,
+            "price": 16,
+            "status": "no",
+            "reason": "Fruits de mer"
+          },
+          {
+            "name": "Mixte Mo:Mo (10 pcs)",
+            "description": null,
+            "price": 17.5,
+            "status": "no",
+            "reason": "Viandes et fruits de mer"
+          },
+          {
+            "name": "Préparations Fried Mo:Mo, Jhool Mo:Mo, Mo:Mo Choyela, Mo:Mo Chilli, C Mo:Mo",
+            "description": "+4 € pour Choyela, Chilli ou C Mo:Mo",
+            "price": null,
+            "status": "check",
+            "reason": "Frits : cuisson à vérifier ; jhool, chilli et C : sauces souvent tomate et poivron"
+          }
+        ]
+      },
+      {
+        "name": "Dream-Bowl maison (crudités, fruits frais, échalotes, avocat, coriandre, citron, vinaigrette)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Tarkari Walau",
+            "description": "maraîchère de légumes croquante",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Avocat et citron"
+          },
+          {
+            "name": "Khaa Walau",
+            "description": "poulet mariné et grillé",
+            "price": 14,
+            "status": "no",
+            "reason": "Poulet, avocat"
+          },
+          {
+            "name": "Laa Walau",
+            "description": "agneau mariné",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Agneau, avocat"
+          },
+          {
+            "name": "Macha Walau",
+            "description": "saumon aux épices",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Nos Chowmin (wok de légumes, nouilles, sauce maison à l'ail, soja, vinaigrette, coriandre)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Chowmin Végétarien",
+            "description": null,
+            "price": 10.5,
+            "status": "no",
+            "reason": "Sauce soja"
+          },
+          {
+            "name": "Chowmin Champignons",
+            "description": null,
+            "price": 13.5,
+            "status": "no",
+            "reason": "Sauce soja"
+          },
+          {
+            "name": "Chowmin Poulet, Bœuf, Agneau, Fruits de mer, Spécial mixte",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou fruits de mer, sauce soja"
+          }
+        ]
+      },
+      {
+        "name": "Thukpa (nouilles dans un bouillon maison aux légumes de saison)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Thukpa Végétarien",
+            "description": null,
+            "price": 13.5,
+            "status": "check",
+            "reason": "Bouillon maison : sauce soja ou tomate possibles"
+          },
+          {
+            "name": "Thukpa Champignons",
+            "description": null,
+            "price": 16.5,
+            "status": "check",
+            "reason": "Bouillon maison : sauce soja ou tomate possibles"
+          },
+          {
+            "name": "Thukpa Poulet, Bœuf, Agneau, Fruits de mer, Spécial mixte",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou fruits de mer"
+          }
+        ]
+      },
+      {
+        "name": "Daal Bhat, Népali Thali spécial (daal, riz, tarkari, curry au choix, saag, achaar, papad lentilles et maïs)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Veg Thali",
+            "description": null,
+            "price": 15.5,
+            "status": "no",
+            "reason": "Papad au maïs et achaar ; curry à vérifier"
+          },
+          {
+            "name": "Poulet, Bœuf, Poisson, Agneau, Crevettes ou Gambas Thali",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          },
+          {
+            "name": "Mini Thali Express Légumes",
+            "description": "lentilles, riz, curry de légumes",
+            "price": 13,
+            "status": "check",
+            "reason": "Curry et dal : tomate ou ghee possibles"
+          }
+        ]
+      },
+      {
+        "name": "Biryani (riz mijoté, légumes, coriandre, noix de cajou, raisins secs)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Biryani Légumes",
+            "description": null,
+            "price": 12.5,
+            "status": "check",
+            "reason": "Biryani souvent au ghee ou à la tomate"
+          },
+          {
+            "name": "Biryani Poulet, Agneau, Crevettes, Nirvana",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou crevettes"
+          }
+        ]
+      },
+      {
+        "name": "Fried Rice (riz sauté)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Fried Rice Petits Pois & Œuf",
+            "description": null,
+            "price": 8,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Fried Rice Légumes",
+            "description": null,
+            "price": 9.5,
+            "status": "check",
+            "reason": "Riz sauté : sauce soja ou œuf fréquents"
+          },
+          {
+            "name": "Fried Rice Poulet, Bœuf, Agneau, Fruits de mer, Mixte",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou fruits de mer"
+          }
+        ]
+      },
+      {
+        "name": "Curry (sauce aux épices massala)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Curry Légumes",
+            "description": null,
+            "price": 8.5,
+            "status": "check",
+            "reason": "Sauce massala souvent à la tomate"
+          },
+          {
+            "name": "Curry Poulet, Bœuf, Agneau, Poisson, Crevettes, Gambas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          }
+        ]
+      },
+      {
+        "name": "À partager",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Assiette Nirvana Dream (2 pers.)",
+            "description": "samossa, chicken choyla, pakoda, machha sadeko, 2 naan",
+            "price": 24.5,
+            "status": "no",
+            "reason": "Poulet, saumon"
+          },
+          {
+            "name": "Gambas Grillées",
+            "description": null,
+            "price": 19.5,
+            "status": "no",
+            "reason": "Gambas"
+          },
+          {
+            "name": "Mix Grill (2 pers.)",
+            "description": null,
+            "price": 40,
+            "status": "no",
+            "reason": "Viandes, poisson, gambas"
+          }
+        ]
+      },
+      {
+        "name": "Garnitures et pains",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Riz Nature",
+            "description": null,
+            "price": 5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Légumes Mixtes",
+            "description": null,
+            "price": 7,
+            "status": "check",
+            "reason": "Préparation non précisée"
+          },
+          {
+            "name": "Pulao",
+            "description": "riz doré au beurre, oignons, petits pois, carottes, fruits secs",
+            "price": 7,
+            "status": "no",
+            "reason": "Beurre"
+          },
+          {
+            "name": "Frites Maison",
+            "description": null,
+            "price": 4,
+            "status": "check",
+            "reason": "Huile de friture non précisée"
+          },
+          {
+            "name": "Salade",
+            "description": "crudités, fruits frais, échalotes, avocat, coriandre, citron, vinaigrette",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Avocat, citron"
+          },
+          {
+            "name": "Roti",
+            "description": "galette de blé complet sans levure",
+            "price": 2.5,
+            "status": "check",
+            "reason": "Parfois badigeonné de beurre ou de ghee"
+          },
+          {
+            "name": "Naan Nature",
+            "description": "galette au levain cuite au tandoor",
+            "price": 2.5,
+            "status": "check",
+            "reason": "Pâte souvent au lait ou au yaourt"
+          },
+          {
+            "name": "Cheesy Naan / Cheesy Roti / Cheesy & Garlic Naan",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Stuffed Roti",
+            "description": "roti farci aux pommes de terre",
+            "price": 5,
+            "status": "check",
+            "reason": "Beurre ou ghee possibles"
+          },
+          {
+            "name": "Garlic Naan",
+            "description": null,
+            "price": 4,
+            "status": "check",
+            "reason": "Pâte souvent au lait ou au yaourt"
+          },
+          {
+            "name": "Keema Naan / Saumon Naan",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Agneau ou saumon"
+          }
+        ]
+      },
+      {
+        "name": "Nos desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Lal Mohan",
+            "description": "fantaisies chaudes roulées trempées dans un sirop",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Pâte au lait en poudre (recette habituelle)"
+          },
+          {
+            "name": "Gajar Halwa",
+            "description": "lait, carottes, noix de coco",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Sujee Halwa",
+            "description": "semoule, noix de coco",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Halwa souvent au ghee ou au lait"
+          },
+          {
+            "name": "Khir riz au lait",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Kulfi",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Banane caramélisée",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Salade de fruit",
+            "description": null,
+            "price": 6.5,
+            "status": "check",
+            "reason": "Fruits non précisés (agrumes, banane, ananas ?)"
+          },
+          {
+            "name": "Brownie",
+            "description": null,
+            "price": 6,
+            "status": "no",
+            "reason": "Œuf, beurre (recette habituelle)"
+          },
+          {
+            "name": "Glace 3 boules",
+            "description": null,
+            "price": 8.5,
+            "status": "check",
+            "reason": "Parfums non précisés"
+          },
+          {
+            "name": "Banane flambée",
+            "description": null,
+            "price": 9.5,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Coupe Colonel",
+            "description": null,
+            "price": 9,
+            "status": "no",
+            "reason": "Sorbet citron"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats principaux adaptables : Mo:Mo légumes (10,50 €) et Mo:Mo champignons (14 €), à la vapeur, farce chou, oignons, ciboulette, coriandre, sans la sauce tomate servie avec (demander les momos nature). Thukpa végétarien à vérifier (bouillon).",
+  "researched": "2026-12-05"
+}

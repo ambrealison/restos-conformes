@@ -1,0 +1,513 @@
+{
+  "id": "the-salad-project-sentier-2e",
+  "name": "The Salad Project - Sentier",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "107 rue Réaumur, 75002 Paris",
+  "postcode": "75002",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Enseigne londonienne de salades et bowls, une seule adresse à Paris : salade ou bowl à composer (base, 4 toppings, sauce) et bowls signatures.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 185,
+      "url": "https://www.google.com/maps/search/?api=1&query=The+Salad+Project+Sentier+107+rue+Reaumur+75002+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://saladproject.fr",
+    "menu": "https://www.ubereats.com/fr/store/the-salad-project-sentier/9yMKv45nWH-9ltFB4BMIpA",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=The+Salad+Project+Sentier+107+rue+Reaumur+75002+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h-21h15, sam-dim 11h-21h (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/the-salad-project-sentier/9yMKv45nWH-9ltFB4BMIpA",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Custom",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Custom Bowl",
+            "description": "1 à 3 bases, 4 toppings, 1 sauce",
+            "price": 11.95,
+            "status": "ok",
+            "reason": "À composer : riz rouge, quinoa, brocoli, radis et petits pois, huile d'olive"
+          },
+          {
+            "name": "Custom Salad",
+            "description": "1 à 3 bases, 4 toppings, 1 sauce",
+            "price": 11.95,
+            "status": "ok",
+            "reason": "À composer : riz rouge, quinoa, brocoli, radis et petits pois, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Salads",
+        "course": "plat",
+        "items": [
+          {
+            "name": "The GOAT",
+            "description": null,
+            "price": 15.95,
+            "status": "no",
+            "reason": "Chèvre, noix, poulet, miel-moutarde"
+          },
+          {
+            "name": "The SP Caesar",
+            "description": null,
+            "price": 15.95,
+            "status": "no",
+            "reason": "Parmesan, tomates, poulet ou crevettes"
+          },
+          {
+            "name": "Thai Me Up (poulet ou pois chiches satay)",
+            "description": null,
+            "price": 14.95,
+            "status": "no",
+            "reason": "Maïs, cacahuète, citron vert"
+          },
+          {
+            "name": "Mex on the Beach (poulet, tofu ou crevettes)",
+            "description": null,
+            "price": 16.95,
+            "status": "no",
+            "reason": "Maïs, avocat"
+          },
+          {
+            "name": "Miso Salmon",
+            "description": null,
+            "price": 16.95,
+            "status": "no",
+            "reason": "Saumon, miso (soja), maïs"
+          },
+          {
+            "name": "Off The Ranch",
+            "description": null,
+            "price": 15.95,
+            "status": "no",
+            "reason": "Poulet, bleu, tomates"
+          }
+        ]
+      },
+      {
+        "name": "Functional Bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Caesar Protein Bowl",
+            "description": null,
+            "price": 16.95,
+            "status": "no",
+            "reason": "Poulet, sauce César"
+          },
+          {
+            "name": "Satay Protein Bowl (poulet ou tofu)",
+            "description": null,
+            "price": 15.95,
+            "status": "no",
+            "reason": "Cacahuète, citron vert"
+          },
+          {
+            "name": "Golden Mezze Fibre Bowl - Chou-fleur",
+            "description": "Roquette, quinoa et boulgour, pois chiches cumin, salsa de grenade, chou-fleur harissa, houmous Green Goddess, vinaigrette balsamique et thym",
+            "price": 15.95,
+            "status": "no",
+            "reason": "Houmous (citron)"
+          },
+          {
+            "name": "Golden Mezze Fibre Bowl - Poulet",
+            "description": null,
+            "price": 15.95,
+            "status": "no",
+            "reason": "Poulet, houmous"
+          },
+          {
+            "name": "Sesame Energy Bowl (tofu ou crevettes)",
+            "description": null,
+            "price": 16.95,
+            "status": "no",
+            "reason": "Tofu ou crevettes, sesa-miso (soja)"
+          },
+          {
+            "name": "Seoul Focus Bowl",
+            "description": null,
+            "price": 17.95,
+            "status": "no",
+            "reason": "Saumon, kimchi"
+          },
+          {
+            "name": "Tunacado Performance Bowl",
+            "description": null,
+            "price": 15.95,
+            "status": "no",
+            "reason": "Thon, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Meal Deal Custom",
+            "description": null,
+            "price": 16.0,
+            "status": "ok",
+            "reason": "Custom bowl comme ci-dessus + boisson + snack (chips à vérifier)"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa et boulgour",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou kale",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Épinards",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Roquette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Laitue romaine",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "SP coleslaw",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non détaillé"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Brocoli",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis et petits pois",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Herbes fraîches",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pickles d'oignons",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pickles de concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pois chiches cumin",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non détaillé"
+          },
+          {
+            "name": "Graines oméga-3",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Mélange non détaillé"
+          },
+          {
+            "name": "Salsa de grenade",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Agrume possible"
+          },
+          {
+            "name": "Oignons frits BBQ",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement BBQ non détaillé"
+          },
+          {
+            "name": "Rainbow coleslaw",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non détaillé"
+          },
+          {
+            "name": "Crispy chilli seeds",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non détaillée"
+          },
+          {
+            "name": "Cajou katsu",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Enrobage non détaillé"
+          },
+          {
+            "name": "Maïs au four, BBQ tortilla chips",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Poivrons rôtis",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Maple walnuts",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Noix"
+          },
+          {
+            "name": "Parmesan, bleu, feta, chèvre",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Premiums",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Chou-fleur harissa",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Harissa : tomate possible"
+          },
+          {
+            "name": "Patates douces dukkah",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Dukkah : noisettes habituelles"
+          },
+          {
+            "name": "Houmous Green Goddess",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Houmous : citron"
+          },
+          {
+            "name": "Pois chiches satay",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Tofu chilli sésame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Poulet, saumon, crevettes, mousse de thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          },
+          {
+            "name": "Kimchi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce de poisson possible"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Huile d'olive extra vierge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Vinaigre balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Balsamique et thym vinaigrette",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Moutarde possible"
+          },
+          {
+            "name": "Vinaigrette",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Moutarde possible"
+          },
+          {
+            "name": "SP hot sauce",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non détaillée"
+          },
+          {
+            "name": "Korean BBQ",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Soja probable"
+          },
+          {
+            "name": "Smoky jalapeño, chipotle caesar, green goddess, pickle ranch",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise ou produit laitier probable"
+          },
+          {
+            "name": "Thai peanut",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Hot honey mustard vinaigrette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel, moutarde"
+          },
+          {
+            "name": "Sesa-miso",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miso (soja)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats possibles : le Custom Bowl et la Custom Salad, par exemple riz rouge, quinoa-boulgour, brocoli, radis et petits pois, concombre, herbes, huile d'olive. Tous les bowls signatures ont un exclu.",
+  "researched": "2026-12-05"
+}

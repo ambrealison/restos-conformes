@@ -1,0 +1,742 @@
+{
+  "id": "pokeo-levallois",
+  "name": "Pokeo",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Japonaise"
+  ],
+  "address": "53 rue Anatole France, 92300 Levallois-Perret",
+  "postcode": "92300",
+  "city": "Levallois-Perret",
+  "lat": null,
+  "lng": null,
+  "summary": "Poké et bentos sur mesure à Levallois, avec entrées japonaises et quelques plats chauds (saumon, canard, daurade).",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 207,
+      "url": "https://www.google.com/maps/search/POKEO+53+rue+Anatole+France+92300+Levallois-Perret",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.7,
+      "scale": 5,
+      "count": null,
+      "url": "https://www.ubereats.com/fr/store/pokeo/d1ClZSvgQVu7U4MnoWHLRQ",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://pokeo-shop.com/",
+    "menu": "https://www.ubereats.com/fr/store/pokeo/d1ClZSvgQVu7U4MnoWHLRQ",
+    "google_maps": "https://www.google.com/maps/search/POKEO+53+rue+Anatole+France+92300+Levallois-Perret",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/pokeoshop/",
+    "reservation": "https://pokeo-shop.fr/reservation.php"
+  },
+  "hours": "Lun-jeu 11h-14h30 et 18h-21h30, ven 11h-14h30 et 18h-22h, sam 11h30-14h30 et 18h-22h, fermé le dimanche",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/pokeo/d1ClZSvgQVu7U4MnoWHLRQ",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poke bowl sur mesure",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké Bowl Médium ou Grand sur mesure",
+            "description": "Taille, base, marinade, protéine, 4 (médium) ou 6 (grand, +3 €) garnitures, 1 ou 2 toppings, tous obligatoires",
+            "price": 13.9,
+            "status": "check",
+            "reason": "À composer : salade, gyozas légumes (farce à vérifier), carotte, mangue, concombre, Greeny, sésame"
+          },
+          {
+            "name": "Poké Gyogyo Médium",
+            "description": "Riz vinaigré, gyoza au poulet, avocat, carotte, edamame, mangue, sauce soja sucrée",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Gyoza au poulet, avocat, edamame, soja"
+          },
+          {
+            "name": "Fried Chicken Bowl",
+            "description": "Riz vinaigré, poulet croustillant, wakamé, gingembre, radis rouge, sésame, sauce sweet chili",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Bento sur mesure",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bento Moyen sur mesure",
+            "description": "Base, plat, sauce, mets (2 pièces), 1 accompagnement",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Plat obligatoire : poulet, saumon, crevette ou canard"
+          },
+          {
+            "name": "Bento Grand sur mesure",
+            "description": "Base, plat, sauce, mets (4 pièces), 2 accompagnements",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Plat obligatoire : poulet, saumon, crevette ou canard"
+          },
+          {
+            "name": "Menu bento enfant",
+            "description": "Entrée, plat servi avec du riz et salade de fruits",
+            "price": 12.9,
+            "status": "check",
+            "reason": "Entrée et plat non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Le site décrit son riz mêlé de céréales, dont l'avoine"
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mix",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Mélange non précisé (riz aux céréales ?)"
+          },
+          {
+            "name": "Quinoa (+1,00 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa et salade (+1,00 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Marinades (1 obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Soja oignons",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja ponzu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja, agrumes, yuzu"
+          },
+          {
+            "name": "Soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Goma sésame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Agrumes"
+          },
+          {
+            "name": "Tropical",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Fruits exotiques non précisés (ananas, agrume ?)"
+          },
+          {
+            "name": "Soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Greeny",
+            "description": "Huile d'olive, basilic",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sweet chili",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce aigre-douce industrielle non précisée"
+          },
+          {
+            "name": "Wasabi yuzu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Yuzu"
+          }
+        ]
+      },
+      {
+        "name": "Protéines (1 obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Gyoza au légume",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Farce non précisée (soja, œuf ?)"
+          },
+          {
+            "name": "Gyoza au poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Pokanem au crevette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Tofu frit",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Tempura de crevette (+3 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Poulet pané (+3 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Brochette de poulet (+3 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Garnitures (4 ou 6)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Avocat (+1 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Betterave",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Haricot rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Melon",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pomme",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis jaune",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Roquette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Tomate cerise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          }
+        ]
+      },
+      {
+        "name": "Toppings (1 ou 2)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Baies de goji",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cacahuètes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Copeaux de bonite",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Feuille de nori",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Masago",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œufs de poisson"
+          },
+          {
+            "name": "Noix",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Noix"
+          },
+          {
+            "name": "Oignon frit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Raisin sec",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Gyoza aux poulets (4 pièces)",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Gyoza aux poulets (6 pièces)",
+            "description": null,
+            "price": 10.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Gyoza aux légumes (4 pièces)",
+            "description": null,
+            "price": 6.9,
+            "status": "check",
+            "reason": "Farce non précisée (soja, œuf ?)"
+          },
+          {
+            "name": "Gyoza aux légumes (6 pièces)",
+            "description": null,
+            "price": 10.9,
+            "status": "check",
+            "reason": "Farce non précisée (soja, œuf ?)"
+          },
+          {
+            "name": "Tartare de saumon avocat",
+            "description": null,
+            "price": 9.9,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "Tofu frits",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Tofu, teriyaki, bonite"
+          },
+          {
+            "name": "Fried Chicken",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tempura crevette",
+            "description": null,
+            "price": 7.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Edamamé",
+            "description": null,
+            "price": 5.9,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Boulette de poulpe frit",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Poulpe, bonite"
+          },
+          {
+            "name": "Tomate tofu",
+            "description": null,
+            "price": 7.9,
+            "status": "no",
+            "reason": "Tomate, tofu"
+          },
+          {
+            "name": "Pokanems crevette",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Wakamé",
+            "description": null,
+            "price": 5.9,
+            "status": "check",
+            "reason": "Salade d'algues marinée, souvent au soja"
+          },
+          {
+            "name": "Assortiment d'entrées (5 pièces)",
+            "description": null,
+            "price": 10.9,
+            "status": "no",
+            "reason": "Poulet, crevette, poulpe"
+          },
+          {
+            "name": "Soupe miso",
+            "description": null,
+            "price": 2.9,
+            "status": "no",
+            "reason": "Miso, tofu (soja), maïs"
+          }
+        ]
+      },
+      {
+        "name": "Plats",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pavé de saumon grillé",
+            "description": null,
+            "price": 19.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Émincé de canard crousti",
+            "description": null,
+            "price": 22.9,
+            "status": "no",
+            "reason": "Canard"
+          },
+          {
+            "name": "Daurade royale grillée",
+            "description": null,
+            "price": 18.9,
+            "status": "no",
+            "reason": "Daurade"
+          },
+          {
+            "name": "Poisson mi-cuit au choix, sauce oyo",
+            "description": null,
+            "price": 20.9,
+            "status": "no",
+            "reason": "Saumon ou thon"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Riz Pokeo",
+            "description": null,
+            "price": 5.9,
+            "status": "check",
+            "reason": "Riz mêlé de céréales, avoine citée sur le site"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Bubbies triple choco (2 pièces)",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Crème glacée (lait)"
+          },
+          {
+            "name": "Bubbies passion (2 pièces)",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Crème glacée (lait)"
+          },
+          {
+            "name": "Bubbies thé vert (2 pièces)",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Crème glacée (lait)"
+          },
+          {
+            "name": "Bubbies vanille (2 pièces)",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Crème glacée (lait)"
+          },
+          {
+            "name": "Fruit frais mangue",
+            "description": null,
+            "price": 9.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fruit frais ananas",
+            "description": null,
+            "price": 8.9,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Cake thé vert et amande",
+            "description": null,
+            "price": 5.9,
+            "status": "no",
+            "reason": "Amande"
+          },
+          {
+            "name": "Mini cheesecake yuzu",
+            "description": null,
+            "price": 5.9,
+            "status": "no",
+            "reason": "Fromage, yuzu"
+          },
+          {
+            "name": "Salade de fruits frais",
+            "description": "Mangue, ananas, pomme, melon",
+            "price": 6.9,
+            "status": "no",
+            "reason": "Ananas"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké possible à vérifier : la protéine est obligatoire et la seule envisageable est le gyoza aux légumes (farce à vérifier). Base salade ou quinoa, marinade Greeny (huile d'olive, basilic), garnitures carotte, mangue, concombre, chou rouge (ou betterave, radis, pomme, melon), sésame, oignon frit, nori. Le site décrit son riz avec de l'avoine : préférer salade ou quinoa. Dessert : mangue fraîche.",
+  "researched": "2026-12-05"
+}

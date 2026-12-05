@@ -1,0 +1,918 @@
+{
+  "id": "poke-sayori-17e",
+  "name": "Poke Sayori",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Japonaise"
+  ],
+  "address": "85 rue Cardinet, 75017 Paris",
+  "postcode": "75017",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Poké et sushis près de Malesherbes : bowls à composer en deux tailles, treize bowls signature (froids et chauds), sushis, makis et rolls.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 77,
+      "url": "https://www.google.com/maps/search/POKE+SAYORI+85+rue+Cardinet+75017+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.7,
+      "scale": 5,
+      "count": null,
+      "url": "https://www.ubereats.com/fr/store/poke-sayori/cJ71jL-mQg6E7_WCxVmeAQ",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://pokesayori.fr/",
+    "menu": "https://pokesayori.fr/restaurant-livraison-a-domicile-emporter-menus-facile-229-23-5586.html",
+    "google_maps": "https://www.google.com/maps/search/POKE+SAYORI+85+rue+Cardinet+75017+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 11h30-21h, service continu",
+  "menu": {
+    "source": "https://pokesayori.fr/restaurant-livraison-a-domicile-emporter-menus-facile-229-23-5586.html",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poke bowl à créer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "PB - Petit bowl",
+            "description": "1 base, 1 protéine, 5 garnitures, 1 topping, 1 sauce",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Protéine obligatoire : aucune conforme (tofu = soja)"
+          },
+          {
+            "name": "GB - Grand bowl",
+            "description": "1 base, 2 protéines, 6 garnitures, 1 topping, 1 sauce",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Protéines obligatoires : aucune conforme (tofu = soja)"
+          }
+        ]
+      },
+      {
+        "name": "Bowls signature",
+        "course": "plat",
+        "items": [
+          {
+            "name": "B1 - Veggie",
+            "description": "Riz vinaigré, carotte marinée, maïs, avocat, edamame, chou rouge, mangue, tomate, wakame, sésame, sauce au choix",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Maïs, avocat, edamame, tomate"
+          },
+          {
+            "name": "B2 - Ocean duo",
+            "description": "Riz vinaigré, mangue, avocat, radis, carotte marinée, concombre, edamame, saumon cru, crevette, sésame, sauce au choix",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Saumon, crevette, avocat, edamame"
+          },
+          {
+            "name": "B3 - Protéine boost",
+            "description": "Riz vinaigré, poulet, œuf, avocat, tomate, concombre, radis, edamame, mangue, oignon frit, sauce au choix",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, œuf, avocat, tomate, edamame"
+          },
+          {
+            "name": "B4 - Broco bœuf",
+            "description": "Riz vinaigré, bœuf haché spicy, brocolis, kimchi, chou rouge, wakame, maïs, concombre, edamame, sésame, sauce au choix",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Bœuf, maïs, edamame"
+          },
+          {
+            "name": "B5 - Chirashi saumon",
+            "description": "Tranches de saumon sur riz vinaigré",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "B6 - Chirashi tartare",
+            "description": "Saumon et avocat sur riz vinaigré",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "B7 - Chirashi anguille",
+            "description": "Anguille grillée sur riz vinaigré, sésame, bonite séchée, sauce au choix",
+            "price": 16.9,
+            "status": "no",
+            "reason": "Anguille, bonite séchée"
+          },
+          {
+            "name": "B8 - Chicken bowl",
+            "description": "Riz nature chaud, poulet grillé, edamame, omelette, sésame, sauce unagi",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poulet, edamame, omelette, sauce unagi"
+          },
+          {
+            "name": "B9 - Tataki bowl",
+            "description": "Riz nature chaud, saumon mi-cuit, avocat, omelette, poudre piquante, sésame, sauce mayo spicy",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Saumon, avocat, omelette, mayo"
+          },
+          {
+            "name": "B10 - Unagi bowl",
+            "description": "Riz nature chaud, anguille, concombre, carotte marinée, algues, sésame, sauce unagi",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Anguille, sauce unagi"
+          },
+          {
+            "name": "B11 - Beef bowl",
+            "description": "Riz nature chaud, bœuf haché spicy, brocolis, omelette, poudre piquante, sésame, sauce au choix",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Bœuf, omelette"
+          },
+          {
+            "name": "B12 - Sweet chili bowl",
+            "description": "Riz nature chaud, crevettes sautées aux oignons sauce sucrée-piquante, brocolis, sésame, sauce au choix",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "B13 - Hot veggie bowl",
+            "description": "Riz nature chaud, tofu grillé, avocat, omelette, algues, sésame, sauce au choix",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Tofu (soja), avocat, omelette"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade et riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz nature chaud",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade mélangée",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes au blé complet",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade et pâtes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines (1 ou 2 obligatoires)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon cru",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Saumon mariné spicy",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Thon cuit mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson, mayonnaise"
+          },
+          {
+            "name": "Crevette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Œuf dur",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Crevette sweet chili (chaud)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Omelette (chaud)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Tofu grillé (chaud)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Bœuf haché spicy (chaud)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Bœuf"
+          }
+        ]
+      },
+      {
+        "name": "Garnitures (5 ou 6 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Chou blanc mariné",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Radis jaune mariné",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon jaune",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Kimchi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Sauce de poisson (recette classique)"
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Brocolis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cream cheese",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade wakame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Carotte marinée",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Tomate cerise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Toppings (1 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sésame duo",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon frit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cacahuète",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Algues et sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Poudre piquante et sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Mélange d'épices non précisé (zeste d'agrume ?)"
+          },
+          {
+            "name": "Bonite séchée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sésame wasabi",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces (1 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sauce soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Mayonnaise spicy",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Sauce unagi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (recette classique)"
+          },
+          {
+            "name": "Sauce salade",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Sauce sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Souvent au soja"
+          },
+          {
+            "name": "Vinaigrette sésame et soja",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Huile d'olive balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sauce sweet chili",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce industrielle : fécule ou acide citrique fréquents"
+          },
+          {
+            "name": "Sauce piquante",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Sauce ponzu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Agrume"
+          }
+        ]
+      },
+      {
+        "name": "Entrées et accompagnements",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "E1 - Tartare saumon avocat",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "E2 - Salade de chou",
+            "description": null,
+            "price": 2.5,
+            "status": "check",
+            "reason": "Assaisonnement non précisé"
+          },
+          {
+            "name": "E3 - Riz nature",
+            "description": null,
+            "price": 2.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "E4 - Riz vinaigré",
+            "description": null,
+            "price": 3.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "E5 - Edamame",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "E6 - Gyozas poulet (4 pièces)",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "E7 - Gyozas légumes (4 pièces)",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Farce souvent au soja"
+          },
+          {
+            "name": "E8 - Raviolis crevettes (4 pièces)",
+            "description": null,
+            "price": 5.0,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "E9 - Bouchées crevettes (4 pièces)",
+            "description": null,
+            "price": 5.0,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "E10 - Salade wakame",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "E11 - Soupe miso",
+            "description": null,
+            "price": 2.5,
+            "status": "no",
+            "reason": "Miso (soja)"
+          },
+          {
+            "name": "E12 - Soupe miso au saumon",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Miso (soja), saumon"
+          }
+        ]
+      },
+      {
+        "name": "Sushis, sashimis, makis et rolls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "SU1 - Sushi saumon (2 pièces)",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "SU2 - Sushi saumon avocat (2 pièces)",
+            "description": null,
+            "price": 5.0,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "SU3 - Sushi avocat (2 pièces)",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "SU4 - Sushi anguille (2 pièces)",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Anguille"
+          },
+          {
+            "name": "SA1 - Sashimi saumon 6 pièces",
+            "description": null,
+            "price": 6.0,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "SA2 - Sashimi saumon 12 pièces",
+            "description": null,
+            "price": 11.5,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "MA1 - Maki saumon (8 pièces)",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "MA2 - Maki avocat (8 pièces)",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "MA3 - Maki cheese (8 pièces)",
+            "description": null,
+            "price": 4.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "CA1 - California saumon avocat (8 pièces)",
+            "description": null,
+            "price": 5.9,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "CA2 - California cheese avocat (8 pièces)",
+            "description": null,
+            "price": 5.9,
+            "status": "no",
+            "reason": "Fromage, avocat"
+          },
+          {
+            "name": "CA3 - California thon cuit avocat (8 pièces)",
+            "description": null,
+            "price": 5.9,
+            "status": "no",
+            "reason": "Thon, avocat"
+          },
+          {
+            "name": "CR1 - Crusty saumon avocat (8 pièces)",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "CR2 - Crusty cheese avocat (8 pièces)",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Fromage, avocat"
+          },
+          {
+            "name": "CR3 - Crusty thon cuit avocat (8 pièces)",
+            "description": null,
+            "price": 6.5,
+            "status": "no",
+            "reason": "Thon, avocat"
+          },
+          {
+            "name": "PR1 - Printemps saumon avocat (8 pièces)",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "PR2 - Printemps cheese avocat (8 pièces)",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Fromage, avocat"
+          },
+          {
+            "name": "PR3 - Printemps thon cuit avocat (8 pièces)",
+            "description": null,
+            "price": 6.9,
+            "status": "no",
+            "reason": "Thon, avocat"
+          },
+          {
+            "name": "SR1 - Saumon roll cheese (8 pièces)",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Saumon, fromage"
+          },
+          {
+            "name": "SR2 - Saumon roll avocat (8 pièces)",
+            "description": null,
+            "price": 7.5,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "SR3 - Saumon roll cheese avocat (8 pièces)",
+            "description": null,
+            "price": 7.9,
+            "status": "no",
+            "reason": "Saumon, fromage, avocat"
+          },
+          {
+            "name": "SP1 - Avocat roll (8 pièces)",
+            "description": "Int. saumon cheese ; ext. avocat, sésame, oignon frit, sauce unagi",
+            "price": 10.9,
+            "status": "no",
+            "reason": "Saumon, fromage, avocat, sauce unagi"
+          },
+          {
+            "name": "SP2 - Saumon tataki (8 pièces)",
+            "description": "Int. saumon avocat ; ext. saumon mi-cuit, sésame, poudre piquante, sauce mayo spicy",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, avocat, mayo"
+          },
+          {
+            "name": "SP3 - Anguille roll (8 pièces)",
+            "description": "Int. thon cuit mayo avocat ; ext. anguille, sésame, bonite séchée, sauce unagi",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Thon, anguille, avocat, bonite"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "D9 - Cookie fourré caramel",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Beurre et œuf (recette classique)"
+          },
+          {
+            "name": "D1 - Nougats aux sésames",
+            "description": null,
+            "price": 3.5,
+            "status": "check",
+            "reason": "Recette industrielle non précisée (arachide ?)"
+          },
+          {
+            "name": "D2 - Perles de coco (2 pièces)",
+            "description": null,
+            "price": 3.5,
+            "status": "check",
+            "reason": "Farce non précisée"
+          },
+          {
+            "name": "D3 - Lychee au sirop",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "D5 - Cheesecake basque",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Fromage, œuf"
+          },
+          {
+            "name": "D6 - Moelleux au chocolat",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Beurre et œuf (recette classique)"
+          },
+          {
+            "name": "D7 - Mangue fraîche",
+            "description": null,
+            "price": 3.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "D8 - Brownie aux noix",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Noix, beurre et œuf"
+          },
+          {
+            "name": "D10 - Cookie aux pépites de chocolat",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Beurre et œuf (recette classique)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Pas de poké conforme : le bowl à créer impose une ou deux protéines (obligatoire aussi sur Uber Eats) et aucune ne convient (poisson, viande, œuf, tofu). Sans protéine, le reste pourrait l'être (riz vinaigré, mangue, concombre, chou rouge, radis rouge, brocolis, sésame, huile d'olive balsamique) : à demander sur place. Mangue fraîche et lychee au sirop en dessert.",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,815 @@
+{
+  "id": "jour-phalsbourg-17e",
+  "name": "Jour Phalsbourg",
+  "chain": "Jour",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "3 rue de Phalsbourg, 75017 Paris",
+  "postcode": "75017",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Cantine healthy de chaîne : salades et bowls sur-mesure au comptoir, soupes, plats chauds et sandwichs. Les protéines du comptoir contiennent toutes un exclu, mais une salade de base, légumes simples et huile d'olive reste possible.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": null,
+  "ratings": [],
+  "links": {
+    "website": "https://cmdfrance.jour.fr/fr/shops/healthy/paris-phalsbourg",
+    "menu": "https://jour.fr/wp-content/uploads/2026/10/OFFRE-JOUR-OCT-NOV-DEC-2026-8.ALLERGENES-1.pdf",
+    "google_maps": "https://www.google.com/maps/search/Jour+3+rue+de+Phalsbourg+75017+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://jour.fr/wp-content/uploads/2026/10/OFFRE-JOUR-OCT-NOV-DEC-2026-8.ALLERGENES-1.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Salade ou bowl sur-mesure (comptoir)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade ou bowl sur-mesure",
+            "description": "base, légumes, toppings et sauce au choix parmi les éléments du comptoir",
+            "price": null,
+            "status": "ok",
+            "reason": "À composer : riz rouge complet, lentilles vertes, brocoli, champignons rôtis, huile d'olive"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Jeunes pousses d'épinard",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mâche",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Romaine & kale",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fusilli",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz rouge complet",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles vertes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Penne sans gluten",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines premium",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Porc BBQ",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poulet curry thaï",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Kefta",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Saumon soja mangue",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Saumon, soja"
+          },
+          {
+            "name": "Tofu fumé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Oeuf plein air",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Halloumi grillé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Bun cha teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande, soja"
+          },
+          {
+            "name": "Bacon caramélisé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          }
+        ]
+      },
+      {
+        "name": "Fromages",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Fromage grec",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Ricotta",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Grana padano",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Légumes",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Chou-fleur persil grenade",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (citron ?)"
+          },
+          {
+            "name": "Tahini kale",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde (tableau des allergènes)"
+          },
+          {
+            "name": "Poivrons marinés",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Korean coleslaw",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (tableau des allergènes)"
+          },
+          {
+            "name": "Carottes râpées",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (citron ?)"
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Haricots verts & amandes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Amandes"
+          },
+          {
+            "name": "Pois chiches carotte gochujang",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (tableau des allergènes)"
+          },
+          {
+            "name": "Ananas sésame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Pickles fermentés chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons de Paris",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Brocoli huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Houmous betterave",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Patates douces fumées",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Courge façon ktipiti",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait (tableau des allergènes)"
+          },
+          {
+            "name": "Chou blanc jalapeños coriandre & citron vert",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron vert"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Champignons rôtis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Persil plat",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gomasio",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Datte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Jalapeños",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Amandes & Cacahuètes fumées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Amande, arachide"
+          },
+          {
+            "name": "Levure de bière",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mix superfood",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Croûtons za'atar",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Mélange za'atar non détaillé"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Huile olive - citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Spicy avocado",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Tahini citron vert",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron vert, moutarde"
+          },
+          {
+            "name": "Vinaigrette balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Miso sésame gochujang",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miso (soja)"
+          },
+          {
+            "name": "Caesar",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, parmesan, poisson"
+          },
+          {
+            "name": "Miel moutarde",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel, moutarde"
+          },
+          {
+            "name": "Pesto basilic & huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non détaillée"
+          },
+          {
+            "name": "Curry vert thaï",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja (tableau des allergènes)"
+          }
+        ]
+      },
+      {
+        "name": "Salades et plats signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Avo Caesar",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat, œuf, poisson, moutarde"
+          },
+          {
+            "name": "Poke Mango",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson, soja"
+          },
+          {
+            "name": "Super Boost",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, lait, soja, moutarde (tableau des allergènes)"
+          },
+          {
+            "name": "K-Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Chicken Curry (chaud)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Green Power (chaud)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde (tableau des allergènes)"
+          },
+          {
+            "name": "Pasta Lover (chaud)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, lait, moutarde (tableau des allergènes)"
+          },
+          {
+            "name": "Pork BBQ (chaud)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          }
+        ]
+      },
+      {
+        "name": "Bouillon et soupes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bouillon miso tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miso et tofu (soja)"
+          },
+          {
+            "name": "Carrot Ginger",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Aucun allergène au tableau des allergènes ; recette non publiée"
+          },
+          {
+            "name": "Cauli Curry",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Aucun allergène au tableau des allergènes ; recette non publiée (tomate ?)"
+          },
+          {
+            "name": "Greek Peas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et lait (tableau des allergènes)"
+          },
+          {
+            "name": "Green Protein",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja et lait (tableau des allergènes)"
+          },
+          {
+            "name": "Smoky Pumpkin",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Aucun allergène au tableau des allergènes ; recette non publiée"
+          }
+        ]
+      },
+      {
+        "name": "Sandwichs et mini salades",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Tuna Kick",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Chicken Caesar",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Bacon Raclette",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc, fromage"
+          },
+          {
+            "name": "Greek Fuel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Egg Boost",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Pink Tahini",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, lait, soja, moutarde (tableau des allergènes)"
+          },
+          {
+            "name": "Mini Egg",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Mini BBQ",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Mini Tuna",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Egg Avocado Bun",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Chia coco mango",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chia matcha fruits rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Overnight raw cacao",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fruits à coque (tableau des allergènes)"
+          },
+          {
+            "name": "Glow granola",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait, fruits à coque"
+          },
+          {
+            "name": "Tiramisu fraise yuzu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, lait, yuzu"
+          },
+          {
+            "name": "Mousse skyr pistache",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait, pistache"
+          },
+          {
+            "name": "Mousse chocolat & grué cacao",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, lait"
+          },
+          {
+            "name": "Banana bread & coco",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Banane"
+          },
+          {
+            "name": "Carrot cake",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf, fruits à coque"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal possible, la salade ou le bowl sur-mesure : base riz rouge, lentilles vertes, quinoa ou jeunes pousses, légumes simples (brocoli à l'huile d'olive, champignons, patates douces fumées, concombre, pickles de chou rouge) et huile d'olive ou vinaigrette balsamique, sans protéine du comptoir (toutes exclues). Soupes Carrot Ginger, Cauli Curry et Smoky Pumpkin à vérifier (recettes non publiées). Éléments lus dans le tableau des allergènes d'octobre à décembre 2026 ; carte et prix de la commande en ligne non lisibles.",
+  "researched": "2026-12-05"
+}

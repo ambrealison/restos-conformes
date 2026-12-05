@@ -1,0 +1,298 @@
+{
+  "id": "hitonigiri-15e",
+  "name": "Hitonigiri",
+  "type": "classique",
+  "cuisine": [
+    "Japonaise",
+    "Street food"
+  ],
+  "address": "360 rue de Vaugirard, 75015 Paris",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir d'onigiris et d'onigirazu (sandwichs de riz). L'onigiri au sésame noir et sel évite tous les exclus.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 120,
+      "url": "https://www.google.com/maps/search/onigiri+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/hitonigiri/YYTcKqRUXe6yfzowddpgUg",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/hitonigiri/YYTcKqRUXe6yfzowddpgUg",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Onigiris classiques",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Sésame noir et sel",
+            "description": "sésame noir grillé et sel",
+            "price": 2.8,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Prune salée ume",
+            "description": "prune salée japonaise",
+            "price": 3.8,
+            "status": "no",
+            "reason": "Umé (prune)"
+          },
+          {
+            "name": "Algue kombu",
+            "description": "algue kombu mijotée dans une sauce soja douce",
+            "price": 3.8,
+            "status": "no",
+            "reason": "Sauce soja"
+          },
+          {
+            "name": "Œuf mariné",
+            "description": "œuf mariné, shiso, sésame blanc",
+            "price": 4.2,
+            "status": "no",
+            "reason": "Oeuf"
+          },
+          {
+            "name": "Saumon",
+            "description": "saumon mariné cuit à la sauce soja",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "Crevette panée",
+            "description": "crevette panée, sauce tonkatsu",
+            "price": 4.2,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Thon mayonnaise",
+            "description": "thon, mayonnaise",
+            "price": 4.0,
+            "status": "no",
+            "reason": "Thon, mayonnaise"
+          },
+          {
+            "name": "Bœuf haché au miso",
+            "description": "bœuf haché mijoté au miso",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Boeuf"
+          }
+        ]
+      },
+      {
+        "name": "Onigirazu",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Veggie légumes sautés",
+            "description": "carottes et racine de bardane sautées, shiitakés mijotés à la sauce soja, shiso",
+            "price": 7.0,
+            "status": "no",
+            "reason": "Shiitakés à la sauce soja"
+          },
+          {
+            "name": "Saumon et crème de miso",
+            "description": "saumon mariné, fromage frais au miso, laitue",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Saumon, fromage"
+          },
+          {
+            "name": "Poulet teriyaki",
+            "description": "poulet teriyaki, laitue, mayonnaise",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Poulet frit mayonnaise au gochujang",
+            "description": "poulet frit épicé, fromage, laitue",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Poulet, fromage"
+          },
+          {
+            "name": "Bœuf hachée au miso avec œuf mollet",
+            "description": "bœuf haché au miso, pois gourmands, gingembre mariné, œuf mollet",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Boeuf, oeuf"
+          },
+          {
+            "name": "Crevette panée, sauce tartare",
+            "description": "crevette croustillante, sauce tartare maison",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Agneau, sauce chimichurri maison",
+            "description": null,
+            "price": 9.0,
+            "status": "no",
+            "reason": "Agneau"
+          },
+          {
+            "name": "Bœuf grillé - Yakiniku",
+            "description": null,
+            "price": 9.0,
+            "status": "no",
+            "reason": "Boeuf"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule classique",
+            "description": "2 onigiris classiques au choix, edamame, omelette japonaise, saucisse au porc",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Edamame, omelette, saucisse"
+          },
+          {
+            "name": "Formule onigirazu",
+            "description": "1 onigirazu au choix, edamame, omelette japonaise, saucisse au porc",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Edamame, omelette, saucisse"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Soupe miso",
+            "description": "bouillon au miso",
+            "price": 4.0,
+            "status": "no",
+            "reason": "Miso (soja)"
+          },
+          {
+            "name": "Nitamago œuf mariné",
+            "description": "œuf mollet mariné",
+            "price": 1.5,
+            "status": "no",
+            "reason": "Oeuf"
+          },
+          {
+            "name": "Karaage poulet frit",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Pot-au-feu à la japonaise",
+            "description": null,
+            "price": 12.0,
+            "status": "no",
+            "reason": "Viande"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mochi matcha",
+            "description": "riz gluant, thé vert matcha",
+            "price": 4.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mochi châtaigne",
+            "description": "pâte de riz gluant fourrée à la châtaigne",
+            "price": 4.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mochi sésame noir",
+            "description": "pâte de riz gluant fourrée à la pâte de sésame noir",
+            "price": 4.0,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cookie matcha",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Cookie : beurre et oeuf dans la recette"
+          },
+          {
+            "name": "Cookie chocolat au lait",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Chocolat au lait"
+          },
+          {
+            "name": "Cheesecake",
+            "description": "gâteau au fromage frais",
+            "price": 5.0,
+            "status": "no",
+            "reason": "Fromage frais"
+          },
+          {
+            "name": "Gâteau chiffon",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Chiffon cake : oeufs dans la recette"
+          },
+          {
+            "name": "Cake matcha",
+            "description": "beurre, sucre, œufs, farine",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Beurre, oeufs"
+          },
+          {
+            "name": "Cake sésame noire",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Cake : beurre et oeufs dans la recette"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat conforme : l'onigiri sésame noir et sel (2,80 € pièce), à prendre par deux ou trois ; pas de sauce soja. Les formules imposent edamame, omelette et saucisse. En dessert, les trois mochis sont conformes. Horaires de comptoir non publiés (livraison du lundi au vendredi jusqu'à 16h).",
+  "researched": "2026-12-05"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "createa-12e",
+  "name": "CreaTea, Poke & BB' Tea",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "153 rue de Charenton, 75012 Paris",
+  "postcode": "75012",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de bubble tea et de pokés près du jardin de Reuilly : trois pokés signature, des baos et quelques entrées frites.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "bon rapport qualité-prix"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 401,
+      "url": "https://www.google.com/maps/search/CreaTea+Poke+BBT+153+Rue+de+Charenton+75012+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.6,
+      "scale": 5,
+      "count": 170,
+      "url": "https://www.ubereats.com/fr/store/createa-poke-%26-bb-tea/rJSSt9DRRbuVf0NA3ZHIoA",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/createa-poke-%26-bb-tea/rJSSt9DRRbuVf0NA3ZHIoA",
+    "google_maps": "https://www.google.com/maps/search/CreaTea+Poke+BBT+153+Rue+de+Charenton+75012+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "11h30-20h (horaires Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/createa-poke-%26-bb-tea/rJSSt9DRRbuVf0NA3ZHIoA",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokés (menu poké + bubble tea à 2 €)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke Createa",
+            "description": "Riz vinaigré, saumon, mangue, avocat, chou rouge mariné, carottes râpées, edamame",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame"
+          },
+          {
+            "name": "Poke Veggie",
+            "description": "Riz vinaigré, tofu, champignons de Paris sautés à l'huile d'olive, crème végétale, carottes, chou rouge mariné, edamame",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Tofu et edamame (soja)"
+          },
+          {
+            "name": "Poke Tempura",
+            "description": "Riz vinaigré, tempura de crevette, concombre, avocat, chou rouge mariné, carottes, edamame, pousses de poireau, demi fruit de la passion",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Crevette, avocat, edamame"
+          }
+        ]
+      },
+      {
+        "name": "Baos",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bao Tempura",
+            "description": "Concombre, épinards, carottes marinées, ciboulette, pousses de poireau, mayo",
+            "price": 4.9,
+            "status": "no",
+            "reason": "Tempura de crevette, mayonnaise"
+          },
+          {
+            "name": "Bao Veggie",
+            "description": "Champignons sautés à l'huile d'olive, crème végétale, laitue, carottes marinées, ciboulette",
+            "price": 4.9,
+            "status": "check",
+            "reason": "Pâte à bao (lait ?) et crème végétale (soja ?) non précisées"
+          },
+          {
+            "name": "Bao Spicy Chicken",
+            "description": "Beignets de poulet, concombre, carotte marinée, salade, ciboulette, mayo épicée",
+            "price": 4.9,
+            "status": "no",
+            "reason": "Poulet, mayonnaise"
+          },
+          {
+            "name": "Bao Original",
+            "description": "Poitrine de porc caramélisée",
+            "price": 4.9,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "3 baos mix",
+            "description": "Porc caramélisé, tempura de crevette, spicy chicken",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Porc, crevette, poulet"
+          },
+          {
+            "name": "2 baos chicken + bubble tea à 2 €",
+            "description": null,
+            "price": 10.5,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Karaage chicken",
+            "description": "5 pièces, mayo épicée maison",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tempura crevette",
+            "description": "Sauce mayo, pousses de poireau",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Nems poulet",
+            "description": "3 pièces",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun poké conforme ni adaptable (saumon, crevette, tofu, avocat ou edamame dans chacun) et pas de poké à composer. Seul le bao veggie est à vérifier (pâte et crème végétale).",
+  "researched": "2026-12-05"
+}

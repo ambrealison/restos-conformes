@@ -1,0 +1,401 @@
+{
+  "id": "luxalad-5e",
+  "name": "Luxalad",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "115 rue Monge, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de bowls et wraps à composer (base, 2 protéines, 3 légumes, sauce, topping), seule adresse française d'une enseigne surtout espagnole.",
+  "tags": [
+    "midi seulement",
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 5.0,
+      "scale": 5,
+      "count": 97,
+      "url": "https://www.google.com/maps/search/?api=1&query=Luxalad+115+rue+Monge+75005+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://luxalad.com",
+    "menu": "https://www.ubereats.com/fr/store/luxalad-paris-5/1afHnbciQQOiGYDwRYFlPQ",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=Luxalad+115+rue+Monge+75005+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam, 11h-15h45 (mardi 15h30) (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/luxalad-paris-5/1afHnbciQQOiGYDwRYFlPQ",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "À la carte",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bowl",
+            "description": "Base, 2 protéines, 3 légumes, sauce et topping au choix",
+            "price": 10.9,
+            "status": "ok",
+            "reason": "À composer : quinoa, brocoli, haricots rouges, betteraves, huile d'olive"
+          },
+          {
+            "name": "Big Bowl",
+            "description": "Version XL : base, double protéines, légumes, sauce, topping",
+            "price": 13.9,
+            "status": "ok",
+            "reason": "À composer : quinoa, brocoli, haricots rouges, betteraves, huile d'olive"
+          },
+          {
+            "name": "Wrap",
+            "description": "Bases, protéines, légumes, sauce et topping roulés dans un wrap",
+            "price": 9.9,
+            "status": "check",
+            "reason": "Galette du wrap non précisée ; garniture comme le bowl"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu Bowl",
+            "description": null,
+            "price": 15.0,
+            "status": "ok",
+            "reason": "Bowl comme ci-dessus ; desserts non conformes"
+          },
+          {
+            "name": "Menu Big Bowl",
+            "description": null,
+            "price": 18.0,
+            "status": "ok",
+            "reason": "Big Bowl comme ci-dessus ; desserts non conformes"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade et quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâte, salade et pâte",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles dans les pâtes"
+          }
+        ]
+      },
+      {
+        "name": "Légumes (3 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Brocoli",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Choux rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Betteraves",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Courgettes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Haricots rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fruit du jour",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Fruit non précisé"
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Tomate, tomates séchées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          }
+        ]
+      },
+      {
+        "name": "Protéines (2 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Betteraves",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Houmous curry",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Houmous : citron dans la recette"
+          },
+          {
+            "name": "Guacamole",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Demi œuf dur",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Thon, poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          },
+          {
+            "name": "Emmental, gouda au pesto, feta",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Graines de pavot",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Noix de cajou",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de tournesol",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de courge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Noix",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Noix"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Vinaigre balsamique",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Curry mangue",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non précisée"
+          },
+          {
+            "name": "Vinaigrette",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Moutarde possible"
+          },
+          {
+            "name": "Ranch à l'ail",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Produit laitier"
+          },
+          {
+            "name": "César",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, œuf"
+          },
+          {
+            "name": "Tex-mex",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Tomate possible"
+          },
+          {
+            "name": "Moutarde et miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde, miel"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Yaourt cup",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Muffin myrtille",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Beurre, œufs (recette classique)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats possibles : le Bowl et le Big Bowl, par exemple quinoa, brocoli, haricots rouges, courgettes, betteraves, graines de courge, huile d'olive. Ne prendre qu'une protéine : les betteraves (les autres ont un exclu).",
+  "researched": "2026-12-05"
+}

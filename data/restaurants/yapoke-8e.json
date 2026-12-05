@@ -1,0 +1,40 @@
+{
+  "id": "yapoke-8e",
+  "name": "Yapoké",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "35 rue d'Amsterdam, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de poké de la rue d'Amsterdam, près de Saint-Lazare (enseigne YAPOKE, société créée en 2023, aussi classée traiteur sur PagesJaunes). Carte introuvable en ligne.",
+  "tags": [],
+  "price_level": null,
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 92,
+      "url": "https://www.google.com/maps/search/Yapok%C3%A9+-+Poke+Bowl+35+rue+d%27Amsterdam+75008+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": null,
+    "google_maps": "https://www.google.com/maps/search/Yapok%C3%A9+-+Poke+Bowl+35+rue+d%27Amsterdam+75008+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": null,
+  "verdict": "Carte introuvable en ligne : ni site, ni page Uber Eats ou Deliveroo. Sur place, demander un bowl à composer avec riz et légumes conformes (concombre, carotte, chou rouge, mangue), sans protéine animale ni tofu, sans sauce soja ni citron.",
+  "researched": "2026-12-05"
+}

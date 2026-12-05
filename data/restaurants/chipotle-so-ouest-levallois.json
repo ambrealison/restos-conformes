@@ -1,0 +1,234 @@
+{
+  "id": "chipotle-so-ouest-levallois",
+  "name": "Chipotle So Ouest",
+  "chain": "Chipotle",
+  "type": "classique",
+  "cuisine": [
+    "Mexicaine",
+    "Street food"
+  ],
+  "address": "31 rue d'Alsace, 92300 Levallois-Perret",
+  "postcode": "92300",
+  "city": "Levallois-Perret",
+  "lat": null,
+  "lng": null,
+  "summary": "Chaîne américaine de burritos et bowls à composer. Riz au citron vert, salsas à la tomate ou au maïs, fajitas aux poivrons, sofritas au soja et guacamole sont exclus : il ne reste que la laitue et les haricots.",
+  "tags": [],
+  "price_level": null,
+  "ratings": [],
+  "links": {
+    "website": "https://www.chipotle.fr/levallois-perret/31-rue-dalsace",
+    "menu": "https://www.chipotle.fr/content/dam/chipotle/menu/nutrition/2026/eu/Chipotle_Digital_Handheld%20Menu_FR_0826_105x297_WRF.pdf",
+    "google_maps": "https://www.google.com/maps/search/Chipotle+31+rue+d%27Alsace+92300+Levallois-Perret",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.chipotle.fr/content/dam/chipotle/menu/nutrition/2026/eu/Chipotle_Digital_Handheld%20Menu_FR_0826_105x297_WRF.pdf",
+    "source_kind": "PDF officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Burrito, bowl, tacos ou salade à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bowl ou salade",
+            "description": "bowl sans tortilla ou salade de laitue romaine, garnitures au choix",
+            "price": null,
+            "status": "ok",
+            "reason": "À composer : laitue romaine, haricots noirs et pinto, sans riz ni salsa"
+          },
+          {
+            "name": "Burrito",
+            "description": "tortilla de blé, riz, haricots, protéine ou veggie, salsa, fromage ou crème fraîche",
+            "price": null,
+            "status": "check",
+            "reason": "Tortilla de blé non détaillée ; sans riz (citron vert) ni salsa"
+          },
+          {
+            "name": "Tacos (3)",
+            "description": "trois petites tortillas de blé, protéine ou veggie, salsa, fromage ou crème fraîche, laitue",
+            "price": null,
+            "status": "check",
+            "reason": "Tortillas de blé non détaillées ; laitue et haricots seulement"
+          }
+        ]
+      },
+      {
+        "name": "Ingrédients",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Tortilla de blé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée en France"
+          },
+          {
+            "name": "Taco croustillant",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Chips",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Riz blanc citron vert-coriandre",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron vert"
+          },
+          {
+            "name": "Riz complet citron vert-coriandre",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron vert"
+          },
+          {
+            "name": "Haricots noirs",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Haricots pinto",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Steak",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Barbacoa (bœuf effiloché)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Carnitas (porc effiloché)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Porc"
+          },
+          {
+            "name": "Sofritas (tofu braisé)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja), poivrons"
+          },
+          {
+            "name": "Légumes fajitas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivrons"
+          },
+          {
+            "name": "Salsa douce",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Salsa maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Salsa moyenne",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomates grillées"
+          },
+          {
+            "name": "Salsa piquante",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomates grillées"
+          },
+          {
+            "name": "Crème fraîche",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crème"
+          },
+          {
+            "name": "Fromage Monterey Jack",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Queso (sauce au fromage)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Guacamole",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat, citron vert"
+          },
+          {
+            "name": "Laitue romaine",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Vinaigrette Chipotle",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat à composer conforme mais très limité : bowl ou salade de laitue romaine avec haricots noirs et pinto, sans riz (citron vert), sans salsa (tomate, maïs), sans fajitas (poivron), sans sofritas (soja) ni guacamole ni vinaigrette (miel). Burrito et tacos à vérifier (tortilla de blé non détaillée). Guide des allergènes France du 3 novembre 2026 ; prix non affichés.",
+  "researched": "2026-12-05"
+}

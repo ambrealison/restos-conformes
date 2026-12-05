@@ -1,0 +1,201 @@
+{
+  "id": "lungta-tibet-13e",
+  "name": "Lungta Tibet",
+  "type": "classique",
+  "cuisine": [
+    "Asiatique",
+    "Street food"
+  ],
+  "address": "Bibliothèque François-Mitterrand (BnF), 128-162 avenue de France, 75013 Paris",
+  "postcode": "75013",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Food truck tibétain installé à la BnF François-Mitterrand : momos faits maison, à la vapeur, frits ou en bouillon, sur place ou à emporter. Les momos aux pommes de terre sont sans produit animal écrit.",
+  "tags": [
+    "à emporter",
+    "bon rapport qualité-prix"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 5.0,
+      "scale": 5,
+      "count": 19,
+      "url": "https://www.google.com/maps/search/Lungta+Tibet+128+avenue+de+France+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://lungta-tibet.com/",
+    "menu": "https://lungta-tibet.com/notre-menu/",
+    "google_maps": "https://www.google.com/maps/search/Lungta+Tibet+128+avenue+de+France+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Mar-sam, 12h-22h",
+  "menu": {
+    "source": "https://lungta-tibet.com/notre-menu/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Momos vapeur (8 pièces)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Momo Bœuf Vapeur 8 pièces",
+            "description": "raviolis tibétains au bœuf et herbes aromatiques cuits à la vapeur",
+            "price": 11,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Momo Végétarien Vapeur 8 pièces",
+            "description": "à base de légumes frais et fromage",
+            "price": 10,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Momo Poulet Vapeur 8 pièces",
+            "description": "raviolis au poulet et herbes aromatiques cuits à la vapeur",
+            "price": 11,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Momo Pomme de terre Vapeur 8 pièces",
+            "description": "raviolis aux pommes de terre et herbes aromatiques cuits à la vapeur",
+            "price": 10,
+            "status": "adapt",
+            "reason": "Sans la sauce servie à côté (non précisée)"
+          },
+          {
+            "name": "Momo Épinard Vapeur 8 pièces",
+            "description": "à base d'épinard et fromage",
+            "price": 12,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Momos frits (8 pièces, servis avec les sauces maison)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Momo Frit Bœuf 8 pièces",
+            "description": "raviolis tibétains au bœuf et herbes aromatiques, frits",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Momo Frit Végétarien 8 pièces",
+            "description": "raviolis tibétains à base de légumes frais, frits",
+            "price": 11.5,
+            "status": "check",
+            "reason": "Farce sans doute celle des momos végétariens (fromage ?)"
+          },
+          {
+            "name": "Momo Frit Poulet 8 pièces",
+            "description": "raviolis tibétains au poulet et herbes aromatiques, frits",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Momo Pomme de Terre Frit 8 pièces",
+            "description": "raviolis tibétains aux pommes de terre et herbes, frits",
+            "price": 11.5,
+            "status": "adapt",
+            "reason": "Sans les sauces maison"
+          }
+        ]
+      },
+      {
+        "name": "Jhol momo (bouillon au sésame grillé, tomates et épices)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Jhol Momo Bœuf 8 pièces",
+            "description": "raviolis bœuf, sauce à base de tomate et sésame",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Bœuf, sauce tomate"
+          },
+          {
+            "name": "Jhol Momo Végétarien 8 pièces",
+            "description": "raviolis végétariens, sauce à base de tomate et sésame",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Sauce tomate"
+          },
+          {
+            "name": "Jhol Momo Poulet 8 pièces",
+            "description": "raviolis poulet, sauce à base de tomate et sésame",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poulet, sauce tomate"
+          },
+          {
+            "name": "Jhol Momo Pomme de Terre 8 pièces",
+            "description": "raviolis aux pommes de terre, sauce tomate-sésame",
+            "price": 10,
+            "status": "no",
+            "reason": "Sauce tomate"
+          }
+        ]
+      },
+      {
+        "name": "Plats et nouilles",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Chowmein à la viande",
+            "description": "nouilles sautées au bœuf ou poulet",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Bœuf ou poulet"
+          },
+          {
+            "name": "Chowmein végétarien",
+            "description": "nouilles sautées aux légumes frais",
+            "price": 10,
+            "status": "check",
+            "reason": "Sauté souvent à la sauce soja ; nouilles aux œufs ?"
+          },
+          {
+            "name": "Fried Rice à la viande",
+            "description": "riz sauté au bœuf ou au poulet",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Bœuf ou poulet"
+          },
+          {
+            "name": "Fried Rice végétarien",
+            "description": "riz sauté aux légumes frais",
+            "price": 10,
+            "status": "check",
+            "reason": "Riz sauté : œuf et sauce soja fréquents"
+          },
+          {
+            "name": "Gyathuk",
+            "description": "raviolis aux pommes de terre, sauce tomate-sésame (description du site)",
+            "price": 10.5,
+            "status": "no",
+            "reason": "Sauce tomate selon la carte"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats principaux adaptables : les momos aux pommes de terre, à la vapeur ou frits, sans la sauce servie à côté. Food truck : vérifier la présence du camion avant de venir.",
+  "researched": "2026-12-05"
+}

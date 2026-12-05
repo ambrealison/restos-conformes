@@ -1,0 +1,691 @@
+{
+  "id": "bowl-et-co-14e",
+  "name": "Bowl & Co",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "13 rue du Maine, 75014 Paris",
+  "postcode": "75014",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké près de Montparnasse : bowls à composer (deux bases possibles, dont lentilles) et quatre bowls signature, soupes du jour.",
+  "tags": [
+    "à emporter"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 183,
+      "url": "https://www.google.com/maps/search/Bowl+%26+Co+13+Rue+du+Maine+75014+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://bowln-co.foxorders.fr/",
+    "menu": "https://bowln-co.foxorders.fr/",
+    "google_maps": "https://www.google.com/maps/search/Bowl+%26+Co+13+Rue+du+Maine+75014+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lundi 11h30-14h30 (Google ; autres jours non relevés)",
+  "menu": {
+    "source": "https://bowln-co.foxorders.fr/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokes bowls",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Bowl à composer",
+            "description": "1 ou 2 bases, 5 garnitures, 1 protéine, 1 sauce, 2 toppings",
+            "price": 13.9,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré et lentilles, radis, concombre, carottes, chou, mangue, sésame, sans sauce"
+          },
+          {
+            "name": "Grand Bowl à composer",
+            "description": "1 ou 2 bases, 6 garnitures, 1 protéine, 1 sauce, 2 toppings",
+            "price": 15.9,
+            "status": "ok",
+            "reason": "À composer : riz vinaigré et lentilles, radis, concombre, carottes, chou, mangue, sésame, sans sauce"
+          },
+          {
+            "name": "Signature Saumon",
+            "description": "Riz vinaigré, saumon, mangue, avocat, radis, concombre, edamame, sésame, ciboulette, sauce citron",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame, sauce citron"
+          },
+          {
+            "name": "Signature Saumon Grand",
+            "description": "Même recette, grande taille",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame, sauce citron"
+          },
+          {
+            "name": "Signature Poulet",
+            "description": "Riz vinaigré, poulet coco curry, avocat, carotte, edamame, chou, radis, oignons frits, persil, sauce cacahuète",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, avocat, edamame, arachide"
+          },
+          {
+            "name": "Signature Poulet Grand",
+            "description": "Même recette, grande taille",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Poulet, avocat, edamame, arachide"
+          },
+          {
+            "name": "Signature Végé",
+            "description": "Boulgour et quinoa, tofu frit, avocat, edamame, radis, carotte, pousses de soja, oignon rouge, graines, sauce sésame",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Tofu et edamame (soja), avocat"
+          },
+          {
+            "name": "Signature Végé Grand",
+            "description": "Même recette, grande taille",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Tofu et edamame (soja), avocat"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa / boulgour",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poulet coco curry",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tofu frit",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Thon teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon, teriyaki (soja)"
+          },
+          {
+            "name": "Œuf dur",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Thon cuit ricotta",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Thon, ricotta"
+          },
+          {
+            "name": "Poulet miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet, miel"
+          },
+          {
+            "name": "Falafel quinoa",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette du falafel non détaillée"
+          }
+        ]
+      },
+      {
+        "name": "Garnitures",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pousses de soja",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tomates",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Chou (rouge ou blanc)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Cream cheese",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Wakamé (supplément)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignon nouveau",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Persil",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cacahuètes blanches",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Cacahuètes wasabi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mélange de graines (tournesol, courge)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs grillé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sésame sucrée",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent au soja"
+          },
+          {
+            "name": "Cacahuète",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Miel",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel"
+          },
+          {
+            "name": "Citron / huile d'olive",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Vinaigrette balsamique",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Vinaigrette souvent à la moutarde"
+          },
+          {
+            "name": "Soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Épicée",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée (mayo ?)"
+          },
+          {
+            "name": "Sésame salée",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent au soja"
+          },
+          {
+            "name": "Sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Formules poke",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Bowl à composer + boisson",
+            "description": null,
+            "price": 15.9,
+            "status": "ok",
+            "reason": "À composer : comme le bowl à composer"
+          },
+          {
+            "name": "Grand bowl à composer + boisson",
+            "description": null,
+            "price": 17.9,
+            "status": "ok",
+            "reason": "À composer : comme le bowl à composer"
+          },
+          {
+            "name": "Bowl à composer + dessert",
+            "description": null,
+            "price": 16.9,
+            "status": "check",
+            "reason": "Bowl à composer possible ; dessert conforme non trouvé"
+          },
+          {
+            "name": "Grand bowl à composer + dessert",
+            "description": null,
+            "price": 18.9,
+            "status": "check",
+            "reason": "Bowl à composer possible ; dessert conforme non trouvé"
+          },
+          {
+            "name": "Bowl à composer + boisson + dessert",
+            "description": null,
+            "price": 17.9,
+            "status": "check",
+            "reason": "Bowl à composer possible ; dessert conforme non trouvé"
+          },
+          {
+            "name": "Grand bowl à composer + boisson + dessert",
+            "description": null,
+            "price": 19.9,
+            "status": "check",
+            "reason": "Bowl à composer possible ; dessert conforme non trouvé"
+          },
+          {
+            "name": "Bowl signature + boisson",
+            "description": null,
+            "price": 15.9,
+            "status": "no",
+            "reason": "Formule avec un bowl signature (aucun conforme)"
+          },
+          {
+            "name": "Bowl signature + dessert",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Formule avec un bowl signature (aucun conforme)"
+          },
+          {
+            "name": "Bowl signature + boisson + dessert",
+            "description": null,
+            "price": 17.9,
+            "status": "no",
+            "reason": "Formule avec un bowl signature (aucun conforme)"
+          },
+          {
+            "name": "Soupe + mini poke",
+            "description": "1 base, 3 garnitures, 1 protéine, 2 sauces, 2 toppings",
+            "price": 12.9,
+            "status": "check",
+            "reason": "Mini poké à composer ; soupe à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Soupe du jour",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Soupe 4 légumes",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Recette non détaillée (légumes, crème, bouillon ?)"
+          },
+          {
+            "name": "Soupe brocoli (indisponible)",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Recette non détaillée (crème, bouillon ?)"
+          },
+          {
+            "name": "Soupe potimarron (indisponible)",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Recette non détaillée (crème, bouillon ?)"
+          },
+          {
+            "name": "Soupe lentilles corail (indisponible)",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Recette non détaillée (tomate, lait de coco ?)"
+          },
+          {
+            "name": "Gaspacho tomate persil basilic (indisponible)",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Gaspacho concombre menthe (indisponible)",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Recette non détaillée (yaourt, citron ?)"
+          },
+          {
+            "name": "Soupe céleri (indisponible)",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Recette non détaillée (crème, bouillon ?)"
+          },
+          {
+            "name": "Soupe courgette (indisponible)",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Recette non détaillée (crème, bouillon ?)"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Cookies",
+            "description": null,
+            "price": 3,
+            "status": "no",
+            "reason": "Beurre et œuf (recette classique)"
+          },
+          {
+            "name": "Carrot cake",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Œufs (recette classique)"
+          },
+          {
+            "name": "Moelleux chocolat",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Œufs et beurre (recette classique)"
+          },
+          {
+            "name": "Fromage blanc",
+            "description": "Nappage miel, chocolat ou caramel ; topping muesli, cookie ou spéculoos",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Charlotte aux fraises",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Biscuits aux œufs, crème (recette classique)"
+          },
+          {
+            "name": "Ananas frais",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Tarte au fromage blanc (indisponible)",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Fromage blanc"
+          },
+          {
+            "name": "Tiramisu (indisponible)",
+            "description": null,
+            "price": 3.5,
+            "status": "no",
+            "reason": "Mascarpone, œufs"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké possible : bowl à composer avec riz vinaigré et lentilles (ou quinoa/boulgour, riz noir), radis, concombre, carottes, chou, mangue, pousses de soja, sésame ou oignons frits, « sans sauce », sans protéine (le falafel quinoa est à vérifier). Aucun bowl signature ni dessert conforme.",
+  "researched": "2026-12-05"
+}

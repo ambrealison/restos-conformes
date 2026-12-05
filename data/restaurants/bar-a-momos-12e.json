@@ -1,0 +1,312 @@
+{
+  "id": "bar-a-momos-12e",
+  "name": "Bar à momos",
+  "type": "classique",
+  "cuisine": [
+    "Asiatique"
+  ],
+  "address": "218 rue du Faubourg Saint-Antoine, 75012 Paris",
+  "postcode": "75012",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit restaurant tibétain fait maison près de Faidherbe-Chaligny : momos, soupes de pâtes fraîches (then thuk, thukpa), shapaley. Les momos aux pommes de terre n'ont aucun produit animal écrit.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 656,
+      "url": "https://www.google.com/maps/search/Bar+%C3%A0+momos+218+rue+du+Faubourg+Saint-Antoine+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://www.baramomos.fr/",
+    "menu": "https://www.baramomos.fr/",
+    "google_maps": "https://www.google.com/maps/search/Bar+%C3%A0+momos+218+rue+du+Faubourg+Saint-Antoine+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": "https://baramomos.fr/index.php?route=information/reservation"
+  },
+  "hours": "Tous les jours, 12h-15h et 19h-22h30 ; fermé le dimanche soir",
+  "menu": {
+    "source": "https://www.baramomos.fr/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Entrées et accompagnements",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Salade",
+            "description": "chou blanc et carottes",
+            "price": 3.9,
+            "status": "check",
+            "reason": "Assaisonnement non précisé"
+          },
+          {
+            "name": "Soupe tsamtang",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Viande hachée"
+          },
+          {
+            "name": "Soupe au maïs et à la coriandre",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Soupe aux lentilles corail",
+            "description": null,
+            "price": 4.5,
+            "status": "check",
+            "reason": "Recette non précisée (tomate, beurre ?)"
+          },
+          {
+            "name": "Pain tibétain cuit à la vapeur",
+            "description": null,
+            "price": 3,
+            "status": "check",
+            "reason": "Pâte non précisée (lait ?)"
+          },
+          {
+            "name": "Riz nature",
+            "description": null,
+            "price": 3,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Les momos (8 pièces, vapeur, accompagnés d'une sauce au soja pimentée)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Momos aux pommes de terre",
+            "description": "raviolis farcis aux pommes de terre, ail, oignons et gingembre",
+            "price": 12.9,
+            "status": "adapt",
+            "reason": "Sans la sauce au soja pimentée servie avec"
+          },
+          {
+            "name": "Tsé momos",
+            "description": "raviolis farcis aux épinards, choux, fromage et oignons, cuits à la vapeur",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Sha momos au bœuf",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Bœuf"
+          },
+          {
+            "name": "Sha momos au porc",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Porc"
+          }
+        ]
+      },
+      {
+        "name": "Les soupes (pâtes fraîches maison : then thuk petites pâtes, thukpa grandes pâtes)",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Then Thuk (végétarienne)",
+            "description": "soupe de petites pâtes fraîches faites maison",
+            "price": 12.5,
+            "status": "check",
+            "reason": "Bouillon non précisé (sauce soja, tomate ?)"
+          },
+          {
+            "name": "Then Thuk à la viande de bœuf ou de porc",
+            "description": null,
+            "price": 12.5,
+            "status": "no",
+            "reason": "Bœuf ou porc"
+          },
+          {
+            "name": "Grande soupe aux momos (végétarienne)",
+            "description": null,
+            "price": 14.5,
+            "status": "check",
+            "reason": "Farce des momos et bouillon non précisés"
+          },
+          {
+            "name": "Grande soupe aux momos (bœuf ou porc)",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Bœuf ou porc"
+          },
+          {
+            "name": "Thukpa à la végétarienne",
+            "description": "soupe de grandes pâtes fraîches faites maison",
+            "price": 12,
+            "status": "check",
+            "reason": "Bouillon non précisé (sauce soja, tomate ?)"
+          },
+          {
+            "name": "Thukpa à la viande de bœuf, de porc ou hachée",
+            "description": null,
+            "price": 12,
+            "status": "no",
+            "reason": "Viande"
+          }
+        ]
+      },
+      {
+        "name": "Les spécialités",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Shapaley (végétarienne)",
+            "description": "grands momos tibétains traditionnels frits, 3 pièces",
+            "price": 14.9,
+            "status": "check",
+            "reason": "Farce végétarienne non précisée (fromage ?)"
+          },
+          {
+            "name": "Shapaley (bœuf ou porc)",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Bœuf ou porc"
+          },
+          {
+            "name": "Riz sauté aux légumes",
+            "description": null,
+            "price": 13.5,
+            "status": "check",
+            "reason": "Riz sauté : œuf et sauce soja fréquents"
+          },
+          {
+            "name": "Riz sauté au bœuf, au porc ou aux crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou crevettes"
+          },
+          {
+            "name": "Nouilles sautées aux légumes",
+            "description": null,
+            "price": 13.5,
+            "status": "check",
+            "reason": "Sauté souvent à la sauce soja ; nouilles aux œufs ?"
+          },
+          {
+            "name": "Nouilles sautées au bœuf, au porc ou aux crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou crevettes"
+          },
+          {
+            "name": "Shagny thupa",
+            "description": null,
+            "price": 14.5,
+            "status": "no",
+            "reason": "Viande hachée"
+          },
+          {
+            "name": "Procha gnyma",
+            "description": null,
+            "price": 14.9,
+            "status": "no",
+            "reason": "Porc"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule momos 1",
+            "description": "momos au choix (bœuf, porc ou végétarien), soupe (lentilles, maïs ou tsamtang) et salade",
+            "price": 16.9,
+            "status": "check",
+            "reason": "À composer : momos pommes de terre sans sauce, soupe lentilles, salade ; à vérifier"
+          },
+          {
+            "name": "Formule momos 2",
+            "description": "momos au choix, soupe ou salade, et dessert",
+            "price": 18.9,
+            "status": "check",
+            "reason": "Momos pommes de terre sans la sauce ; salade et dessert à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Tsampa",
+            "description": "farine d'orge grillée",
+            "price": 4.2,
+            "status": "check",
+            "reason": "Gâteau de tsampa souvent au beurre"
+          },
+          {
+            "name": "Gâteau chocolat",
+            "description": "cœur coulant",
+            "price": 4,
+            "status": "no",
+            "reason": "Œuf et beurre (recette habituelle)"
+          },
+          {
+            "name": "Sho",
+            "description": "yaourt tibétain",
+            "price": 3.8,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Sho Duï",
+            "description": "riz au yaourt",
+            "price": 3.8,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Coco givré",
+            "description": null,
+            "price": 5.2,
+            "status": "check",
+            "reason": "Glace ou sorbet ? (lait)"
+          },
+          {
+            "name": "Orange givrée",
+            "description": null,
+            "price": 5.2,
+            "status": "no",
+            "reason": "Orange"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat principal adaptable : momos aux pommes de terre (pommes de terre, ail, oignons, gingembre), sans la sauce au soja pimentée qui les accompagne. Soupes et sautés végétariens à vérifier (bouillon, sauce soja, œuf).",
+  "researched": "2026-12-05"
+}

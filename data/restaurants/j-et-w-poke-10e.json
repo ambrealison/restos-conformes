@@ -1,0 +1,455 @@
+{
+  "id": "j-et-w-poke-10e",
+  "name": "J&W Poke",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "8 rue de la Grange aux Belles, 75010 Paris",
+  "postcode": "75010",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Poké bowls à composer en deux tailles (dont une version « végan » au tofu), sandwichs et bubble tea, près du canal Saint-Martin.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 64,
+      "url": "https://www.google.com/maps/search/J%26W+Pok%C3%A9Bowl+Bubble+Tea+8+rue+de+la+Grange+aux+Belles+75010+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/j%26w-poke/n4pSuxyZUia15mzYZG9TkA",
+    "google_maps": "https://www.google.com/maps/search/J%26W+Pok%C3%A9Bowl+Bubble+Tea+8+rue+de+la+Grange+aux+Belles+75010+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Sam 10h30-20h selon Uber Eats (autres jours non lus)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/j%26w-poke/n4pSuxyZUia15mzYZG9TkA",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokés",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Petit poké",
+            "description": "1 base, 3 garnitures, 1 fruit, 1 protéine, 2 toppings, 1 sauce au choix (facultative)",
+            "price": 13.5,
+            "status": "no",
+            "reason": "Protéine obligatoire : saumon, thon, crevettes ou poulet"
+          },
+          {
+            "name": "Grand poké",
+            "description": "1 base, 5 garnitures, 1 fruit, 1 protéine, 2 toppings, 1 sauce au choix (facultative)",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Protéine obligatoire : saumon, thon, crevettes ou poulet"
+          },
+          {
+            "name": "Petit végan poké",
+            "description": "1 base, 3 garnitures, 1 fruit, 1 tofu, 1 protéine, 2 toppings, 1 sauce",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Tofu (soja) ; protéine obligatoire : poisson ou poulet"
+          },
+          {
+            "name": "Grand poké végan",
+            "description": "1 base, 5 garnitures, 1 tofu, 1 fruit, 1 protéine, 2 toppings, 1 sauce",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Tofu (soja) ; protéine obligatoire : poisson ou poulet"
+          },
+          {
+            "name": "Sandwich",
+            "description": "Baguette, 1 protéine, garnitures et 1 sauce au choix",
+            "price": 6.8,
+            "status": "check",
+            "reason": "Protéine, garnitures et sauce non précisées"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Menu petit poké",
+            "description": "Petit poké, 1 dessert et 1 boisson",
+            "price": 16.5,
+            "status": "no",
+            "reason": "Protéine obligatoire : saumon, thon, crevettes ou poulet"
+          },
+          {
+            "name": "Menu petit végan poké",
+            "description": "Petit végan poké, 1 dessert et 1 boisson",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Tofu (soja) ; protéine obligatoire : poisson ou poulet"
+          },
+          {
+            "name": "Menu grand poké",
+            "description": "Grand poké, 1 dessert et 1 boisson",
+            "price": 18.5,
+            "status": "no",
+            "reason": "Protéine obligatoire : saumon, thon, crevettes ou poulet"
+          },
+          {
+            "name": "Menu grand poké végan",
+            "description": "Grand poké végan, 1 dessert et 1 boisson",
+            "price": 17.5,
+            "status": "no",
+            "reason": "Tofu (soja) ; protéine obligatoire : poisson ou poulet"
+          },
+          {
+            "name": "Menu sandwich",
+            "description": "1 sandwich, 1 boisson et 1 dessert au choix",
+            "price": 9.8,
+            "status": "check",
+            "reason": "Sandwich et dessert non précisés"
+          }
+        ]
+      },
+      {
+        "name": "Bases (1 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Garnitures (3 ou 5 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Edamames",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Wakame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fêta",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Betterave",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Brocolis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lotus",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Racine de lotus souvent marinée (soja ?)"
+          },
+          {
+            "name": "Mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Fruits (1 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines (1 obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crustacé"
+          },
+          {
+            "name": "Brochette de poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tofu (versions végan)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Toppings (2 au choix)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cacahuète",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Menthe",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces (1 au plus, facultative)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Vinaigrette sésame soja",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Wasabi citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Vinaigrette basilic au miel et au gingembre",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel"
+          },
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce sésame souvent au soja"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun poké conforme : chaque poké impose une protéine (saumon, thon, crevettes ou poulet), les versions « végan » ajoutent du tofu. À demander : un poké sans protéine (riz, carotte, radis, concombre, chou rouge, mangue, sésame, oignons frits, sans sauce).",
+  "researched": "2026-12-05"
+}

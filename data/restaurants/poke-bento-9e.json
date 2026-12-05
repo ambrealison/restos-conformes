@@ -1,0 +1,173 @@
+{
+  "id": "poke-bento-9e",
+  "name": "Poke Bento",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Asiatique"
+  ],
+  "address": "18 rue Vignon, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de la Madeleine, au 18 rue Vignon (voisin d'Atelier Poké, autre enseigne à la même adresse) : un poke bowl à composer, bo bún, chirashi et entrées asiatiques.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 415,
+      "url": "https://www.google.com/maps/search/POKE+BENTO+18+rue+Vignon+75009+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.9,
+      "scale": 5,
+      "count": 65,
+      "url": "https://www.ubereats.com/fr/store/poke-bento/bqAS6RkiU8qyceJPGEI1xw",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/poke-bento/bqAS6RkiU8qyceJPGEI1xw",
+    "google_maps": "https://www.google.com/maps/search/POKE+BENTO+18+rue+Vignon+75009+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h30-21h, dim 11h30-17h (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/poke-bento/bqAS6RkiU8qyceJPGEI1xw",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poke Bowl",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke bowl",
+            "description": "2 bases + 4 garnitures + 2 protéines + 2 toppings + 1 sauce, tout obligatoire",
+            "price": 14.9,
+            "status": "no",
+            "reason": "2 protéines obligatoires (crevettes, saumon, thon) ; aucune sauce conforme"
+          }
+        ]
+      },
+      {
+        "name": "Bento et bo bún",
+        "course": "plat",
+        "items": [
+          { "name": "Chirashi", "description": "Riz vinaigré, assortiment de poissons crus", "price": 15.9, "status": "no", "reason": "Poisson" },
+          { "name": "Bo bún au poulet croustillant", "description": "Vermicelles de riz, poulet croustillant, nems, carottes, concombre, oignon rouge, menthe, cacahuètes, quartier de citron, sauce nuoc-mâm", "price": 14.9, "status": "no", "reason": "Poulet, nuoc-mâm (poisson), cacahuètes" },
+          { "name": "Bo bún aux crevettes", "description": "Vermicelles de riz, crevettes, carottes, concombre, oignon rouge, herbes, cacahuètes, nems, citron vert, sauce nuoc cham", "price": 15.9, "status": "no", "reason": "Crevettes, nuoc cham, cacahuètes" },
+          { "name": "Bo bún au poulet sauce aigre-douce", "description": "Vermicelles de riz, poulet sauce aigre-douce, nems, carottes, concombre, oignon rouge, cacahuètes, menthe, quartier de citron", "price": 14.9, "status": "no", "reason": "Poulet, cacahuètes" },
+          { "name": "Bo bún au boeuf satée", "description": "Vermicelles de riz, bœuf saté, herbes, carotte, concombre, oignon, cacahuètes, oignons frits, nems, citron, sauce nuoc-mâm", "price": 14.9, "status": "no", "reason": "Bœuf, nuoc-mâm, cacahuètes" }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          { "name": "Salade chou mariné", "description": "Chou émincé mariné, sésame noir", "price": 3.9, "status": "check", "reason": "Marinade non précisée (soja ou citron ?)" },
+          { "name": "Salade Wakame", "description": "Algues wakame assaisonnées, graines de sésame", "price": 5.9, "status": "check", "reason": "Salade d'algues souvent assaisonnée au soja" },
+          { "name": "Nems aux légumes 4 pièces", "description": "Rouleaux frits garnis de légumes", "price": 5.9, "status": "check", "reason": "Farce de nems souvent liée à l'œuf ; légumes non précisés" },
+          { "name": "Gyoza au poulet", "description": "6 pièces", "price": 6.5, "status": "no", "reason": "Poulet" },
+          { "name": "Nems au poulet", "description": "4 pièces", "price": 5.9, "status": "no", "reason": "Poulet" },
+          { "name": "Tempura de crevettes", "description": "4 pièces", "price": 6.9, "status": "no", "reason": "Crevettes" }
+        ]
+      },
+      {
+        "name": "Bases (2 obligatoires)",
+        "course": "autre",
+        "items": [
+          { "name": "Riz vinaigré", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Salade", "description": null, "price": null, "status": "ok", "reason": null }
+        ]
+      },
+      {
+        "name": "Protéines (2 obligatoires)",
+        "course": "autre",
+        "items": [
+          { "name": "Crevettes", "description": null, "price": null, "status": "no", "reason": "Crevettes" },
+          { "name": "Saumon", "description": null, "price": null, "status": "no", "reason": "Poisson" },
+          { "name": "Thon cuit", "description": null, "price": null, "status": "no", "reason": "Poisson" }
+        ]
+      },
+      {
+        "name": "Garnitures (4 obligatoires)",
+        "course": "autre",
+        "items": [
+          { "name": "Betterave", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Brocolis", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Carottes", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Champignon", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Chou rouge", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Concombre", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Gingembre", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Grenade", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Mangue", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Oignon rouge", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Patate douce", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Radis rouges", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Chou blanc mariné", "description": null, "price": null, "status": "check", "reason": "Marinade non précisée (soja ou citron ?)" },
+          { "name": "Wakame", "description": null, "price": null, "status": "check", "reason": "Algues souvent assaisonnées au soja" },
+          { "name": "Ananas", "description": null, "price": null, "status": "no", "reason": "Ananas" },
+          { "name": "Avocats", "description": null, "price": null, "status": "no", "reason": "Avocat" },
+          { "name": "Edamame", "description": null, "price": null, "status": "no", "reason": "Soja" },
+          { "name": "Fromage", "description": null, "price": null, "status": "no", "reason": "Fromage" },
+          { "name": "Maïs", "description": null, "price": null, "status": "no", "reason": "Maïs" },
+          { "name": "Oeuf", "description": null, "price": null, "status": "no", "reason": "Œuf" },
+          { "name": "Tomates cerises", "description": null, "price": null, "status": "no", "reason": "Tomate" }
+        ]
+      },
+      {
+        "name": "Toppings (2 obligatoires)",
+        "course": "autre",
+        "items": [
+          { "name": "Coriandre", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Oignon frit", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Sésame", "description": null, "price": null, "status": "ok", "reason": null },
+          { "name": "Cacahuète", "description": null, "price": null, "status": "no", "reason": "Arachide" }
+        ]
+      },
+      {
+        "name": "Sauces (1 obligatoire, aussi vendues à part à 1 €)",
+        "course": "autre",
+        "items": [
+          { "name": "Sauce Poke Bento", "description": "Mangue, huile d'olive, citron, piment d'Espelette, maison", "price": null, "status": "no", "reason": "Citron" },
+          { "name": "Basilique", "description": "Vinaigre de vin, basilic, miel, maison", "price": null, "status": "no", "reason": "Miel" },
+          { "name": "Balsamique", "description": "Moutarde, huile d'olive, citron, maison", "price": null, "status": "no", "reason": "Moutarde, citron" },
+          { "name": "Sauce Citronnée", "description": null, "price": null, "status": "no", "reason": "Citron" },
+          { "name": "Sauce Soja moutarde", "description": null, "price": null, "status": "no", "reason": "Soja, moutarde" },
+          { "name": "Sauce Soja salée", "description": null, "price": null, "status": "no", "reason": "Soja" },
+          { "name": "Sauce Soja sucrée", "description": null, "price": null, "status": "no", "reason": "Soja" }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          { "name": "Mochi non glacé", "description": "Thé vert, mangue, haricot rouge", "price": 5, "status": "check", "reason": "Mochi : fécule d'enrobage souvent de maïs" },
+          { "name": "Salade de fruit frais", "description": "Kiwi, banane, fraise, orange, ananas", "price": 4.9, "status": "no", "reason": "Kiwi, banane, orange, ananas" },
+          { "name": "Fromage blanc", "description": "Fromage blanc nature", "price": 3.5, "status": "no", "reason": "Lait" }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun plat conforme écrit : le poke bowl impose 2 protéines (crevettes, saumon, thon) et une sauce, toutes non conformes (soja, citron, moutarde, miel). Seules entrées possibles, à vérifier : salade de chou mariné, salade wakame, nems aux légumes. Demander sur place un bowl sans protéine ni sauce.",
+  "researched": "2026-12-05"
+}

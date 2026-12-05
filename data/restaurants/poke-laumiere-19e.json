@@ -1,0 +1,516 @@
+{
+  "id": "poke-laumiere-19e",
+  "name": "Poké Laumière",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "11 rue Petit, 75019 Paris",
+  "postcode": "75019",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké près de Laumière : pokés à composer (petit ou grand) et cinq pokés signature, fruits frais en dessert.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.7,
+      "scale": 5,
+      "count": 159,
+      "url": "https://www.google.com/maps/search/Pok%C3%A9+Laumi%C3%A8re+11+Rue+Petit+75019+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://deliveroo.fr/fr/menu/paris/19eme-jaures/poke-laumiere",
+    "menu": "https://deliveroo.fr/fr/menu/paris/19eme-jaures/poke-laumiere",
+    "google_maps": "https://www.google.com/maps/search/Pok%C3%A9+Laumi%C3%A8re+11+Rue+Petit+75019+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/paris/19eme-jaures/poke-laumiere",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokés à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Solo small",
+            "description": "1 base, 1 protéine (ou sans), légumes, fruit, toppings et sauce au choix",
+            "price": 14.9,
+            "status": "ok",
+            "reason": "À composer : riz blanc, betteraves, concombre, gingembre, mangue, oignons frits, sans sauce"
+          },
+          {
+            "name": "Solo big",
+            "description": "1 base, 2 protéines, légumes, fruits, toppings et sauces au choix",
+            "price": 17.9,
+            "status": "ok",
+            "reason": "À composer : riz blanc, betteraves, concombre, gingembre, mangue, oignons frits, sans sauce"
+          }
+        ]
+      },
+      {
+        "name": "Formules pokés",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule small",
+            "description": "Poké à composer (1 protéine), dessert et boisson au choix",
+            "price": 18.9,
+            "status": "ok",
+            "reason": "À composer : comme le Solo small, dessert mangue fraîche"
+          },
+          {
+            "name": "Formule big",
+            "description": "Poké à composer (2 protéines), dessert et boisson au choix",
+            "price": 20.9,
+            "status": "ok",
+            "reason": "À composer : comme le Solo small, dessert mangue fraîche"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz complet",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson, teriyaki (soja)"
+          },
+          {
+            "name": "Saumon épicé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Thon teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson, teriyaki (soja)"
+          },
+          {
+            "name": "Thon épicé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Crevettes teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes, teriyaki (soja)"
+          },
+          {
+            "name": "Crevettes épicées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Poulet mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "Sans protéine",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Légumes",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": 0.5,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Betteraves",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cornichons",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Saumure parfois aux graines de moutarde"
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges (supplément)",
+            "description": null,
+            "price": 0.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis (supplément)",
+            "description": null,
+            "price": 0.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge (supplément)",
+            "description": null,
+            "price": 0.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes (supplément)",
+            "description": null,
+            "price": 0.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pousses de soja (supplément)",
+            "description": null,
+            "price": 0.5,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Fruits",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Framboise",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Kiwi (supplément)",
+            "description": null,
+            "price": 0.8,
+            "status": "no",
+            "reason": "Kiwi"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Petits pois wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Enrobage souvent au maïs ou à la moutarde"
+          },
+          {
+            "name": "Ail frit",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Masago",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œufs de poisson"
+          },
+          {
+            "name": "Amandes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Amande"
+          },
+          {
+            "name": "Raisins secs",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sauce soja sucrée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce soja salée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sauce maison",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée (soja ?)"
+          },
+          {
+            "name": "Sauce maison épicée",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée (mayo, soja ?)"
+          },
+          {
+            "name": "Huile d'olive pamplemousse",
+            "description": null,
+            "price": 0.5,
+            "status": "no",
+            "reason": "Pamplemousse (agrume)"
+          }
+        ]
+      },
+      {
+        "name": "Nos signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké thon teriyaki",
+            "description": "Thon teriyaki, avocat, wakamé, edamame, oignon rouge, concombre, carottes, betterave, ananas, sésame, masago, coriandre",
+            "price": 15,
+            "status": "no",
+            "reason": "Thon, avocat, edamame, ananas"
+          },
+          {
+            "name": "Poké saumon teriyaki",
+            "description": "Saumon teriyaki, avocat, wakamé, edamame, oignon rouge, concombre, chou rouge, gingembre, mangue, oignons frits, masago, coriandre, raisins secs",
+            "price": 15,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame"
+          },
+          {
+            "name": "Poké poulet mariné",
+            "description": "Poulet mariné, avocat, carottes, concombre, chou rouge, betteraves, cornichons, framboise, oignons frits, sésame, coriandre",
+            "price": 14,
+            "status": "no",
+            "reason": "Poulet, avocat"
+          },
+          {
+            "name": "Poké tofu",
+            "description": "Tofu, avocat, wakamé, edamame, carottes, concombre, chou rouge, gingembre, mangue, ananas, masago, coriandre, oignons frits",
+            "price": 14,
+            "status": "no",
+            "reason": "Tofu et edamame (soja), avocat, ananas"
+          },
+          {
+            "name": "Poké crevettes teriyaki",
+            "description": "Crevettes teriyaki, avocat, wakamé, edamame, radis, concombre, chou rouge, betterave, framboise, masago, coriandre, raisins secs",
+            "price": 15,
+            "status": "no",
+            "reason": "Crevettes, avocat, edamame"
+          }
+        ]
+      },
+      {
+        "name": "Nos desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Salade de fruits",
+            "description": "Mangue, ananas, kiwi, raisin (selon arrivage)",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Ananas, kiwi"
+          },
+          {
+            "name": "Mangue fraîche",
+            "description": null,
+            "price": 3.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas frais",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Muffin aux myrtilles",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Œufs et beurre (recette classique)"
+          },
+          {
+            "name": "Muffin chocolat",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Œufs et beurre (recette classique)"
+          },
+          {
+            "name": "Tiramisu caramel maison",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Mascarpone, œufs"
+          },
+          {
+            "name": "Tiramisu chocolat maison",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Mascarpone, œufs"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké possible : à composer avec riz blanc ou complet (ou salade), « sans protéine », betteraves, concombre, gingembre, radis ou chou rouge, mangue, framboise ou grenade, oignons frits, coriandre, sésame, sans sauce (sauces au soja ou à vérifier, la sauce est imposée en ligne : demander sans). Dessert : mangue fraîche.",
+  "researched": "2026-12-05"
+}

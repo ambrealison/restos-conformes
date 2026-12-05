@@ -1,0 +1,510 @@
+{
+  "id": "la-maison-du-poke-bowl-boetie-8e",
+  "name": "La Maison du Poké Bowl Boétie",
+  "chain": "La Maison du Poké Bowl",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "83 rue La Boétie, 75008 Paris",
+  "postcode": "75008",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Poké bowls faits maison de La Maison du Poké Bowl (Marais et 8e) : signatures et poké à composer.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 5.0,
+      "scale": 5,
+      "count": 465,
+      "url": "https://www.google.com/maps/search/La+Maison+du+Poke+Bowl+83+Rue+La+Bo%C3%A9tie+75008+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://lamaisondupokebowl.com/",
+    "menu": "https://deliveroo.fr/fr/menu/Paris/paris-3e-temple/la-maison-du-poke-bowl",
+    "google_maps": "https://www.google.com/maps/search/La+Maison+du+Poke+Bowl+83+Rue+La+Bo%C3%A9tie+75008+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/lamaisondupokebowlparis/",
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://deliveroo.fr/fr/menu/Paris/paris-3e-temple/la-maison-du-poke-bowl",
+    "source_kind": "Deliveroo",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Compose ton bowl",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke a composer classic",
+            "description": "Base, saveur, 0 à 4 légumes, protéine obligatoire, 0 à 2 toppings, sauce onctueuse",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Protéine obligatoire : animale, tofu ou protéine de soja"
+          }
+        ]
+      },
+      {
+        "name": "Poke bowl signature",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poké poulet crousty",
+            "description": "Riz vinaigré, poulet croustillant, chou rouge sésame, carotte cranberries, betterave, kale grenade, maïs, houmous de lentille corail",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Poulet, maïs"
+          },
+          {
+            "name": "Poke Vegan",
+            "description": "Riz curcuma et quinoa, houmous de betterave, chou rouge, concombre algue, edamame, pickle de daikon, sauce vegan ail d'Asie",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Edamame (soja), houmous (citron)"
+          },
+          {
+            "name": "Poké thon",
+            "description": "Riz vinaigré, thon mariné soja yuzu, chou rouge, carotte cranberries, concombre wakamé, daikon, guacamole",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Thon, soja, yuzu, guacamole"
+          },
+          {
+            "name": "Poké saumon sucré wasabi",
+            "description": "Riz vinaigré, saumon mariné soja sucré, carotte cranberries, radis, maïs, edamame, guacamole",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Saumon, soja, guacamole"
+          },
+          {
+            "name": "Poké végétarien (vegan)",
+            "description": "Riz curcuma et quinoa, tofu grillé sauce soja, chou rouge, edamame, carotte cranberries, kale grenade, maïs",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Tofu et sauce soja, maïs"
+          },
+          {
+            "name": "Poke Spicy Thon",
+            "description": "Riz vinaigré, crème de thon, thon mariné spicy, concombre algue, chou, betterave, daikon, sauce wasabi",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "Poke Saumon Sésame",
+            "description": "Riz vinaigré, saumon mariné soja sésame, chou rouge, concombre algue, carotte, edamame, houmous de lentille corail",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Saumon, soja"
+          },
+          {
+            "name": "Poké saumon sucrée oeuf mollet",
+            "description": "Riz vinaigré, saumon sucré, kimchi, daikon, houmous, sauce soja sucrée, œuf mollet",
+            "price": 17.9,
+            "status": "no",
+            "reason": "Saumon, œuf, soja"
+          }
+        ]
+      },
+      {
+        "name": "Formule",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule",
+            "description": "Un poké signature au choix",
+            "price": 18.9,
+            "status": "no",
+            "reason": "Pokés signature tous non conformes"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Cake chocolat sans gluten",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Œufs (recette habituelle)"
+          },
+          {
+            "name": "Cookie Maison Matcha Amande",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Amande"
+          },
+          {
+            "name": "Tiramisu café",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Mascarpone, œufs"
+          },
+          {
+            "name": "Cookie Maison Sésame Noir et Noisette",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Noisette"
+          },
+          {
+            "name": "Cookie Maison Chocolat",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Beurre, œufs (recette habituelle)"
+          },
+          {
+            "name": "Vérine Végan au sésame noir et crème de coco et cacahuète grillé",
+            "description": null,
+            "price": 4.5,
+            "status": "no",
+            "reason": "Cacahuète (dans le nom du plat)"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Duo de céréales (riz, quinoa, curcuma)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir thaï bio (+2 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade composée (vinaigrette balsamique)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Vinaigrette souvent à la moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Saveurs",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sans saveur",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Crème fromage au thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage, thon"
+          },
+          {
+            "name": "Guacamole",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Houmous de lentille corail",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Houmous : citron (recette habituelle)"
+          },
+          {
+            "name": "Houmous de betterave",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Houmous : citron (recette habituelle)"
+          }
+        ]
+      },
+      {
+        "name": "Légumes (0 à 4)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Betterave rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carotte cranberries",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non détaillé"
+          },
+          {
+            "name": "Concombres wakamé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Algues souvent assaisonnées au soja"
+          },
+          {
+            "name": "Chou rouge sésame",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non détaillé (soja ?)"
+          },
+          {
+            "name": "Salade d'algues",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Pickle de daikon",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non détaillée"
+          },
+          {
+            "name": "Chou kale grenade et chou blanc",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non détaillé"
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Radis rose, graine de pavot et maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Kimchi chou épicé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Sauce de poisson (recette habituelle)"
+          }
+        ]
+      },
+      {
+        "name": "Protéines (obligatoire)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Thon (mariné ou nature)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Saumon (mariné ou nature)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Poulet croustillant",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tofu grillé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Protéine de soja bio sauce tomate",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Toppings (0 à 2)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de sésame blanc et noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Algue en paillettes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ciboulette et cébette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mélange de graines",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Graines non précisées"
+          },
+          {
+            "name": "Pois wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Enrobage souvent à la moutarde ou au maïs"
+          },
+          {
+            "name": "Cacahuète pilée",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Cacahuète wasabi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          }
+        ]
+      },
+      {
+        "name": "Sauces onctueuses",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Curry mangue sans crème",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Sauce verte vegan à l'ail d'Asie",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Sauce wasabi onctueuse sans crème",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Sweet chili light",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce industrielle non détaillée"
+          },
+          {
+            "name": "Betterave oignon caramélisé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non publiée"
+          },
+          {
+            "name": "Mayonnaise japonaise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Spicy mayo",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun poké possible : le poké à composer impose une protéine (animale, tofu ou soja) et le Poke Vegan contient edamame et houmous. Aucun dessert conforme. Carte lue sur la page Deliveroo de l'adresse du Marais.",
+  "researched": "2026-12-05"
+}

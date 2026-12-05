@@ -49,7 +49,16 @@ async function loadCache() {
   return JSON.parse(await readFile(CACHE_FILE, "utf8"));
 }
 
+// The Base Adresse files the north of the 16th under 75116, so try both codes there.
 async function geocode(address, postcode) {
+  if (postcode === "75016") {
+    const tries = await Promise.all(["75016", "75116"].map((pc) => geocodeOnce(address.replace("75016", pc), pc)));
+    return tries.filter(Boolean).sort((a, b) => b.score - a.score)[0] || null;
+  }
+  return geocodeOnce(address, postcode);
+}
+
+async function geocodeOnce(address, postcode) {
   const url = new URL("https://api-adresse.data.gouv.fr/search/");
   url.searchParams.set("q", address);
   url.searchParams.set("limit", "1");

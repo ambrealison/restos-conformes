@@ -1,0 +1,325 @@
+{
+  "id": "batroun-chez-louis-9e",
+  "name": "Batroun Chez Louis",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise"
+  ],
+  "address": "8 rue de Budapest, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit restaurant libanais près de Saint-Lazare : assiettes, sandwichs, mezzés et man'ouchés. La man'ouché au zaatar est conforme.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Uber Eats",
+      "score": 5.0,
+      "scale": 5,
+      "count": 2,
+      "url": "https://www.ubereats.com/fr/store/batroun-chez-louis/ay_4Mj0FRreWY-E_ZdQ6eA",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/batroun-chez-louis/ay_4Mj0FRreWY-E_ZdQ6eA",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam, 11h30-16h et 18h30-23h (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/batroun-chez-louis/ay_4Mj0FRreWY-E_ZdQ6eA",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Manouches",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Manouche zaatar",
+            "description": "thym libanais",
+            "price": 5.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Manouche fromage",
+            "description": "galette garnie de fromage",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Manouche labnheh",
+            "description": "fromage avec tomates, menthe, olives et concombre",
+            "price": 7.0,
+            "status": "no",
+            "reason": "Labneh (yaourt)"
+          }
+        ]
+      },
+      {
+        "name": "Sandwichs",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Sandwich falafel",
+            "description": "boulettes de pois chiches servies en sandwich",
+            "price": 9.0,
+            "status": "check",
+            "reason": "Garniture non précisée (sauce tahini, tomate ?)"
+          },
+          {
+            "name": "Sandwich labneh",
+            "description": "yaourt égoutté",
+            "price": null,
+            "status": "no",
+            "reason": "Labneh (yaourt)"
+          },
+          {
+            "name": "Sandwich Halloumi",
+            "description": null,
+            "price": 8.0,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Sandwich chawarma bœuf",
+            "description": null,
+            "price": 9.0,
+            "status": "no",
+            "reason": "Boeuf"
+          },
+          {
+            "name": "Sandwich chichtawouk",
+            "description": null,
+            "price": 9.0,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Sandwich makanek",
+            "description": "saucisses libanaises",
+            "price": null,
+            "status": "no",
+            "reason": "Saucisse"
+          },
+          {
+            "name": "Sandwich foie de volailles",
+            "description": null,
+            "price": 9.0,
+            "status": "no",
+            "reason": "Foie de volaille"
+          },
+          {
+            "name": "Sandwich kafta",
+            "description": null,
+            "price": 9.0,
+            "status": "no",
+            "reason": "Viande"
+          }
+        ]
+      },
+      {
+        "name": "Assiettes",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Mixte batroun végé",
+            "description": "mezzés végétariens : salades, tartinades et bouchées chaudes",
+            "price": 15.0,
+            "status": "check",
+            "reason": "Composition non précisée (houmous, taboulé fréquents)"
+          },
+          {
+            "name": "Assiette 1 viande",
+            "description": "1 viande au choix, riz ou boulghour, hommos, mouttabal, taboulé, pain",
+            "price": null,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Assiette mixte 3 viande",
+            "description": null,
+            "price": 25.5,
+            "status": "no",
+            "reason": "Viande"
+          }
+        ]
+      },
+      {
+        "name": "Assiettes chaudes",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "Riz",
+            "description": "riz nature, servi chaud",
+            "price": 5.5,
+            "status": "check",
+            "reason": "Riz libanais souvent cuit au beurre"
+          },
+          {
+            "name": "Assiette frites",
+            "description": null,
+            "price": 5.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Batata bkezebra",
+            "description": "pommes de terre à la coriandre",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Souvent arrosées de citron"
+          },
+          {
+            "name": "Assiette batata harra",
+            "description": "pommes de terre pimentées",
+            "price": 7.5,
+            "status": "check",
+            "reason": "Batata harra souvent au citron"
+          },
+          {
+            "name": "Assiette falafel",
+            "description": "3 pièces",
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Assiette fatayer",
+            "description": "3 pièces",
+            "price": 6.5,
+            "status": "check",
+            "reason": "Fatayer souvent au citron"
+          },
+          {
+            "name": "Assiette sambousek viande",
+            "description": "3 pièces",
+            "price": null,
+            "status": "no",
+            "reason": "Viande"
+          },
+          {
+            "name": "Assiette sambousek fromage",
+            "description": "3 pièces",
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Assiette kebbe viande",
+            "description": "3 pièces",
+            "price": 9.0,
+            "status": "no",
+            "reason": "Viande"
+          }
+        ]
+      },
+      {
+        "name": "Assiettes froides",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Assiette hommos",
+            "description": "pois chiches, tahini, citron, ail",
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Motabbal",
+            "description": "purée d'aubergine au tahini",
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Labneh",
+            "description": "yaourt égoutté",
+            "price": null,
+            "status": "no",
+            "reason": "Yaourt"
+          },
+          {
+            "name": "Assiette tabboulé",
+            "description": "persil, tomate, boulgour, citron",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Tomate, citron"
+          },
+          {
+            "name": "Feuilles de vignes",
+            "description": "4 pièces",
+            "price": null,
+            "status": "check",
+            "reason": "Feuilles de vigne souvent au citron et à la tomate"
+          },
+          {
+            "name": "Fattouche",
+            "description": "légumes, herbes, pain pita, vinaigrette citron et sumac",
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Assiette moussakaa",
+            "description": "aubergines à la tomate, pois chiches",
+            "price": 7.5,
+            "status": "no",
+            "reason": "Aubergine, tomate"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Baklava",
+            "description": "pâte filo, noix, sirop",
+            "price": 2.5,
+            "status": "no",
+            "reason": "Noix"
+          },
+          {
+            "name": "Maamoul",
+            "description": "fourré aux dattes ou aux fruits à coque",
+            "price": 2.5,
+            "status": "check",
+            "reason": "Maamoul souvent au beurre"
+          },
+          {
+            "name": "Flan libanais mouhalabyeh",
+            "description": "flan de lait",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Namoura",
+            "description": "gâteau de semoule au sirop",
+            "price": 2.0,
+            "status": "check",
+            "reason": "Namoura souvent au beurre ou yaourt"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat conforme : la man'ouché zaatar (5,50 €). Sandwich falafel et assiette végé : demander la composition. À côté : falafels, frites.",
+  "researched": "2026-12-05"
+}

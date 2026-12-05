@@ -1,0 +1,165 @@
+{
+  "id": "api-poke-6e",
+  "name": "Api Poké",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "21 boulevard du Montparnasse, 75006 Paris",
+  "postcode": "75006",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Petit bar à poké de Saint-Placide, ouvert le midi en semaine : poké à composer en trois tailles, quatre pokés signature, plat du jour et cafés.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.5,
+      "scale": 5,
+      "count": 231,
+      "url": "https://www.google.com/maps/search/Api+Poke+bowl+21+boulevard+du+Montparnasse+75006+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.3,
+      "scale": 5,
+      "count": 67,
+      "url": "https://www.ubereats.com/fr/store/api-poke/a7qzr3yFQtKMlrsLVu2www",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/api-poke/a7qzr3yFQtKMlrsLVu2www",
+    "google_maps": "https://www.google.com/maps/search/Api+Poke+bowl+21+boulevard+du+Montparnasse+75006+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven 9h30-14h30 (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/api-poke/a7qzr3yFQtKMlrsLVu2www",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": false,
+    "sections": [
+      {
+        "name": "Poke à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Poke à composer (S, M ou L)",
+            "description": "Base, protéine et garnitures au choix ; 12,90 € S, 14,90 € M, 16,90 € L",
+            "price": 12.9,
+            "status": "check",
+            "reason": "Choix des bases, garnitures et sauces non publiés : à demander"
+          }
+        ]
+      },
+      {
+        "name": "Poke signature",
+        "course": "plat",
+        "items": [
+          {
+            "name": "SMALL SAUMON PREMIUM",
+            "description": null,
+            "price": 13.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "CLASSIC SAUMON",
+            "description": null,
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon"
+          },
+          {
+            "name": "TERIYAKI CHICKEN",
+            "description": null,
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poulet, teriyaki (soja)"
+          },
+          {
+            "name": "VEGE TOFU",
+            "description": null,
+            "price": 10.9,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Plat du jour",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Plat 10€",
+            "description": null,
+            "price": 10.0,
+            "status": "check",
+            "reason": "Plat non précisé"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Poke + Boisson et/ou Dessert (S, M ou L)",
+            "description": "S de 15,60 € à 17,60 €, M de 17,60 € à 19,60 €, L de 19,60 € à 21,60 €",
+            "price": 15.6,
+            "status": "check",
+            "reason": "Choix du poké à demander ; dessert : compote (fruits non précisés)"
+          }
+        ]
+      },
+      {
+        "name": "Salade",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "soupe",
+            "description": null,
+            "price": 5.9,
+            "status": "check",
+            "reason": "Soupe non précisée"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Compote",
+            "description": null,
+            "price": 3.0,
+            "status": "check",
+            "reason": "Fruits non précisés"
+          },
+          {
+            "name": "Yahourt",
+            "description": null,
+            "price": 3.0,
+            "status": "no",
+            "reason": "Yaourt (lait)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Conformité impossible à établir : Uber Eats ne liste pas les choix du poké à composer. Demander une base de riz, des légumes sans marinade, sans soja, agrumes, avocat ni mayonnaise. Signatures toutes non conformes (saumon, poulet teriyaki, tofu).",
+  "researched": "2026-12-05"
+}

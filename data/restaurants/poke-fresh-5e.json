@@ -1,0 +1,1277 @@
+{
+  "id": "poke-fresh-5e",
+  "name": "Poke Fresh",
+  "type": "classique",
+  "cuisine": [
+    "Poké",
+    "Japonaise"
+  ],
+  "address": "11 rue Toullier, 75005 Paris",
+  "postcode": "75005",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Restaurant japonais du quartier latin au nom de poké : poké bowls à composer, mais surtout sushis, makis, California et menus.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.6,
+      "scale": 5,
+      "count": 285,
+      "url": "https://www.google.com/maps/search/Poke+Fresh+11+rue+Toullier+75005+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/poke-fresh-rue-toullier/BxKDFYUqR3OuDUXuFMtyPw",
+    "google_maps": "https://www.google.com/maps/search/Poke+Fresh+11+rue+Toullier+75005+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-sam 11h-22h, fermé le dimanche",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/poke-fresh-rue-toullier/BxKDFYUqR3OuDUXuFMtyPw",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Poké bowl",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Menu poké bowl M",
+            "description": "Base, 2 protéines, 5 garnitures, 1 topping et sauce au choix, boisson ou soupe miso",
+            "price": 11.9,
+            "status": "no",
+            "reason": "2 protéines obligatoires : poisson, crevettes, poulet, tofu ou œuf"
+          },
+          {
+            "name": "Menu poké bowl L",
+            "description": "Base, 2 protéines, 5 garnitures, 1 topping et sauce au choix, boisson ou soupe miso",
+            "price": 14.9,
+            "status": "no",
+            "reason": "2 protéines obligatoires : poisson, crevettes, poulet, tofu ou œuf"
+          },
+          {
+            "name": "Poké bowl vegétarien L",
+            "description": "1 protéine de tofu, 1 base, 5 garnitures, 1 topping et sauce au choix, canette ou soupe miso",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Tofu (soja) inclus"
+          },
+          {
+            "name": "Menu poké bowl saumon thon",
+            "description": "Base salade avec légumes et fruits frais",
+            "price": 17,
+            "status": "no",
+            "reason": "Saumon, thon"
+          },
+          {
+            "name": "P1 Menu gyoza poké bowl",
+            "description": "3 gyoza au poulet, saumon, edamame, concombre, gingembre rouge, tomate cerise, radis rouges, soupe miso",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Gyoza au poulet, saumon, edamame, tomate cerise"
+          },
+          {
+            "name": "P2 Menu gyoza poké bowl",
+            "description": "3 gyoza au poulet, thon cuit, salade de choux, avocat, betterave, mangue, radis rouge, gingembre rouge, soupe miso",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Gyoza au poulet, thon cuit, avocat"
+          },
+          {
+            "name": "P3 Menu gyoza poké bowl",
+            "description": "3 gyoza au poulet, tofu, salade d'algues, avocat, concombre, tomate cerise, maïs, soupe miso",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Gyoza au poulet, tofu, avocat, tomate cerise, maïs"
+          }
+        ]
+      },
+      {
+        "name": "Menus",
+        "course": "formule",
+        "items": [
+          {
+            "name": "M1. Menu",
+            "description": "6 makis radis, 6 makis concombre, 6 makis avocat, soupe et salade, sauce au choix",
+            "price": 11.0,
+            "status": "no",
+            "reason": "Makis avocat ; soupe (miso, soja)"
+          },
+          {
+            "name": "M2. Menu",
+            "description": "6 makis saumon, 6 makis concombre, 6 makis cheese, 6 California surimi, soupe et salade",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Saumon, fromage, surimi"
+          },
+          {
+            "name": "M3. Menu",
+            "description": "6 makis saumon, 6 makis concombre, 6 California surimi, soupe et salade",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, surimi"
+          },
+          {
+            "name": "M4. Menu",
+            "description": "6 California saumon, 6 California thon, 6 California surimi avocat, soupe et salade",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "M5. Menu",
+            "description": "2 sushis saumon, 8 California surimi avocat, soupe et salade",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "M6. Menu",
+            "description": "10 sushis saumon, soupe, riz et salade",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "M7. Menu",
+            "description": "8 makis saumon, 6 sushis saumon, soupe et salade",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "M8. Menu",
+            "description": "8 California saumon, 6 sashimis, riz, soupe et salade",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "M9. Menu",
+            "description": "6 printemps saumon, 6 printemps thon cuit, 6 printemps avocat surimi, soupe et salade",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poisson, avocat"
+          },
+          {
+            "name": "M10. Menu",
+            "description": "8 makis saumon, 3 sushis saumon, 6 sashimis assortis, soupe et salade",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "M11. Menu",
+            "description": "12 sashimis assortis (saumon, thon, daurade), riz, soupe et salade",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "M12. Menu",
+            "description": "12 sushis assortis (saumon, thon, surimi, crevettes, daurade), soupe et salade",
+            "price": 14.9,
+            "status": "no",
+            "reason": "Poisson, crevettes"
+          },
+          {
+            "name": "M13. Menu",
+            "description": "8 makis avocat, 8 makis concombre, 8 California avocat concombre, soupe et salade",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Avocat ; soupe (miso, soja)"
+          },
+          {
+            "name": "M14. Menu",
+            "description": "12 California tempura crevettes, soupe et salade",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "M15. Menu",
+            "description": "Brochette saumon, brochette thon, 8 California saumon, riz, soupe et salade",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "M16. Menu",
+            "description": "6 printemps saumon, 6 California surimi, 6 saumon rolls cheese, soupe et salade",
+            "price": 15.5,
+            "status": "no",
+            "reason": "Poisson, fromage"
+          },
+          {
+            "name": "M20. Tempura crevettes",
+            "description": "6 pièces tempura, soupe, salade et riz",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "MG1. Menu mixte",
+            "description": "5 gyoza au poulet, 8 California saumon, riz, soupe et salade",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, poisson"
+          },
+          {
+            "name": "MG2. Menu mixte",
+            "description": "5 gyoza au poulet, 5 sushis assortis, riz, soupe et salade",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, poisson"
+          },
+          {
+            "name": "MG3. Menu mixte",
+            "description": "5 gyoza au poulet, 5 sashimis saumon, riz, soupe et salade",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, poisson"
+          },
+          {
+            "name": "MG4. Menu mixte",
+            "description": "5 gyoza au poulet, 8 printemps rolls saumon, riz, soupe et salade",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poulet, poisson"
+          },
+          {
+            "name": "MG5. Menu mixte",
+            "description": "5 gyoza au poulet, brochette saumon, brochette thon, riz, soupe et salade",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poulet, poisson"
+          }
+        ]
+      },
+      {
+        "name": "Hors d'œuvre",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "E7. Gyoza au poulet",
+            "description": "5 pièces",
+            "price": 5,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "E1. Salade de choux",
+            "description": "Choux émincés, assaisonnés en salade",
+            "price": 2.5,
+            "status": "check",
+            "reason": "Assaisonnement non précisé (soja ou agrume ?)"
+          },
+          {
+            "name": "E2. Soupe miso",
+            "description": "Soupe japonaise à base de miso",
+            "price": 2.5,
+            "status": "no",
+            "reason": "Miso (soja)"
+          },
+          {
+            "name": "E3. Salade d'algue",
+            "description": "Algue assaisonnée, servie en salade froide",
+            "price": 4,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "E4. Salade thon haché ciboulette",
+            "description": null,
+            "price": 7,
+            "status": "no",
+            "reason": "Thon"
+          },
+          {
+            "name": "E5. Salade de nature",
+            "description": "Végétarien",
+            "price": 5,
+            "status": "check",
+            "reason": "Composition et assaisonnement non précisés"
+          },
+          {
+            "name": "E6. Edamame",
+            "description": "Fèves de soja en gousses",
+            "price": 4,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "E8. Salade saumon avocat",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "E9. Salade crevettes avocat",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Crevettes, avocat"
+          },
+          {
+            "name": "E12 Salade de calamar et légumes",
+            "description": null,
+            "price": 5,
+            "status": "no",
+            "reason": "Calamar"
+          },
+          {
+            "name": "E14. Nem au poulet",
+            "description": "4 pièces",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Poulet"
+          }
+        ]
+      },
+      {
+        "name": "Accompagnements",
+        "course": "accompagnement",
+        "items": [
+          {
+            "name": "E10. Riz nature",
+            "description": "Portion de riz blanc nature",
+            "price": 2.2,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "E11. Riz vinaigré",
+            "description": "Riz à sushi assaisonné au vinaigre",
+            "price": 2.8,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Makis",
+        "course": "plat",
+        "items": [
+          {
+            "name": "MA1. Maki avocat",
+            "description": "8 pièces",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "MA2. Maki concombre",
+            "description": "8 pièces",
+            "price": 3.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "MA3. Maki cheese",
+            "description": "8 pièces",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "MA4. Maki radis",
+            "description": "8 pièces",
+            "price": 3.9,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "MA5. Maki surimi",
+            "description": "8 pièces",
+            "price": 3.9,
+            "status": "no",
+            "reason": "Surimi (poisson, œuf)"
+          },
+          {
+            "name": "MA6. Maki thon",
+            "description": "8 pièces",
+            "price": 4.2,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "MA7. Maki anguille",
+            "description": "8 pièces",
+            "price": 4.2,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "MA8. Maki crevettes",
+            "description": "8 pièces",
+            "price": 4.2,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "MA9. Maki saumon fumé",
+            "description": "8 pièces",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "MA10. Maki avocat cheese",
+            "description": "8 pièces",
+            "price": 4.2,
+            "status": "no",
+            "reason": "Avocat, fromage"
+          },
+          {
+            "name": "MA11. Maki thon cuit",
+            "description": "8 pièces",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "MA12. Maki saumon",
+            "description": "8 pièces",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "MR1. Maki royal",
+            "description": "Surimi, avocat et concombre, 8 pièces",
+            "price": 6,
+            "status": "no",
+            "reason": "Surimi, avocat"
+          }
+        ]
+      },
+      {
+        "name": "California",
+        "course": "plat",
+        "items": [
+          {
+            "name": "C7. California tempura crevettes avocat",
+            "description": "6 pièces",
+            "price": 5.8,
+            "status": "no",
+            "reason": "Crevettes, avocat"
+          },
+          {
+            "name": "C1. California saumon avocat",
+            "description": "8 pièces",
+            "price": 4.8,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "C2. California surimi avocat",
+            "description": "8 pièces",
+            "price": 4.8,
+            "status": "no",
+            "reason": "Surimi, avocat"
+          },
+          {
+            "name": "C3. California thon cuit avocat",
+            "description": "8 pièces",
+            "price": 4.8,
+            "status": "no",
+            "reason": "Thon, avocat"
+          },
+          {
+            "name": "C4. California avocat concombre",
+            "description": "8 pièces",
+            "price": 4.8,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "C13. Masago wasabi (saumon avocat)",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Saumon, avocat, œufs de poisson"
+          },
+          {
+            "name": "C14. Masago wasabi (surimi avocat)",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Surimi, avocat, œufs de poisson"
+          },
+          {
+            "name": "C5. California saumon fromage",
+            "description": "8 pièces",
+            "price": 4.8,
+            "status": "no",
+            "reason": "Saumon, fromage"
+          },
+          {
+            "name": "C6. California saumon fumé cheese",
+            "description": "8 pièces",
+            "price": 5,
+            "status": "no",
+            "reason": "Saumon, fromage"
+          },
+          {
+            "name": "C8. California masago (surimi avocat)",
+            "description": "8 pièces",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Surimi, avocat, œufs de poisson"
+          },
+          {
+            "name": "C9. California masago (saumon avocat)",
+            "description": "6 pièces",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Saumon, avocat, œufs de poisson"
+          }
+        ]
+      },
+      {
+        "name": "Printemps rolls, saumon rolls, oignons frites",
+        "course": "plat",
+        "items": [
+          {
+            "name": "P1. Printemps roll saumon avocat",
+            "description": "8 pièces",
+            "price": 5,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "P2. Printemps roll thon avocat",
+            "description": "8 pièces",
+            "price": 5,
+            "status": "no",
+            "reason": "Thon, avocat"
+          },
+          {
+            "name": "P3. Printemps roll thon cuit",
+            "description": "8 pièces",
+            "price": 5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "P4. Printemps roll avocat cheese",
+            "description": "8 pièces",
+            "price": 5,
+            "status": "no",
+            "reason": "Avocat, fromage"
+          },
+          {
+            "name": "P5. Printemps roll saumon cheese",
+            "description": "8 pièces",
+            "price": 5,
+            "status": "no",
+            "reason": "Saumon, fromage"
+          },
+          {
+            "name": "P6. Printemps roll saumon fumé cheese",
+            "description": "8 pièces",
+            "price": 5,
+            "status": "no",
+            "reason": "Saumon, fromage"
+          },
+          {
+            "name": "P7. Printemps roll tempura crevette",
+            "description": "6 pièces",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "SR1. Saumon roll fromage",
+            "description": "8 pièces",
+            "price": 6,
+            "status": "no",
+            "reason": "Saumon, fromage"
+          },
+          {
+            "name": "SR2. Saumon roll avocat",
+            "description": "8 pièces",
+            "price": 6,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "SR3. Saumon roll fumé",
+            "description": "8 pièces",
+            "price": 7,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "C10. Oignons frites saumon fumé cheese",
+            "description": "8 pièces",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Saumon, fromage"
+          },
+          {
+            "name": "C11. Oignons frites saumon avocat",
+            "description": "8 pièces",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "C12. Oignons frites avocat cheese",
+            "description": "8 pièces",
+            "price": 6.5,
+            "status": "no",
+            "reason": "Avocat, fromage"
+          }
+        ]
+      },
+      {
+        "name": "Chirashis, sashimis, sushis, temakis, yakitoris",
+        "course": "plat",
+        "items": [
+          {
+            "name": "CH1. Menu chirashi saumon",
+            "description": "Poisson sur riz vinaigré, soupe et salade",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "CH2. Menu chirashi thon",
+            "description": "Poisson sur riz vinaigré, soupe et salade",
+            "price": 13.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "CH3. Menu chirashi assortiment",
+            "description": "Saumon, thon, daurade sur riz vinaigré, soupe et salade",
+            "price": 11.9,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "CH4. Menu chirashi mariné",
+            "description": "Thon, saumon, poireau, concombre, coriandre, menthe, sauce citron",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poisson, sauce citron"
+          },
+          {
+            "name": "CH5. Chirachi anguille",
+            "description": "Anguille sur riz vinaigré, soupe et salade",
+            "price": 14.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "SA1. Sashimi saumon",
+            "description": "10 tranches",
+            "price": 12,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "SA2. Sashimi thon",
+            "description": "10 tranches",
+            "price": 13,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "SA3. Sashimi duarade",
+            "description": "10 tranches",
+            "price": 12,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "SA4. Sashimi assortiment",
+            "description": "Saumon, thon et daurade, 10 tranches",
+            "price": 12.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "SU1. Sushi saumon",
+            "description": "2 pièces",
+            "price": 4.2,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "SU2. Sushi daurade",
+            "description": "2 pièces",
+            "price": 4.2,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "SU3. Sushi avocat",
+            "description": "2 pièces",
+            "price": 4.2,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "SU5. Sushi omelette",
+            "description": "2 pièces",
+            "price": 4.2,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "SU6. Sushi thon",
+            "description": "2 pièces",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "SU7. Sushi anguille",
+            "description": "2 pièces",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "SU8. Sushi saumon avocat",
+            "description": "2 pièces",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Saumon, avocat"
+          },
+          {
+            "name": "SU9. Sushi crevettes",
+            "description": "2 pièces",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "SU10. Sushi saumon fumé",
+            "description": "2 pièces",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "T1. Temaki saumon concombre",
+            "description": "1 pièce",
+            "price": 4.6,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "T2. Temaki thon cuit concombre",
+            "description": "1 pièce",
+            "price": 4.6,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "T3. Temaki surimi concombre",
+            "description": "1 pièce",
+            "price": 4.6,
+            "status": "no",
+            "reason": "Surimi"
+          },
+          {
+            "name": "T4. Temaki crevettes concombre",
+            "description": "1 pièce",
+            "price": 4.6,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "T5. Temaki avocat concombre",
+            "description": "1 pièce",
+            "price": 4.6,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "T6. Temaki tempura concombre",
+            "description": "1 pièce",
+            "price": 5,
+            "status": "no",
+            "reason": "Tempura non précisée (crevette, œuf ?)"
+          },
+          {
+            "name": "Y1. Yakitori saumon",
+            "description": "2 pièces",
+            "price": 5,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Y2. Yakitori thon",
+            "description": "2 pièces",
+            "price": 5.5,
+            "status": "no",
+            "reason": "Poisson"
+          }
+        ]
+      },
+      {
+        "name": "Bases du poké",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz vinaigré",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines du poké (2 obligatoires)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevettes"
+          },
+          {
+            "name": "Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          },
+          {
+            "name": "oeuf",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          },
+          {
+            "name": "Daurade",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Thon cru",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          }
+        ]
+      },
+      {
+        "name": "Garnitures du poké (5)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Radis rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Salade de choux",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Assaisonnement non précisé"
+          },
+          {
+            "name": "Gingembre rouge",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Gingembre mariné rouge : marinade à vérifier"
+          },
+          {
+            "name": "Betteraves rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade d'algue",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Pois chiche",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Tomate cerise",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "concombres",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "olives vert",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fruits frais du jour mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Avocat (+1,50 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          }
+        ]
+      },
+      {
+        "name": "Toppings du poké (1)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sésame wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Poudre de wasabi souvent avec moutarde"
+          },
+          {
+            "name": "Tobiko",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œufs de poisson"
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cacahuètes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces du poké (1)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Mayo maison",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Mayo wasabi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Sauce sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Sauce sucrée des sushis : soja"
+          },
+          {
+            "name": "Sauce salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Sauce soja"
+          },
+          {
+            "name": "Sauce vinaigre",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Sauce epicé",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Sans sauce",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Mochi gâteau mou thé vert (2 pièces)",
+            "description": null,
+            "price": 3.9,
+            "status": "check",
+            "reason": "Pâte souvent roulée dans la fécule de maïs"
+          },
+          {
+            "name": "Mochi gâteau mou noix de coco (2 pièces)",
+            "description": null,
+            "price": 3.9,
+            "status": "check",
+            "reason": "Pâte souvent roulée dans la fécule de maïs"
+          },
+          {
+            "name": "Mochi gâteau de sesame (2 pièces)",
+            "description": null,
+            "price": 3.9,
+            "status": "check",
+            "reason": "Pâte souvent roulée dans la fécule de maïs"
+          },
+          {
+            "name": "Mochi gâteau mou haricots rouges (2 pièces)",
+            "description": null,
+            "price": 3.9,
+            "status": "check",
+            "reason": "Pâte souvent roulée dans la fécule de maïs"
+          },
+          {
+            "name": "Mochi gâteau mou cacahouète (2 pièces)",
+            "description": null,
+            "price": 3.9,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Mochi gâteau taro (2 pièces)",
+            "description": null,
+            "price": 3.9,
+            "status": "check",
+            "reason": "Pâte souvent roulée dans la fécule de maïs"
+          },
+          {
+            "name": "Mochi glacé sakura (2 pièces)",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Crème glacée (lait)"
+          },
+          {
+            "name": "Nougat",
+            "description": "Portion individuelle",
+            "price": 4.5,
+            "status": "no",
+            "reason": "Miel, blanc d'œuf (recette classique)"
+          },
+          {
+            "name": "Lychee au sirop",
+            "description": null,
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre confit",
+            "description": null,
+            "price": 4.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Perle de coco",
+            "description": "2 pièces",
+            "price": 4.5,
+            "status": "check",
+            "reason": "Recette non précisée"
+          },
+          {
+            "name": "Mangue fraîche",
+            "description": null,
+            "price": 5.5,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mochi crème glacé yuzu (2 pièces)",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Yuzu, crème glacée"
+          },
+          {
+            "name": "Mochi crème glacé passion mangue (2 pièces)",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Crème glacée (lait)"
+          },
+          {
+            "name": "Mochi crème glacé frambroise (2 pièces)",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Crème glacée (lait)"
+          },
+          {
+            "name": "Mochi crème glacé thé vert (2 pièces)",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Crème glacée (lait)"
+          },
+          {
+            "name": "Mochi glacé noix de coco (2 pièces)",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Crème glacée (lait)"
+          },
+          {
+            "name": "Mochi glacé mangue (2 pièces)",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Crème glacée (lait)"
+          },
+          {
+            "name": "Mochi glacé vanille (2 pièces)",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Crème glacée (lait)"
+          },
+          {
+            "name": "Mochi glacé sésame noir (2 pièces)",
+            "description": null,
+            "price": 5.5,
+            "status": "no",
+            "reason": "Crème glacée (lait)"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Aucun poké conforme : deux protéines obligatoires (poisson, crevettes, poulet, tofu ou œuf), et le poké végétarien contient du tofu. Conformes : makis concombre ou radis, riz vinaigré, mangue fraîche.",
+  "researched": "2026-12-05"
+}

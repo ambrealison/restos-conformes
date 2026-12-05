@@ -1,0 +1,441 @@
+{
+  "id": "salata-15e",
+  "name": "Salata - Bar à Salade",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy"
+  ],
+  "address": "76 rue Olivier de Serres, 75015 Paris",
+  "postcode": "75015",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à salades du midi : salades sur mesure (base, protéine, fromage, 3 légumes, sauce, topping), wraps et pokés sur mesure, salades XXL.",
+  "tags": [
+    "midi seulement",
+    "à emporter",
+    "livraison",
+    "ouvert le lundi",
+    "bon rapport qualité-prix"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 215,
+      "url": "https://www.google.com/maps/search/?api=1&query=SALATA+76+rue+Olivier+de+Serres+75015+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/salata-bar-a-salade/jM2-43q6UAufYgvyIcOBSQ",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=SALATA+76+rue+Olivier+de+Serres+75015+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Lun-ven, 11h-14h30 (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/salata-bar-a-salade/jM2-43q6UAufYgvyIcOBSQ",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Salades",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salade 1 Base",
+            "description": "1 base, 1 protéine, 1 fromage, 3 légumes, 1 sauce et 1 topping offert",
+            "price": 14.9,
+            "status": "ok",
+            "reason": "À composer : quinoa, falafels, pois chiches, betteraves, chou rouge, balsamique"
+          },
+          {
+            "name": "Salade 2 Demi-Bases",
+            "description": "2 demi-bases, 1 protéine, 1 fromage, 3 légumes, 1 sauce et 1 topping",
+            "price": 11.6,
+            "status": "ok",
+            "reason": "À composer : quinoa et lentilles, falafels, betteraves, balsamique"
+          },
+          {
+            "name": "Salade XXL Falafel",
+            "description": "Falafels, tomate, concombres, chou rouge, carottes, aubergine, salade et quinoa, sauce la Salata",
+            "price": 15.9,
+            "status": "no",
+            "reason": "Tomate, aubergine"
+          },
+          {
+            "name": "Salade XXL Saumon - Avocat",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Saumon, avocat, edamame, feta"
+          },
+          {
+            "name": "Salade XXL Poulet Rôti",
+            "description": null,
+            "price": 16.9,
+            "status": "no",
+            "reason": "Poulet, tomates, maïs, avocat, mozzarella"
+          }
+        ]
+      },
+      {
+        "name": "Wraps et plat chaud",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Wrap sur mesure",
+            "description": "1 protéine, 1 fromage, 3 légumes au choix et 1 sauce, frites allumettes",
+            "price": 6.4,
+            "status": "check",
+            "reason": "Galette du wrap non précisée ; falafels, légumes, balsamique ok"
+          },
+          {
+            "name": "Poké sur mesure",
+            "description": "1 base chaude, 1 protéine, 1 fromage, 3 légumes, 1 sauce, 1 topping",
+            "price": 11.6,
+            "status": "check",
+            "reason": "Bases chaudes non détaillées en ligne"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Formule salade",
+            "description": "1 entrée, 1 salade et 1 dessert au choix",
+            "price": 14.0,
+            "status": "ok",
+            "reason": "Salade à composer comme ci-dessus ; entrée et dessert à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Entrées",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Soupe du jour XL",
+            "description": null,
+            "price": 4.9,
+            "status": "check",
+            "reason": "Recette du jour non précisée"
+          },
+          {
+            "name": "Mini salade",
+            "description": "Salade mixte, carottes râpées, tomates cerises",
+            "price": 2.0,
+            "status": "no",
+            "reason": "Tomates cerises"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Salade mixte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Lentilles",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pâtes",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Œufs possibles dans les pâtes"
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Falafels de pois chiches",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Poulet, thon, saumon fumé, crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Viande ou poisson"
+          },
+          {
+            "name": "Œuf dur",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Œuf"
+          }
+        ]
+      },
+      {
+        "name": "Légumes",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Betteraves fraîches",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons crus",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chou rouge râpé",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons rouges",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Olives noires",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pois chiches marinés (huile d'olive, curry, ail)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Jalapeños",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons marinés",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Marinade non précisée"
+          },
+          {
+            "name": "Poivrons frais, poivrons marinés",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Tomates cerises, tomates confites",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Aubergines rôties",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Maïs doux",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          }
+        ]
+      },
+      {
+        "name": "Fromages (facultatifs)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Mozzarella, parmesan, feta, emmental, cheddar",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      },
+      {
+        "name": "Sauces",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Sauce balsamique (huile d'olive, vinaigre balsamique)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sauce citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Sauce avocat",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat, yaourt"
+          },
+          {
+            "name": "Sauce pesto",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Parmesan"
+          },
+          {
+            "name": "Sauce salata",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Type sauce César (œuf, fromage)"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Raisins secs",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Chips allumettes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de tournesol",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ciboulette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Croûtons de pain",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Beurre possible"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Fruits frais",
+            "description": null,
+            "price": 1.3,
+            "status": "check",
+            "reason": "Pomme possible ; banane et clémentine exclues"
+          },
+          {
+            "name": "Salade de fruits de saison",
+            "description": null,
+            "price": 3.25,
+            "status": "no",
+            "reason": "Ananas, agrumes"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "2 plats possibles : les salades sur mesure (1 base ou 2 demi-bases), par exemple quinoa, falafels, pois chiches marinés, betteraves, chou rouge, sauce balsamique, sans fromage. Le wrap sur mesure est à vérifier (galette).",
+  "researched": "2026-12-05"
+}

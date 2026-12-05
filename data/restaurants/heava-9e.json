@@ -1,0 +1,340 @@
+{
+  "id": "heava-9e",
+  "name": "HEAVA",
+  "type": "classique",
+  "cuisine": [
+    "Cantine healthy",
+    "Asiatique"
+  ],
+  "address": "14 rue Saint-Lazare, 75009 Paris",
+  "postcode": "75009",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir de bowls à composer en 5 étapes (base, protéine, légumes, sauce maison, topping), chauds ou froids, 500 g. Petite enseigne (Angers, La Broque), une seule adresse à Paris.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.9,
+      "scale": 5,
+      "count": 64,
+      "url": "https://www.google.com/maps/search/?api=1&query=HEAVA+14+rue+Saint-Lazare+Paris",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": "https://heava.fr/",
+    "menu": "https://heava.fr/",
+    "google_maps": "https://www.google.com/maps/search/?api=1&query=HEAVA+14+rue+Saint-Lazare+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": "https://www.instagram.com/heava.fr",
+    "reservation": null
+  },
+  "hours": "Lun-sam (horaires détaillés non lus)",
+  "menu": {
+    "source": "https://heava.fr/",
+    "source_kind": "site officiel",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Bowl à composer",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Compose ton bowl (500 g, Maxi 700 g)",
+            "description": "1 base, 1 protéine, 2 à 4 légumes, 1 sauce maison, 1 topping ; chaud ou froid",
+            "price": 11.9,
+            "status": "ok",
+            "reason": "À composer : riz, petits pois, fèves, champignons, carottes, sésame, sans sauce"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz blanc et riz noir",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Nouilles de riz",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Courgette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Udon",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée (œuf rare)"
+          },
+          {
+            "name": "Nouilles",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Nouilles non précisées (œuf possible)"
+          }
+        ]
+      },
+      {
+        "name": "Protéines",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Poulet, poulet tandoori, poulet crispy",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crustacés"
+          }
+        ]
+      },
+      {
+        "name": "Légumes",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Petits pois",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pousses de soja",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Fèves",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Courgette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Champignons",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Carottes",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Poivrons",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Aubergine au sésame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Maïs mariné tandoori",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Tomates cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          }
+        ]
+      },
+      {
+        "name": "Sauces maison",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Thai sweet",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non publiée"
+          },
+          {
+            "name": "Sweet chili",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non publiée (fécule de maïs ?)"
+          },
+          {
+            "name": "Smoky",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non publiée"
+          },
+          {
+            "name": "Mango curry",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Recette non publiée"
+          },
+          {
+            "name": "Aigre-douce",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Souvent ketchup ou ananas"
+          },
+          {
+            "name": "Pesto",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage et fruits à coque habituels"
+          },
+          {
+            "name": "Olive citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Satay",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          }
+        ]
+      },
+      {
+        "name": "Toppings",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cacahuètes concassées",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Arachide"
+          },
+          {
+            "name": "Slice citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Citron"
+          },
+          {
+            "name": "Parmesan",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Fromage"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat possible : le bowl à composer, version froide, avec riz, petits pois, fèves, champignons, carottes et sésame, sans protéine (seul le tofu est végétal) ni sauce (sauces maison non détaillées). Demander les ingrédients des sauces.",
+  "researched": "2026-12-05"
+}

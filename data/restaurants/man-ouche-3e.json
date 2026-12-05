@@ -1,0 +1,170 @@
+{
+  "id": "man-ouche-3e",
+  "name": "Man'ouché",
+  "type": "classique",
+  "cuisine": [
+    "Libanaise",
+    "Street food"
+  ],
+  "address": "62 rue Rambuteau, 75003 Paris",
+  "postcode": "75003",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Comptoir libanais de galettes cuites sur le saj, depuis 2002. La galette au zaatar devient conforme sans ses tomates.",
+  "tags": [
+    "à emporter",
+    "livraison",
+    "ouvert le dimanche",
+    "ouvert le lundi"
+  ],
+  "price_level": "€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.2,
+      "scale": 5,
+      "count": 1312,
+      "url": "https://www.google.com/maps/search/man'ouch%C3%A9+zaatar+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.4,
+      "scale": 5,
+      "count": null,
+      "url": "https://www.ubereats.com/fr/store/manouche-la-galette-traditionnelle-libanaise/5fqXu-YGSp2hhfUx-gBSIQ",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/manouche-la-galette-traditionnelle-libanaise/5fqXu-YGSp2hhfUx-gBSIQ",
+    "google_maps": null,
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": "Dim-mer 12h-22h15, jeu-sam 12h-23h15 (Uber Eats)",
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/manouche-la-galette-traditionnelle-libanaise/5fqXu-YGSp2hhfUx-gBSIQ",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Galettes traditionnelles libanaises",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Zaatar",
+            "description": "thym, graines de sésame, huile d'olive, sumac, accompagné de tomates, menthe, olives et concombres",
+            "price": 9.0,
+            "status": "adapt",
+            "reason": "Sans les tomates"
+          },
+          {
+            "name": "Falafel",
+            "description": "croquettes de pois chiches, persil-oignons, salade, tomates, concombres, menthe, olives, tahina",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Tahina souvent au citron, et tomates"
+          },
+          {
+            "name": "Halloum",
+            "description": "fromage de vache, chèvre et brebis, tomates, menthe, olives, concombres",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Fromage"
+          },
+          {
+            "name": "Lahme B'ajine",
+            "description": "bœuf haché, tomates, oignons, zeste de citron",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Boeuf, tomate, citron"
+          },
+          {
+            "name": "Soujouk",
+            "description": "saucisse de bœuf, sauce tomate, oignons",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Saucisse, sauce tomate"
+          },
+          {
+            "name": "Basterma",
+            "description": "bœuf fumé, salade, tomates, menthe, olives",
+            "price": 11.5,
+            "status": "no",
+            "reason": "Boeuf"
+          },
+          {
+            "name": "Labné Kébbé",
+            "description": "crème de yaourt, boulettes de bœuf, citron",
+            "price": 12.0,
+            "status": "no",
+            "reason": "Yaourt, boeuf"
+          },
+          {
+            "name": "Chawarma Boeuf",
+            "description": "bœuf mariné, salade, tomates, tahina",
+            "price": 14.0,
+            "status": "no",
+            "reason": "Boeuf"
+          }
+        ]
+      },
+      {
+        "name": "Mezzés chauds",
+        "course": "entrée",
+        "items": [
+          {
+            "name": "Boite de 3",
+            "description": "3 bouchées au choix",
+            "price": 8.0,
+            "status": "check",
+            "reason": "Liste des bouchées non publiée"
+          },
+          {
+            "name": "Boite de 6",
+            "description": "6 bouchées au choix",
+            "price": 14.0,
+            "status": "check",
+            "reason": "Liste des bouchées non publiée"
+          },
+          {
+            "name": "Boite de 9",
+            "description": "9 bouchées au choix",
+            "price": 20.0,
+            "status": "check",
+            "reason": "Liste des bouchées non publiée"
+          }
+        ]
+      },
+      {
+        "name": "Pâtisseries",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Backlawa",
+            "description": "feuilleté au miel, pistache et noix de cajou",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Miel, pistache"
+          },
+          {
+            "name": "Namoura",
+            "description": "gâteau de semoule, miel et amande",
+            "price": 3.5,
+            "status": "no",
+            "reason": "Miel, amande"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "1 plat adaptable : la galette Zaatar (9 €), sans les tomates. Le falafel en galette a tahina et tomates. Liste des bouchées des mezzés non publiée.",
+  "researched": "2026-12-05"
+}

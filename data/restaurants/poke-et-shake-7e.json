@@ -1,0 +1,532 @@
+{
+  "id": "poke-et-shake-7e",
+  "name": "Poke & Shake",
+  "type": "classique",
+  "cuisine": [
+    "Poké"
+  ],
+  "address": "19 rue Malar, 75007 Paris",
+  "postcode": "75007",
+  "city": "Paris",
+  "lat": null,
+  "lng": null,
+  "summary": "Bar à poké du Gros-Caillou : pokés signature, poké à composer en trois tailles, bubble tea et desserts maison.",
+  "tags": [
+    "à emporter",
+    "livraison"
+  ],
+  "price_level": "€€",
+  "ratings": [
+    {
+      "platform": "Google",
+      "score": 4.8,
+      "scale": 5,
+      "count": 524,
+      "url": "https://www.google.com/maps/search/Poke+%26+Shake+19+rue+Malar+75007+Paris",
+      "checked": "2026-12-05"
+    },
+    {
+      "platform": "Uber Eats",
+      "score": 4.5,
+      "scale": 5,
+      "count": 28,
+      "url": "https://www.ubereats.com/fr/store/poke%26shake/ipze-qkaXJOTs5xfQ3D9JQ",
+      "checked": "2026-12-05"
+    }
+  ],
+  "links": {
+    "website": null,
+    "menu": "https://www.ubereats.com/fr/store/poke%26shake/ipze-qkaXJOTs5xfQ3D9JQ",
+    "google_maps": "https://www.google.com/maps/search/Poke+%26+Shake+19+rue+Malar+75007+Paris",
+    "thefork": null,
+    "tripadvisor": null,
+    "happycow": null,
+    "instagram": null,
+    "reservation": null
+  },
+  "hours": null,
+  "menu": {
+    "source": "https://www.ubereats.com/fr/store/poke%26shake/ipze-qkaXJOTs5xfQ3D9JQ",
+    "source_kind": "Uber Eats",
+    "as_of": "2026-12-05",
+    "complete": true,
+    "sections": [
+      {
+        "name": "Pokes Creation",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Pokes Creation (Petit, Moyen ou Grand Bowl)",
+            "description": "1 base, 1 protéine max, 5 garnitures max, 2 sauces max, 2 toppings max ; 11,90 € petit, 13,90 € moyen, 15,90 € grand",
+            "price": 11.9,
+            "status": "ok",
+            "reason": "À composer : riz, falafel, mangue, radis, chou rouge, carotte, sriracha, sésame"
+          }
+        ]
+      },
+      {
+        "name": "Pokes Signatures",
+        "course": "plat",
+        "items": [
+          {
+            "name": "Salemona Bowl",
+            "description": "Riz blanc, saumon mariné, chou rouge, mangue, radis, tomates cerises, poivrons, sésame, menthe, sauce au choix",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, tomates cerises, poivrons"
+          },
+          {
+            "name": "Buddha Bowl",
+            "description": "Quinoa, falafels, carotte, edamame, concombre, radis, mangue, sésame, sauce au choix",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Edamame (soja)"
+          },
+          {
+            "name": "Dragon Bowl",
+            "description": "Riz brun, saumon mariné et crème de thon, avocat, edamame, mangue, radis, sésame, cajou ou grenade, sauce au choix",
+            "price": 15.4,
+            "status": "no",
+            "reason": "Saumon, thon, avocat, edamame"
+          },
+          {
+            "name": "Moa Teriyaki Bowl",
+            "description": "Riz blanc, poulet mariné, ananas, poivrons, edamame, avocat, cream cheese, coriandre, oignons frits, sauce au choix",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Poulet, ananas, poivrons, edamame, avocat, cream cheese"
+          },
+          {
+            "name": "Kona Bowl",
+            "description": "Riz brun, crème de thon, poivrons, kimchi, wakamé, tomates cerises, ananas, sésame, chips ou peanut, sauce au choix",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Thon, poivrons, tomates, ananas"
+          },
+          {
+            "name": "Summer bowl",
+            "description": "Riz blanc et mâche, saumon mariné, crevettes, mozzarella, tomates cerises, avocat, mangue, sésame wasabi, sauces green et vinaigrette",
+            "price": 12.9,
+            "status": "no",
+            "reason": "Saumon, crevettes, mozzarella, tomates, avocat"
+          }
+        ]
+      },
+      {
+        "name": "Formules",
+        "course": "formule",
+        "items": [
+          {
+            "name": "Poke Creation + Boisson + Dessert",
+            "description": "Poke création, boisson et dessert",
+            "price": 16.9,
+            "status": "check",
+            "reason": "Dessert : pudding mangue (lait non précisé) à vérifier"
+          }
+        ]
+      },
+      {
+        "name": "Bases",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Riz blanc",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Riz brun",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Mâche/Salade",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Quinoa (+1,00 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Protéines (1 max)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Saumon mariné",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Crème de thon",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poisson"
+          },
+          {
+            "name": "Falafel",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Crevettes",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Crevette"
+          },
+          {
+            "name": "Poulet",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poulet"
+          },
+          {
+            "name": "Tofu",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tofu (soja)"
+          }
+        ]
+      },
+      {
+        "name": "Garnitures (5 max)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Mangue",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Ananas",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Ananas"
+          },
+          {
+            "name": "Tomates Cerises",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Tomate"
+          },
+          {
+            "name": "Grenade (+1,00 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Radis",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Edamame",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Algues wakame (+1,00 €)",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Salade d'algues souvent assaisonnée au soja"
+          },
+          {
+            "name": "Chou rouge",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Cream Cheese (+1,00 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Mozzarella",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Lait"
+          },
+          {
+            "name": "Avocat (+1,00 €)",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Avocat"
+          },
+          {
+            "name": "Carotte",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Aubergine",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Aubergine"
+          },
+          {
+            "name": "Poivrons",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Poivron"
+          },
+          {
+            "name": "Courgette",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Pastèque",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Maïs",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Maïs"
+          },
+          {
+            "name": "Concombre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          }
+        ]
+      },
+      {
+        "name": "Sauces (2 max)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Mayo sriracha",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Mayonnaise (œuf, moutarde)"
+          },
+          {
+            "name": "Miel/Citron",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Miel, citron"
+          },
+          {
+            "name": "Green",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Composition non précisée"
+          },
+          {
+            "name": "Soja sucré",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Soja salé",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Sriracha",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Sweet Chili",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Sauce industrielle non détaillée"
+          },
+          {
+            "name": "Teriyaki",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Soja"
+          },
+          {
+            "name": "Vinaigrette moutarde",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Moutarde"
+          }
+        ]
+      },
+      {
+        "name": "Toppings (2 max)",
+        "course": "autre",
+        "items": [
+          {
+            "name": "Coriandre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Menthe",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Basilic",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de chia",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Graines de sésame",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Grenade (+0,50 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Gingembre",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Peanut de wasabi",
+            "description": null,
+            "price": null,
+            "status": "no",
+            "reason": "Cacahuète (arachide)"
+          },
+          {
+            "name": "Noix de cajou (+0,50 €)",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Oignons frits",
+            "description": null,
+            "price": null,
+            "status": "ok",
+            "reason": null
+          },
+          {
+            "name": "Brisure de chips de wasabi",
+            "description": null,
+            "price": null,
+            "status": "check",
+            "reason": "Wasabi souvent à la moutarde ; enrobage non précisé"
+          }
+        ]
+      },
+      {
+        "name": "Desserts",
+        "course": "dessert",
+        "items": [
+          {
+            "name": "Panna Cotta Framboise",
+            "description": "Framboise, vanille",
+            "price": 4.99,
+            "status": "no",
+            "reason": "Crème (lait)"
+          },
+          {
+            "name": "Pudding Mangue",
+            "description": "Graines de chia, mangue",
+            "price": 4.99,
+            "status": "check",
+            "reason": "Lait du pudding de chia non précisé"
+          },
+          {
+            "name": "Tiramisu classique",
+            "description": "Tiramisu maison",
+            "price": 4.99,
+            "status": "no",
+            "reason": "Mascarpone, œufs"
+          },
+          {
+            "name": "Salade de fruits",
+            "description": "Mangue, ananas et grenade",
+            "price": 4.99,
+            "status": "no",
+            "reason": "Ananas"
+          }
+        ]
+      }
+    ]
+  },
+  "verdict": "Un poké conforme possible : Pokes Creation avec riz (blanc, brun, mâche ou quinoa), falafel, mangue, radis, chou rouge, carotte, concombre (ou courgette, pastèque, grenade), sauce sriracha ou sans sauce, sésame, oignons frits ou cajou. Signatures toutes non conformes.",
+  "researched": "2026-12-05"
+}
